@@ -15,7 +15,7 @@
 "name": "LCP",
 "ok": true,
 "items": 100,
-"new": 1
+"new": 0
 },
 {
 "name": "Public Sénat",
@@ -27,7 +27,7 @@
 "name": "Le Monde",
 "ok": true,
 "items": 20,
-"new": 0
+"new": 1
 },
 {
 "name": "franceinfo",
@@ -51,7 +51,7 @@
 "name": "La Croix",
 "ok": true,
 "items": 50,
-"new": 0
+"new": 1
 },
 {
 "name": "L'Express",
@@ -63,7 +63,7 @@
 "name": "BFMTV",
 "ok": true,
 "items": 30,
-"new": 10
+"new": 2
 },
 {
 "name": "20 Minutes",
@@ -74,62 +74,61 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 24,
+"items": 25,
+"new": 0
+},
+{
+"name": "Google Actualités",
+"ok": false,
+"error": "HTTP Error 429: Too Many Requests"
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 54,
+"new": 1
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 60,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 12,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 53,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 59,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 55,
+"items": 54,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
 "items": 56,
-"new": 4
+"new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
 "items": 100,
-"new": 3
+"new": 1
 },
 {
 "name": "Google Actualités",
 "ok": true,
 "items": 100,
-"new": 4
+"new": 1
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 56,
+"new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
 "items": 51,
-"new": 3
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 53,
-"new": 1
+"new": 0
 },
 {
 "name": "Google Actualités",
@@ -153,24 +152,23 @@
 "name": "Google Actualités",
 "ok": true,
 "items": 100,
+"new": 2
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 13,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 12,
+"items": 38,
 "new": 0
 },
 {
 "name": "Google Actualités",
-"ok": true,
-"items": 27,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 65,
-"new": 1
+"ok": false,
+"error": "HTTP Error 429: Too Many Requests"
 }
 ]

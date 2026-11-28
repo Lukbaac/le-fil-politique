@@ -1,5 +1,152 @@
 [
 {
+"id": "83060cc7479a3750",
+"title": "Présidentielle 2027 : Gabriel Attal souhaite que les « modalités de départage » de la primaire soient fixées avant Noël",
+"link": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/11/28/presidentielle-2027-gabriel-attal-souhaite-que-les-modalites-de-departage-de-la-primaire-soient-fixees-avant-noel_6816145_6205049.html",
+"summary": "En marge d’un déplacement à Verdun, le candidat Renaissance a fustigé les « petites négociations d’arrière-boutique et les désistements qui sont négociés en catimini, dans les couloirs, à l’abri du regard des Français », appelant de nouveau à la primaire.",
+"source": "Le Monde",
+"date": "2026-11-28T21:22:35+00:00",
+"added": "2026-11-28T21:31:31+00:00",
+"official": false,
+"also": [
+"Europe 1"
+],
+"base": [],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Gabriel Attal"
+},
+{
+"id": "57319d615d4a827b",
+"title": "Présidentielle 2027 : Karim Bouamrane, à Marseille, croit encore qu'il y a \"de la place pour un camp social-démocrate\"",
+"link": "https://www.laprovence.com/article/politique/2969187636605414/presidentielle-2027-karim-bouamrane-a-marseille-croit-encore-quil-y-a-de-la-place-pour-un-camp-social-democrate",
+"summary": "Karim Bouamrane à la Brasserie des Danaïdes a rencontré une vingtaine de partisans socialistes.",
+"source": "La Provence",
+"date": "2026-11-28T20:30:07+00:00",
+"added": "2026-11-28T21:31:31+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Karim Bouamrane"
+},
+{
+"id": "1ead4f37746d2e63",
+"title": "Antisémitisme, ambiguïtés géopolitiques, fragilités économiques... Le RN, ce parti qui ne change pas",
+"link": "https://www.latribune.fr/article/la-tribune-dimanche/politique/64365406725254/antisemitisme-ambiguites-geopolitiques-fragilites-economiques-le-rn-ce-parti-qui-ne-change-pas",
+"summary": "Marine Le Pen, présidente du groupe parlementaire et candidate à l'élection présidentielle de 2027, et Jordan Bardella, président du Rassemblement national.",
+"source": "La Tribune",
+"date": "2026-11-28T20:14:05+00:00",
+"added": "2026-11-28T21:31:31+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"parlement",
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "6c44310736f0427c",
+"title": "Benjamin Netanyahou, le Premier ministre d’Israël, propose à Gadi Eisenkot de gouverner le premier dans un cabinet à direction alternée",
+"link": "https://www.ouest-france.fr/monde/israel/benjamin-netanyahou-le-premier-ministre-disrael-propose-a-gadi-eisenkot-de-gouverner-le-premier-dans-un-cabinet-a-direction-alternee-23da3b76-eb62-11f1-bb2d-c71dc7920c2a",
+"summary": "",
+"source": "Ouest-France",
+"date": "2026-11-28T20:05:06+00:00",
+"added": "2026-11-28T21:31:31+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"gouvernement"
+],
+"natures": [
+"Annonce"
+],
+"speaker": "Benjamin Netanyahou"
+},
+{
+"id": "851df535ae5e6ad5",
+"title": "Présidentielle 2027: \"Je préfère Raphaël Glucksmann à David Lisnard\", déclare Bernard Henri-Lévy, écrivain et philosophe",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-je-prefere-raphael-glucksmann-a-david-lisnard-declare-bernard-henri-levy-ecrivain-et-philosophe_VN-202611280427.html",
+"summary": "La campagne présidentielle continue de battre son plein ce samedi 28 novembre. Marine Le Pen a lancé le mouvement des jeunes de sa campagne, Jean-Luc Mélenchon est toujours en Allemagne et Gabriel Attal, de même que François Hollande et Dominique de Villepin, participent au Grand débat des Gracques.",
+"source": "BFMTV",
+"date": "2026-11-28T20:02:32+00:00",
+"added": "2026-11-28T21:31:31+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Bernard Henri-Lévy"
+},
+{
+"id": "f9d29e8d0384a9c4",
+"title": "Propos antisémites attribués à Jordan Bardella: \"L'enquête est accablante\" pour le président du RN, déclare Bernard Henri-Lévy, écrivain et philosophe",
+"link": "https://www.bfmtv.com/politique/video-propos-antisemites-attribues-a-jordan-bardella-l-enquete-est-accablante-pour-le-president-du-rn-declare-bernard-henri-levy-ecrivain-et-philosophe_VN-202611280426.html",
+"summary": "Le président du Rassemblement national est accusé, dans un article de Mediapart datant du 28 septembre, d'avoir écrit des propos antisémites lorsqu'il était jeune militant du Front national.",
+"source": "BFMTV",
+"date": "2026-11-28T19:55:16+00:00",
+"added": "2026-11-28T21:31:31+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Jordan Bardella"
+},
+{
+"id": "1a68b65951c5290d",
+"title": "Présidentielle 2027 : François Hollande prêt à se déclarer candidat ?",
+"link": "https://www.franceinfo.fr/elections/presidentielle-2027-francois-hollande-pret-a-se-declarer-candidat_8305059.html#xtor=RSS-3-%5Bpolitique%5D",
+"summary": "À 72 ans, François Hollande multiplie les déplacements en France et entretient le suspense sur une possible candidature à la présidentielle de 2027.",
+"source": "franceinfo",
+"date": "2026-11-28T19:43:19+00:00",
+"added": "2026-11-28T21:31:31+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "050d06900423685a",
 "title": "Mélenchon : la gauche se rassemble derrière lui ? - 28/11",
 "link": "https://www.bfmtv.com/replay-emissions/fauvelle-week-end/video-melenchon-la-gauche-se-rassemble-derriere-lui-28-11_VN-202611280419.html",
@@ -150,7 +297,11 @@
 "date": "2026-11-28T18:54:19+00:00",
 "added": "2026-11-28T19:41:09+00:00",
 "official": false,
-"also": [],
+"also": [
+"Libération",
+"Sud Ouest",
+"Franceinfo"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -817,7 +968,8 @@
 "official": false,
 "also": [
 "BFMTV",
-"Le Parisien"
+"Le Parisien",
+"CNews"
 ],
 "base": [
 "presidentielle"
@@ -948,7 +1100,8 @@
 "Ouest-France",
 "Libération",
 "La Tribune",
-"Sud Ouest"
+"Sud Ouest",
+"Public Sénat"
 ],
 "base": [],
 "filtered": true,
@@ -1177,7 +1330,8 @@
 "added": "2026-11-28T13:53:51+00:00",
 "official": false,
 "also": [
-"Le Point"
+"Le Point",
+"La Montagne"
 ],
 "base": [
 "partis"
@@ -2454,6 +2608,27 @@
 "speaker": ""
 },
 {
+"id": "5c481327c3a92349",
+"title": "« Le deuxième parti de France, derrière le RN » : dans les coulisses du QG de campagne de David Lisnard",
+"link": "https://www.lefigaro.fr/elections/presidentielles/candidats/le-deuxieme-parti-de-france-derriere-le-rn-dans-les-coulisses-du-qg-de-campagne-de-david-lisnard-20261128",
+"summary": "Pour sauvegarder un article vous devez être connecté, vous pourrez ainsi les consulter sur tous vos appareils.",
+"source": "Le Figaro",
+"date": "2026-11-28T06:00:00+00:00",
+"added": "2026-11-28T21:31:31+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "9dcfdc12fde59de8",
 "title": "\"Ça fait pschitt !\" : pourquoi les accusations d'antisémitisme visant Jordan Bardella n'entament pas (encore) la popularité du RN",
 "link": "https://www.franceinfo.fr/politique/jordan-bardella/propos-antisemites-attribues-a-jordan-bardella/ca-fait-pschitt-pourquoi-les-accusations-d-antisemitisme-visant-jordan-bardella-n-entament-pas-encore-la-popularite-du-rn_8303220.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -3581,6 +3756,28 @@
 "speaker": ""
 },
 {
+"id": "124684d9007cb4d5",
+"title": "\"Quand il s'agit de l'Ukraine, il parle comme Jean-Luc Mélenchon et Marine Le Pen\", pointe Jérémie Patrier-Leitus, porte-parole d’Édouard Philippe",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-quand-il-s-agit-de-l-ukraine-il-parle-comme-jean-luc-melenchon-et-marine-le-pen-pointe-jeremie-patrier-leitus-porte-parole-d-edouard-philippe_VN-202611270825.html",
+"summary": "VIDÉO - Teddy Riner, candidat surprise à l'élection présidentielle, est ce vendredi à Béziers à l'invitation du maire Robert Ménard pour une visite de la prison avant de se rendre dans une cave coopérative. -Jérémie Patrier-Leitus, député Horizons et porte-parole d’Édouard Philippe, était l'invité de BFMTV.",
+"source": "BFMTV",
+"date": "2026-11-27T18:08:35+00:00",
+"added": "2026-11-28T21:31:31+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"parlement",
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "b70d674741195838",
 "title": "Pourquoi Jean-Luc Mélenchon est-il aussi virulent envers l'Allemagne ?",
 "link": "https://www.nouvelobs.com/videos/xc0kk02.DMT/pourquoi-jean-luc-ma-a-lenchon-est-il-aussi-virulent-envers-l-allemagne.html",
@@ -4382,7 +4579,8 @@
 "added": "2026-11-27T17:44:55+00:00",
 "official": false,
 "also": [
-"BFMTV"
+"BFMTV",
+"Ouest-France"
 ],
 "base": [],
 "filtered": true,
@@ -14000,6 +14198,26 @@
 "speaker": ""
 },
 {
+"id": "6b3a0f53754d9e97",
+"title": "« La France n’a plus les moyens » : Teddy Riner veut arrêter de financer la guerre en Ukraine",
+"link": "https://www.la-croix.com/au-salon-des-maires-teddy-riner-retrouve-la-foule-et-la-polemique-20261125",
+"summary": "Au Salon des maires mercredi 25 novembre, Teddy Riner a semé la controverse en affirmant vouloir cesser de financer l’Ukraine.",
+"source": "La Croix",
+"date": "2026-11-26T07:10:51+00:00",
+"added": "2026-11-28T21:31:31+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Teddy Riner"
+},
+{
 "id": "ed6e6ec351dcb482",
 "title": "Antisémitisme : Mediapart et Le Monde accablent Jordan Bardella",
 "link": "https://rmc.bfmtv.com/actualites/politique/video-antisemitisme-mediapart-et-le-monde-accablent-jordan-bardella_VN-202611260301.html",
@@ -15323,711 +15541,5 @@
 "Citation"
 ],
 "speaker": "Dominique de Villepin"
-},
-{
-"id": "cebb0a69e4a48803",
-"title": "Présidentielle 2027 : Marine Le Pen en opération séduction auprès des petits patrons",
-"link": "https://www.lesechos.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-en-operation-seduction-aupres-des-petits-patrons-2264677",
-"summary": "",
-"source": "Les Echos",
-"date": "2026-11-25T21:30:45+00:00",
-"added": "2026-11-25T21:45:46+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "7ad559bcb1824044",
-"title": "Guerre à Gaza: Dominique de Villepin, candidat La France Humaniste à la présidentielle, \"assume\" de parler de \"génocide\"",
-"link": "https://www.bfmtv.com/politique/video-guerre-a-gaza-dominique-de-villepin-candidat-la-france-humaniste-a-la-presidentielle-assume-de-parler-de-genocide_VN-202611250983.html",
-"summary": "Dominique de Villepin, candidat La France Humaniste à l’élection présidentielle de 2027 était l’invité de BFMTV ce mercredi 25 novembre 2026.",
-"source": "BFMTV",
-"date": "2026-11-25T21:29:43+00:00",
-"added": "2026-11-25T21:45:46+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"matinales",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "52a5f21f3138ba52",
-"title": "\"La dérision, ça m'atteint, ça me désole\", reconnaît Dominique de Villepin, candidat à l'élection présidentielle",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-la-derision-ca-m-atteint-ca-me-desole-reconnait-dominique-de-villepin-candidat-a-l-election-presidentielle_VN-202611250980.html",
-"summary": "Dominique de Villepin, candidat à l'élection présidentielle et ancien Premier ministre, était invité sur le plateau de BFMTV, ce mercredi 25 novembre.",
-"source": "BFMTV",
-"date": "2026-11-25T21:25:48+00:00",
-"added": "2026-11-25T21:45:46+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"matinales",
-"elysee",
-"gouvernement",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Dominique de Villepin"
-},
-{
-"id": "73cdce43e642bf8e",
-"title": "Présidentielle 2027 : à gauche, Glucksmann et \"l’envie d’avoir envie des socialistes\"",
-"link": "https://www.laprovence.com/article/politique/175917481557215/presidentielle-2027-a-gauche-glucksmann-et-l-envie-d-avoir-envie-des-socialistes",
-"summary": "Raphaël Glucksmann au salon des maires, ce mercredi à Paris. Il est parfois des images qui éborgnent les discours.",
-"source": "La Provence",
-"date": "2026-11-25T21:25:12+00:00",
-"added": "2026-11-25T21:45:46+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "4a5d7d119fb62ed3",
-"title": "Présidentielle : Raphaël Glucksmann et François Hollande se croisent à quelques mètres… et décident de s’ignorer",
-"link": "https://www.lavoixdunord.fr/1758224/article/2026-11-25/presidentielle-raphael-glucksmann-et-francois-hollande-se-croisent-quelques",
-"summary": "",
-"source": "La Voix du Nord",
-"date": "2026-11-25T21:17:19+00:00",
-"added": "2026-11-26T17:44:55+00:00",
-"official": false,
-"also": [
-"Le Figaro"
-],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "b2f4df7e4bf8967b",
-"title": "Dissolution de l'Assemblée nationale en 2024: \"Emmanuel Macron n'a pas fait les choses dans l'ordre\", regrette Dominique de Villepin, candidat La France Humaniste à l'élection présidentielle",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-dissolution-de-l-assemblee-nationale-en-2024-emmanuel-macron-n-a-pas-fait-les-choses-dans-l-ordre-regrette-dominique-de-villepin-candidat-la-france-humaniste-a-l-election-presidentielle_VN-202611250976.html",
-"summary": "Dominique de Villepin, candidat La France Humaniste à l’élection présidentielle de 2027 était l’invité de BFMTV ce mercredi 25 novembre 2026.",
-"source": "BFMTV",
-"date": "2026-11-25T21:12:33+00:00",
-"added": "2026-11-25T21:45:46+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"matinales",
-"elysee",
-"parlement",
-"presidentielle"
-],
-"natures": [
-"Citation",
-"Réaction"
-],
-"speaker": "Dominique de Villepin"
-},
-{
-"id": "b88e90fe37da4af3",
-"title": "Présence d'un procureur au siège du RN : Gérald Darmanin a annoncé l'ouverture d'une enquête",
-"link": "https://www.franceinfo.fr/politique/front-national/presence-d-un-procureur-au-siege-du-rn-gerald-darmanin-a-annonce-l-ouverture-d-une-enquete_8300298.html#xtor=RSS-3-%5Bpolitique%5D",
-"summary": "Que faisait un procureur adjoint de Paris au siège du Rassemblement national ? Le 9 novembre, des policiers venus perquisitionner les locaux y ont croisé Christian de Rocquigny, qui dit être simplement venu prendre un café avec un eurodéputé du parti.",
-"source": "franceinfo",
-"date": "2026-11-25T21:08:34+00:00",
-"added": "2026-11-25T21:45:46+00:00",
-"official": false,
-"also": [
-"Le Parisien",
-"CNews",
-"BFMTV",
-"Franceinfo"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [
-"Annonce"
-],
-"speaker": ""
-},
-{
-"id": "ac7c1c50ef2f54d5",
-"title": "Pour Dominique de Villepin, candidat La France Humaniste à la présidentielle, un référendum est \"une respiration utile\"",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-pour-dominique-de-villepin-candidat-la-france-humaniste-a-la-presidentielle-un-referendum-est-une-respiration-utile_VN-202611250973.html",
-"summary": "Dominique de Villepin, candidat La France Humaniste à l’élection présidentielle de 2027 était l’invité de BFMTV ce mercredi 25 novembre 2026.",
-"source": "BFMTV",
-"date": "2026-11-25T21:08:02+00:00",
-"added": "2026-11-25T21:45:46+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"matinales",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Dominique de Villepin"
-},
-{
-"id": "f9d9c1dd1a38e8c6",
-"title": "David Lisnard \"prépare l'union des droites\" selon Dominique de Villepin, candidat La France Humaniste à la présidentielle",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-david-lisnard-prepare-l-union-des-droites-selon-dominique-de-villepin-candidat-la-france-humaniste-a-la-presidentielle_VN-202611250972.html",
-"summary": "Dominique de Villepin, candidat La France Humaniste à l’élection présidentielle de 2027 était l’invité de BFMTV ce mercredi 25 novembre 2026.",
-"source": "BFMTV",
-"date": "2026-11-25T21:04:47+00:00",
-"added": "2026-11-25T21:45:46+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"matinales",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Dominique de Villepin"
-},
-{
-"id": "734ea95f348df30b",
-"title": "Présidentielle: Dominique de Villepin assure avoir \"un peu plus de 80.000 adhérents\" à son mouvement, La France Humaniste",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-dominique-de-villepin-assure-avoir-un-peu-plus-de-80-000-adherents-a-son-mouvement-la-france-humaniste_VN-202611250971.html",
-"summary": "Dominique de Villepin, candidat La France Humaniste à l’élection présidentielle de 2027 était l’invité de BFMTV ce mercredi 25 novembre 2026.",
-"source": "BFMTV",
-"date": "2026-11-25T21:02:16+00:00",
-"added": "2026-11-25T21:45:46+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"matinales",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Dominique de Villepin"
-},
-{
-"id": "dedf1a2e1a5e1801",
-"title": "Liens avec RN, enquête ouverte sur un magistrat",
-"link": "https://www.franceinfo.fr/politique/front-national/liens-avec-rn-enquete-ouverte-sur-un-magistrat_8300337.html#xtor=RSS-3-%5Bpolitique%5D",
-"summary": "Le procureur adjoint de Paris, qui se trouvait au siège du RN lorsque le parti a été perquisitionné, est visé par une enquête de l'Inspection générale de la justice, afin de \"lever une ambiguïté\" sur ses liens éventuels avec le parti.",
-"source": "franceinfo",
-"date": "2026-11-25T21:00:02+00:00",
-"added": "2026-11-25T21:45:46+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "16f84b75b04da126",
-"title": "Menaces russes sur l'Europe: Dominique de Villepin, candidat La France Humaniste à la présidentielle, propose la création \"d'une réserve citoyenne\"",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-menaces-russes-sur-l-europe-dominique-de-villepin-candidat-la-france-humaniste-a-la-presidentielle-propose-la-creation-d-une-reserve-citoyenne_VN-202611250968.html",
-"summary": "Dominique de Villepin, candidat La France Humaniste à l’élection présidentielle de 2027 était l’invité de BFMTV ce mercredi 25 novembre 2026",
-"source": "BFMTV",
-"date": "2026-11-25T20:54:52+00:00",
-"added": "2026-11-25T21:45:46+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"matinales",
-"presidentielle"
-],
-"natures": [
-"Citation",
-"Annonce"
-],
-"speaker": "Dominique de Villepin"
-},
-{
-"id": "9a221829a5d2debd",
-"title": "Esclavage et traite négrière: les députés font un premier pas vers des réparations financières",
-"link": "https://lcp.fr/actualites/esclavage-et-traite-negriere-les-deputes-font-un-premier-pas-vers-des-reparations",
-"summary": "Les députés ont adopté en commission, ce mercredi 25 novembre, la proposition de loi \"visant à la réparation des préjudices résultant de la traite et de l’esclavage\".",
-"source": "LCP",
-"date": "2026-11-25T20:52:18+00:00",
-"added": "2026-11-25T21:45:46+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"parlement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "4ae127cff3a6a336",
-"title": "La France insoumise refuse la proposition de rencontre des anciens Insoumis de l'Après",
-"link": "https://www.franceinfo.fr/politique/la-france-insoumise/la-france-insoumise-refuse-la-proposition-de-rencontre-des-anciens-insoumis-de-l-apres_8300331.html#xtor=RSS-3-%5Bpolitique%5D",
-"summary": "Après un vote de leurs militants, les ex-Insoumis qui ont créé L'Après après les \"purges\" de 2024 devraient quant à eux soutenir la candidature de Jean-Luc Mélenchon pour la présidentielle.",
-"source": "franceinfo",
-"date": "2026-11-25T20:49:37+00:00",
-"added": "2026-11-25T21:45:46+00:00",
-"official": false,
-"also": [
-"BFMTV",
-"L'Opinion"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "d079478687d40cb8",
-"title": "Bonne nouvelle pour les retraités : le Sénat valide la création d’une mutuelle à prix cassés pour les seniors",
-"link": "https://www.midilibre.fr/2026/11/25/bonne-nouvelle-pour-les-retraites-le-senat-valide-la-creation-dune-mutuelle-a-prix-casses-pour-les-seniors-13671517.php",
-"summary": "Les sénateurs ont adopté le 16 novembre un amendement pour créer une \"complémentaire santé solidaire (C2S) séniors\", visant à alléger le coût des mutuelles pour les retraités de 70 ans et plus.",
-"source": "Midi Libre",
-"date": "2026-11-25T20:47:00+00:00",
-"added": "2026-11-25T21:45:46+00:00",
-"official": false,
-"also": [],
-"base": [
-"parlement"
-],
-"filtered": true,
-"topics": [
-"parlement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "124a4d951380ae86",
-"title": "Pour Dominique de Villepin, candidat La France Humaniste à la présidentielle, \"notre sécurité est engagée dans ce qu'il se passe en Ukraine\"",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-pour-dominique-de-villepin-candidat-la-france-humaniste-a-la-presidentielle-notre-securite-est-engagee-dans-ce-qu-il-se-passe-en-ukraine_VN-202611250958.html",
-"summary": "Dominique de Villepin, candidat La France Humaniste à l’élection présidentielle de 2027 était l’invité de BFMTV ce mercredi 25 novembre 2026.",
-"source": "BFMTV",
-"date": "2026-11-25T20:42:05+00:00",
-"added": "2026-11-25T21:45:46+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"matinales",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Dominique de Villepin"
-},
-{
-"id": "04a0ee330c94527a",
-"title": "Présidentielle: Dominique de Villepin veut \"reconnaître le vote blanc\" et \"abaisser l'âge du vote à 16 ans\"",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-dominique-de-villepin-veut-reconnaitre-le-vote-blanc-et-abaisser-l-age-du-vote-a-16-ans_VN-202611250957.html",
-"summary": "Dominique de Villepin, candidat à l'élection présidentielle et ancien Premier ministre, était invité sur le plateau de BFMTV, ce mercredi 25 novembre.",
-"source": "BFMTV",
-"date": "2026-11-25T20:39:56+00:00",
-"added": "2026-11-25T21:45:46+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"matinales",
-"elysee",
-"gouvernement",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Dominique de Villepin"
-},
-{
-"id": "1390185638c73dc2",
-"title": "Retraites: \"Le débat sur l'âge légal est une farce\", estime Dominique de Villepin, candidat La France Humaniste, qui propose un \"système à points\"",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-retraites-le-debat-sur-l-age-legal-est-une-farce-estime-dominique-de-villepin-candidat-la-france-humaniste-qui-propose-un-systeme-a-points_VN-202611250956.html",
-"summary": "Dominique de Villepin, candidat La France Humaniste à l’élection présidentielle de 2027 était l’invité de BFMTV ce mercredi 25 novembre 2026.",
-"source": "BFMTV",
-"date": "2026-11-25T20:37:13+00:00",
-"added": "2026-11-25T21:45:46+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"matinales",
-"presidentielle"
-],
-"natures": [
-"Citation",
-"Annonce"
-],
-"speaker": "Dominique de Villepin"
-},
-{
-"id": "bb1ce12a928f201b",
-"title": "Prix de l'énergie: Dominique de Villepin, candidat La France Humaniste à la présidentielle, souhaite \"raccorder notre facture d'électricité au nucléaire\" pour en baisser le coût",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-prix-de-l-energie-dominique-de-villepin-candidat-la-france-humaniste-a-la-presidentielle-souhaite-raccorder-notre-facture-d-electricite-au-nucleaire-pour-en-baisser-le-cout_VN-202611250953.html",
-"summary": "Dominique de Villepin, candidat à l'élection présidentielle et ancien Premier ministre, était invité sur le plateau de BFMTV, ce mercredi 25 novembre.",
-"source": "BFMTV",
-"date": "2026-11-25T20:32:46+00:00",
-"added": "2026-11-25T21:45:46+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"matinales",
-"elysee",
-"gouvernement",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Dominique de Villepin"
-},
-{
-"id": "598f63ed94e3931c",
-"title": "Salariés licenciés à cause de l'intelligence artificielle: Dominique de Villepin, candidat La France Humaniste, propose \"un contrat de transition professionnelle sur deux ans\"",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-salaries-licencies-a-cause-de-l-intelligence-artificielle-dominique-de-villepin-candidat-la-france-humaniste-propose-un-contrat-de-transition-professionnelle-sur-deux-ans_VN-202611250951.html",
-"summary": "Dominique de Villepin, candidat La France Humaniste à l’élection présidentielle de 2027 était l’invité de BFMTV ce mercredi 25 novembre 2026.",
-"source": "BFMTV",
-"date": "2026-11-25T20:28:12+00:00",
-"added": "2026-11-25T21:45:46+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"matinales",
-"presidentielle"
-],
-"natures": [
-"Citation",
-"Annonce"
-],
-"speaker": "Dominique de Villepin"
-},
-{
-"id": "ff941a7100411b77",
-"title": "Proposition d'augmenter de 200 euros net les salaires: \"Il s'agit de rapprocher le brut du net\", explique Dominique de Villepin, candidat à l'élection présidentielle",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-proposition-d-augmenter-de-200-euros-net-les-salaires-il-s-agit-de-rapprocher-le-brut-du-net-explique-dominique-de-villepin-candidat-a-l-election-presidentielle_VN-202611250948.html",
-"summary": "Dominique de Villepin, candidat à l'élection présidentielle et ancien Premier ministre, était invité sur le plateau de BFMTV, ce mercredi 25 novembre.",
-"source": "BFMTV",
-"date": "2026-11-25T20:26:44+00:00",
-"added": "2026-11-25T21:45:46+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"matinales",
-"elysee",
-"gouvernement",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Dominique de Villepin"
-},
-{
-"id": "4ee01b7c385ad90c",
-"title": "VIDEO. \"La démocratie, c’est du vote\", déclare David Lisnard, qui refuse la proposition d’Edouard Philippe de débattre à la place d'une primaire",
-"link": "https://www.franceinfo.fr/elections/video-la-democratie-c-est-du-vote-declare-david-lisnard-qui-refuse-la-proposition-d-edouard-philippe-de-debattre-a-la-place-d-une-primaire_8300295.html#xtor=RSS-3-%5Bpolitique%5D",
-"summary": "Edouard Philippe, candidat Horizons à la présidentielle avait proposé mardi un débat télévisé avec son concurrent de droite, qui ne cesse de monter dans les sondages.",
-"source": "franceinfo",
-"date": "2026-11-25T20:24:57+00:00",
-"added": "2026-11-25T21:45:46+00:00",
-"official": false,
-"also": [
-"BFMTV",
-"Le Figaro"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "David Lisnard"
-},
-{
-"id": "5bc0d13663614117",
-"title": "\"Soyons attentifs à ce que notre pays ne soit pas la cible d'un attentat terroriste\", alerte Dominique de Villepin, candidat La France Humaniste à la présidentielle",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-soyons-attentifs-a-ce-que-notre-pays-ne-soit-pas-la-cible-d-un-attentat-terroriste-alerte-dominique-de-villepin-candidat-la-france-humaniste-a-la-presidentielle_VN-202611250947.html",
-"summary": "Dominique de Villepin, candidat La France Humaniste à l’élection présidentielle de 2027 était l’invité de BFMTV ce mercredi 25 novembre 2026.",
-"source": "BFMTV",
-"date": "2026-11-25T20:23:50+00:00",
-"added": "2026-11-25T21:45:46+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"matinales",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Dominique de Villepin"
-},
-{
-"id": "f032834f32d9f133",
-"title": "Duel Mélenchon/Le Pen: \"Nous sommes devant une farce politique\", juge Dominique de Villepin, candidat La France Humaniste à l'élection présidentielle",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-duel-melenchon-le-pen-nous-sommes-devant-une-farce-politique-juge-dominique-de-villepin-candidat-la-france-humaniste-a-l-election-presidentielle_VN-202611250944.html",
-"summary": "Dominique de Villepin, candidat à l'élection présidentielle et ancien Premier ministre, était invité sur le plateau de BFMTV, ce mercredi 25 novembre.",
-"source": "BFMTV",
-"date": "2026-11-25T20:21:40+00:00",
-"added": "2026-11-25T21:45:46+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"matinales",
-"elysee",
-"gouvernement",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Dominique de Villepin"
-},
-{
-"id": "551f16e0580a4252",
-"title": "Présidentielle 2027 : les sympathisants de droite et du centre largement favorables à une participation d’Édouard Philippe à la primaire, selon un sondage",
-"link": "https://www.leparisien.fr/politique/presidentielle-2027-les-sympathisants-de-droite-et-du-centre-largement-favorables-a-une-participation-dedouard-philippe-a-la-primaire-selon-un-sondage-25-11-2026-5BKJGTAECFG6TK4LEBXDD53RJ4.php",
-"summary": "",
-"source": "Le Parisien",
-"date": "2026-11-25T20:19:20+00:00",
-"added": "2026-11-28T19:41:09+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "d9927e3113cf1ce1",
-"title": "\"Nous rentrons dans un schéma de démocratie illibérale\", prévient Dominique de Villepin, candidat La France Humaniste, à l'élection présidentielle",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-nous-rentrons-dans-un-schema-de-democratie-illiberale-previent-dominique-de-villepin-candidat-la-france-humaniste-a-l-election-presidentielle_VN-202611250942.html",
-"summary": "Dominique de Villepin, candidat La France Humaniste à l’élection présidentielle de 2027 était l’invité de BFMTV ce mercredi 25 novembre 2026.",
-"source": "BFMTV",
-"date": "2026-11-25T20:18:30+00:00",
-"added": "2026-11-25T21:45:46+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"matinales",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Dominique de Villepin"
-},
-{
-"id": "0872012d0e99ed96",
-"title": "L’autoritarisme de Marine Le Pen face aux associations",
-"link": "https://www.lanouvellerepublique.fr/a-la-une/l-autoritarisme-de-marine-le-pen-face-aux-associations-1795637714",
-"summary": "Les attaques répétées du Rassemblement national (RN) contre les magistrats, les syndicats et les universités, renseignent sur la place que le parti accorde à l’État de droit, aux corps intermédiaires et à la liberté académique dans notre République.",
-"source": "La Nouvelle République",
-"date": "2026-11-25T20:15:13+00:00",
-"added": "2026-11-25T21:45:46+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "4c545a3d4eb6747b",
-"title": "« L’État doit reprendre sa place » : Hanane Mansouri, l’émissaire de Marine Le Pen dans les banlieues à l’épreuve des cités grenobloises",
-"link": "https://www.lefigaro.fr/elections/presidentielles/l-etat-doit-reprendre-sa-place-hanane-mansouri-l-emissaire-de-marine-le-pen-dans-les-banlieues-a-l-epreuve-des-cites-grenobloises-20261125",
-"summary": "REPORTAGE - Revenue sur les terres de son enfance, à Échirolles, la députée UDR s’est heurtée à la réalité du terrain.",
-"source": "Le Figaro",
-"date": "2026-11-25T20:15:00+00:00",
-"added": "2026-11-25T21:45:46+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"parlement",
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "a1581a866f4b3e47",
-"title": "\"Aujourd'hui il y a une crainte des deux extrêmes\" pour les Français de confession juive note Frank Tapiro, soutien de David Lisnard",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-aujourd-hui-il-y-a-une-crainte-des-deux-extremes-pour-les-francais-de-confession-juive-note-frank-tapiro-soutien-de-david-lisnard_VN-202611250939.html",
-"summary": "Frank Tapiro, communicant et soutien de David Lisnard, était en direct sur BFMTV. Il détaille une consultation de l'Ifop sur les craintes des Français de confession juive.",
-"source": "BFMTV",
-"date": "2026-11-25T20:08:17+00:00",
-"added": "2026-11-25T21:45:46+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Frank Tapiro"
-},
-{
-"id": "c95f727a1f250780",
-"title": "Allez-vous payer plus d’impôts si vous êtes en arrêt maladie ? Cette règle que le Sénat a durcie pour les patients en ALD",
-"link": "https://www.midilibre.fr/2026/11/25/allez-vous-payer-plus-dimpots-si-vous-etes-en-arret-maladie-cette-regle-que-le-senat-a-durcie-pour-les-patients-en-ald-13671467.php",
-"summary": "Les sénateurs ont adopté lundi 23 novembre un amendement au projet de loi de finances visant à imposer à 100 % les indemnités des patients en affection longue durée (ALD), comme celles des arrêts maladie classiques.",
-"source": "Midi Libre",
-"date": "2026-11-25T19:51:00+00:00",
-"added": "2026-11-25T21:45:46+00:00",
-"official": false,
-"also": [],
-"base": [
-"parlement"
-],
-"filtered": true,
-"topics": [
-"parlement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "c31c27df52d428c9",
-"title": "Bruno Retailleau encense Gil Avérous et défend le projet de data center Google dans l’Indre",
-"link": "https://www.lanouvellerepublique.fr/chateauroux/bruno-retailleau-encense-gil-averous-et-defend-le-projet-de-data-center-google-dans-l-indre-1795636254",
-"summary": "Bruno Retailleau échangera avec les Castelroussins, vendredi 27 novembre. © (Photo archives NR, Jérôme Dutac)\nAvant sa visite à Châteauroux ce vendredi 27 novembre, au centre aquatique Balsan’éo, le président des Républicains Bruno Retailleau s’est confié sur le projet de data center Google à Étrechet et sur ses…",
-"source": "La Nouvelle République",
-"date": "2026-11-25T19:50:46+00:00",
-"added": "2026-11-25T21:45:46+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [
-"Réaction"
-],
-"speaker": ""
-},
-{
-"id": "6a6f97c07c25bc6e",
-"title": "Alain Bauer estime que l'exécutif \"a fait de la communication\" sur La France insoumise",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-alain-bauer-estime-que-l-executif-a-fait-de-la-communication-sur-la-france-insoumise_VN-202611250928.html",
-"summary": "Alain Bauer, professeur émérite de criminologie et auteur de “Il faut sauver nos enfants”, était l’invité de Sonia Mabrouk ce mercredi 25 novembre sur BFMTV",
-"source": "BFMTV",
-"date": "2026-11-25T19:50:26+00:00",
-"added": "2026-11-25T21:45:46+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"matinales",
-"partis"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Alain Bauer"
-},
-{
-"id": "9e7521f7fcddd1aa",
-"title": "Les Partis Pris : « Marine Le Pen/Jean-Luc Mélenchon, le retour du ni-ni », « Apprentissage, le prix du laisser-faire » et « Nvidia, le cuir, la faute et le pardon »",
-"link": "https://www.tf1info.fr/replay-lci/videos/video-les-partis-pris-marine-le-pen-jean-luc-melenchon-le-retour-du-ni-ni-apprentissage-le-prix-du-laisser-faire-et-nvidia-le-cuir-la-faute-et-le-pardon-70235-2478176.html",
-"summary": "Tous les soirs, Ruth Elkrief, Pascal Perri et Abnousse Shalmani donnent leurs points de vue sur un sujet d'actualité dans 24H Pujadas sur LCI.",
-"source": "TF1 Info",
-"date": "2026-11-25T19:50:08+00:00",
-"added": "2026-11-25T21:45:46+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Partis Pris"
 }
 ]
