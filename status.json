@@ -15,7 +15,7 @@
 "name": "LCP",
 "ok": true,
 "items": 100,
-"new": 0
+"new": 1
 },
 {
 "name": "Public Sénat",
@@ -27,13 +27,13 @@
 "name": "Le Monde",
 "ok": true,
 "items": 20,
-"new": 1
+"new": 0
 },
 {
 "name": "franceinfo",
 "ok": true,
-"items": 19,
-"new": 3
+"items": 20,
+"new": 1
 },
 {
 "name": "Le Figaro",
@@ -63,7 +63,7 @@
 "name": "BFMTV",
 "ok": true,
 "items": 30,
-"new": 9
+"new": 10
 },
 {
 "name": "20 Minutes",
@@ -74,13 +74,13 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 23,
+"items": 24,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 14,
+"items": 12,
 "new": 0
 },
 {
@@ -92,7 +92,7 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 63,
+"items": 59,
 "new": 0
 },
 {
@@ -104,37 +104,37 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 28,
-"new": 1
+"items": 56,
+"new": 4
 },
 {
 "name": "Google Actualités",
 "ok": true,
 "items": 100,
-"new": 2
+"new": 3
 },
 {
 "name": "Google Actualités",
 "ok": true,
 "items": 100,
-"new": 0
+"new": 4
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 65,
-"new": 2
+"items": 51,
+"new": 3
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 54,
+"items": 53,
 "new": 1
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 17,
+"items": 35,
 "new": 0
 },
 {
@@ -146,31 +146,31 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 28,
+"items": 27,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
 "items": 100,
-"new": 1
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 13,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 33,
+"items": 12,
+"new": 0
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 27,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
 "items": 65,
-"new": 0
+"new": 1
 }
 ]
