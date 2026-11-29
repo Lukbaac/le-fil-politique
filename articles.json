@@ -1,5 +1,412 @@
 [
 {
+"id": "2ed55f5d3760770f",
+"title": "La ministre de l'Apprentissage veut concentrer les allègements de cotisations patronales sur les secteurs qui recrutent",
+"link": "https://www.franceinfo.fr/economie/emploi/la-ministre-de-l-apprentissage-veut-concentrer-les-allegements-de-cotisations-patronales-sur-les-secteurs-qui-recrutent_8305803.html",
+"summary": "Activez les notifications franceinfo et ne manquez rien de l’actualité\nVous pouvez changer d’avis à tout moment dans les réglages de votre navigateur.",
+"source": "franceinfo",
+"date": "2026-11-29T13:43:16+00:00",
+"added": "2026-11-29T13:56:07+00:00",
+"official": false,
+"also": [],
+"base": [
+"matinales"
+],
+"filtered": true,
+"topics": [
+"matinales",
+"gouvernement"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "055c881df92f4d76",
+"title": "Marine Le Pen dénonce une \"bande d'extrême gauche qui pourrit la vie des braves gens\"",
+"link": "https://www.bfmtv.com/politique/video-marine-le-pen-denonce-une-bande-d-extreme-gauche-qui-pourrit-la-vie-des-braves-gens_VN-202611290274.html",
+"summary": "Autour du Chalet du Lac à Paris, à l'occasion du discours à la jeunesse de Marine Le Pen, des dizaines de manifestants se sont regroupées pour manifester contre le Rassemblement national.",
+"source": "BFMTV",
+"date": "2026-11-29T13:42:54+00:00",
+"added": "2026-11-29T13:56:07+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [
+"Citation",
+"Réaction"
+],
+"speaker": "Marine Le Pen"
+},
+{
+"id": "5c360baf4474ad0a",
+"title": "Le président du Crif Yonathan Arfi juge que le Rassemblement national demeure “un parti refuge pour les identitaires”",
+"link": "https://www.bfmtv.com/politique/front-national/le-president-du-crif-yonathan-arfi-juge-que-le-rassemblement-national-demeure-un-parti-refuge-pour-les-identitaires_AD-202611290271.html",
+"summary": "Le président du Conseil représentatif des institutions juives de France (Crif), Yonathan Arfi, estime dans une interview à La Tribune Dimanche que la dénonciation de l'antisémitisme du Rassemblement national \"est mise au service d'un agenda politique\".",
+"source": "BFMTV",
+"date": "2026-11-29T13:30:05+00:00",
+"added": "2026-11-29T13:56:07+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Crif Yonathan Arfi"
+},
+{
+"id": "6aa7b9a251196c69",
+"title": "« Armée créative » contre « Fabrique insoumise » : les chiffres du duel Lisnard-Mélenchon, champions des réseaux sociaux",
+"link": "https://www.lopinion.fr/politique/armee-creative-contre-fabrique-insoumise-les-chiffres-du-duel-lisnard-melenchon-champions-des-reseaux-sociaux",
+"summary": "Stratégies de communication, tendances, faux pas… Avec son format « Réseaux de pouvoir », la rédaction de l’Opinion raconte la campagne présidentielle vue des réseaux sociaux.",
+"source": "L'Opinion",
+"date": "2026-11-29T13:30:00+00:00",
+"added": "2026-11-29T13:56:07+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "0ad5f28b04b57d43",
+"title": "Présidentielle : la course à l’Elysée est loin d’être jouée",
+"link": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-la-course-a-lelysee-est-loin-detre-jouee-ae42e278-ebf7-11f1-bf14-e9329d96eda1",
+"summary": "",
+"source": "Ouest-France",
+"date": "2026-11-29T13:26:41+00:00",
+"added": "2026-11-29T13:56:07+00:00",
+"official": false,
+"also": [],
+"base": [
+"elysee"
+],
+"filtered": true,
+"topics": [
+"elysee",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "79e14cd8ff4db0ec",
+"title": "Le député LFI de Saint-Nazaire a écrit le « plan pour la mer » intégré au programme présidentiel de Jean-Luc Mélenchon",
+"link": "https://www.ouest-france.fr/elections/presidentielle/le-depute-lfi-de-saint-nazaire-a-ecrit-le-plan-pour-la-mer-integre-au-programme-presidentiel-de-jean-luc-melenchon-aaa7d096-ebd0-11f1-bb2d-c71dc7920c2a",
+"summary": "",
+"source": "Ouest-France",
+"date": "2026-11-29T13:19:58+00:00",
+"added": "2026-11-29T13:56:07+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"parlement",
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "df8f1c202efe89a7",
+"title": "Sébastien Chenu assure qu'\"il n'y a pas d'antisémites au Rassemblement national\"",
+"link": "https://www.bfmtv.com/politique/front-national/sebastien-chenu-assure-qu-il-n-y-a-pas-d-antisemites-au-rassemblement-national_AV-202611290260.html",
+"summary": "Le président du groupe Rassemblement national à l'Assemblée nationale défend son parti après de récentes révélations de presse sur des écrits antisémites attribués à Jordan Bardella et d'autres cautionnés par la députée Laure Lavalette.",
+"source": "BFMTV",
+"date": "2026-11-29T13:05:13+00:00",
+"added": "2026-11-29T13:56:07+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"parlement",
+"partis"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Sébastien Chenu"
+},
+{
+"id": "678570a60e80df00",
+"title": "Élections législatives en Espagne : qui est Santiago Abascal, l'homme fort de l'extrême droite ?",
+"link": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/elections-legislatives-en-espagne-qui-est-santiago-abascal-l-homme-fort-de-l-extreme-droite_8305779.html#xtor=RSS-3-%5Bpolitique%5D",
+"summary": "En Espagne, le Premier ministre Pedro Sánchez parviendra-t-il à se maintenir à la tête du pays ? Le verdict tombera dimanche 29 novembre dans la soirée après une journée de vote qui sera très observée partout en Europe.",
+"source": "franceinfo",
+"date": "2026-11-29T12:53:52+00:00",
+"added": "2026-11-29T13:56:07+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"gouvernement"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "76afa986565a6fe5",
+"title": "Présidentielle 2027 : David Lisnard, le candidat à abattre pour Marine Le Pen et Edouard Philippe",
+"link": "https://www.lesechos.fr/elections/presidentielle/presidentielle-2027-david-lisnard-le-candidat-a-abattre-pour-marine-le-pen-et-edouard-philippe-2265171",
+"summary": "",
+"source": "Les Echos",
+"date": "2026-11-29T12:51:59+00:00",
+"added": "2026-11-29T13:56:07+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "06186613abe08c50",
+"title": "Législatives en Espagne: 'Il y aura beaucoup de participation\", déclare le Premier ministre, Pedro Sánchez",
+"link": "https://www.bfmtv.com/international/europe/espagne/video-legislatives-en-espagne-il-y-aura-beaucoup-de-participation-declare-le-premier-ministre-pedro-sanchez_VN-202611290248.html",
+"summary": "VIDÉO - Le Premier ministre sortant, Pedro Sánchez, s'exprime sur les élections législatives anticipées en Espagne après avoir lui-même voté à Madrid ce dimanche 29 novembre.",
+"source": "BFMTV",
+"date": "2026-11-29T12:42:25+00:00",
+"added": "2026-11-29T13:56:07+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"gouvernement"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "33df11b3acc30a10",
+"title": "Dans l’œil du dessinateur Frap. Présidentielle 2027 : David Lisnard, le candidat qui redonne de l’appétit à la droite",
+"link": "https://www.ouest-france.fr/politique/dans-lil-du-dessinateur-frap-presidentielle-2027-david-lisnard-le-candidat-qui-redonne-de-lappetit-a-la-droite-67e64e12-ebef-11f1-bb2d-c71dc7920c2a",
+"summary": "",
+"source": "Ouest-France",
+"date": "2026-11-29T12:29:54+00:00",
+"added": "2026-11-29T13:56:07+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "5bfebd4648afb2c3",
+"title": "Accusations d'antisémitisme: Sébastien Chenu juge que \"Jordan Bardella subit une espèce de chasse à l'homme\"",
+"link": "https://www.bfmtv.com/politique/video-accusations-d-antisemitisme-sebastien-chenu-juge-que-jordan-bardella-subit-une-espece-de-chasse-a-l-homme_VN-202611290246.html",
+"summary": "Sébastien Chenu, président du groupe Rassemblement national à l'Assemblée, député du Nord, est l’invité de l’émission BFM Politique de ce dimanche 29 novembre 2026.",
+"source": "BFMTV",
+"date": "2026-11-29T12:29:50+00:00",
+"added": "2026-11-29T13:56:07+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"matinales",
+"parlement",
+"partis"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Sébastien Chenu"
+},
+{
+"id": "ef3c1fd1b32d8ce1",
+"title": "Budget 2027: opposé à une loi spéciale, Sébastien Lecornu (RN) estime pour autant que \"voter ce budget, c'est hors de question\"",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-budget-2027-oppose-a-une-loi-speciale-sebastien-lecornu-rn-estime-pour-autant-que-voter-ce-budget-c-est-hors-de-question_VN-202611290245.html",
+"summary": "Sébastien Chenu, président du groupe Rassemblement National à l'Assemblée, député du Nord, est l'invité de BFM Politique du dimanche 29 novembre 2026.",
+"source": "BFMTV",
+"date": "2026-11-29T12:26:59+00:00",
+"added": "2026-11-29T13:56:07+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"matinales",
+"elysee",
+"parlement",
+"partis"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Sébastien Lecornu"
+},
+{
+"id": "33090307db69c156",
+"title": "Dans l’œil du dessinateur Frap. Présidentielle 2027 : est-ce que les écologistes vont se faire manger tout cru ?",
+"link": "https://www.ouest-france.fr/politique/dans-lil-du-dessinateur-frap-presidentielle-2027-les-ecolos-se-rendent-ils-a-melanchon-fe58a022-eb43-11f1-8e4e-f44a9b15a834",
+"summary": "",
+"source": "Ouest-France",
+"date": "2026-11-29T12:12:03+00:00",
+"added": "2026-11-29T13:56:07+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "ab51551780fdc220",
+"title": "Canon français, meeting du RN perturbé... Sébastien Chenu était l'invité de BFM Politique",
+"link": "https://www.bfmtv.com/politique/video-canon-francais-meeting-du-rn-perturbe-sebastien-chenu-etait-l-invite-de-bfm-politique_VN-202611290242.html",
+"summary": "Sébastien Chenu, président du groupe Rassemblement national à l'Assemblée, député du Nord, est l’invité de l’émission BFM Politique de ce dimanche 29 novembre 2026.",
+"source": "BFMTV",
+"date": "2026-11-29T12:02:19+00:00",
+"added": "2026-11-29T13:56:07+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"matinales",
+"parlement",
+"partis"
+],
+"natures": [
+"Interview",
+"Discours"
+],
+"speaker": ""
+},
+{
+"id": "ff6cfcec8d164caa",
+"title": "\"La Russie n'est pas un allié, la Russie est pays qui est une menace\" pour la France et d'autres pays, considère Sébastien Chenu, président du groupe RN à l'Assemblée nationale",
+"link": "https://www.bfmtv.com/politique/video-la-russie-n-est-pas-un-allie-la-russie-est-pays-qui-est-une-menace-pour-la-france-et-d-autres-pays-considere-sebastien-chenu-president-du-groupe-rn-a-l-assemblee-nationale_VN-202611290238.html",
+"summary": "Sébastien Chenu, Président du groupe Rassemblement national à l'Assemblée, député du Nord, est l’invité de l’émission BFM Politique de ce dimanche 29 novembre 2026.",
+"source": "BFMTV",
+"date": "2026-11-29T11:55:58+00:00",
+"added": "2026-11-29T13:56:07+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"matinales",
+"parlement",
+"partis"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Sébastien Chenu"
+},
+{
+"id": "25f54052882e21ac",
+"title": "\"Nous respectons la démocratie, nous serons en opposition républicaine\", répond Sébastien Chenu à l'hypothèse de la victoire de Jean-Luc Mélenchon en 2027",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-nous-respectons-la-democratie-nous-serons-en-opposition-republicaine-repond-sebastien-chenu-a-l-hypothese-de-la-victoire-de-jean-luc-melenchon-en-2027_VN-202611290237.html",
+"summary": "Sébastien Chenu, président du groupe Rassemblement National à l'Assemblée, député du Nord, est l'invité de BFM Politique du dimanche 29 novembre 2026.",
+"source": "BFMTV",
+"date": "2026-11-29T11:55:32+00:00",
+"added": "2026-11-29T13:56:07+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"matinales",
+"parlement",
+"partis"
+],
+"natures": [
+"Citation",
+"Réaction"
+],
+"speaker": "Sébastien Chenu"
+},
+{
+"id": "2b730b27c12c409c",
+"title": "Sébastien Chenu, président du groupe RN à l'Assemblée, accuse Gérald Darmanin de \"jouer sur les peurs\"",
+"link": "https://www.bfmtv.com/politique/video-sebastien-chenu-president-du-groupe-rn-a-l-assemblee-accuse-gerald-darmanin-de-jouer-sur-les-peurs_VN-202611290234.html",
+"summary": "Sébastien Chenu, Président du groupe Rassemblement national à l'Assemblée, député du Nord, est l’invité de l’émission BFM Politique de ce dimanche 29 novembre 2026.",
+"source": "BFMTV",
+"date": "2026-11-29T11:51:13+00:00",
+"added": "2026-11-29T13:56:07+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"matinales",
+"parlement",
+"partis"
+],
+"natures": [
+"Citation",
+"Réaction"
+],
+"speaker": "Sébastien Chenu"
+},
+{
+"id": "2bf8ec9f4f87f618",
+"title": "\"Quand on veut rompre avec le macronisme, on ne fait pas de primaire avec des macronistes\", réagit Sébastien Chenu à la candidature à la présidentielle de David Lisnard",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-quand-on-veut-rompre-avec-le-macronisme-on-ne-fait-pas-de-primaire-avec-des-macronistes-reagit-sebastien-chenu-a-la-candidature-a-la-presidentielle-de-david-lisnard_VN-202611290232.html",
+"summary": "Sébastien Chenu, président du groupe Rassemblement National à l'Assemblée, député du Nord, est l'invité de BFM Politique du dimanche 29 novembre 2026.",
+"source": "BFMTV",
+"date": "2026-11-29T11:46:40+00:00",
+"added": "2026-11-29T13:56:07+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"matinales",
+"parlement",
+"partis",
+"presidentielle"
+],
+"natures": [
+"Citation",
+"Réaction"
+],
+"speaker": "Sébastien Chenu"
+},
+{
 "id": "6515c8788801efed",
 "title": "Lycée : contrôle continu, spécialités... Les pistes des groupes de travail de l’éducation nationale",
 "link": "https://www.la-croix.com/societe/lycee-controle-continu-specialites-les-pistes-des-groupes-de-travail-de-l-education-nationale-20261129",
@@ -50,7 +457,11 @@
 "date": "2026-11-29T11:32:59+00:00",
 "added": "2026-11-29T11:40:44+00:00",
 "official": false,
-"also": [],
+"also": [
+"France 24",
+"Europe 1",
+"BFMTV"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -69,7 +480,9 @@
 "added": "2026-11-29T11:40:44+00:00",
 "official": false,
 "also": [
-"La Nouvelle République"
+"La Nouvelle République",
+"La Croix",
+"Le HuffPost"
 ],
 "base": [],
 "filtered": true,
@@ -236,6 +649,26 @@
 "speaker": ""
 },
 {
+"id": "638a2cb97b4239d1",
+"title": "Plusieurs blessés en marge d'un rassemblement \"Jeunes Bleu Marine\", une convention liée au RN, dans le bois de Vincennes",
+"link": "https://www.rtl.fr/actu/justice-faits-divers/plusieurs-blesses-en-marge-d-un-rassemblement-jeunes-bleu-marine-une-convention-liee-au-rn-dans-le-bois-de-vincennes-7900701697",
+"summary": "Douze personnes ont été interpellées lors de heurts ayant fait plusieurs blessés, dont un policier, samedi soir aux abords de la convention des jeunes du RN, qui se tenait dans l'est parisien en présence de Marine Le Pen, a indiqué dimanche la préfecture de police.",
+"source": "RTL",
+"date": "2026-11-29T11:05:27+00:00",
+"added": "2026-11-29T13:56:07+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "f08ed5917a5ca7a3",
 "title": "Soutien sétois à Mélenchon, sondages à Issanka, internet à la mairie de Sète et voilier saisi : retrouvez les embruns et coups de mer à Sète et sur le bassin de Thau",
 "link": "https://www.midilibre.fr/2026/11/29/soutien-setois-a-melenchon-sondages-a-issanka-internet-a-la-mairie-de-sete-et-voilier-saisi-retrouvez-les-embruns-et-coups-de-mer-a-sete-et-sur-le-13674901.php",
@@ -314,6 +747,29 @@
 ],
 "natures": [],
 "speaker": ""
+},
+{
+"id": "13fc5b047249db07",
+"title": "Présidentielle 2027 : «On n'arrive toujours pas à retrouver un candidat du calibre» d'Emmanuel Macron, juge Sabrina Roubache",
+"link": "https://www.europe1.fr/politique/presidentielle-2027-on-narrive-toujours-pas-a-retrouver-un-candidat-du-calibre-demmanuel-macron-juge-sabrina-roubache-1247071",
+"summary": "Invitée ce dimanche du «Grand Rendez-vous Europe 1/CNews/Les Echos», Sabrina Roubache s'est exprimée sur l'élection présidentielle de 2027.",
+"source": "Europe 1",
+"date": "2026-11-29T10:50:00+00:00",
+"added": "2026-11-29T13:56:07+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"elysee",
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Sabrina Roubache"
 },
 {
 "id": "ec0ce8fc849c0bbe",
@@ -430,7 +886,8 @@
 "added": "2026-11-29T11:40:44+00:00",
 "official": false,
 "also": [
-"Franceinfo"
+"Franceinfo",
+"franceinfo"
 ],
 "base": [],
 "filtered": true,
@@ -700,7 +1157,8 @@
 "added": "2026-11-29T09:43:07+00:00",
 "official": false,
 "also": [
-"franceinfo"
+"franceinfo",
+"Franceinfo"
 ],
 "base": [],
 "filtered": true,
@@ -740,7 +1198,9 @@
 "date": "2026-11-29T08:36:08+00:00",
 "added": "2026-11-29T09:43:07+00:00",
 "official": false,
-"also": [],
+"also": [
+"La Nouvelle République"
+],
 "base": [
 "partis"
 ],
@@ -1181,6 +1641,27 @@
 "topics": [
 "parlement",
 "partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "9de0e7a8d292602c",
+"title": "Il bouscule le jeu politique bien huilé : David Lisnard, un espoir pour la droite",
+"link": "https://www.lefigaro.fr/elections/presidentielles/il-bouscule-le-jeu-politique-bien-huile-david-lisnard-un-espoir-pour-la-droite-20261129",
+"summary": "Pour sauvegarder un article vous devez être connecté, vous pourrez ainsi les consulter sur tous vos appareils.",
+"source": "Le Figaro",
+"date": "2026-11-29T06:00:00+00:00",
+"added": "2026-11-29T13:56:07+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
 ],
 "natures": [],
 "speaker": ""
@@ -10134,6 +10615,24 @@
 "speaker": ""
 },
 {
+"id": "828a28fb5d25bf9d",
+"title": "L’obsession antiallemande de Jean-Luc Mélenchon, en visite ce vendredi à Berlin",
+"link": "https://www.lefigaro.fr/politique/l-obsession-antiallemande-de-jean-luc-melenchon-en-visite-ce-vendredi-a-berlin-20261127",
+"summary": "DÉCRYPTAGE - De passage dans la capitale allemande pour la traduction de son dernier livre, le leader Insoumis nourrit de longue date une défiance particulière envers ses voisins d’outre-Rhin.",
+"source": "Le Figaro",
+"date": "2026-11-27T05:30:00+00:00",
+"added": "2026-11-29T13:56:07+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "a90c7c9426ed0b57",
 "title": "Budget 2027 : le Sénat fait marche arrière sur les économies proposées",
 "link": "https://www.lesechos.fr/economie-france/budget-fiscalite/budget-2027-le-senat-fait-marche-arriere-sur-les-economies-proposees-2264902",
@@ -13750,567 +14249,13 @@
 "speaker": "Emmanuel de Villiers"
 },
 {
-"id": "35aae6df19fa9e86",
-"title": "Teddy Riner, candidat à la présidentielle, revient sur ses propos sur l'aide française à l'Ukraine: \"À un moment il faut se poser la question: oui la France aide, mais au détriment de quoi?\"",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-teddy-riner-candidat-a-la-presidentielle-revient-sur-ses-propos-sur-l-aide-francaise-a-l-ukraine-a-un-moment-il-faut-se-poser-la-question-oui-la-france-aide-mais-au-detriment-de-quoi_VN-202611260650.html",
-"summary": "Au lendemain d'une prise de position polémique sur l'envoi de soldats français en Ukraine, Teddy Riner est en déplacement dans la Manche ce jeudi pour visiter une exploitation agricole et un centre de formation professionnelle.",
-"source": "BFMTV",
-"date": "2026-11-26T13:53:48+00:00",
-"added": "2026-11-26T14:08:20+00:00",
-"official": false,
-"also": [
-"Le Parisien",
-"Ouest-France"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "4ef8e590ec6fe364",
-"title": "« On a beaucoup échangé » : Macron-Lisnard, les coulisses d’un rendez-vous manqué qui a viré à la guerre froide",
-"link": "https://www.lefigaro.fr/elections/presidentielles/on-a-beaucoup-echange-macron-lisnard-les-coulisses-d-un-rendez-vous-manque-qui-a-vire-a-la-guerre-froide-20261125",
-"summary": "RÉCIT - Si le maire de Cannes a montré de l’intérêt pour le ministre puis le candidat Macron il y a dix ans, la relation entre les deux hommes s’est tendue par la suite.",
-"source": "Le Figaro",
-"date": "2026-11-26T13:36:47+00:00",
-"added": "2026-11-28T07:56:53+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"gouvernement",
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "37dcb6f2b8dcc84f",
-"title": "[Podcasts] L'analyse du jour - Olivier Truchot : \"Ni Le Pen, ni Mélenchon n'ont demandé un changement de date pour le 2e tour. Ça les arrange tous les 2. Si le désordre est organisé par la gauche, Le Pen dira : regardez, élisez-moi\" - 26/11",
-"link": "https://rmc.bfmtv.com/replay-emissions/les-grandes-gueules/l-analyse-du-jour-olivier-truchot-ni-le-pen-ni-melenchon-n-ont-demande-un-changement-de-date-pour-le-2e-tour-ca-les-arrange-tous-les-2-si-le-desordre-est-organise-par-la-gauche-le-pen-dira-regardez-elisez-moi-26-11_EN-202611260634.html",
-"summary": "Aujourd'hui, Emmanuel de Villiers, entrepreneur, Flora Ghebali, entrepreneuse dans la transition écologique, et Charles Consigny, avocat, débattent de l'actualité autour d'Alain Marschall et Olivier Truchot.",
-"source": "RMC",
-"date": "2026-11-26T13:34:42+00:00",
-"added": "2026-11-26T14:08:20+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Olivier Truchot"
-},
-{
-"id": "8a92ae7660cb2257",
-"title": "[Podcasts] Le risque du jour - Charles Consigny : \"Il y a une violence à l'extrême gauche et un refus de reconnaître le résultat des urnes. Ils organiseront la résistance contre le RN. Mélenchon sera Jean Moulin et LFI prendra le maquis\" - 26/11",
-"link": "https://rmc.bfmtv.com/replay-emissions/les-grandes-gueules/le-risque-du-jour-charles-consigny-il-y-a-une-violence-a-l-extreme-gauche-et-un-refus-de-reconnaitre-le-resultat-des-urnes-ils-organiseront-la-resistance-contre-le-rn-melenchon-sera-jean-moulin-et-lfi-prendra-le-maquis-26-11_EN-202611260631.html",
-"summary": "Aujourd'hui, Emmanuel de Villiers, entrepreneur, Flora Ghebali, entrepreneuse dans la transition écologique, et Charles Consigny, avocat, débattent de l'actualité autour d'Alain Marschall et Olivier Truchot.",
-"source": "RMC",
-"date": "2026-11-26T13:33:32+00:00",
-"added": "2026-11-26T15:50:16+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Charles Consigny"
-},
-{
-"id": "55e4a7335c52126e",
-"title": "Accusations contre Jordan Bardella : «Ce qu’un gosse aurait pu écrire à 17 ans, ça ne veut pas dire qu’il est antisémite», estime Bruno, auditeur",
-"link": "https://www.europe1.fr/politique/accusations-contre-jordan-bardella-ce-quun-gosse-aurait-pu-ecrire-a-17-ans-ca-ne-veut-pas-dire-quil-est-antisemite-estime-bruno-auditeur-1245316",
-"summary": "De nouveaux éléments concernant des messages antisémites attribués à Jordan Bardella ont été publiés ce jeudi par Le Monde et Mediapart.",
-"source": "Europe 1",
-"date": "2026-11-26T13:33:00+00:00",
-"added": "2026-11-26T14:08:20+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Jordan Bardella"
-},
-{
-"id": "c93a8d5e91644187",
-"title": "Accusations d’antisémitisme contre Jordan Bardella : «Dans les deux cas, on peut s’interroger sur la méthode», estime Gabrielle Cluzel",
-"link": "https://www.europe1.fr/politique/accusations-dantisemitisme-contre-jordan-bardella-dans-les-deux-cas-on-peut-sinterroger-sur-la-methode-estime-gabrielle-cluzel-1245310",
-"summary": "De nouveaux éléments concernant des messages antisémites attribués à Jordan Bardella ont été publiés ce jeudi par Le Monde et Mediapart.",
-"source": "Europe 1",
-"date": "2026-11-26T13:18:00+00:00",
-"added": "2026-11-26T14:08:20+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Jordan Bardella"
-},
-{
-"id": "3b6a2f726b8be749",
-"title": "Présidentielle 2027. : le candidat Teddy Riner s’est offert un bain de foule sur le marché de Coutances",
-"link": "https://www.ouest-france.fr/elections/presidentielle/video-presidentielle-2027-le-candidat-teddy-riner-sest-offert-un-bain-de-foule-sur-le-marche-de-coutances-8850085e-5216-43b8-a379-9e771797ca80",
-"summary": "",
-"source": "Ouest-France",
-"date": "2026-11-26T13:13:13+00:00",
-"added": "2026-11-26T14:08:20+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "3716a2add60c55ba",
-"title": "Malgré sa méfiance envers l'Allemagne, Mélenchon se rend à Berlin",
-"link": "https://www.france24.com/fr/info-en-continu/20261126-malgr%C3%A9-sa-m%C3%A9fiance-envers-l-allemagne-m%C3%A9lenchon-se-rend-%C3%A0-berlin",
-"summary": "",
-"source": "France 24",
-"date": "2026-11-26T13:07:26+00:00",
-"added": "2026-11-26T15:50:16+00:00",
-"official": false,
-"also": [
-"RFI"
-],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "852c04dcdc178e99",
-"title": "\"C'est nous qui allons battre l'extrême droite\", réplique Romain Marsily, directeur général du parti Nouvelle Énergie de David Lisnard",
-"link": "https://www.bfmtv.com/politique/extreme-droite/video-c-est-nous-qui-allons-battre-l-extreme-droite-replique-romain-marsily-directeur-general-du-parti-nouvelle-energie-de-david-lisnard_VN-202611260617.html",
-"summary": "Comme sur BFMTV dimanche dernier, David Lisnard a une nouvelle fois refusé sur France Inter ce jeudi matin de dire vers qui se tournerait son vote en cas de second tour entre Marine Le Pen et Édouard Philippe.",
-"source": "BFMTV",
-"date": "2026-11-26T13:06:44+00:00",
-"added": "2026-11-26T14:08:20+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "93db199902195491",
-"title": "[Podcasts] La ressemblance du jour - Flora Ghebali : Le Pen-Mélenchon, \"pour eux, ce n'est jamais la faute des Français ! Ils ont la même stratégie politique : remettre la faute sur quelqu'un d'autre\" - 26/11",
-"link": "https://rmc.bfmtv.com/replay-emissions/les-grandes-gueules/la-ressemblance-du-jour-flora-ghebali-le-pen-melenchon-pour-eux-ce-n-est-jamais-la-faute-des-francais-ils-ont-la-meme-strategie-politique-remettre-la-faute-sur-quelqu-un-d-autre-26-11_EN-202611260611.html",
-"summary": "Aujourd'hui, Emmanuel de Villiers, entrepreneur, Flora Ghebali, entrepreneuse dans la transition écologique, et Charles Consigny, avocat, débattent de l'actualité autour d'Alain Marschall et Olivier Truchot.",
-"source": "RMC",
-"date": "2026-11-26T13:02:30+00:00",
-"added": "2026-11-26T14:08:20+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "9154fb2cd6539da7",
-"title": "\"La porosité qui semble exister entre David Lisnard et l'extrême droite s'avère de plus en plus franche\", lance Charlotte Parmentier-Lecoq, porte-parole d'Édouard Philippe",
-"link": "https://www.bfmtv.com/politique/extreme-droite/video-la-porosite-qui-semble-exister-entre-david-lisnard-et-l-extreme-droite-s-avere-de-plus-en-plus-franche-lance-charlotte-parmentier-lecoq-porte-parole-d-edouard-philippe_VN-202611260614.html",
-"summary": "Le ministre de la Justice et soutien de la candidature d'Édouard Philippe, Gérald Darmanin, fustige le refus de David Lisnard de dire pour qui il voterait au second tour de la présidentielle, dans l'hypothèse d'un duel entre Marine Le Pen et Édouard Philippe.",
-"source": "BFMTV",
-"date": "2026-11-26T13:02:05+00:00",
-"added": "2026-11-26T14:08:20+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"gouvernement",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Charlotte Parmentier-Lecoq"
-},
-{
-"id": "d7cdb9e21ec97fd7",
-"title": "Présidentielle 2027 : David Lisnard répond à Édouard Philippe et conditionne tout débat à une primaire",
-"link": "https://www.europe1.fr/politique/presidentielle-2027-david-lisnard-repond-a-edouard-philippe-et-conditionne-tout-debat-a-une-primaire-1245361",
-"summary": "Récemment devancé dans les sondages, le maire du Havre proposait un face-à-face télévisé à l'édile cannois pour clarifier leurs positions vis-à-vis du RN.",
-"source": "Europe 1",
-"date": "2026-11-26T13:02:00+00:00",
-"added": "2026-11-28T07:56:53+00:00",
-"official": false,
-"also": [],
-"base": [
-"matinales"
-],
-"filtered": true,
-"topics": [
-"matinales",
-"partis",
-"presidentielle"
-],
-"natures": [
-"Réaction"
-],
-"speaker": "David Lisnard"
-},
-{
-"id": "2ae38b2437daa96f",
-"title": "Après Jeanne d’Arc, le RN mise sur l’image fantasmée de la Renaissance",
-"link": "https://www.lemonde.fr/culture/article/2026/11/26/apres-jeanne-d-arc-le-rn-mise-sur-l-image-fantasmee-de-la-renaissance_6815533_3246.html",
-"summary": "Le Rassemblement national a lancé, à l’approche de l’élection présidentielle, l’opération numérique « C’est beau, c’est français », centrée notamment sur des monuments emblématiques de la Renaissance, suscitant l’ire des propriétaires des lieux et des historiens.",
-"source": "Le Monde",
-"date": "2026-11-26T13:00:11+00:00",
-"added": "2026-11-26T14:08:20+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "1852b1f234d99353",
-"title": "\"Nouvel ambassadeur de la Russie en France\" : Teddy Riner rattrapé par une polémique sur l'Ukraine deux semaines après son entrée dans la campagne présidentielle",
-"link": "https://www.rtl.fr/actu/politique/nouvel-ambassadeur-de-la-russie-en-france-teddy-riner-candidat-a-la-presidentielle-2027-critique-apres-sa-prise-de-position-sur-l-ukraine-7900700931",
-"summary": "Teddy Riner au Congrès des maires de France, le 25 novembre 2026. Après des débuts mouvementés, Teddy Riner peine à remettre sa campagne sur les rails.",
-"source": "RTL",
-"date": "2026-11-26T12:58:00+00:00",
-"added": "2026-11-26T14:08:20+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "fbf7f438119b8c24",
-"title": "[Podcasts] Le sursaut du jour - Emmanuel de Villiers : \"Je comprends ceux qui votent Le Pen, je peux comprendre ceux qui votent Mélenchon. Mais il faut un second tour avec quelque chose face à l'un ou l'autre pour éviter ce drame\" - 26/11",
-"link": "https://rmc.bfmtv.com/replay-emissions/les-grandes-gueules/le-sursaut-du-jour-emmanuel-de-villiers-je-comprends-ceux-qui-votent-le-pen-je-peux-comprendre-ceux-qui-votent-melenchon-mais-il-faut-un-second-tour-avec-quelque-chose-face-a-l-un-ou-l-autre-pour-eviter-ce-drame-26-11_EN-202611260608.html",
-"summary": "Aujourd'hui, Emmanuel de Villiers, entrepreneur, Flora Ghebali, entrepreneuse dans la transition écologique, et Charles Consigny, avocat, débattent de l'actualité autour d'Alain Marschall et Olivier Truchot.",
-"source": "RMC",
-"date": "2026-11-26T12:56:40+00:00",
-"added": "2026-11-26T14:08:20+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Emmanuel de Villiers"
-},
-{
-"id": "efe829c6c5acf238",
-"title": "« Je lui fais confiance » : face à de nouvelles révélations sur Bardella, le RN continue de faire bloc",
-"link": "https://www.lepoint.fr/politique/je-lui-fais-confiance-face-a-de-nouvelles-revelations-sur-bardella-le-rn-continue-de-faire-bloc-5C4PHQA76BGS3H5XJIRIQAXM54/",
-"summary": "",
-"source": "Le Point",
-"date": "2026-11-26T12:49:49+00:00",
-"added": "2026-11-26T14:08:20+00:00",
-"official": false,
-"also": [
-"20 Minutes"
-],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "bd9803ad8ccdef52",
-"title": "Montluel. Vingt jeunes candidats face à face lors d’un concours de pâtisserie",
-"link": "https://www.leprogres.fr/culture-loisirs/2026/11/26/vingt-jeunes-candidats-face-a-face-lors-d-un-concours-de-patisserie",
-"summary": "",
-"source": "Le Progrès",
-"date": "2026-11-26T12:43:54+00:00",
-"added": "2026-11-26T14:08:20+00:00",
-"official": false,
-"also": [],
-"base": [
-"matinales"
-],
-"filtered": true,
-"topics": [
-"matinales",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "34fb08ad09fc3b3d",
-"title": "Présidentielle 2027: \"C'est eux l'avenir\", lance Teddy Riner, candidat à l'élection, à la jeunesse",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-c-est-eux-l-avenir-lance-teddy-riner-candidat-a-l-election-a-la-jeunesse_VN-202611260599.html",
-"summary": "À la sortie de la mairie de Coutances, le candidat à la présidentielle, Teddy Riner, s’est offert un bain de foule.",
-"source": "BFMTV",
-"date": "2026-11-26T12:36:24+00:00",
-"added": "2026-11-26T14:08:20+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Teddy Riner"
-},
-{
-"id": "85f2afbdbee2ca92",
-"title": "Présidentielle 2027 : Lisnard prend l’avantage sur Philippe à droite",
-"link": "https://www.valeursactuelles.com/politique/presidentielle-2027-david-lisnard-prend-lavantage-sur-edouard-philippe-chez-les-electeurs-de-droite-et-du-centre-selon-un-sondage",
-"summary": "Réélu triomphalement mercredi 25 novembre à la présidence de l’Association des maires de France, David Lisnard n’a pas oublié de plaider pour l’organisation d’une « compétition » et d’une « sélection », avant un vote destiné à départager les prétendants de la droite et du centre.",
-"source": "Valeurs actuelles",
-"date": "2026-11-26T12:30:13+00:00",
-"added": "2026-11-29T09:43:07+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "a7d6f89ae1f88591",
-"title": "Pour sauvegarder le patrimoine, le RN mise sur le privé",
-"link": "https://www.lemonde.fr/culture/article/2026/11/26/pour-sauvegarder-le-patrimoine-le-rn-mise-sur-le-prive_6815530_3246.html",
-"summary": "Le Rassemblement national s’éloigne de sa promesse de dégager 1 milliard d’euros pour la restauration du patrimoine.",
-"source": "Le Monde",
-"date": "2026-11-26T12:30:10+00:00",
-"added": "2026-11-26T14:08:20+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "4a3761965e77040b",
-"title": "Soutien à l'Ukraine : Raphaël Glucksmann dénonce \"la capitulation\" de Marine Le Pen et Teddy Riner",
-"link": "https://www.laprovence.com/article/societe/1815189933551715/soutien-a-lukraine-raphael-glucksmann-denonce-la-capitulation-de-marine-le-pen-et-teddy-riner",
-"summary": "Pour le candidat Raphaël Glucksmann, renoncer à l'aide militaire et financière à l'Ukraine reviendrait à une capitulation.",
-"source": "La Provence",
-"date": "2026-11-26T12:28:57+00:00",
-"added": "2026-11-26T14:08:20+00:00",
-"official": false,
-"also": [
-"Le Figaro",
-"Ouest-France",
-"CNews"
-],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [
-"Citation",
-"Réaction"
-],
-"speaker": "Raphaël Glucksmann"
-},
-{
-"id": "7659924e3f37fb59",
-"title": "CNEWS fermée pendant un mois avant la présidentielle 2027 ? La chaîne sort du silence et répond à Reporters sans frontières",
-"link": "https://www.midilibre.fr/2026/11/26/cnews-fermee-pendant-un-mois-avant-la-presidentielle-2027-la-chaine-sort-du-silence-et-repond-a-reporters-sans-frontieres-13672578.php",
-"summary": "CNews a vivement réagi à la demande de Reporters sans frontières (RSF) de suspendre la chaîne pendant un mois, dénonçant un \"acharnement\".",
-"source": "Midi Libre",
-"date": "2026-11-26T12:25:00+00:00",
-"added": "2026-11-26T14:08:20+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [
-"Réaction"
-],
-"speaker": ""
-},
-{
-"id": "9d040c35565b1685",
-"title": "VIDÉO. Présidentielle 2027. Le maire de Coutances réagit à la venue du candidat Teddy Riner",
-"link": "https://www.ouest-france.fr/sport/judo/teddy-riner/video-presidentielle-2027-le-maire-de-coutances-reagit-a-la-venue-du-candidat-teddy-riner-084c4cc8-107f-40e3-b2d2-5af3c9d00a70",
-"summary": "",
-"source": "Ouest-France",
-"date": "2026-11-26T12:17:15+00:00",
-"added": "2026-11-26T14:08:20+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [
-"Réaction"
-],
-"speaker": ""
-},
-{
-"id": "5c760f2177b99fc3",
-"title": "YouTube, TikTok, Facebook : le Sénat supprime l’abattement fiscal dont bénéficient les plateformes",
-"link": "https://www.publicsenat.fr/actualites/politique/youtube-tiktok-facebook-le-senat-supprime-labattement-fiscal-dont-beneficient-les-plateformes",
-"summary": "Moment suffisamment rare pour être relevé, la majorité sénatoriale et la gauche du Sénat sont tombées d’accord lors de l’examen du projet de loi de finances sur plusieurs amendements portant sur la fiscalité.",
+"id": "294389b53f798b62",
+"title": "Budget, règle d’or, présidentielle… Ce qu’il faut retenir du débat entre David Lisnard, Sébastien Lecornu et Gérard Larcher devant les maires de France",
+"link": "https://www.publicsenat.fr/actualites/politique/direct-suivez-le-debat-entre-david-lisnard-gerard-larcher-et-sebastien-lecornu-au-congres-des-maires-de-france",
+"summary": "Le 108e Congrès de l’Association des maires de France s’achève par un débat entre trois hommes forts de la droite : David Lisnard, réélu président de l’AMF, le président du Sénat, Gérard Larcher, et le premier ministre, Sébastien Lecornu.",
 "source": "Public Sénat",
-"date": "2026-11-26T12:13:38+00:00",
-"added": "2026-11-26T19:52:43+00:00",
-"official": false,
-"also": [],
-"base": [
-"parlement"
-],
-"filtered": true,
-"topics": [
-"parlement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "9f4479a5bf2df6b7",
-"title": "Présidentielle 2027 : \"Je suis scandalisé\"… Robert Ménard s’insurge après les propos de Teddy Riner sur l’Ukraine, juste avant sa visite à Béziers",
-"link": "https://www.midilibre.fr/2026/11/26/je-suis-scandalise-robert-menard-sinsurge-apres-les-propos-de-teddy-riner-sur-lukraine-juste-avant-sa-visite-a-beziers-13672506.php",
-"summary": "Alors qu’il doit l’accueillir ce vendredi 27 novembre lors d’une visite, le maire de Béziers, Robert Ménard, s’est insurgé auprès de Midi Libre des propos tenus par le candidat à l’élection présidentielle, Teddy Riner, sur la guerre en Ukraine.",
-"source": "Midi Libre",
-"date": "2026-11-26T12:10:00+00:00",
-"added": "2026-11-26T14:08:20+00:00",
-"official": false,
-"also": [
-"CNews",
-"BFMTV"
-],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [
-"Citation",
-"Réaction"
-],
-"speaker": "Robert Ménard"
-},
-{
-"id": "9befce20ee0cdc06",
-"title": "Emmanuel Macron, l’élégance et les habits du pouvoir",
-"link": "https://www.valeursactuelles.com/clubvaleurs/art-de-vivre/emmanuel-macron-lelegance-et-les-habits-du-pouvoir",
-"summary": "À l’heure où il convient de tirer le bilan du macronisme après 10 ans de règne, nous ne pouvons nous empêcher de partager quelques observations sur la question de l’élégance de notre président.",
-"source": "Valeurs actuelles",
-"date": "2026-11-26T12:02:05+00:00",
-"added": "2026-11-26T14:08:20+00:00",
-"official": false,
-"also": [],
-"base": [
-"elysee"
-],
-"filtered": true,
-"topics": [
-"elysee"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "5d56daaff0d857eb",
-"title": "congrès des maires de France : « On nous a mis budgétairement et juridiquement sous perfusion », affirme David Lisnard",
-"link": "https://www.lemonde.fr/politique/live/2026/11/26/en-direct-congres-des-maires-de-france-david-lisnard-est-accuse-de-compromission-avec-l-extreme-droite-par-gerald-darmanin_6815062_823448.html",
-"summary": "Sébastien Lecornu (premier ministre), David Lisnard (président réélu de l’AMF) et Gérard Larcher (président du Sénat) échangent en clôture du 108ᵉ congrès des maires organisé par l’Association des maires de France.",
-"source": "Le Monde",
-"date": "2026-11-26T12:01:40+00:00",
-"added": "2026-11-26T15:50:16+00:00",
+"date": "2026-11-26T13:56:20+00:00",
+"added": "2026-11-29T13:56:07+00:00",
 "official": false,
 "also": [],
 "base": [],
@@ -14319,69 +14264,7 @@
 "elysee",
 "gouvernement",
 "parlement",
-"partis"
-],
-"natures": [
-"Citation"
-],
-"speaker": "David Lisnard"
-},
-{
-"id": "607abe8359345d3c",
-"title": "Le ministre israélien sortant de la Défense menace de déplacer un million de Palestiniens de Gaza si le Hamas ne rend pas ses armes",
-"link": "https://www.bfmtv.com/international/moyen-orient/israel/le-ministre-israelien-sortant-de-la-defense-menace-de-deplacer-un-million-de-palestiniens-de-gaza-si-le-hamas-ne-rend-pas-ses-armes_AD-202611260574.html",
-"summary": "Israël Katz, actuellement ministre israélien de la Défense, le 10 novembre 2024 à Jérusalem (photo d'illustration). - Menahem KAHANA / AFP\nLe ministre israélien sortant de la Défense Israël Katz, a menacé ce jeudi 26 novembre de déplacer un million de Palestiniens à l'intérieur de la bande de Gaza si le Hamas ne rend…",
-"source": "BFMTV",
-"date": "2026-11-26T11:59:53+00:00",
-"added": "2026-11-26T14:08:20+00:00",
-"official": false,
-"also": [],
-"base": [
-"matinales"
-],
-"filtered": true,
-"topics": [
-"matinales",
-"gouvernement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "344b39b00c737f1a",
-"title": "Jean-Luc Mélenchon en Allemagne : pour Die Linke, l’allié français qu’on préfère cacher",
-"link": "https://www.liberation.fr/politique/elections/jean-luc-melenchon-en-allemagne-pour-die-linke-lallie-francais-quon-prefere-cacher-20261126_UDVDINBZPRCRDIN5S6WUHQGERQ/",
-"summary": "Lors de son déplacement ce vendredi 27 novembre à Berlin, le candidat LFI à la présidentielle ne rencontrera, a priori, aucun dirigeant de Die Linke, pourtant son allié outre-Rhin.",
-"source": "Libération",
-"date": "2026-11-26T11:55:10+00:00",
-"added": "2026-11-26T14:08:20+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"partis",
 "presidentielle"
-],
-"natures": [],
-"speaker": "Die Linke"
-},
-{
-"id": "93aea74976185f1e",
-"title": "\"Pas question\" : le ministre de l'Enseignement supérieur refuse d'annuler les partiels et appelle à \"cesser\" les blocages \"immédiatement\"",
-"link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/on-est-a-peu-pres-aujourd-hui-a-20-de-fermetures-administratives-d-universites-affirme-le-ministre-de-l-enseignement-superieur_8301297.html",
-"summary": "Activez les notifications franceinfo et ne manquez rien de l’actualité\nVous pouvez changer d’avis à tout moment dans les réglages de votre navigateur.",
-"source": "franceinfo",
-"date": "2026-11-26T11:44:03+00:00",
-"added": "2026-11-26T14:08:20+00:00",
-"official": false,
-"also": [
-"Midi Libre"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"gouvernement"
 ],
 "natures": [],
 "speaker": ""
