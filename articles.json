@@ -1,5 +1,355 @@
 [
 {
+"id": "32a268ed27185d31",
+"title": "Banquet du Canon français: \"Je n'autoriserai pas la tenue d'un banquet de ce type dans ma commune\", lance Fabien Roussel, candidat PCF à l'élection présidentielle",
+"link": "https://www.bfmtv.com/replay-emissions/le-grand-oral-2027/video-banquet-du-canon-francais-je-n-autoriserai-pas-la-tenue-d-un-banquet-de-ce-type-dans-ma-commune-lance-fabien-roussel-candidat-pcf-a-l-election-presidentielle_VN-202611290353.html",
+"summary": "",
+"source": "BFMTV",
+"date": "2026-11-29T17:27:46+00:00",
+"added": "2026-11-29T17:32:48+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Fabien Roussel"
+},
+{
+"id": "70440ece7734c832",
+"title": "Budget : le Sénat adopte la partie recettes du projet de loi de finances",
+"link": "https://www.publicsenat.fr/actualites/politique/budget-le-senat-adopte-la-partie-recettes-du-projet-de-loi-de-finances",
+"summary": "Le Sénat a adopté la première partie du projet de loi de finances pour 2027. Alors que le texte avait été rejeté par l’Assemblée nationale, le Sénat a largement amendé la partie recettes du texte.",
+"source": "Public Sénat",
+"date": "2026-11-29T17:27:15+00:00",
+"added": "2026-11-29T17:32:48+00:00",
+"official": false,
+"also": [],
+"base": [
+"parlement"
+],
+"filtered": true,
+"topics": [
+"parlement"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "39c7a79949150c2d",
+"title": "Fabien Roussel, candidat PCF à la présidentielle: \"Les militaires français n'ont rien à faire sur le sol ukrainien\"",
+"link": "https://www.bfmtv.com/replay-emissions/le-grand-oral-2027/video-fabien-roussel-candidat-pcf-a-la-presidentielle-les-militaires-francais-n-ont-rien-a-faire-sur-le-sol-ukrainien_VN-202611290352.html",
+"summary": "VIDÉO - Fabien Roussel, candidat PCF à l’élection présidentielle de 2027, était l’invité du Grand Oral, ce dimanche 29 novembre.",
+"source": "BFMTV",
+"date": "2026-11-29T17:27:03+00:00",
+"added": "2026-11-29T17:32:48+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"matinales",
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "207d5df3307cdda1",
+"title": "Présidentielle 2027 : de Marine Le Pen à Teddy Riner, la « prime à l’inexpérience » ou quand n’avoir jamais gouverné devient un atout",
+"link": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-de-marine-le-pen-a-teddy-riner-la-prime-a-l-inexperience-ou-quand-n-avoir-jamais-gouverne-devient-un-atout-20261129",
+"summary": "Pour sauvegarder un article vous devez être connecté, vous pourrez ainsi les consulter sur tous vos appareils.",
+"source": "Le Figaro",
+"date": "2026-11-29T17:16:13+00:00",
+"added": "2026-11-29T17:32:48+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "07cd27cbfa5357f4",
+"title": "Banquet du Canon français: \"Je condamne les violences\", déclare Fabien Roussel, candidat PCF à l'élection présidentielle",
+"link": "https://www.bfmtv.com/replay-emissions/le-grand-oral-2027/video-banquet-du-canon-francais-je-condamne-les-violences-declare-fabien-roussel-candidat-pcf-a-l-election-presidentielle_VN-202611290346.html",
+"summary": "",
+"source": "BFMTV",
+"date": "2026-11-29T17:16:03+00:00",
+"added": "2026-11-29T17:32:48+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [
+"Citation",
+"Réaction"
+],
+"speaker": "Fabien Roussel"
+},
+{
+"id": "a7ea35d887692744",
+"title": "« La situation des agriculteurs ne vous intéresse pas ? » : Marine Le Pen au contact d’une France rurale acquise à sa cause",
+"link": "https://www.lefigaro.fr/elections/presidentielles/la-situation-des-agriculteurs-ne-vous-interesse-pas-marine-le-pen-au-contact-d-une-france-rurale-acquise-a-sa-cause-20261129",
+"summary": "Pour sauvegarder un article vous devez être connecté, vous pourrez ainsi les consulter sur tous vos appareils.",
+"source": "Le Figaro",
+"date": "2026-11-29T17:08:01+00:00",
+"added": "2026-11-29T17:32:48+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "d611b961b0810742",
+"title": "Retour en prison ou maintien en liberté? Les scénarios pour Nicolas Sarkozy à l’issue de son procès en appel",
+"link": "https://lcp.fr/actualites/retour-en-prison-ou-maintien-en-liberte-les-scenarios-pour-nicolas-sarkozy-a-l-issue-de",
+"summary": "L'ancien président de la République Nicolas Sarkozy saura ce lundi s'il doit retourner en prison, dans le cadre de l'affaire du présumé financement libyen de sa campagne de 2007.",
+"source": "LCP",
+"date": "2026-11-29T17:05:55+00:00",
+"added": "2026-11-29T17:32:48+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "8468fa4b9665a63a",
+"title": "Dieynaba Diop, porte-parole du PS: \"Si François Hollande voulait être candidat, il aurait dû participer à la primaire\"",
+"link": "https://www.bfmtv.com/politique/parti-socialiste/video-dieynaba-diop-porte-parole-du-ps-si-francois-hollande-voulait-etre-candidat-il-aurait-du-participer-a-la-primaire_VN-202611290336.html",
+"summary": "Interrogé sur une éventuelle candidature à la présidentielle, François Hollande explique depuis Verdun \"qu'aujourd’hui, chaque candidat doit faire valoir ce qu'il a à proposer au pays, qu'il soit candidat ou pas candidat.\" \"Au mois de janvier ou février, il y aura une prise de décision et de responsabilité et chacun…",
+"source": "BFMTV",
+"date": "2026-11-29T16:45:10+00:00",
+"added": "2026-11-29T17:32:48+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "d2cb1f37d0cca067",
+"title": "VIDÉO. Marine Le Pen en terrain conquis à la Foire des Hérolles",
+"link": "https://www.lanouvellerepublique.fr/vienne/video-marine-le-pen-en-terrain-conquis-a-la-foire-des-herolles-1795970152",
+"summary": "",
+"source": "La Nouvelle République",
+"date": "2026-11-29T16:35:52+00:00",
+"added": "2026-11-29T17:32:48+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "a603a76b32dd493e",
+"title": "Raphaël Glucksmann a-t-il intérêt à se gauchiser ?",
+"link": "https://www.lopinion.fr/politique/raphael-glucksmann-a-t-il-interet-a-se-gauchiser",
+"summary": "S’il s’attendait à cela… Lui, Raphaël Glucksmann, incarnation vivante du « plus jamais LFI », voilà qu’on lui trouve des accents mélenchonistes.",
+"source": "L'Opinion",
+"date": "2026-11-29T16:35:45+00:00",
+"added": "2026-11-29T17:32:48+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "9cb4e4bb028dc8ef",
+"title": "Présidentielle 2027 : « David Lisnard a encore envie d’une primaire », assure Hervé Morin dans l’émission Le Grand Jury",
+"link": "https://www.ouest-france.fr/politique/presidentielle-2027-david-lisnard-a-encore-envie-dune-primaire-assure-herve-morin-2fa93dc6-ec07-11f1-bb2d-c71dc7920c2a",
+"summary": "",
+"source": "Ouest-France",
+"date": "2026-11-29T16:30:22+00:00",
+"added": "2026-11-29T17:32:48+00:00",
+"official": false,
+"also": [],
+"base": [
+"matinales"
+],
+"filtered": true,
+"topics": [
+"matinales",
+"presidentielle"
+],
+"natures": [
+"Citation",
+"Interview"
+],
+"speaker": "Hervé Morin"
+},
+{
+"id": "6ea60ba089235dda",
+"title": "Le 119, numéro d’écoute national consacré à l’enfance en danger, dans la tourmente",
+"link": "https://www.lemonde.fr/societe/article/2026/11/29/le-119-numero-d-ecoute-national-consacre-a-l-enfance-en-danger-dans-la-tourmente_6816364_3224.html",
+"summary": "Un amendement surprise, déposé par le gouvernement et voté par les sénateurs, prévoit le transfert du numéro d’urgence, jusqu’ici géré par un groupement d’intérêt public, à l’Etat, suscitant l’inquiétude des associations.",
+"source": "Le Monde",
+"date": "2026-11-29T16:30:06+00:00",
+"added": "2026-11-29T17:32:48+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"gouvernement",
+"parlement"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "4aa8817a6db94053",
+"title": "Budget 2027 : le Sénat fait machine arrière sur la fiscalisation des affections longue durée",
+"link": "https://www.lemonde.fr/politique/article/2026/11/29/budget-2027-le-senat-fait-machine-arriere-sur-la-fiscalisation-des-affections-longue-duree_6816363_823448.html",
+"summary": "Le texte initial du gouvernement prévoit déjà d’assujettir à l’impôt sur le revenu la moitié des indemnités perçues au titre des affections de longue durée, des maladies chroniques parmi lesquelles certaines pathologies graves comme le diabète ou le cancer.",
+"source": "Le Monde",
+"date": "2026-11-29T16:28:37+00:00",
+"added": "2026-11-29T17:32:48+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"gouvernement",
+"parlement"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "5ece5ab69ccdb77f",
+"title": "David Lisnard et Raphaël Glucksmann bientôt passés au révélateur des meetings",
+"link": "https://www.lopinion.fr/politique/david-lisnard-et-raphael-glucksmann-bientot-passes-au-revelateur-des-meetings",
+"summary": "Il va encore falloir compter les chaises. Observer si au fond de la salle, un grand rideau n’aurait pas été tiré pour camoufler les places vides.",
+"source": "L'Opinion",
+"date": "2026-11-29T16:00:00+00:00",
+"added": "2026-11-29T17:32:48+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "9c2ec403fad25603",
+"title": "Présidentielle 2027 : Bérénice Bejo a déjà choisi son candidat, qu’elle a rencontré il y a plus de vingt ans sur le tournage d\"OSS 117\"",
+"link": "https://www.midilibre.fr/2026/11/29/presidentielle-2027-berenice-bejo-a-deja-choisi-son-candidat-quelle-a-rencontre-il-y-a-plus-de-vingt-ans-sur-le-tournage-doss-117-13677301.php",
+"summary": "L’actrice Bérénice Bejo soutient l’eurodéputé Raphaël Glucksmann pour la présidentielle. Elle apprécie son approche politique \"de gauche, démocrate\" et son sens du dialogue.",
+"source": "Midi Libre",
+"date": "2026-11-29T15:51:00+00:00",
+"added": "2026-11-29T17:32:48+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "8177008007334335",
+"title": "Le Pen dans le mauvais feuilleton",
+"link": "https://www.lesechos.fr/elections/analyses/le-pen-dans-le-mauvais-feuilleton-2265184",
+"summary": "",
+"source": "Les Echos",
+"date": "2026-11-29T15:35:59+00:00",
+"added": "2026-11-29T17:32:48+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "a2ba66dc80fb4f41",
+"title": "Ils sont très coûteux pour les finances publiques et accusés de créer des trappes à bas salaires: la ministre de l'Apprentissage favorable à concentrer les allègements de charges sur les secteurs en tension qui recrutent",
+"link": "https://www.bfmtv.com/economie/economie-social/france/ils-sont-tres-couteux-pour-les-finances-publiques-et-accuses-de-creer-des-trappes-a-bas-salaires-la-ministre-de-l-apprentissage-favorable-a-concentrer-les-allegements-de-charges-sur-les-secteurs-en-tension-qui-recrutent_AD-202611290309.html",
+"summary": "La ministre déléguée chargée de l'Apprentissage Sabrina Roubache s'est dite dimanche favorable à davantage concentrer les allègements de cotisations patronales sur les secteurs en tension qui recrutent.",
+"source": "BFMTV",
+"date": "2026-11-29T15:26:34+00:00",
+"added": "2026-11-29T17:32:48+00:00",
+"official": false,
+"also": [],
+"base": [
+"matinales"
+],
+"filtered": true,
+"topics": [
+"matinales",
+"gouvernement"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "ce3f1da3538416fd",
 "title": "\"Ni pour l'un, ni pour l'autre\" : les candidats à la présidentielle prêts à signer l'arrêt de mort du front républicain en cas de duel Mélenchon-Le Pen ?",
 "link": "https://www.rtl.fr/actu/politique/ni-pour-l-un-ni-pour-l-autre-les-candidats-a-la-presidentielle-prets-a-signer-l-arret-de-mort-du-front-republicain-en-cas-de-duel-melenchon-le-pen-7900701714",
@@ -7,6 +357,27 @@
 "source": "RTL",
 "date": "2026-11-29T15:26:20+00:00",
 "added": "2026-11-29T15:31:41+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "19f985ef962c3a87",
+"title": "« On ne lâche pas assez les chevaux » : Marine Le Pen, une campagne présidentielle sans prise de risque",
+"link": "https://www.leparisien.fr/elections/presidentielle/on-ne-lache-pas-assez-les-chevaux-marine-le-pen-une-campagne-presidentielle-sans-prise-de-risque-29-11-2026-KTFXBQHC7VFSTKZ5XTVQ4RW44Y.php",
+"summary": "",
+"source": "Le Parisien",
+"date": "2026-11-29T15:10:38+00:00",
+"added": "2026-11-29T17:32:48+00:00",
 "official": false,
 "also": [],
 "base": [
@@ -29,7 +400,10 @@
 "date": "2026-11-29T15:10:00+00:00",
 "added": "2026-11-29T15:31:41+00:00",
 "official": false,
-"also": [],
+"also": [
+"Ouest-France",
+"Le Parisien"
+],
 "base": [
 "partis"
 ],
@@ -108,7 +482,10 @@
 "date": "2026-11-29T14:28:17+00:00",
 "added": "2026-11-29T15:31:41+00:00",
 "official": false,
-"also": [],
+"also": [
+"Libération",
+"Sud Ouest"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -299,7 +676,10 @@
 "date": "2026-11-29T13:02:25+00:00",
 "added": "2026-11-29T15:31:41+00:00",
 "official": false,
-"also": [],
+"also": [
+"Le Monde",
+"Ouest-France"
+],
 "base": [
 "parlement"
 ],
@@ -650,7 +1030,8 @@
 "also": [
 "La Nouvelle République",
 "La Croix",
-"Le HuffPost"
+"Le HuffPost",
+"Le Nouvel Obs"
 ],
 "base": [],
 "filtered": true,
@@ -2924,6 +3305,27 @@
 "speaker": ""
 },
 {
+"id": "53f60bd0bb07c947",
+"title": "En Israël, Benyamin Nétanyahou et Gadi Eisenkot ont constaté leurs \"profondes divergences\" lors de négociations en vue de former un gouvernement",
+"link": "https://www.franceinfo.fr/monde/israel/elections-legislatives-en-israel/benyamin-netanyahou-propose-a-gadi-eisenkot-d-etre-le-premier-a-occuper-le-poste-de-premier-ministre-en-cas-d-accord-sur-un-cabinet-dirige-par-alternance_8304942.html",
+"summary": "Activez les notifications franceinfo et ne manquez rien de l’actualité\nVous pouvez changer d’avis à tout moment dans les réglages de votre navigateur.",
+"source": "franceinfo",
+"date": "2026-11-28T18:15:38+00:00",
+"added": "2026-11-29T17:32:48+00:00",
+"official": false,
+"also": [],
+"base": [
+"matinales"
+],
+"filtered": true,
+"topics": [
+"matinales",
+"gouvernement"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "6b4edb165b481770",
 "title": "En cas de second tour Marine Le Pen - Jean-Luc Mélenchon, le péril de l’abstention: l’édito politique de Guillaume Daret",
 "link": "https://www.bfmtv.com/politique/elections/presidentielle/en-cas-de-second-tour-marine-le-pen-jean-luc-melenchon-le-peril-de-l-abstention-l-edito-politique-de-guillaume-daret_AD-202611280388.html",
@@ -2972,7 +3374,8 @@
 "added": "2026-11-28T19:41:09+00:00",
 "official": false,
 "also": [
-"Le Parisien"
+"Le Parisien",
+"Le HuffPost"
 ],
 "base": [
 "partis"
@@ -3076,7 +3479,9 @@
 "date": "2026-11-28T17:31:35+00:00",
 "added": "2026-11-28T19:41:09+00:00",
 "official": false,
-"also": [],
+"also": [
+"TF1 Info"
+],
 "base": [
 "partis"
 ],
@@ -3507,7 +3912,8 @@
 "also": [
 "franceinfo",
 "Le Figaro",
-"Franceinfo"
+"Franceinfo",
+"L'Humanité"
 ],
 "base": [
 "partis"
@@ -5151,6 +5557,27 @@
 "speaker": ""
 },
 {
+"id": "dbfdc4d0f25dc4e0",
+"title": "Le jeu trouble et dangereux de Lecornu entre fake news sur LFI et raccourcis sur le mouvement lycéen",
+"link": "https://www.huffingtonpost.fr/politique/article/le-jeu-trouble-et-dangereux-de-lecornu-entre-fake-news-sur-lfi-et-raccourcis-sur-le-mouvement-lyceen_365808.html",
+"summary": "La vérité n’est pas au bout du couloir de Matignon. Bousculés par une révolte lycéenne qu’ils n’ont pas su anticiper ni juguler, Sébastien Lecornu et ses ministres auront-ils à répondre de leur action devant les parlementaires dans les prochains mois ?",
+"source": "Le HuffPost",
+"date": "2026-11-28T06:03:02+00:00",
+"added": "2026-11-29T17:32:48+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"gouvernement",
+"parlement",
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "3c21acca823e5df7",
 "title": "\"On ne peut pas toujours avoir le vent dans le dos\": pris entre les accusations d’antisémitisme et l’affaire Moutouh, la mauvaise passe du Rassemblement national",
 "link": "https://www.bfmtv.com/politique/front-national/on-ne-peut-pas-toujours-avoir-le-vent-dans-le-dos-pris-entre-les-accusations-d-antisemitisme-et-l-affaire-moutouh-la-mauvaise-passe-du-rassemblement-national_AN-202611280089.html",
@@ -5616,7 +6043,9 @@
 "date": "2026-11-27T21:09:44+00:00",
 "added": "2026-11-27T21:43:39+00:00",
 "official": false,
-"also": [],
+"also": [
+"La Montagne"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -12837,957 +13266,5 @@
 "Discours"
 ],
 "speaker": ""
-},
-{
-"id": "a8b4f4842905c2b8",
-"title": "Règle d'or : l'enthousiasme modéré de Lecornu face au projet de Macron",
-"link": "https://www.lesechos.fr/politique-societe/gouvernement/regle-dor-lenthousiasme-modere-de-lecornu-face-au-projet-de-macron-2264875",
-"summary": "",
-"source": "Les Echos",
-"date": "2026-11-26T17:30:35+00:00",
-"added": "2026-11-26T19:52:43+00:00",
-"official": false,
-"also": [],
-"base": [
-"elysee"
-],
-"filtered": true,
-"topics": [
-"elysee"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "cfb264bf4b022823",
-"title": "\"Les associations devraient se taire ?\" : Emmaüs défend le droit à prendre position dans le débat public",
-"link": "https://www.franceinfo.fr/replay-radio/la-question-des-informes/les-associations-devraient-se-taire-emmaus-defend-le-droit-a-prendre-position-dans-le-debat-public_8278520.html#xtor=RSS-3-%5Bpolitique%5D",
-"summary": "Alors que Marine Le Pen menace de réduire les subventions publiques des associations qui prennent des positions politiques, Tarek Daher, délégué général d'Emmaüs et à la tête du Mouvement associatif, défend leur droit à s'exprimer dans le débat public.",
-"source": "franceinfo",
-"date": "2026-11-26T17:28:15+00:00",
-"added": "2026-11-26T17:44:55+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [
-"Citation",
-"Réaction"
-],
-"speaker": ""
-},
-{
-"id": "eea584ce1c9529fe",
-"title": "L'ex-Premier ministre en campagne Edouard Phillipe répond aux questions de Challenges au Sommet de l'Économie",
-"link": "https://www.challenges.fr/economie/lex-premier-ministre-en-campagne-edouard-phillipe-repond-aux-questions-de-challenges-au-sommet-de-leconomie_647241",
-"summary": "Pour soutenir le travail de notre rédaction, Challenges vous propose deux options : accepter les cookies ou vous abonner.",
-"source": "Challenges",
-"date": "2026-11-26T17:17:31+00:00",
-"added": "2026-11-27T15:48:23+00:00",
-"official": false,
-"also": [],
-"base": [
-"matinales"
-],
-"filtered": true,
-"topics": [
-"matinales",
-"elysee",
-"gouvernement"
-],
-"natures": [
-"Réaction"
-],
-"speaker": "Edouard Phillipe"
-},
-{
-"id": "2cfcd5afd2ffd4ef",
-"title": "Des élus LR appellent à soutenir David Lisnard: \"C'est important que les députés s'engagent maintenant dans la campagne présidentielle\", explique Alexandra Martin, députée Nouvelle Énergie",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-des-elus-lr-appellent-a-soutenir-david-lisnard-c-est-important-que-les-deputes-s-engagent-maintenant-dans-la-campagne-presidentielle-explique-alexandra-martin-deputee-nouvelle-energie_VN-202611260831.html",
-"summary": "Huit députés du groupe LR ont publié une tribune dans Paris Match appelant à soutenir David Lisnard plutôt que Bruno Retailleau, candidat LR, à l'élection présidentielle.",
-"source": "BFMTV",
-"date": "2026-11-26T17:16:14+00:00",
-"added": "2026-11-26T17:44:55+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"parlement",
-"partis",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "David Lisnard"
-},
-{
-"id": "0defd51d896596ad",
-"title": "Présidentielle 2027 : Edouard Philippe présente ses propositions en matière de santé, entre nouveaux vaccins obligatoires et « obligation de solidarité » pour les médecins",
-"link": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/11/26/presidentielle-2027-edouard-philippe-presente-ses-propositions-en-matiere-de-sante-entre-nouveaux-vaccins-obligatoires-et-obligation-de-solidarite-pour-les-medecins_6815577_6205049.html",
-"summary": "L’hôpital devra être « refondé » pour le rendre « plus libre de sa gestion et de ses moyens », a prôné, à l’Institut Curie, le candidat Horizons, qui entend permettre aux hôpitaux publics de recruter eux-mêmes leurs médecins et d’instaurer des politiques de « rémunération au mérite ».",
-"source": "Le Monde",
-"date": "2026-11-26T17:15:19+00:00",
-"added": "2026-11-26T17:44:55+00:00",
-"official": false,
-"also": [
-"CNews"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "9e1f730dd296f8c0",
-"title": "Budget 2027 : « Il n’est pas question de prélever plus de 2,5 milliards d’euros sur les collectivités », prévient Gérard Larcher",
-"link": "https://www.publicsenat.fr/actualites/politique/budget-2027-il-nest-pas-question-de-prelever-plus-de-25-milliards-deuros-sur-les-collectivites-previent-gerard-larcher",
-"summary": "Après une table ronde, avec le premier ministre, Sébastien Lecornu, et le président de l’Association des maires de France, David Lisnard, Gérard Larcher s’est rendu sur le plateau de Public Sénat, ce jeudi, pour la clôture du 108e congrès de l’AMF.",
-"source": "Public Sénat",
-"date": "2026-11-26T17:10:00+00:00",
-"added": "2026-11-26T17:44:55+00:00",
-"official": false,
-"also": [],
-"base": [
-"parlement"
-],
-"filtered": true,
-"topics": [
-"matinales",
-"elysee",
-"gouvernement",
-"parlement",
-"partis"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Gérard Larcher"
-},
-{
-"id": "ff4d82e6ebea7681",
-"title": "Jordan Bardella accusé de nouveaux propos antisémites : «Toutes les méthodes ne sont pas justifiables», s'indigne son avocat",
-"link": "https://www.europe1.fr/police-justice/jordan-bardella-accuse-de-nouveaux-propos-antisemites-toutes-les-methodes-ne-sont-pas-justifiables-sindigne-son-avocat-1245526",
-"summary": "Invité à réagir aux nouvelles accusations visant Jordan Bardella, son avocat Pascal-Pierre Garbarini a vivement critiqué, dans « Pascal Praud et vous », les procédés utilisés pour enquêter sur son client.",
-"source": "Europe 1",
-"date": "2026-11-26T17:10:00+00:00",
-"added": "2026-11-26T17:44:55+00:00",
-"official": false,
-"also": [
-"franceinfo",
-"Ouest-France",
-"Franceinfo",
-"RMC"
-],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [
-"Réaction"
-],
-"speaker": ""
-},
-{
-"id": "ab42d2f3dc57ec5b",
-"title": "Marschall Truchot : Huit députés LR plaquent Retailleau pour Lisnard - 26/11",
-"link": "https://www.bfmtv.com/replay-emissions/bfm-story/video-marschall-truchot-huit-deputes-lr-plaquent-retailleau-pour-lisnard-26-11_VN-202611260828.html",
-"summary": "VIDÉO - Marschall Truchot, du lundi au jeudi de 17h à 18h45 avec Olivier Truchot & Alain Marschall. Deux heures pour faire un tour complet de l’actualité en présence d’invités pour expliquer et débattre sur les grands sujets qui ont marqué la journée.",
-"source": "BFMTV",
-"date": "2026-11-26T17:09:51+00:00",
-"added": "2026-11-26T19:52:43+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"parlement",
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "226fa899b5ee9635",
-"title": "Présidentielle : « J’ai mon plan qui est prévu depuis le départ, de façon minutieuse », défend David Lisnard",
-"link": "https://www.publicsenat.fr/actualites/politique/presidentielle-jai-mon-plan-qui-est-prevu-depuis-le-depart-de-facon-minutieuse-defend-david-lisnard",
-"summary": "Le président réélu de l’Association des maires de France, David Lisnard, a accordé une interview à Public Sénat en clôture du 108e congrès de son association.",
-"source": "Public Sénat",
-"date": "2026-11-26T17:09:24+00:00",
-"added": "2026-11-26T21:41:23+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"parlement",
-"presidentielle"
-],
-"natures": [
-"Citation",
-"Réaction"
-],
-"speaker": "David Lisnard"
-},
-{
-"id": "f90528157cfc00a2",
-"title": "« Pour nous, c'est Lisnard » : Bruno Retailleau affronte de premières défections dans ses rangs",
-"link": "https://www.lesechos.fr/elections/presidentielle/pour-nous-cest-lisnard-bruno-retailleau-affronte-de-premieres-defections-dans-ses-rangs-2264873",
-"summary": "",
-"source": "Les Echos",
-"date": "2026-11-26T17:05:18+00:00",
-"added": "2026-11-26T17:44:55+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "64438474530a2ced",
-"title": "Présidentielle de 2027 : pour Glucksmann, le choix des Français déterminera le destin de l'Europe",
-"link": "https://fr.euronews.com/2026/11/26/presidentielle-de-2027-pour-glucksmann-le-choix-des-francais-determinera-le-destin-de-leur",
-"summary": "Le candidat à la présidentielle et eurodéputé Raphaël Glucksmann a déclaré à Euronews que le vote de la France façonnerait le destin de l'ensemble du continent européen, cinq mois avant l'élection du printemps 2027.",
-"source": "Euronews",
-"date": "2026-11-26T17:02:27+00:00",
-"added": "2026-11-26T19:52:43+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": "Raphaël Glucksmann"
-},
-{
-"id": "45bf6fac23e87e75",
-"title": "En Israël, Gadi Eisenkot et le parti de gauche nouent un accord de coalition en vue de former un gouvernement",
-"link": "https://www.franceinfo.fr/monde/israel/en-israel-gadi-eisenkot-et-le-parti-de-gauche-nouent-un-accord-de-coalition-en-vue-de-former-un-gouvernement_8301750.html",
-"summary": "Activez les notifications franceinfo et ne manquez rien de l’actualité\nVous pouvez changer d’avis à tout moment dans les réglages de votre navigateur.",
-"source": "Franceinfo",
-"date": "2026-11-26T17:02:11+00:00",
-"added": "2026-11-27T08:08:53+00:00",
-"official": false,
-"also": [
-"20 Minutes"
-],
-"base": [
-"matinales"
-],
-"filtered": true,
-"topics": [
-"matinales",
-"gouvernement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "e3c1533aa87e172e",
-"title": "Présidentielle 2027 : Marine Le Pen courtise les PME avec un nouveau projet de réforme fiscale",
-"link": "https://www.lemonde.fr/politique/article/2026/11/26/presidentielle-2027-marine-le-pen-courtise-les-pme-avec-un-nouveau-projet-de-reforme-fiscale_6815572_823448.html",
-"summary": "La candidate du Rassemblement national à l’élection présidentielle propose de rendre progressif l’impôt sur les sociétés, avec des taux plus faibles pour les petites entreprises.",
-"source": "Le Monde",
-"date": "2026-11-26T17:00:09+00:00",
-"added": "2026-11-26T17:44:55+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "b3bb0e7ca573ee2f",
-"title": "congrès des maires de France : ce qu’il faut retenir de la journée de jeudi",
-"link": "https://www.lemonde.fr/politique/live/2026/11/26/en-direct-congres-des-maires-de-france-je-ne-veux-pas-que-le-gouvernement-se-mele-de-la-campagne-presidentielle-affirme-sebastien-lecornu_6815062_823448.html",
-"summary": "Sébastien Lecornu (premier ministre), David Lisnard (président réélu de l’AMF) et Gérard Larcher (président du Sénat) ont échangé en clôture du 108ᵉ congrès des maires organisé par l’Association des maires de France.",
-"source": "Le Monde",
-"date": "2026-11-26T16:55:33+00:00",
-"added": "2026-11-26T19:52:43+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"gouvernement",
-"parlement",
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "532d4854b3646299",
-"title": "Présidentielle 2027 : comment Marine Le Pen veut réformer l'impôt sur les sociétés au profit des PME",
-"link": "https://www.lesechos.fr/elections/programmes-dechiffres/presidentielle-2027-comment-marine-le-pen-veut-reformer-limpot-sur-les-societes-au-profit-des-pme-2264866",
-"summary": "",
-"source": "Les Echos",
-"date": "2026-11-26T16:53:17+00:00",
-"added": "2026-11-26T17:44:55+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": "Marine Le Pen"
-},
-{
-"id": "826bc537d1611150",
-"title": "Présidentielle 2027 : l’étrange campagne « selfies et huis clos » de Teddy Riner, en déplacement dans la Manche ce jeudi",
-"link": "https://www.ouest-france.fr/sport/judo/teddy-riner/il-etait-ce-jeudi-dans-la-manche-letrange-campagne-selfies-et-huis-clos-de-teddy-riner-a8a8e314-e9a7-11f1-86c1-70195b4d2e52",
-"summary": "",
-"source": "Ouest-France",
-"date": "2026-11-26T16:52:27+00:00",
-"added": "2026-11-26T19:52:43+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Teddy Riner"
-},
-{
-"id": "32ae6430b789c828",
-"title": "Écrits antisémites attribués à Jordan Bardella: \"Contrairement à ce qu'il dit, il n'avait pas 16-17 ans, il avait plutôt 17-18 ans\", affirme Clément Guillou, journaliste au Monde et auteur de l'enquête qui révèle ces nouveaux propos",
-"link": "https://www.bfmtv.com/politique/video-ecrits-antisemites-attribues-a-jordan-bardella-contrairement-a-ce-qu-il-dit-il-n-avait-pas-16-17-ans-il-avait-plutot-17-18-ans-affirme-clement-guillou-journaliste-au-monde-et-auteur-de-l-enquete-qui-revele-ces-nouveaux-propos_VN-202611260792.html",
-"summary": "Le président du Rassemblement national est accusé, dans un article de Mediapart datant du 28 septembre, d'avoir écrit des propos antisémites lorsqu'il était jeune militant du Front national.",
-"source": "BFMTV",
-"date": "2026-11-26T16:47:47+00:00",
-"added": "2026-11-26T17:44:55+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Jordan Bardella"
-},
-{
-"id": "15d0bf98c1df5e87",
-"title": "Présidentielle 2027 : Marine Le Pen toujours favorite, David Lisnard s'impose en 3e homme, selon notre sondage",
-"link": "https://www.cnews.fr/france/2026-11-26/presidentielle-2027-marine-le-pen-toujours-favorite-david-lisnard-simpose-en-3e",
-"summary": "Un sondage Opinionway pour CNEWS paru ce jeudi 26 novembre met en avant la poussée de David Lisnard, qui s’impose désormais en troisième homme.",
-"source": "CNews",
-"date": "2026-11-26T16:45:50+00:00",
-"added": "2026-11-26T17:44:55+00:00",
-"official": false,
-"also": [
-"Europe 1"
-],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "5026c9138f57cf1c",
-"title": "« On n’est pas dans la critique, on est dans la transformation et l’adaptation » : les sénateurs LR présentent leurs pistes de réforme de l’audiovisuel public",
-"link": "https://www.publicsenat.fr/actualites/culture/on-nest-pas-dans-la-critique-on-est-dans-la-transformation-et-ladaptation-les-senateurs-lr-presentent-leurs-pistes-de-reforme-de-laudiovisuel-public",
-"summary": "Ni statu quo, ni démantèlement de l’audiovisuel public. C’est la position que souhaitent défendre les deux sénateurs LR auteurs d’un rapport cherchant à « refonder l’audiovisuel public et préserver les médias de confiance ».",
-"source": "Public Sénat",
-"date": "2026-11-26T16:43:09+00:00",
-"added": "2026-11-26T19:52:43+00:00",
-"official": false,
-"also": [],
-"base": [
-"parlement"
-],
-"filtered": true,
-"topics": [
-"parlement",
-"partis"
-],
-"natures": [
-"Réaction"
-],
-"speaker": ""
-},
-{
-"id": "3bd0856ac7ee8a37",
-"title": "Affaire Bardella : le RN et l’antisémitisme, un éternel recommencement",
-"link": "https://www.liberation.fr/politique/affaire-bardella-le-rn-et-lantisemitisme-un-eternel-recommencement-20261126_JJWTY75G2JC4HEXASIOQMIC2HM/",
-"summary": "Les écrits révélés par «Mediapart» du président du Rassemblement national illustrent les difficultés du parti à rompre avec son héritage radical, pour la bonne raison qu’il ne s’y est jamais vraiment résolu.",
-"source": "Libération",
-"date": "2026-11-26T16:40:55+00:00",
-"added": "2026-11-26T17:44:55+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "036092165a969036",
-"title": "Présidentielle. « Je voterai en mon âme et conscience » : rallier le candidat LFI ou continuer seuls, le dilemme des écologistes d’Anjou",
-"link": "https://www.ouest-france.fr/politique/presidentielle-je-voterai-en-mon-ame-et-conscience-rallier-le-candidat-lfi-ou-continuer-seuls-le-dilemme-des-ecologistes-danjou-3fec5500-e8e8-11f1-86c1-70195b4d2e52",
-"summary": "",
-"source": "Ouest-France",
-"date": "2026-11-26T16:38:53+00:00",
-"added": "2026-11-26T17:44:55+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "72373602c6c5848b",
-"title": "La question du jour. Présidentielle 2027 : faut-il rendre anonymes les parrainages des candidats par les maires ?",
-"link": "https://www.ouest-france.fr/elections/presidentielle/la-question-du-jour-presidentielle-2027-faut-il-rendre-anonymes-les-parrainages-des-candidats-par-les-maires-25146ca2-e9a3-11f1-86c1-70195b4d2e52",
-"summary": "",
-"source": "Ouest-France",
-"date": "2026-11-26T16:33:03+00:00",
-"added": "2026-11-26T17:44:55+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "47729bec5cf3c6ec",
-"title": "Au congrès des maires, les candidats à l’Élysée rivalisent pour séduire les élus locaux",
-"link": "https://www.lagazettedescommunes.com/etat-et-collectivites/democratie-locale/congres-des-maires/au-congres-des-maires-les-candidats-a-lelysee-rivalisent-pour-seduire-les-elus-locaux.RS6B73UMIFFE3OA5BZVQ3H74T4.html",
-"summary": "",
-"source": "La Gazette des Communes",
-"date": "2026-11-26T16:31:49+00:00",
-"added": "2026-11-28T15:34:01+00:00",
-"official": false,
-"also": [],
-"base": [
-"elysee"
-],
-"filtered": true,
-"topics": [
-"elysee",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "72e296f55c7dac11",
-"title": "Bardella, le retour du refoulé antisémite",
-"link": "https://www.humanite.fr/politique/antisemitisme/bardella-le-retour-du-refoule-antisemite",
-"summary": "Que pèsent les bancales dénégations du président du Rassemblement national face au flot pestilentiel de ses propos antisémites passés, encore exposés par nos confrères de Mediapart et du Monde, face à la publication de nouveaux messages attestant de sordides obsessions racistes et complotistes ?",
-"source": "L'Humanité",
-"date": "2026-11-26T16:27:43+00:00",
-"added": "2026-11-26T17:44:55+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "c00999f60d4b8c86",
-"title": "Présidentielle 2027 : après ses propos sur l’Ukraine, comment Teddy Riner s’est retrouvé au cœur de la polémique",
-"link": "https://www.la-croix.com/politique/presidentielle-2027-apres-ses-propos-sur-l-ukraine-comment-teddy-riner-sest-retrouve-au-cour-de-la-polemique-20261126",
-"summary": "Au Congrès des maires de France, mercredi 25 novembre 2026, le quintuple champion olympique a multiplié les approximations sur la guerre en Ukraine.",
-"source": "La Croix",
-"date": "2026-11-26T16:27:08+00:00",
-"added": "2026-11-29T07:57:47+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "4f150267454e7f50",
-"title": "Aide à l’Ukraine : Teddy Riner veut cesser « de donner de l’argent que nous n’avons pas », comment se positionnent les autres candidats ?",
-"link": "https://www.ouest-france.fr/elections/presidentielle/aide-a-lukraine-teddy-riner-veut-cesser-de-donner-de-largent-que-nous-navons-pas-comment-se-positionnent-les-autres-candidats-b9cd0b86-e9a0-11f1-9b33-2f81462d3339",
-"summary": "",
-"source": "Ouest-France",
-"date": "2026-11-26T16:20:46+00:00",
-"added": "2026-11-27T21:43:39+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Teddy Riner"
-},
-{
-"id": "86d97db875d00dcd",
-"title": "Débat au Congrès des maires: \"L'ensemble des élus partage le fait que c'est bien plus compliqué d'être maire aujourd'hui d'une commune rurale\", assure Jean-Jacques Pierret, maire DVD de Montigny-sur-Chiers, en Meurthe-et-Moselle",
-"link": "https://www.bfmtv.com/politique/video-debat-au-congres-des-maires-l-ensemble-des-elus-partage-le-fait-que-c-est-bien-plus-complique-d-etre-maire-aujourd-hui-d-une-commune-rurale-assure-jean-jacques-pierret-maire-dvd-de-montigny-sur-chiers-en-meurthe-et-moselle_VN-202611260772.html",
-"summary": "BFMTV diffusait ce jeudi à 15 heures un débat inédit à l’occasion de la clôture du Congrès des maires et des présidents d’intercommunalité de France.",
-"source": "BFMTV",
-"date": "2026-11-26T16:17:28+00:00",
-"added": "2026-11-26T17:44:55+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"gouvernement"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Jean-Jacques Pierret"
-},
-{
-"id": "3152899eafd7c40d",
-"title": "Rénovation énergétique : le gouvernement inflexible face aux maires inquiets des coupes budgétaires",
-"link": "https://www.lemonde.fr/planete/article/2026/11/26/renovation-energetique-le-gouvernement-inflexible-face-aux-maires-inquiets-des-coupes-budgetaires_6815563_3244.html",
-"summary": "Vincent Tejedor, secrétaire général à la planification écologique et chef du pôle vert de Matignon, a été interpellé par des élus locaux, mercredi 25 novembre, lors d’une table ronde au congrès des maires, sur la baisse de financements consacrés à la transition écologique.",
-"source": "Le Monde",
-"date": "2026-11-26T16:15:01+00:00",
-"added": "2026-11-26T17:44:55+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"gouvernement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "a9d04848a91a69a5",
-"title": "Sébastien Lecornu Premier ministre",
-"link": "https://www.bfmtv.com/politique/gouvernement/sebastien-lecornu-premier-ministre_DN-202509100375.html",
-"summary": "Sébastien Lecornu a été nommé Premier ministre le 9 septembre 2025, après la chute du gouvernement de François Bayrou, qui n'a pas obtenu la confiance de l'Assemblée nationale.",
-"source": "BFMTV",
-"date": "2026-11-26T16:14:51+00:00",
-"added": "2026-11-26T17:44:55+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"gouvernement",
-"parlement",
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "c5c88f3c440e26f9",
-"title": "Vaccins obligatoires, « loi Évin » des écrans… Édouard Philippe veut incarner « le camp de la science »",
-"link": "https://www.leparisien.fr/elections/presidentielle/vaccins-obligatoires-loi-evin-des-ecrans-edouard-philippe-veut-incarner-le-camp-de-la-science-26-11-2026-UWPIBOOXKJFOFJSXT5OQAGZGZY.php",
-"summary": "",
-"source": "Le Parisien",
-"date": "2026-11-26T16:14:48+00:00",
-"added": "2026-11-27T21:43:39+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Édouard Philippe"
-},
-{
-"id": "a2de25cd17fade5c",
-"title": "«Fermer le robinet», référendum, avoirs russes… Ce que proposent les candidats à la présidentielle sur la guerre en Ukraine",
-"link": "https://www.lefigaro.fr/politique/fermer-le-robinet-referendum-avoirs-russes-ce-que-proposent-les-candidats-a-la-presidentielle-sur-la-guerre-en-ukraine-20261126",
-"summary": "En plein Congrès des maires, Teddy Riner a suscité un tollé en affirmant que «l’Ukraine n’est pas notre guerre».",
-"source": "Le Figaro",
-"date": "2026-11-26T16:10:33+00:00",
-"added": "2026-11-26T17:44:55+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "9a100ae3e4653484",
-"title": "Budget 2027 : le Sénat vote un crédit d’impôt pour inciter les agriculteurs à préserver les haies",
-"link": "https://www.publicsenat.fr/actualites/politique/budget-2027-le-senat-vote-un-credit-dimpot-pour-inciter-les-agriculteurs-a-preserver-les-haies",
-"summary": "C’est presque devenu un passage obligé au Sénat lorsque les dispositifs de soutien à l’agriculture sont abordés au cours de l’examen du budget 2027.",
-"source": "Public Sénat",
-"date": "2026-11-26T16:09:42+00:00",
-"added": "2026-11-26T19:52:43+00:00",
-"official": false,
-"also": [],
-"base": [
-"parlement"
-],
-"filtered": true,
-"topics": [
-"parlement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "82d26d3fd44048ea",
-"title": "\"Simplifier, c'est compliqué\": Sébastien Lecornu dénonce le fait qu'\"il y a toujours une bonne raison pour ne pas le faire\"",
-"link": "https://www.bfmtv.com/politique/video-simplifier-c-est-complique-sebastien-lecornu-denonce-le-fait-qu-il-y-a-toujours-une-bonne-raison-pour-ne-pas-le-faire_VN-202611260760.html",
-"summary": "BFMTV diffusait ce jeudi à 15 heures un débat inédit à l’occasion de la clôture du Congrès des maires et des présidents d’intercommunalité de France.",
-"source": "BFMTV",
-"date": "2026-11-26T16:03:09+00:00",
-"added": "2026-11-26T17:44:55+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee"
-],
-"natures": [
-"Citation",
-"Réaction"
-],
-"speaker": "Sébastien Lecornu"
-},
-{
-"id": "a58e93a6d25ac8e1",
-"title": "Marine Le Pen, Jean-Luc Mélenchon... et les pro-Kremlin : notre baromètre de la guerre informationnelle avant la présidentielle",
-"link": "https://www.lexpress.fr/politique/marine-le-pen-jean-luc-melenchon-et-les-pro-kremlin-notre-barometre-de-la-guerre-informationnelle-JQ42SYD2EJGBRFWRN7T37FFFYE/",
-"summary": "Jamais une élection présidentielle ne s’est jouée à ce point sur Internet et, en particulier, sur les réseaux sociaux.",
-"source": "L'Express",
-"date": "2026-11-26T16:00:00+00:00",
-"added": "2026-11-26T17:44:55+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "f4147f6778ef2fc0",
-"title": "Présidentielle 2027: \"Il y a un niveau de violence dans le pays qui va être un enjeu de la sécurisation de l'élection, peu importent les dates\", constate Sébastien Lecornu",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-il-y-a-un-niveau-de-violence-dans-le-pays-qui-va-etre-un-enjeu-de-la-securisation-de-l-election-peu-importent-les-dates-constate-sebastien-lecornu_VN-202611260753.html",
-"summary": "BFMTV diffusait ce jeudi à 15 heures un débat inédit à l’occasion de la clôture du Congrès des maires et des présidents d’intercommunalité de France.",
-"source": "BFMTV",
-"date": "2026-11-26T15:57:05+00:00",
-"added": "2026-11-26T17:44:55+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Sébastien Lecornu"
-},
-{
-"id": "d96e8fef6a786e69",
-"title": "Arnaques aux cryptomonnaies : pour ce député de la Manche, les mesures du gouvernement « constituent des avancées »",
-"link": "https://www.ouest-france.fr/politique/arnaques-aux-cryptomonnaies-pour-ce-depute-de-la-manche-les-mesures-du-gouvernement-constituent-des-avancees-03f0dcd8-e811-11f1-86c1-70195b4d2e52",
-"summary": "",
-"source": "Ouest-France",
-"date": "2026-11-26T15:53:47+00:00",
-"added": "2026-11-26T17:44:55+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"gouvernement",
-"parlement",
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "b0c2862ceb234122",
-"title": "Très critique vis-à-vis de l'Allemagne, que va faire Jean-Luc Mélenchon à Berlin en pleine campagne présidentielle",
-"link": "https://www.tf1info.fr/politique/elections/presidentielle/tres-critique-vis-a-vis-de-l-allemagne-que-va-faire-jean-luc-melenchon-a-berlin-en-pleine-campagne-presidentielle-2478383.html",
-"summary": "Le candidat Insoumis est attendu vendredi 27 novembre à Berlin pour une conférence-dialogue dans un cinéma de la ville, à l'invitation de son éditeur, à l'occasion de la traduction de son livre Faites mieux !, sorti en 2023, en allemand.",
-"source": "TF1 Info",
-"date": "2026-11-26T15:49:23+00:00",
-"added": "2026-11-26T17:44:55+00:00",
-"official": false,
-"also": [
-"France 24"
-],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [
-"Réaction"
-],
-"speaker": ""
-},
-{
-"id": "3fc90889e6d9d0d2",
-"title": "Débat au Congrès des maires: pour Gérard Larcher, président du Sénat, le logement est “un sujet majeur”, avec “des injonctions contradictoires”",
-"link": "https://www.bfmtv.com/politique/video-debat-au-congres-des-maires-pour-gerard-larcher-president-du-senat-le-logement-est-un-sujet-majeur-avec-des-injonctions-contradictoires_VN-202611260745.html",
-"summary": "BFMTV diffusait ce jeudi à 15 heures un débat inédit à l’occasion de la clôture du Congrès des maires et des présidents d’intercommunalité de France.",
-"source": "BFMTV",
-"date": "2026-11-26T15:49:04+00:00",
-"added": "2026-11-26T17:44:55+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"parlement"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Gérard Larcher"
-},
-{
-"id": "3c747f5ebfe7732b",
-"title": "\"Il ne faut pas raconter d'histoire, très vite on est rattrapé par le réel\": le Premier ministre, Sébastien Lecornu, prévient les différents candidats à la présidentielle",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-il-ne-faut-pas-raconter-d-histoire-tres-vite-on-est-rattrape-par-le-reel-le-premier-ministre-sebastien-lecornu-previent-les-differents-candidats-a-la-presidentielle_VN-202611260744.html",
-"summary": "BFMTV diffusait ce jeudi à 15 heures un débat inédit à l’occasion de la clôture du Congrès des maires et des présidents d’intercommunalité de France.",
-"source": "BFMTV",
-"date": "2026-11-26T15:47:53+00:00",
-"added": "2026-11-26T17:44:55+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"gouvernement",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": ""
-},
-{
-"id": "d47712f91e2d705f",
-"title": "“L’étau se resserre sur Bardella” après les nouvelles révélations de “Mediapart” et du “Monde”",
-"link": "https://www.courrierinternational.com/article/vu-de-l-etranger-l-etau-se-resserre-sur-bardella-apres-les-nouvelles-revelations-de-mediapart-et-du-monde_290517",
-"summary": "“Et voilà le deuxième épisode”, écrit le média italien Il Post.",
-"source": "Courrier international",
-"date": "2026-11-26T15:43:38+00:00",
-"added": "2026-11-26T15:50:16+00:00",
-"official": false,
-"also": [
-"Libération"
-],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "9146edaeafa36b59",
-"title": "\"Méfiez-vous\": le gouvernement exhorte les Français à se détourner des plateformes de e-commerce pour acheter leurs jouets pour Noël",
-"link": "https://www.bfmtv.com/economie/consommation/mefiez-vous-le-gouvernement-exhorte-les-francais-a-se-detourner-des-plateformes-de-e-commerce-pour-acheter-leurs-jouets-pour-noel_AV-202611260742.html",
-"summary": "C'est un conseil qui tombe à point nommé pour les commerçants, fragilisés par les manifestations récurrentes ces dernières semaines et qui jouent actuellement leur année à l'approche de Noël.",
-"source": "BFMTV",
-"date": "2026-11-26T15:43:09+00:00",
-"added": "2026-11-26T19:52:43+00:00",
-"official": false,
-"also": [],
-"base": [
-"matinales"
-],
-"filtered": true,
-"topics": [
-"matinales",
-"gouvernement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "ceca7bd8c3798c65",
-"title": "Un député du Loiret souhaite une enquête de l'Inspection générale de l'administration à l'encontre de l'ancien préfet Hugues Moutouh",
-"link": "https://www.franceinfo.fr/politique/front-national/un-depute-du-loiret-souhaite-une-enquete-de-l-inspection-generale-de-l-administration-a-l-encontre-de-l-ancien-prefet-hugues-moutouh_8301591.html#xtor=RSS-3-%5Bpolitique%5D",
-"summary": "Le député Emmanuel Duplessy interpelle sur le respect des obligations de neutralité et d'impartialité de l'ancien préfet Hugues Moutouh dans le Loiret.",
-"source": "franceinfo",
-"date": "2026-11-26T15:38:40+00:00",
-"added": "2026-11-26T15:50:16+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"parlement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "0fbaa1b22f2c245f",
-"title": "\"Il faut un grand mouvement de liberté locale\", affirme David Lisnard, président de l’AMF et candidat à la présidentielle",
-"link": "https://www.bfmtv.com/politique/video-il-faut-un-grand-mouvement-de-liberte-locale-affirme-david-lisnard-president-de-l-amf-et-candidat-a-la-presidentielle_VN-202611260740.html",
-"summary": "BFMTV diffusait ce jeudi à 15 heures un débat inédit à l’occasion de la clôture du Congrès des maires et des présidents d’intercommunalité de France.",
-"source": "BFMTV",
-"date": "2026-11-26T15:38:35+00:00",
-"added": "2026-11-26T15:50:16+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "David Lisnard"
-},
-{
-"id": "50632503b7664da5",
-"title": "Huit députés des Républicains annoncent leur soutien à David Lisnard plutôt que Bruno Retailleau pour la présidentielle 2027",
-"link": "https://www.franceinfo.fr/elections/huit-deputes-des-republicains-annoncent-leur-soutien-a-david-lisnard-plutot-que-bruno-retailleau-pour-la-presidentielle-2027_8301579.html#xtor=RSS-3-%5Bpolitique%5D",
-"summary": "\"Les parlementaires ont le devoir de ne pas rester inertes devant des postures politiques qui sont suicidaires\", affirment ces élus, sans nommer le candidat officiel de leur parti politique.",
-"source": "franceinfo",
-"date": "2026-11-26T15:38:34+00:00",
-"added": "2026-11-26T15:50:16+00:00",
-"official": false,
-"also": [
-"20 Minutes",
-"RTL",
-"Franceinfo"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"parlement",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "b55764631443430b",
-"title": "\"Nous ne pourrons simplifier que par la loi\": Gérard Larcher, président du Sénat, estime que les lois d'exceptions devraient être la norme pour simplifier le droit français",
-"link": "https://www.bfmtv.com/politique/video-nous-ne-pourrons-simplifier-que-par-la-loi-gerard-larcher-president-du-senat-estime-que-les-lois-d-exceptions-devraient-etre-la-norme-pour-simplifier-le-droit-francais_VN-202611260736.html",
-"summary": "BFMTV diffusait ce jeudi à 15 heures un débat inédit à l’occasion de la clôture du Congrès des maires et des présidents d’intercommunalité de France.",
-"source": "BFMTV",
-"date": "2026-11-26T15:35:51+00:00",
-"added": "2026-11-26T15:50:16+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"parlement"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Gérard Larcher"
 }
 ]
