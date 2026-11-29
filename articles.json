@@ -1,5 +1,165 @@
 [
 {
+"id": "e93a7cadea5572e2",
+"title": "Présidentielle 2027 : Marine Le Pen demande aux jeunes RN de ne «jamais» se poser en «victimes»",
+"link": "https://www.lefigaro.fr/politique/presidentielle-2027-marine-le-pen-demande-aux-jeunes-rn-de-ne-jamais-se-poser-en-victimes-20261129",
+"summary": "Pour sauvegarder un article vous devez être connecté, vous pourrez ainsi les consulter sur tous vos appareils.",
+"source": "Le Figaro",
+"date": "2026-11-29T07:48:56+00:00",
+"added": "2026-11-29T07:57:47+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Marine Le Pen"
+},
+{
+"id": "2647f6358bb2bef5",
+"title": "\"Il est devenu un mème\" : Raphaël Glucksmann à l’épreuve du ridicule",
+"link": "https://www.lexpress.fr/france/il-est-devenu-un-meme-raphael-glucksmann-a-lepreuve-du-ridicule-DLZR5NSO5FCT3F54JXVV7TAZS4/",
+"summary": "Légèreté d’une nuit victorieuse. Dimanche 7 juillet 2024, le Nouveau Front populaire, que Raphaël Glucksmann a soutenu avec réticence, barre la route au Rassemblement national.",
+"source": "L'Express",
+"date": "2026-11-29T07:30:00+00:00",
+"added": "2026-11-29T07:57:47+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "a2ffa81bae518b53",
+"title": "\"Déterminés à perturber l'événement\": la première convention nationale de la jeunesse du RN perturbée par des groupes d'individus",
+"link": "https://www.bfmtv.com/politique/front-national/determines-a-perturber-l-evenement-la-premiere-convention-nationale-de-la-jeunesse-du-rn-perturbee-par-des-militants-antifascistes_AV-202611290144.html",
+"summary": "La candidate RN, dont la campagne est perturbée par plusieurs polémiques, est montée sur scène devant environ 600 militants et responsables locaux de son mouvement de jeunesse, ce samedi.",
+"source": "BFMTV",
+"date": "2026-11-29T07:15:05+00:00",
+"added": "2026-11-29T07:57:47+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "c3285cf36f69faa2",
+"title": "Présidentielle 2027 : orientation précoce, plus d'autonomie aux enseignants... De quel modèle européen s'inspirer pour restaurer notre système éducatif",
+"link": "https://www.midilibre.fr/2026/11/29/presidentielle-2027-orientation-precoce-plus-dautonomie-aux-enseignants-de-quel-modele-europeen-sinspirer-pour-restaurer-notre-systeme-educatif-13667131.php",
+"summary": "Résultats en baisse, classes surchargées, enseignants sous payés… Notre éducation val mal. Les candidats à la présidentielle peuvent-ils s’inspirer d’autres systèmes européens ?",
+"source": "Midi Libre",
+"date": "2026-11-29T07:08:00+00:00",
+"added": "2026-11-29T07:57:47+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "3d8620372ffd0032",
+"title": "Salles pleines et inflation: les insoumis face aux conséquences financières de la \"dynamique\" de Jean-Luc Mélenchon",
+"link": "https://lcp.fr/actualites/salles-pleines-et-inflation-les-insoumis-face-aux-consequences-financieres-de-la",
+"summary": "Face à l'afflux de curieux dans ses meetings et à l'inflation touchant le secteur de l'événementiel, La France insoumise est contrainte d'adapter sa stratégie.",
+"source": "LCP",
+"date": "2026-11-29T07:05:13+00:00",
+"added": "2026-11-29T07:57:47+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Jean-Luc Mélenchon"
+},
+{
+"id": "3c32dbfd23999d44",
+"title": "Sur le fond, les écologistes version Tondelier sont-ils plus proches de Mélenchon ou Glucksmann ?",
+"link": "https://www.huffingtonpost.fr/politique/article/sur-le-fond-les-ecologistes-version-tondelier-sont-ils-plus-proches-de-melenchon-ou-glucksmann-clx1_364786.html",
+"summary": "Plutôt rose goyave ou rouge pastèque ? Les écologistes poursuivent le processus qui devrait entériner une alliance avec la France insoumise pour le prochain cycle d’élections, présidentielle puis législatives.",
+"source": "Le HuffPost",
+"date": "2026-11-29T07:01:43+00:00",
+"added": "2026-11-29T07:57:47+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "20e71a7de68fc441",
+"title": "Présidentielle 2027: les candidats à l'assaut de la jeunesse",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-les-candidats-a-l-assaut-de-la-jeunesse_VN-202611290131.html",
+"summary": "Pour qui les jeunes comptent-ils voter en 2027? Selon un sondage, Jean-Luc Mélenchon arrive en tête auprès de cette catégorie d'électeurs, devant Marine Le Pen.",
+"source": "BFMTV",
+"date": "2026-11-29T06:34:41+00:00",
+"added": "2026-11-29T07:57:47+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "5ebf11cb4e918c27",
+"title": "Présidentielle: Marine Le Pen à la Foire des Hérolles, Fabien Roussel invité du Grand Oral et Teddy Riner au 20h",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-marine-le-pen-a-la-foire-des-herolles-fabien-roussel-invite-du-grand-oral-et-teddy-riner-invite-du-20h_LN-202611290161.html",
+"summary": "La campagne présidentielle continue de battre son plein ce dimanche 29 novembre. Après une première convention nationale de la jeunesse à Vincennes, Marine Le Pen se rend aujourd'hui à la Foire des Hérolles, dans la Vienne.",
+"source": "BFMTV",
+"date": "2026-11-29T06:31:00+00:00",
+"added": "2026-11-29T07:57:47+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [
+"Interview"
+],
+"speaker": ""
+},
+{
 "id": "217f04aeef5bc3fe",
 "title": "Présidentielle 2027 : soutien de Raphaël Glucksmann, le socialiste Jérôme Durain appelle à « lever un nouvel espoir »",
 "link": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-soutien-de-raphael-glucksmann-le-socialiste-jerome-durain-appelle-a-lever-un-nouvel-espoir-5ad2ec06-e269-11f1-a3b1-0c6de532ce7d",
@@ -40,6 +200,27 @@
 "parlement",
 "partis",
 "presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "e8f5b25fa6ef41fa",
+"title": "La fiancée de Pierre Lemaitre, les cogitations d’Emmanuel Macron, les heures sup de Julian Bugier… Nos indiscrétions de la semaine",
+"link": "https://www.leparisien.fr/culture-loisirs/la-fiancee-de-pierre-lemaitre-les-cogitations-demmanuel-macron-les-heures-sup-de-julian-bugier-nos-indiscretions-de-la-semaine-29-11-2026-K4KSMCHHB5CBXK5VE3ZXRXYXVE.php",
+"summary": "",
+"source": "Le Parisien",
+"date": "2026-11-29T06:26:00+00:00",
+"added": "2026-11-29T07:57:47+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"elysee",
+"partis"
 ],
 "natures": [],
 "speaker": ""
@@ -408,7 +589,9 @@
 "date": "2026-11-29T02:45:22+00:00",
 "added": "2026-11-29T06:32:35+00:00",
 "official": false,
-"also": [],
+"also": [
+"Le Parisien"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -871,7 +1054,9 @@
 "date": "2026-11-28T19:17:35+00:00",
 "added": "2026-11-29T06:32:35+00:00",
 "official": false,
-"also": [],
+"also": [
+"BFMTV"
+],
 "base": [
 "partis"
 ],
@@ -2044,6 +2229,27 @@
 "filtered": true,
 "topics": [
 "presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "37f17f98df8845b0",
+"title": "Viande « dopée » : un ancien ministre brésilien réplique à Emmanuel Macron",
+"link": "https://www.lepoint.fr/economie/viande-dopee-un-ancien-ministre-bresilien-replique-a-emmanuel-macron-MWBQZH45DBGC5HM4CFN2QYQHAY/",
+"summary": "",
+"source": "Le Point",
+"date": "2026-11-28T12:19:11+00:00",
+"added": "2026-11-29T07:57:47+00:00",
+"official": false,
+"also": [],
+"base": [
+"elysee"
+],
+"filtered": true,
+"topics": [
+"elysee",
+"gouvernement"
 ],
 "natures": [],
 "speaker": ""
@@ -4435,7 +4641,9 @@
 "date": "2026-11-27T18:14:23+00:00",
 "added": "2026-11-27T19:47:41+00:00",
 "official": false,
-"also": [],
+"also": [
+"Ouest-France"
+],
 "base": [
 "parlement"
 ],
@@ -11419,6 +11627,24 @@
 "speaker": ""
 },
 {
+"id": "c00999f60d4b8c86",
+"title": "Présidentielle 2027 : après ses propos sur l’Ukraine, comment Teddy Riner s’est retrouvé au cœur de la polémique",
+"link": "https://www.la-croix.com/politique/presidentielle-2027-apres-ses-propos-sur-l-ukraine-comment-teddy-riner-sest-retrouve-au-cour-de-la-polemique-20261126",
+"summary": "Au Congrès des maires de France, mercredi 25 novembre 2026, le quintuple champion olympique a multiplié les approximations sur la guerre en Ukraine.",
+"source": "La Croix",
+"date": "2026-11-26T16:27:08+00:00",
+"added": "2026-11-29T07:57:47+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "4f150267454e7f50",
 "title": "Aide à l’Ukraine : Teddy Riner veut cesser « de donner de l’argent que nous n’avons pas », comment se positionnent les autres candidats ?",
 "link": "https://www.ouest-france.fr/elections/presidentielle/aide-a-lukraine-teddy-riner-veut-cesser-de-donner-de-largent-que-nous-navons-pas-comment-se-positionnent-les-autres-candidats-b9cd0b86-e9a0-11f1-9b33-2f81462d3339",
@@ -13695,6 +13921,24 @@
 "speaker": "Raphaël Glucksmann"
 },
 {
+"id": "6b4a5d90faa7b67e",
+"title": "Appel au retrait de la vie politique ou soutien renouvelé… Les réactions politiques aux nouveaux éléments sur les écrits antisémites prêtés à Jordan Bardella",
+"link": "https://www.liberation.fr/politique/appel-au-retrait-de-la-vie-politique-ou-soutien-renouvele-les-reactions-politiques-aux-nouveaux-elements-sur-les-ecrits-antisemites-pretes-a-jordan-bardella-20261126_GNINQDYAFJBNBOQHAEG2EYGPXE/",
+"summary": "Plusieurs responsables ont réagi ce jeudi matin aux informations publiées par «le Monde» et «Mediapart», qui viennent conforter la suspicion autour du président du RN.",
+"source": "Libération",
+"date": "2026-11-26T10:24:14+00:00",
+"added": "2026-11-29T07:57:47+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "35474659fc07a3f8",
 "title": "Édouard Philippe en visite à l'Institut Curie où il va dévoiler des propositions de mesures sur le thème de la santé",
 "link": "https://www.bfmtv.com/politique/horizons/video-edouard-philippe-en-visite-a-l-institut-curie-ou-il-va-devoiler-des-propositions-de-mesures-sur-le-theme-de-la-sante_VN-202611260504.html",
@@ -14547,627 +14791,5 @@
 ],
 "natures": [],
 "speaker": ""
-},
-{
-"id": "8e1bc1412145eb5a",
-"title": "Soupçons d’écrits antisémites attribués à Jordan Bardella : Charles Alloncle dénonce un «acharnement médiatique de la part de journalistes militants»",
-"link": "https://www.lefigaro.fr/politique/soupcons-d-ecrits-antisemites-attribues-a-jordan-bardella-charles-alloncle-denonce-un-acharnement-mediatique-de-la-part-de-journalistes-militants-20261126",
-"summary": "Pour sauvegarder un article vous devez être connecté, vous pourrez ainsi les consulter sur tous vos appareils.",
-"source": "Le Figaro",
-"date": "2026-11-26T07:56:22+00:00",
-"added": "2026-11-26T08:11:03+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [
-"Citation",
-"Réaction"
-],
-"speaker": "Charles Alloncle"
-},
-{
-"id": "39afb52122d872ee",
-"title": "Candidature de David Lisnard: \"Je l'ai sous-estimé\", explique Robert Ménard, maire de Béziers",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-candidature-de-david-lisnard-je-l-ai-sous-estime-explique-robert-menard-maire-de-beziers_VN-202611260364.html",
-"summary": "Robert Ménard, maire DVD de Béziers, était l'invitée du Face-à-Face de ce jeudi 26 novembre 2026 sur BFMTV et RMC.",
-"source": "BFMTV",
-"date": "2026-11-26T07:52:27+00:00",
-"added": "2026-11-26T08:11:03+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"matinales",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Candidature de David Lisnard"
-},
-{
-"id": "d7ab2f989e30cf00",
-"title": "Nouvelles révélations sur des écrits antisémites attribués à Jordan Bardella : \"Une polémique parmi mille autres\", réagit Charles Alloncle, porte-parole UDR de Marine Le Pen",
-"link": "https://www.franceinfo.fr/politique/nouvelles-revelations-sur-des-ecrits-antisemites-attribues-a-jordan-bardella-une-polemique-parmi-mille-autres-reagit-charles-alloncle-porte-parole-udr-de-marine-le-pen_8300934.html#xtor=RSS-3-%5Bpolitique%5D",
-"summary": "Le député ciottiste de l'Hérault et porte-parole de la campagne de Marine Le Pen pour l'élection présidentielle de 2027 est le premier à réagir, dans les \"4 Vérités\" du 26 novembre, aux nouvelles révélations de Médiapart et du Monde, qui dévoilent de nouveaux messages Facebook antisémites attribués à Jordan Bardella.",
-"source": "franceinfo",
-"date": "2026-11-26T07:52:14+00:00",
-"added": "2026-11-26T08:11:03+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"matinales",
-"parlement",
-"partis",
-"presidentielle"
-],
-"natures": [
-"Citation",
-"Réaction"
-],
-"speaker": "Jordan Bardella"
-},
-{
-"id": "9ce5ae37f21a4734",
-"title": "Présidentielle 2027 : \"Je compte continuer à déranger ce petit théâtre\", déclare David Lisnard",
-"link": "https://www.franceinfo.fr/politique/david-lisnard/presidentielle-2027-je-compte-continuer-a-deranger-ce-petit-theatre-declare-david-lisnard_8300889.html#xtor=RSS-3-%5Bpolitique%5D",
-"summary": "L'actuel maire de Cannes et candidat à la présidentielle était l'invité de France Inter, jeudi, au lendemain de sa réélection à la tête de l'Association des maires de France (AMF).",
-"source": "franceinfo",
-"date": "2026-11-26T07:51:49+00:00",
-"added": "2026-11-26T08:11:03+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"matinales",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "David Lisnard"
-},
-{
-"id": "b3b213b4ef23e26f",
-"title": "David Lisnard, Gabriel Attal, Raphaël Glucksmann... Journée de campagne au Salon des maires",
-"link": "https://www.franceinfo.fr/elections/david-lisnard-gabriel-attal-raphael-glucksmann-journee-de-campagne-au-salon-des-maires_8300931.html#xtor=RSS-3-%5Bpolitique%5D",
-"summary": "Mercredi 25 novembre, plusieurs candidats à l'élection présidentielle étaient présents au Salon et au Congrès des maires, organisé porte de Versailles.",
-"source": "franceinfo",
-"date": "2026-11-26T07:47:34+00:00",
-"added": "2026-11-26T08:11:03+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "d35d357e560b4a7a",
-"title": "« Il a des relations complexes avec l’Allemagne » : à Berlin, Jean-Luc Mélenchon veut faire entendre ses différences",
-"link": "https://www.leparisien.fr/elections/presidentielle/il-a-des-relations-complexes-avec-lallemagne-a-berlin-jean-luc-melenchon-veut-faire-entendre-ses-differences-26-11-2026-LGH2STX47NBWXIVD6FKMCU36DQ.php",
-"summary": "",
-"source": "Le Parisien",
-"date": "2026-11-26T07:45:00+00:00",
-"added": "2026-11-26T08:11:03+00:00",
-"official": false,
-"also": [
-"franceinfo"
-],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Jean-Luc Mélenchon"
-},
-{
-"id": "deb1fa4ce223e884",
-"title": "Présidentielle 2027 : «Il faudrait l'anonymat des parrainages», estime Laurent Jacobelli",
-"link": "https://www.europe1.fr/politique/presidentielle-2027-il-faudrait-lanonymat-des-parrainages-estime-laurent-jacobelli-1245223",
-"summary": "Laurent Jacobelli, député RN de Moselle et porte-parole de la campagne présidentielle, était au micro de la Grande interview Europe 1 et Cnews ce jeudi 26 novembre.",
-"source": "Europe 1",
-"date": "2026-11-26T07:44:44+00:00",
-"added": "2026-11-26T09:55:22+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"matinales",
-"parlement",
-"partis",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Laurent Jacobelli"
-},
-{
-"id": "7b4df01c07b23f9e",
-"title": "Nouvelles révélations sur les propos antisémites attribués à Jordan Bardella: \"Il y a beaucoup de choses qui s'accumulent', déclare Robert Ménard, maire de Béziers",
-"link": "https://www.bfmtv.com/politique/video-nouvelles-revelations-sur-les-propos-antisemites-attribues-a-jordan-bardella-il-y-a-beaucoup-de-choses-qui-s-accumulent-declare-robert-menard-maire-de-beziers_VN-202611260349.html",
-"summary": "Robert Ménard, maire DVD de Béziers, était l'invité du Face-à-Face de ce jeudi 26 novembre 2026 sur BFMTV et RMC.",
-"source": "BFMTV",
-"date": "2026-11-26T07:41:18+00:00",
-"added": "2026-11-26T08:11:03+00:00",
-"official": false,
-"also": [
-"L'Opinion",
-"Le Figaro"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"matinales",
-"partis"
-],
-"natures": [],
-"speaker": "Robert Ménard"
-},
-{
-"id": "d0e9a0687f892bd4",
-"title": "Présidentielle 2027 : Marine Le Pen propose un barème progressif à cinq tranches pour l’impôt sur les sociétés",
-"link": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-propose-un-bareme-progressif-a-cinq-tranches-pour-limpot-sur-les-societes-26-11-2026-6Y7VWED4SZB6PFPUCM37VYVOPA.php",
-"summary": "",
-"source": "Le Parisien",
-"date": "2026-11-26T07:36:45+00:00",
-"added": "2026-11-26T08:11:03+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [
-"Annonce"
-],
-"speaker": "Marine Le Pen"
-},
-{
-"id": "512f633fe5cbd2e9",
-"title": "Affaire Jordan Bardella : de nouveaux messages Facebook relancent l’affaire malgré les dénégations du président du RN",
-"link": "https://www.midilibre.fr/2026/11/26/affaire-jordan-bardella-de-nouveaux-messages-facebook-relancent-laffaire-malgre-les-denegations-du-president-du-rn-13672117.php",
-"summary": "Jordan Bardella, président du Rassemblement national, est de nouveau accusé d’antisémitisme après la publication, jeudi 26 novembre 2026, de nouveaux écrits de jeunesse par Mediapart et Le Monde.",
-"source": "Midi Libre",
-"date": "2026-11-26T07:34:00+00:00",
-"added": "2026-11-26T09:55:22+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "1be48bb46021f07f",
-"title": "«Jordan Bardella n'a pas tenu de propos antisémites», martèle Laurent Jacobelli",
-"link": "https://www.cnews.fr/france/2026-11-26/jordan-bardella-na-pas-tenu-de-propos-antisemites-martele-laurent-jacobelli",
-"summary": "«Jordan Bardella n'a pas tenu de propos antisémites», a martelé le député RN Laurent Jacobelli, alors que de nouveaux écrits attribués au président du parti ont été publiés dans la presse.",
-"source": "CNews",
-"date": "2026-11-26T07:30:27+00:00",
-"added": "2026-11-26T08:11:03+00:00",
-"official": false,
-"also": [
-"franceinfo",
-"Franceinfo",
-"RMC"
-],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"parlement",
-"partis"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Laurent Jacobelli"
-},
-{
-"id": "42f508f56b3218be",
-"title": "Luc Ferry : « Retailleau-Lisnard, deux droites, deux histoires »",
-"link": "https://www.lefigaro.fr/vox/politique/luc-ferry-retailleau-lisnard-deux-droites-deux-histoires-20261126",
-"summary": "Pour sauvegarder un article vous devez être connecté, vous pourrez ainsi les consulter sur tous vos appareils.",
-"source": "Le Figaro",
-"date": "2026-11-26T07:30:00+00:00",
-"added": "2026-11-26T08:11:03+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Luc Ferry"
-},
-{
-"id": "12d27996373c9b24",
-"title": "Qui est Muriel Nguyen, la conseillère intérieur et sécurité d’Emmanuel Macron nommée préfète de Seine-et-Marne",
-"link": "https://www.leparisien.fr/seine-et-marne-77/qui-est-muriel-nguyen-la-conseillere-interieur-et-securite-demmanuel-macron-nommee-prefete-de-seine-et-marne-26-11-2026-BANP4ISWPNEIHGV3FYI23ODTYM.php",
-"summary": "",
-"source": "Le Parisien",
-"date": "2026-11-26T07:30:00+00:00",
-"added": "2026-11-27T06:40:14+00:00",
-"official": false,
-"also": [],
-"base": [
-"elysee"
-],
-"filtered": true,
-"topics": [
-"elysee"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "d5477e276685def6",
-"title": "Un patron à l’Élysée ? Les Français y pensent… et pourtant, diriger une entreprise ne prépare pas à gouverner un État",
-"link": "https://www.challenges.fr/politique/un-patron-a-lelysee-les-francais-y-pensent-et-pourtant-diriger-une-entreprise-ne-prepare-pas-a-gouverner-un-etat_647177",
-"summary": "Les Français plébiscitent les chefs d’entreprise, mais se méfient des responsables politiques. Pourtant, la politique et l’économie sont deux choses trop différentes pour que la compétence dans l’un de ces domaines garantisse la réussite dans l’autre, analyse André Comte-Sponville.",
-"source": "Challenges",
-"date": "2026-11-26T07:30:00+00:00",
-"added": "2026-11-27T19:47:41+00:00",
-"official": false,
-"also": [],
-"base": [
-"elysee"
-],
-"filtered": true,
-"topics": [
-"elysee"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "77e64aa775553bd5",
-"title": "«Jordan Bardella prépare son gouvernement parce qu'il faut que l'on soit prêt à toutes les éventualités», glisse Laurent Jacobelli",
-"link": "https://www.cnews.fr/france/2026-11-26/jordan-bardella-prepare-son-gouvernement-parce-quil-faut-que-lon-soit-pret-toutes",
-"summary": "«Jordan Bardella prépare son gouvernement parce qu'il faut que l'on soit prêt à toutes les éventualités», a glissé Laurent Jacobelli, député RN de Moselle et porte-parole de la campagne présidentielle de Marine Le Pen, ce jeudi lors de La Grande Interview sur CNEWS.",
-"source": "CNews",
-"date": "2026-11-26T07:24:00+00:00",
-"added": "2026-11-26T08:11:03+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"matinales",
-"gouvernement",
-"parlement",
-"partis",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Laurent Jacobelli"
-},
-{
-"id": "bf2a1b93e7dbd81a",
-"title": "La tribune politique : Présidentielle, Jean-Luc Mélenchon consolide son avance - 26/11",
-"link": "https://www.bfmtv.com/economie/replay-emissions/good-morning-business/video-la-tribune-politique-presidentielle-jean-luc-melenchon-consolide-son-avance-26-11_VN-202611260315.html",
-"summary": "",
-"source": "BFMTV",
-"date": "2026-11-26T07:21:01+00:00",
-"added": "2026-11-26T08:11:03+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [
-"Tribune"
-],
-"speaker": ""
-},
-{
-"id": "01277392432308f3",
-"title": "Présidentielle 2027 : le programme de LFI sur l’énergie est « ambitieux » mais les moyens sont « absents », pointe le groupe de réflexion Terra Nova",
-"link": "https://www.sudouest.fr/politique/jean-luc-melenchon/presidentielle-2027-le-programme-de-lfi-sur-l-energie-est-ambitieux-mais-les-moyens-sont-absents-pointe-le-groupe-de-reflexion-terra-nova-31676913.php",
-"summary": "",
-"source": "Sud Ouest",
-"date": "2026-11-26T07:18:05+00:00",
-"added": "2026-11-26T08:11:03+00:00",
-"official": false,
-"also": [
-"Le Parisien"
-],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "6b3a0f53754d9e97",
-"title": "« La France n’a plus les moyens » : Teddy Riner veut arrêter de financer la guerre en Ukraine",
-"link": "https://www.la-croix.com/au-salon-des-maires-teddy-riner-retrouve-la-foule-et-la-polemique-20261125",
-"summary": "Au Salon des maires mercredi 25 novembre, Teddy Riner a semé la controverse en affirmant vouloir cesser de financer l’Ukraine.",
-"source": "La Croix",
-"date": "2026-11-26T07:10:51+00:00",
-"added": "2026-11-28T21:31:31+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Teddy Riner"
-},
-{
-"id": "ed6e6ec351dcb482",
-"title": "Antisémitisme : Mediapart et Le Monde accablent Jordan Bardella",
-"link": "https://rmc.bfmtv.com/actualites/politique/video-antisemitisme-mediapart-et-le-monde-accablent-jordan-bardella_VN-202611260301.html",
-"summary": "Sébastien Krebs, chef du service politique de RMC, fait le point sur ces nouvelles révélations.",
-"source": "RMC",
-"date": "2026-11-26T07:09:09+00:00",
-"added": "2026-11-26T08:11:03+00:00",
-"official": false,
-"also": [
-"Libération",
-"TF1 Info",
-"France 24",
-"20 Minutes",
-"BFMTV"
-],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "34f4dc02d75b47df",
-"title": "Présidentielle 2027 : David Lisnard rejette le duel proposé par Édouard Philippe et réclame un vote pour départager la droite",
-"link": "https://www.midilibre.fr/2026/11/26/presidentielle-2027-david-lisnard-rejette-le-duel-propose-par-edouard-philippe-et-reclame-un-vote-pour-departager-la-droite-13672097.php",
-"summary": "La proposition du maire de Havres n’aura pas fait long feu. David Lisnard, président de Nouvelle Énergie, a rejeté mercredi 25 novembre sur France 2 l’idée d’un débat avec Édouard Philippe, préférant un vote pour départager les candidats de la droite et du centre.",
-"source": "Midi Libre",
-"date": "2026-11-26T07:05:00+00:00",
-"added": "2026-11-26T08:11:03+00:00",
-"official": false,
-"also": [
-"LCP",
-"BFMTV",
-"La Nouvelle République",
-"Ouest-France",
-"TF1 Info"
-],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [
-"Annonce"
-],
-"speaker": "David Lisnard"
-},
-{
-"id": "9877e4c75f3a2bec",
-"title": "EDITO. À droite, le duel Lisnard-Philippe pour la présidentielle s'intensifie",
-"link": "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-a-droite-le-duel-lisnard-philippe-pour-la-presidentielle-s-intensifie_8278496.html#xtor=RSS-3-%5Bpolitique%5D",
-"summary": "David Lisnard a été réélu mercredi président de l’association des maires de France. Il est désormais au coude-à-coude dans les sondages avec l'ancien Premier ministre, Édouard Philippe.",
-"source": "franceinfo",
-"date": "2026-11-26T07:03:36+00:00",
-"added": "2026-11-26T08:11:03+00:00",
-"official": false,
-"also": [
-"Valeurs actuelles"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"gouvernement",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "c1cd17ba9cefa494",
-"title": "Émilie König aux assises, révélations sur Bardella et Lille bat le Bayern",
-"link": "https://www.20minutes.fr/societe/4265849-20261126-toute-info-2-minutes-emilie-konig-assises-revelations-bardella-exploit-lille-contre-bayern",
-"summary": "Vous avez manqué les infos de ce début de matinée ? On vous a concocté un récap pour vous aider à y voir plus clair et briller à la machine à café.",
-"source": "20 Minutes",
-"date": "2026-11-26T07:01:00+00:00",
-"added": "2026-11-26T08:11:03+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "5b94ea06176424ba",
-"title": "Présidentielle 2027 : le think tank de gauche Terra Nova alerte sur le volet énergétique du programme de LFI",
-"link": "https://www.cnews.fr/france/2026-11-26/presidentielle-2027-le-think-tank-de-gauche-terra-nova-alerte-sur-le-volet",
-"summary": "LFI apparaît un peu trop optimiste dans son programme énergétique, en annonçant une sortie des énergies fossiles avant 2050 et en souhaitant fermer progressivement les centrales nucléaires, analyse le think Tank de gauche Terra Nova.",
-"source": "CNews",
-"date": "2026-11-26T07:00:05+00:00",
-"added": "2026-11-26T08:11:03+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": "Terra Nova"
-},
-{
-"id": "3bb1a23522f971f0",
-"title": "D’où vient le mot «primaire», cet éternel serpent de mer de la vie politique ?",
-"link": "https://www.lefigaro.fr/langue-francaise/actu-des-mots/d-ou-vient-le-mot-primaire-cet-eternel-serpent-de-mer-de-la-vie-politique-20261126",
-"summary": "Pour sauvegarder un article vous devez être connecté, vous pourrez ainsi les consulter sur tous vos appareils.",
-"source": "Le Figaro",
-"date": "2026-11-26T07:00:00+00:00",
-"added": "2026-11-27T11:43:54+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "ed2077eefdb9e0be",
-"title": "Marine Le Pen promet des aides aux petites entreprises",
-"link": "https://www.bfmtv.com/economie/replay-emissions/good-morning-business/video-marine-le-pen-promet-des-aides-aux-petites-entreprises_VN-202611260276.html",
-"summary": "VIDÉO - Marine Le Pen promet des aides aux petites entreprises\nAprès ses adversaires, c’est au tour de Marine Le Pen de répondre aux questions des petits patrons.",
-"source": "BFMTV",
-"date": "2026-11-26T06:52:17+00:00",
-"added": "2026-11-26T08:11:03+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [
-"Annonce"
-],
-"speaker": "Marine Le Pen"
-},
-{
-"id": "1524e5ce0d07890d",
-"title": "De nouveaux écrits antisémites attribués à Jordan Bardella, Emilie König jugée à Paris, Trump et l’Otan mettent en garde la Russie… L’actu de ce jeudi 26 novembre au matin",
-"link": "https://www.liberation.fr/international/europe/de-nouveaux-ecrits-antisemites-attribues-a-jordan-bardella-emilie-konig-jugee-a-paris-trump-et-lotan-mettent-en-garde-la-russie-lactu-de-ce-jeudi-26-novembre-au-matin-20261126_ZWE3PRZJCZCNFJRFV54PRLJYQI/",
-"summary": "",
-"source": "Libération",
-"date": "2026-11-26T06:49:00+00:00",
-"added": "2026-11-26T08:11:03+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "b3f95f6c0bbe376f",
-"title": "Macron, la difficile fin du moi",
-"link": "https://www.lesechos.fr/idees-debats/editos-analyses/macron-la-difficile-fin-du-moi-2264702",
-"summary": "",
-"source": "Les Echos",
-"date": "2026-11-26T06:44:08+00:00",
-"added": "2026-11-26T08:11:03+00:00",
-"official": false,
-"also": [],
-"base": [
-"elysee"
-],
-"filtered": true,
-"topics": [
-"elysee"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "606e85cada2328cd",
-"title": "Violences du 17 octobre: à Marseille, des casseurs interpellés et aussitôt relâchés, selon le maire Benoît Payan",
-"link": "https://lcp.fr/actualites/violences-du-17-octobre-a-marseille-des-casseurs-interpelles-et-aussitot-relaches-selon",
-"summary": "Le maire de Marseille, Benoît Payan, a été auditionné, ce mercredi 25 novembre au soir, par la commission d'enquête de l'Assemblée nationale sur les événements du 17 octobre.",
-"source": "LCP",
-"date": "2026-11-26T06:38:49+00:00",
-"added": "2026-11-26T06:38:49+00:00",
-"official": false,
-"also": [
-"BFMTV"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"parlement"
-],
-"natures": [],
-"speaker": "Benoît Payan"
 }
 ]
