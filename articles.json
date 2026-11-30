@@ -1,5 +1,253 @@
 [
 {
+"id": "64d7e97717ae0783",
+"title": "« Je soutiens cet accord et j’appelle les écologistes à le voter » : Marine Tondelier a topé avec LFI pour 2027",
+"link": "https://www.leparisien.fr/elections/presidentielle/je-soutiens-cet-accord-et-jappelle-les-ecologistes-a-le-voter-marine-tondelier-a-tope-avec-lfi-pour-2027-30-11-2026-PKIKGTA7VVHRDAGJNEDYQSW4C4.php",
+"summary": "",
+"source": "Le Parisien",
+"date": "2026-11-30T21:22:51+00:00",
+"added": "2026-11-30T21:43:36+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "07ededd22df5b3e6",
+"title": "Présidentielle 2027 : l’accord Ecologistes-LFI salué par Mélenchon mais étrillé par Jadot et Glucksmann",
+"link": "https://www.liberation.fr/politique/elections/presidentielle-2027-laccord-ecologistes-lfi-salue-par-melenchon-mais-etrille-par-jadot-et-glucksmann-20261130_4YSFIADAFJDAFPIRRJV747QLE4/",
+"summary": "L’annonce de l’accord entre écologistes et insoumis par Marine Tondelier en soutien de Jean-Luc Mélenchon, lundi soir sur France 2, s’est attiré les vivats de la gauche de rupture et les lazzis du camp social-démocrate.",
+"source": "Libération",
+"date": "2026-11-30T21:22:37+00:00",
+"added": "2026-11-30T21:43:36+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [
+"Réaction"
+],
+"speaker": ""
+},
+{
+"id": "74a14c72c1ffcb97",
+"title": "Un \"manque de colonne vertébrale\" : sur LCI, Raphaël Glucksmann réagit à \"l'accord de coalition\" Tondelier-Mélenchon",
+"link": "https://www.tf1info.fr/politique/elections/presidentielle/video-presidentielle-2027-un-manque-de-colonne-vertebrale-sur-lci-raphael-glucksmann-reagit-a-l-accord-de-coalition-tondelier-melenchon-2479109.html",
+"summary": "Bientôt une candidature de moins à l'élection présidentielle ? Ce lundi 30 novembre, la patronne des Écologistes, Marine Tondelier, a annoncé sur France 2 qu'elle avait conclu un \"accord de coalition gouvernementale\" avec La France insoumise.",
+"source": "TF1 Info",
+"date": "2026-11-30T21:21:33+00:00",
+"added": "2026-11-30T21:43:36+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [
+"Citation",
+"Réaction"
+],
+"speaker": "Raphaël Glucksmann"
+},
+{
+"id": "5ad5685fd4d52254",
+"title": "Présidentielle française : Les Écologistes annoncent avoir conclu un projet d'accord avec LFI",
+"link": "https://www.france24.com/fr/france/20261130-presidentielle-fran%C3%A7aise-2027-ecologistes-annoncent-avoir-conclu-projet-accord-avec-france-insoumise-lfi",
+"summary": "",
+"source": "France 24",
+"date": "2026-11-30T21:13:15+00:00",
+"added": "2026-11-30T21:43:36+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "deb636f56e88ac56",
+"title": "Présidentielle 2027 : Mario Barravecchia, finaliste de la première Star Academy, s’engage pour soutenir David Lisnard",
+"link": "https://www.20minutes.fr/politique/4266999-20261130-presidentielle-2027-mario-barravecchia-finaliste-premiere-star-academy-engage-soutenir-david-lisnard?at_medium=display&at_campaign=149",
+"summary": "C’est après un rendez-vous à la mairie de Cannes que Mario Barravecchia a proposé à David Lisnard de représenter son parti, Nouvelle Energie, en Saône-et-Loire.",
+"source": "20 Minutes",
+"date": "2026-11-30T20:56:37+00:00",
+"added": "2026-11-30T21:43:36+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": "Mario Barravecchia"
+},
+{
+"id": "5f03d4c16fc24793",
+"title": "Polliat. Bruno Retailleau fera étape dans le département",
+"link": "https://www.leprogres.fr/politique/2026/11/30/bruno-retailleau-fera-etape-dans-le-departement",
+"summary": "Bruno Retailleau candidat du parti LR (Les Républicains) pour l’élection présidentielle de 2027 participera à une réunion publique le jeudi 3 décembre, à partir de 19 heures, à la salle des fêtes de Polliat.",
+"source": "Le Progrès",
+"date": "2026-11-30T20:40:33+00:00",
+"added": "2026-11-30T21:43:36+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "4b0e459b57fce401",
+"title": "Présidentielle: toujours opposé à une primaire, Édouard Philippe se dit \"disposé\" à discuter d'\"un système de départage\" à certaines conditions",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-toujours-oppose-a-une-primaire-edouard-philippe-se-dit-dispose-a-discuter-d-un-systeme-de-departage-a-certaines-conditions_AN-202611300822.html",
+"summary": "Au micro de BFMTV ce lundi 30 novembre, Édouard Philippe a redit son opposition à l'idée d'une primaire de la droite et du centre.",
+"source": "BFMTV",
+"date": "2026-11-30T20:38:38+00:00",
+"added": "2026-11-30T21:43:36+00:00",
+"official": false,
+"also": [
+"Sud Ouest"
+],
+"base": [],
+"filtered": true,
+"topics": [
+"matinales",
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Édouard Philippe"
+},
+{
+"id": "100710e0940a4241",
+"title": "Jean-Luc Mélenchon",
+"link": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"summary": "Jean-Luc Mélenchon est candidat à l'élection présidentielle pour La France insoumise en 2027. Il s'agira, comme Marine Le Pen, de sa quatrième tentative depuis 2012.",
+"source": "BFMTV",
+"date": "2026-11-30T20:28:15+00:00",
+"added": "2026-11-30T21:43:36+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "0388cc461eccbc82",
+"title": "\"Le départ de Pedro Sánchez est symbolique\" : le virage à l'extrême droite des législatives espagnoles scruté depuis toute l'Europe",
+"link": "https://www.franceinfo.fr/monde/espagne/le-depart-de-pedro-sanchez-est-symbolique-le-virage-a-l-extreme-droite-des-legislatives-espagnoles-scrute-depuis-toute-l-europe_8307516.html#xtor=RSS-3-%5Bpolitique%5D",
+"summary": "Que demandera Vox à la droite espagnole en échange de son soutien ? Ce qui se joue à Madrid intéresse toute l’Europe, qui glisse un peu plus à droite.",
+"source": "franceinfo",
+"date": "2026-11-30T20:11:46+00:00",
+"added": "2026-11-30T21:43:36+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "a0e67b6d58ead43a",
+"title": "\"Nicolas Sarkozy est le seul bénéficiaire\" : comment la cour d'appel de Paris justifie sa condamnation à cinq ans de prison ferme pour association de malfaiteurs",
+"link": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/soupcons-de-financement-libyen-tout-comprendre-a-l-affaire/nicolas-sarkozy-est-le-seul-beneficiaire-comment-la-cour-d-appel-de-paris-justifie-sa-condamnation-a-cinq-ans-de-prison-ferme-pour-association-de-malfaiteurs_8307243.html#xtor=RSS-3-%5Bpolitique%5D",
+"summary": "L'ancien président de la République ne sera pas incarcéré dans l'attente de l'examen de son pourvoi en cassation.",
+"source": "franceinfo",
+"date": "2026-11-30T20:10:24+00:00",
+"added": "2026-11-30T21:43:36+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee"
+],
+"natures": [
+"Citation"
+],
+"speaker": ""
+},
+{
+"id": "3374e9986c30cf04",
+"title": "« Une coalition gouvernementale, programmatique, législative » : LFI et les Écologistes scellent leur accord pour la présidentielle",
+"link": "https://www.lepoint.fr/politique/une-coalition-gouvernementale-programmatique-legislative-lfi-et-les-ecologistes-scellent-leur-accord-M7OTSYDJIBF3XKTWZ6S6IEL2HM/",
+"summary": "",
+"source": "Le Point",
+"date": "2026-11-30T20:05:35+00:00",
+"added": "2026-11-30T21:43:36+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "d4bddef1a7fa5761",
+"title": "Présidentielle 2027. Les Écologistes et LFI sont parvenus à un accord de gouvernement derrière Jean-Luc Mélenchon",
+"link": "https://www.humanite.fr/politique/jean-luc-melenchon/presidentielle-2027-les-ecologistes-et-lfi-sont-parvenus-a-un-accord-de-gouvernement-derriere-jean-luc-melenchon",
+"summary": "Arguant de la dynamique autour de son candidat, Marine Tondelier annonce avoir conclu un accord avec la France insoumise et appelle les militants verts à se prononcer, le 13 décembre, en faveur d’un ralliement à la campagne de Jean-Luc Mélenchon.",
+"source": "L'Humanité",
+"date": "2026-11-30T20:00:00+00:00",
+"added": "2026-11-30T21:43:36+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"gouvernement",
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "2673960248680722",
 "title": "Indemnisation des victimes d'essais nucléaires: deux députés dénoncent un \"revirement complet du gouvernement\"",
 "link": "https://lcp.fr/actualites/indemnisation-des-victimes-d-essais-nucleaires-deux-deputes-denoncent-un-revirement",
@@ -29,7 +277,23 @@
 "official": false,
 "also": [
 "RTL",
-"Le Figaro"
+"Le Figaro",
+"LCP",
+"Le Monde",
+"franceinfo",
+"BFMTV",
+"L'Opinion",
+"TF1 Info",
+"Sud Ouest",
+"Le HuffPost",
+"Les Echos",
+"Midi Libre",
+"Europe 1",
+"Le Dauphiné Libéré",
+"La Voix du Nord",
+"La Nouvelle République",
+"Le Télégramme",
+"La Provence"
 ],
 "base": [
 "partis"
@@ -62,6 +326,27 @@
 ],
 "natures": [],
 "speaker": ""
+},
+{
+"id": "1c177170846aa289",
+"title": "Présidentielle: David Lisnard \"est celui qui est le plus en phase avec la réalité\", estime Patrick Sébastien",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-david-lisnard-est-celui-qui-est-le-plus-en-phase-avec-la-realite-estime-patrick-sebastien_VN-202611300814.html",
+"summary": "Patrick Sébastien, animateur, producteur et chanteur, était invité sur le plateau de BFMTV, ce lundi 30 novembre.",
+"source": "BFMTV",
+"date": "2026-11-30T19:33:51+00:00",
+"added": "2026-11-30T21:43:36+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"matinales",
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Patrick Sébastien"
 },
 {
 "id": "46cea4dd4d42efdc",
@@ -112,6 +397,25 @@
 "base": [],
 "filtered": true,
 "topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "7cb1c06851709338",
+"title": "Budget 2027 : le Sénat rabote les budgets de l’ADEME et de l’OFB… mais consolide celui du fonds chaleur",
+"link": "https://www.publicsenat.fr/actualites/environnement/budget-2027-le-senat-rabote-les-budgets-de-lademe-et-de-lofb-mais-consolide-celui-du-fonds-chaleur",
+"summary": "La majorité sénatoriale a adopté un amendement LR au budget de la mission écologie qui réduit de 190 millions d’euros le budget dédié à l’Agence de la transition écologique (ADEME) et l’Office français de la biodiversité (OFB).",
+"source": "Public Sénat",
+"date": "2026-11-30T19:28:28+00:00",
+"added": "2026-11-30T21:43:36+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"parlement",
 "partis"
 ],
 "natures": [],
@@ -345,6 +649,26 @@
 "topics": [
 "parlement",
 "partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "18befbb127e4824a",
+"title": "Budget : comment les sénateurs ont finalement échoué à contenir le déficit",
+"link": "https://www.lefigaro.fr/conjoncture/budget-comment-les-senateurs-ont-finalement-echoue-a-contenir-le-deficit-20261130",
+"summary": "Pour sauvegarder un article vous devez être connecté, vous pourrez ainsi les consulter sur tous vos appareils.",
+"source": "Le Figaro",
+"date": "2026-11-30T18:30:00+00:00",
+"added": "2026-11-30T21:43:36+00:00",
+"official": false,
+"also": [],
+"base": [
+"parlement"
+],
+"filtered": true,
+"topics": [
+"parlement"
 ],
 "natures": [],
 "speaker": ""
@@ -1085,6 +1409,24 @@
 "speaker": ""
 },
 {
+"id": "fa5a2e8e49d774e8",
+"title": "Elections en Espagne : « L’Europe et l’immigration pourraient être les lignes de fracture de la future coalition entre la droite et l’extrême droite »",
+"link": "https://www.publicsenat.fr/actualites/international/elections-en-espagne-leurope-et-limmigration-pourraient-etre-les-lignes-de-fracture-de-la-future-coalition-entre-la-droite-et-lextreme-droite",
+"summary": "Les conservateurs du Parti populaire et l’extrême droite de Vox ont remporté les élections législatives en Espagne et devraient former une coalition de gouvernement.",
+"source": "Public Sénat",
+"date": "2026-11-30T16:20:14+00:00",
+"added": "2026-11-30T21:43:36+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"gouvernement"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "64e51ab034b5f375",
 "title": "Procès libyen de Nicolas Sarkozy: \"Il faut laisser la justice faire son travail\", rappelle Shannon Seban, secrétaire nationale LR",
 "link": "https://www.bfmtv.com/politique/video-proces-libyen-de-nicolas-sarkozy-il-faut-laisser-la-justice-faire-son-travail-rappelle-shannon-seban-secretaire-nationale-lr_VN-202611300617.html",
@@ -1744,6 +2086,24 @@
 "speaker": ""
 },
 {
+"id": "28a3791a95c04f08",
+"title": "Raphaël Glucksmann",
+"link": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
+"summary": "Raphaël Glucksmann est le cofondateur de Place publique, un mouvement politique proche du Parti socialiste. Il a ainsi mené la tête de liste aux européennes de son parti et du PS en 2019 et 2024.",
+"source": "BFMTV",
+"date": "2026-11-30T13:54:07+00:00",
+"added": "2026-11-30T21:43:36+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "37fe528112bcde20",
 "title": "\"Le point haut de ma carrière d’acteur\": comment Raphaël Glucksmann s'est retrouvé figurant dans \"OSS 117\"",
 "link": "https://www.bfmtv.com/culture/cinema-series/le-point-haut-de-ma-carriere-d-acteur-comment-raphael-glucksmann-s-est-retrouve-figurant-dans-oss-117_AN-202611300508.html",
@@ -1877,7 +2237,8 @@
 "added": "2026-11-30T14:18:41+00:00",
 "official": false,
 "also": [
-"Le Figaro"
+"Le Figaro",
+"Public Sénat"
 ],
 "base": [],
 "filtered": true,
@@ -1992,6 +2353,24 @@
 "speaker": ""
 },
 {
+"id": "f181d17e41a1df65",
+"title": "Cyberattaques : le Sénat lance une commission d’enquête pour défendre la souveraineté numérique française",
+"link": "https://www.publicsenat.fr/actualites/politique/cyberattaques-le-senat-lance-une-commission-denquete-pour-defendre-la-souverainete-numerique-francaise",
+"summary": "Face à la multiplication des cyberattaques et aux fuites massives de données, la sénatrice centriste Nathalie Goulet est à l’initiative d’une commission d’enquête au Sénat.",
+"source": "Public Sénat",
+"date": "2026-11-30T11:39:39+00:00",
+"added": "2026-11-30T21:43:36+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"parlement"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "2814d11ed709436d",
 "title": "« Je fais tout cela par cohérence » : après sa défaite, Sanchez démissionne de la tête du parti socialiste espagnol",
 "link": "https://www.lesechos.fr/monde/europe/je-fais-tout-cela-par-coherence-apres-sa-defaite-sanchez-demissionne-de-la-tete-du-parti-socialiste-espagnol-2265268",
@@ -2006,7 +2385,8 @@
 "La Montagne",
 "Sud Ouest",
 "Le Figaro",
-"La Voix du Nord"
+"La Voix du Nord",
+"L'Opinion"
 ],
 "base": [
 "partis"
@@ -2089,7 +2469,8 @@
 "added": "2026-11-30T14:18:41+00:00",
 "official": false,
 "also": [
-"Le Bien Public"
+"Le Bien Public",
+"Europe 1"
 ],
 "base": [
 "matinales"
@@ -2365,6 +2746,24 @@
 "Citation"
 ],
 "speaker": "Olivier Faure"
+},
+{
+"id": "8d3e0ea03224fa96",
+"title": "Émission spéciale — Emission spéciale Présidentielle 2027 Thomas et Adeline – Lu 07/12/26 198h",
+"link": "https://www.publicsenat.fr/emission/evenement/emission-speciale-presidentielle-2027-thomas-et-adeline-lu-07-12-26-198h-e0",
+"summary": "Loi SRU, encadrement des loyers, normes : les maires et la crise du logement\nCongrès des maires : face à la violence et au narcotrafic, les élus en première ligne\nOuverture du 108e Congrès des maires de France et des présidents d'intercommunalité\nCongrès des maires : à quelles difficultés font face les maires…",
+"source": "Public Sénat",
+"date": "2026-11-30T10:41:04+00:00",
+"added": "2026-11-30T21:43:36+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
 },
 {
 "id": "d62ec7b23e41c88f",
@@ -3043,6 +3442,24 @@
 "speaker": ""
 },
 {
+"id": "c92d0891b9489476",
+"title": "Bonjour chez vous ! — BONJOUR CHEZ VOUS 26/12/03 Je P3",
+"link": "https://www.publicsenat.fr/emission/bonjour-chez-vous/bonjour-chez-vous-26-12-03-je-p3-e0",
+"summary": "Jean-François Husson : « La crise financière n’est pas à exclure, mais elle n’est pas à souhaiter » Valérie Hayer : « Depuis 2022, l’aide à l’Ukraine a coûté moins de 2 euros par Français, par mois »",
+"source": "Public Sénat",
+"date": "2026-11-30T08:10:47+00:00",
+"added": "2026-11-30T21:43:36+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"matinales"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "b881bb7a7d2cd4f9",
 "title": "Un militant agressé lors d’un tractage en faveur de Raphaël Glucksmann à Amboise",
 "link": "https://www.lanouvellerepublique.fr/tours/un-militant-agresse-lors-d-un-tractage-en-faveur-de-raphael-glucksmann-a-amboise-1796026139",
@@ -3082,6 +3499,47 @@
 ],
 "natures": [],
 "speaker": ""
+},
+{
+"id": "e8cb54456cadd716",
+"title": "Sens Public — Trappes : enfin un hommage national",
+"link": "https://www.publicsenat.fr/emission/sens-public/trappes-enfin-un-hommage-national-e0",
+"summary": "Plus de quarante jours après l’attentat raciste de Trappes et La Verrière, un hommage national sera finalement rendu aux victimes.",
+"source": "Public Sénat",
+"date": "2026-11-30T08:01:51+00:00",
+"added": "2026-11-30T21:43:36+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"gouvernement"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "ddd82f1bb9e7da89",
+"title": "Bonjour chez vous ! — Valérie Hayer : « Depuis 2022, l’aide à l’Ukraine a coûté moins de 2 euros par Français, par mois »",
+"link": "https://www.publicsenat.fr/emission/bonjour-chez-vous/valerie-hayer-depuis-2022-laide-a-lukraine-a-coute-moins-de-2-euros-par-francais-par-mois-e0",
+"summary": "C’est un séisme pour le paysage politique espagnol : ce dimanche 29 novembre l’union des droites a battu le parti socialiste du Premier ministre Pédro Sanchez, qui gouvernait le pays depuis 10 ans.",
+"source": "Public Sénat",
+"date": "2026-11-30T08:00:42+00:00",
+"added": "2026-11-30T21:43:36+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"matinales",
+"elysee",
+"gouvernement",
+"partis"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Valérie Hayer"
 },
 {
 "id": "79c1d4516d81498c",
@@ -3845,6 +4303,27 @@
 ],
 "natures": [],
 "speaker": ""
+},
+{
+"id": "ae97ffff05d21ddc",
+"title": "Présidentielle 2027 : « On fera campagne de toutes nos forces pour » que Mélenchon gagne, annonce Tondelier…",
+"link": "https://www.20minutes.fr/politique/4266778-20261130-direct-presidentielle-2027-gerard-larcher-va-reunir-attal-lisnard-philippe-retailleau?at_medium=display&at_campaign=149",
+"summary": "Jean-Luc Mélenchon se réjouit de l'accord annoncé par Marine Tondelier ce lundi soir sur France 2. « Une très bonne nouvelle pour notre pays et notre peuple.",
+"source": "20 Minutes",
+"date": "2026-11-30T05:25:22+00:00",
+"added": "2026-11-30T21:43:36+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [
+"Citation",
+"Annonce"
+],
+"speaker": "Marine Tondelier"
 },
 {
 "id": "5aa0fbe05594c4ff",
@@ -4871,6 +5350,25 @@
 "filtered": true,
 "topics": [
 "partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "529423aa153661c1",
+"title": "Budget 2027 : premier feu vert au Sénat mais le plus dur reste à venir avec une semaine cruciale entre Matignon et l’Assemblée",
+"link": "https://www.lavoixdunord.fr/1759366/article/2026-11-29/budget-2027-premier-feu-vert-au-senat-mais-le-plus-dur-reste-venir-avec-une",
+"summary": "",
+"source": "La Voix du Nord",
+"date": "2026-11-29T18:08:33+00:00",
+"added": "2026-11-30T21:43:36+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"parlement"
 ],
 "natures": [],
 "speaker": ""
@@ -10120,6 +10618,25 @@
 "speaker": "François Hollande"
 },
 {
+"id": "4b987ef9abff35b8",
+"title": "Fuite d’infos du ministère de l’Intérieur vers le RN : Ambroise de Rancourt, responsable du programme du parti, soupçonné d’être le principal destinataire",
+"link": "https://www.liberation.fr/politique/fuite-dinfos-du-ministere-de-linterieur-vers-le-rn-ambroise-de-rancourt-responsable-du-programme-du-parti-soupconne-detre-le-principal-destinataire-20261127_EUCHKEJEYNGQFF4CHZADDU7HCQ/",
+"summary": "«Le Monde» a révélé vendredi 27 novembre que le bureau et le domicile personnel du cadre du parti d’extrême droite ont été perquisitionnés par l’Inspection générale de la police nationale.",
+"source": "Libération",
+"date": "2026-11-28T10:39:45+00:00",
+"added": "2026-11-30T21:43:36+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"gouvernement",
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "b7832db9db7b96fb",
 "title": "Présidentielle 2027: \"Ceux qui refusent la primaire aujourd’hui sont irresponsables\", dénonce Jad Zahab, porte-parole de la campagne de Gabriel Attal",
 "link": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-ceux-qui-refusent-la-primaire-aujourd-hui-sont-irresponsables-denonce-jad-zahab-porte-parole-de-la-campagne-de-gabriel-attal_VN-202611280244.html",
@@ -11486,275 +12003,6 @@
 "filtered": true,
 "topics": [
 "presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "02c16da9e4ccc05e",
-"title": "Mathilde Panot saisit la justice après des menaces de mort contre plusieurs députés de la France insoumise",
-"link": "https://www.franceinfo.fr/politique/la-france-insoumise/mathilde-panot-saisit-la-justice-apres-des-menaces-de-mort-contre-plusieurs-deputes-de-la-france-insoumise_8303808.html#xtor=RSS-3-%5Bpolitique%5D",
-"summary": "La présidente du groupe des députés Insoumis évoque des mails reçus dans la nuit de jeudi à vendredi entre 3 heures et 4 heures du matin, provenant d'une adresse mail empruntant le nom du suspect de l'attentat raciste dans les Yvelines.",
-"source": "franceinfo",
-"date": "2026-11-27T21:36:10+00:00",
-"added": "2026-11-27T21:43:39+00:00",
-"official": false,
-"also": [
-"Libération",
-"Ouest-France",
-"BFMTV",
-"Le HuffPost"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"parlement",
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "4ced110720a1c4f4",
-"title": "\"L'Occident n'a plus le monopole de la puissance\", analyse Hubert Védrine, ancien ministre des Affaires étrangères",
-"link": "https://www.bfmtv.com/international/europe/video-l-occident-n-a-plus-le-monopole-de-la-puissance-analyse-hubert-vedrine-ancien-ministre-des-affaires-etrangeres_VN-202611270930.html",
-"summary": "",
-"source": "BFMTV",
-"date": "2026-11-27T21:26:54+00:00",
-"added": "2026-11-27T21:43:39+00:00",
-"official": false,
-"also": [],
-"base": [
-"matinales"
-],
-"filtered": true,
-"topics": [
-"matinales",
-"gouvernement"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Hubert Védrine"
-},
-{
-"id": "57b53510c4e02ad1",
-"title": "Attentat raciste à Trappes : Quatre députés LFI menacés de mort depuis un mail au nom du suspect",
-"link": "https://www.20minutes.fr/politique/4266423-20261127-attentat-raciste-trappes-quatre-deputes-lfi-menaces-mort-depuis-mail-nom-suspect?at_medium=display&at_campaign=149",
-"summary": "Vendredi, Mathilde Panot a saisi la procureure de la République de Paris après avoir reçu des menaces de mort par courriel, tout comme trois autres députés de La France insoumise, Danièle Obono, Manuel Bompard et Aly Diouara.",
-"source": "20 Minutes",
-"date": "2026-11-27T21:09:44+00:00",
-"added": "2026-11-27T21:43:39+00:00",
-"official": false,
-"also": [
-"La Montagne"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"parlement",
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "2a5dc9eafa2d2750",
-"title": "Présidentielle 2027 : Marine Le Pen veut geler toutes les discussions institutionnelles en outre-mer",
-"link": "https://www.lemonde.fr/politique/article/2026/11/27/presidentielle-2027-marine-le-pen-veut-geler-toutes-les-discussions-institutionnelles-en-outre-mer_6815933_823448.html",
-"summary": "La candidate du RN a annoncé, lors de la présentation de son programme pour les territoires ultramarins, vendredi 27 novembre, vouloir prioriser le développement économique.",
-"source": "Le Monde",
-"date": "2026-11-27T20:49:09+00:00",
-"added": "2026-11-27T21:43:39+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": "Marine Le Pen"
-},
-{
-"id": "d55ff3d6b5d2f2de",
-"title": "\"Il a une vision\" : des Deux-Sévriens attirés par la stature et curieux du programme de Bruno Retailleau",
-"link": "https://www.lanouvellerepublique.fr/bressuire/il-a-une-vision-des-deux-sevriens-attires-par-la-stature-et-curieux-du-programme-de-bruno-retailleau-1795812055",
-"summary": "À deux pas de ses terres vendéennes, Bruno Retailleau suscite la curiosité de ses voisins mais aussi sur son programme. © (Photo NR, Dominique Guinefoleau)\nDans cette course présidentielle au peloton pléthorique, Bruno Retailleau jouait un peu dans son jardin ce vendredi 27 novembre à Bressuire où il avait donné…",
-"source": "La Nouvelle République",
-"date": "2026-11-27T20:40:44+00:00",
-"added": "2026-11-27T21:43:39+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "b7706b064e755c89",
-"title": "Mathilde Panot et trois autres députés « insoumis » visés par des menaces de mort provenant d’une adresse e-mail reprenant le nom de l’auteur de l’attentat raciste de Trappes",
-"link": "https://www.lemonde.fr/societe/article/2026/11/27/mathilde-panot-et-trois-autres-deputes-insoumis-vises-par-des-menaces-de-mort-provenant-d-une-adresse-e-mail-reprenant-le-nom-de-l-auteur-de-l-attentat-raciste-de-trappes_6815932_3224.html",
-"summary": "Dans son courrier envoyé à Laure Beccuau, la procureure de Paris, Mathilde Panot évoque des e-mails provenant de l’adresse « kevintessierleheros@outlook.fr » et également envoyés aux députés Danièle Obono, Manuel Bompard et Aly Diouara.",
-"source": "Le Monde",
-"date": "2026-11-27T20:40:43+00:00",
-"added": "2026-11-27T21:43:39+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"parlement",
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "188bed2e4d081495",
-"title": "LIGNE ROUGE - David Lisnard: les coulisses d'une percée éclair",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-ligne-rouge-david-lisnard-les-coulisses-d-une-percee-eclair_VN-202611270909.html",
-"summary": "Les équipes de Ligne Rouge nous font visiter le QG de campagne de David Lisnard, au siège de son parti Nouvelle Énergie.",
-"source": "BFMTV",
-"date": "2026-11-27T20:37:38+00:00",
-"added": "2026-11-28T06:39:19+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "a2a037ef5f015a8c",
-"title": "«Le bilan de plus de 10 ans de macronisme» : la France en récession, plusieurs candidats à la présidentielle étrillent Emmanuel Macron",
-"link": "https://www.lefigaro.fr/conjoncture/le-bilan-de-plus-de-10-ans-de-macronisme-la-france-en-recession-plusieurs-candidats-a-la-presidentielle-etrillent-emmanuel-macron-20261127",
-"summary": "Pour sauvegarder un article vous devez être connecté, vous pourrez ainsi les consulter sur tous vos appareils.",
-"source": "Le Figaro",
-"date": "2026-11-27T20:23:34+00:00",
-"added": "2026-11-29T19:42:47+00:00",
-"official": false,
-"also": [],
-"base": [
-"elysee"
-],
-"filtered": true,
-"topics": [
-"elysee",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "924d008e667ff238",
-"title": "Jean-Luc Mélenchon écarte une sortie de la France de l'UE: \"Jamais de la vie, vous allez devoir nous supporter de l'intérieur avec nos règles\"",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-jean-luc-melenchon-ecarte-une-sortie-de-la-france-de-l-ue-jamais-de-la-vie-vous-allez-devoir-nous-supporter-de-l-interieur-avec-nos-regles_VN-202611270899.html",
-"summary": "VIDÉO - Jean-Luc Mélenchon, candidat de La France insoumise à l'élection présidentielle, s'exprime sur le Frexit lors de sa conférence à Berlin, en Allemagne, à l'occasion de la publication du livre « Faites mieux » en allemand, ce vendredi 27 novembre.",
-"source": "BFMTV",
-"date": "2026-11-27T20:17:59+00:00",
-"added": "2026-11-27T21:43:39+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "569068288fc03bee",
-"title": "\"Le refus de la violence\" : des centaines de personnes et Bruno Retailleau réunis pour soutenir le maire agressé à Mirebeau",
-"link": "https://www.lanouvellerepublique.fr/vienne/commune/mirebeau/le-refus-de-la-violence-des-centaines-de-personnes-et-bruno-retailleau-reunis-pour-soutenir-le-maire-agresse-a-mirebeau-1795810640",
-"summary": "Plusieurs centaines de personnes se sont réunies pour soutenir le maire de Mirebeau. On notait la présence de Bruno Retailleau qui n’a pas pris la parole. © (Photo NR-CP, cor., Geneviève Desgris)\nL’appel de Carole Roulet a été entendu à Mirebeau.",
-"source": "La Nouvelle République",
-"date": "2026-11-27T20:17:09+00:00",
-"added": "2026-11-27T21:43:39+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "ab9dbe7d9dfbcfb0",
-"title": "A Béziers, Teddy Riner, toujours en panne d’idées, fait du lèche-vitrine",
-"link": "https://www.liberation.fr/politique/elections/a-beziers-teddy-riner-toujours-en-panne-didees-fait-du-leche-vitrine-20261127_3UT4HCLVPFDLPPTZL24OKI4XMU/",
-"summary": "Le judoka, désormais candidat à la présidentielle, s’est rendu, vendredi 27 novembre, dans l’une des villes les plus pauvres de France, guidé par son maire, Robert Ménard.",
-"source": "Libération",
-"date": "2026-11-27T20:14:04+00:00",
-"added": "2026-11-27T21:43:39+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": "Teddy Riner"
-},
-{
-"id": "954c170f82cfc688",
-"title": "Secret des sources : Marine Le Pen promet de mettre fin à \"l'impunité\" des journalistes qui \"violent le secret de l'instruction\"",
-"link": "https://www.rtl.fr/actu/debats-societe/secret-des-sources-marine-le-pen-promet-de-mettre-fin-a-l-impunite-des-journalistes-qui-violent-le-secret-de-l-instruction-7900701491",
-"summary": "La candidate du RN à la présidentielle Marine Le Pen lors du salon Made in France à Paris, le 13 novembre 2026.",
-"source": "RTL",
-"date": "2026-11-27T20:01:52+00:00",
-"added": "2026-11-27T21:43:39+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [
-"Citation",
-"Annonce"
-],
-"speaker": "Marine Le Pen"
-},
-{
-"id": "4a72b8837124bd8d",
-"title": "L’affaire Bardella, le symptôme d’une époque qui méprise les faits",
-"link": "https://www.lanouvellerepublique.fr/a-la-une/l-affaire-bardella-le-symptome-d-une-epoque-qui-meprise-les-faits-1795809071",
-"summary": "Accusé d’être l’auteur d’écrits antisémites, Jordan Bardella continue de plastronner et de s’en prendre aux médias ayant révélé les échanges Facebook abjects qu’ils lui imputent.",
-"source": "La Nouvelle République",
-"date": "2026-11-27T20:00:00+00:00",
-"added": "2026-11-27T21:43:39+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
 ],
 "natures": [],
 "speaker": ""
