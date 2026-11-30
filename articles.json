@@ -1,5 +1,292 @@
 [
 {
+"id": "f8b4567299232ce3",
+"title": "Elections en Espagne : « l'union des droites » enflamme la campagne présidentielle française",
+"link": "https://www.lesechos.fr/elections/presidentielle/elections-en-espagne-lunion-des-droites-enflamme-la-campagne-pour-la-presidentielle-francaise-2265315",
+"summary": "",
+"source": "Les Echos",
+"date": "2026-11-30T15:35:58+00:00",
+"added": "2026-11-30T15:51:11+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "d4bc04932aa37bd8",
+"title": "Référendums \"réguliers\", soutien à l'Ukraine, vote à 16 ans... Les mesures phares du programme de Dominique de Villepin pour la présidentielle",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/referendums-reguliers-soutien-a-l-ukraine-vote-a-16-ans-les-mesures-phares-du-programme-de-dominique-de-villepin-pour-la-presidentielle_AN-202611300581.html",
+"summary": "L'ancien Premier ministre a officialisé, le 20 novembre, sa candidature à l'élection présidentielle après des mois de suspense.",
+"source": "BFMTV",
+"date": "2026-11-30T15:34:03+00:00",
+"added": "2026-11-30T15:51:11+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"gouvernement",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "ef39c04e2a5cad79",
+"title": "ENTRETIEN. Budget européen : « Marine Le Pen fait de la politique sur le dos de nos agriculteurs et entreprises », accuse Benjamin Haddad",
+"link": "https://www.ouest-france.fr/elections/presidentielle/entretien-budget-europeen-marine-le-pen-fait-de-la-politique-sur-le-dos-de-nos-agriculteurs-et-entreprises-accuse-benjamin-haddad-1f8796e2-ecc3-11f1-bb2d-c71dc7920c2a",
+"summary": "",
+"source": "Ouest-France",
+"date": "2026-11-30T15:23:46+00:00",
+"added": "2026-11-30T15:51:11+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [
+"Citation",
+"Interview",
+"Réaction"
+],
+"speaker": "Benjamin Haddad"
+},
+{
+"id": "872e37e6ebfa1e30",
+"title": "Pensions alimentaires: un texte instaurant une majoration en cas de non-respect du droit de visite et d'hébergement examiné par les députés",
+"link": "https://lcp.fr/actualites/pensions-alimentaires-un-texte-instaurant-une-majoration-en-cas-de-non-respect-du-droit",
+"summary": "Les députés examinent, cet après-midi du lundi 30 novembre, une proposition de loi \"visant à assurer une meilleure équité en matière de pension alimentaire pour les familles monoparentales en cas de non-respect du droit de visite et d'hébergement\".",
+"source": "LCP",
+"date": "2026-11-30T15:21:18+00:00",
+"added": "2026-11-30T15:51:11+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"parlement"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "611e08f7d809a73f",
+"title": "Financement libyen, rétractation de Ziad Takieddine, Coupe du monde au Qatar… On vous résume les affaires judiciaires impliquant Nicolas Sarkozy",
+"link": "https://www.franceinfo.fr/politique/nicolas-sarkozy/financement-libyen-retractation-de-ziad-takieddine-coupe-du-monde-au-qatar-on-vous-resume-les-affaires-judiciaires-impliquant-nicolas-sarkozy_8306733.html#xtor=RSS-3-%5Bpolitique%5D",
+"summary": "L'ancien président de la République, déjà reconnu définitivement coupable dans deux autres dossiers ces dernières années, a été condamné lundi en appel à cinq ans de prison ferme pour association de malfaiteurs dans l'affaire du financement libyen de sa campagne électorale de 2007.",
+"source": "franceinfo",
+"date": "2026-11-30T15:15:13+00:00",
+"added": "2026-11-30T15:51:11+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "a6fc57e8002cb1cd",
+"title": "« François, reviens ! La France a besoin de toi ! » : 30 soutiens de François Hollande l’appellent à être candidat en 2027",
+"link": "https://www.leparisien.fr/elections/presidentielle/francois-reviens-la-france-a-besoin-de-toi-30-soutiens-de-francois-hollande-lappellent-a-etre-candidat-en-2027-30-11-2026-SALVF6OG2ZHSPH3CCSQYVYVAUY.php",
+"summary": "",
+"source": "Le Parisien",
+"date": "2026-11-30T15:13:03+00:00",
+"added": "2026-11-30T15:51:11+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "3215f77738902ad2",
+"title": "Présidentielle 2027 : Farandou fustige la réforme des retraites du RN, Tanguy dénonce une analyse « hostile et fausse",
+"link": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-farandou-fustige-la-reforme-des-retraites-du-rn-tanguy-denonce-une-analyse-hostile-et-fausse-30-11-2026-PG2ZIMP3ENGHPBCDCIV63FZZ6M.php",
+"summary": "",
+"source": "Le Parisien",
+"date": "2026-11-30T15:07:14+00:00",
+"added": "2026-11-30T15:51:11+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [
+"Réaction"
+],
+"speaker": "Jean-Pierre Farandou"
+},
+{
+"id": "3cf425f65561c894",
+"title": "Gaëtan Dussausaye, porte-parole RN: «Il y a une volonté de déstabiliser cette campagne, mais nous tiendrons bon»",
+"link": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-politique/20261130-ga%C3%ABtan-dussausaye-porte-parole-rn-il-y-a-une-volont%C3%A9-de-d%C3%A9stabiliser-cette-campagne-mais-nous-tiendrons-bon",
+"summary": "Réjoui par la victoire de la droite et de l’extrême droite en Espagne, le député RN Gaëtan Dussausaye dénonce en revanche l’extrême « brutalité » de la campagne présidentielle en France après un week-end de violences en marge du meeting de Marine Le Pen à Vincennes et du banquet du Canon français à Biarritz.",
+"source": "RFI",
+"date": "2026-11-30T15:04:49+00:00",
+"added": "2026-11-30T15:51:11+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"parlement",
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "c4c93e949e2437ea",
+"title": "Il ne veut plus revenir au deutsche mark mais compte renouer avec la Russie pour son gaz: comme Marine Le Pen en France, l'AfD se rapproche (discrètement) des grands patrons allemands",
+"link": "https://www.bfmtv.com/economie/international/il-ne-veut-plus-revenir-au-deutsche-mark-mais-compte-renouer-avec-la-russie-pour-son-gaz-comme-marine-le-pen-en-france-l-af-d-se-rapproche-discretement-des-grands-patrons-allemands_AN-202611300560.html",
+"summary": "Alice Weidel et Tino Chrupalla, co-dirigeants du parti d'extrême droite Alternative pour l'Allemagne (AfD), lors d'un congrès du parti le 11 janvier 2025 à Riesa, dans l'est de l'Allemagne. - JENS SCHLUETER / AFP\nFin octobre, Marine Le Pen rencontrait plusieurs grands patrons français lors d'un rendez-vous organisé…",
+"source": "BFMTV",
+"date": "2026-11-30T15:01:57+00:00",
+"added": "2026-11-30T15:51:11+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "db89dbb38914fef2",
+"title": "Après la défaite de Pedro Sanchez en Espagne, les partis de gauche français dénoncent l’alliance entre la droite et l’extrême droite espagnoles",
+"link": "https://www.lemonde.fr/politique/article/2026/11/30/apres-la-defaite-de-pedro-sanchez-en-espagne-les-partis-de-gauche-francais-denoncent-l-alliance-entre-la-droite-et-l-extreme-droite-espagnoles_6816644_823448.html",
+"summary": "Les formations de gauche, divisées en France, ont unanimement exprimé leur « tristesse », lundi, au lendemain des législatives espagnoles.",
+"source": "Le Monde",
+"date": "2026-11-30T15:00:04+00:00",
+"added": "2026-11-30T15:51:11+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"parlement",
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "14fac11d8e344166",
+"title": "\"La vieille garde est mécontente\" : au RN, les élus sous surveillance à l’approche de la présidentielle",
+"link": "https://www.lexpress.fr/politique/la-vieille-garde-est-mecontente-au-rn-les-elus-sous-surveillance-a-lapproche-de-la-presidentielle-56VNEQHIGNE65EF5T7QQNCVBUU/",
+"summary": "Cela ne va pas arranger leurs affaires. Cela fait quelques temps, déjà, qu'une poignée d'élus s'agace silencieusement au Rassemblement national.",
+"source": "L'Express",
+"date": "2026-11-30T15:00:00+00:00",
+"added": "2026-11-30T15:51:11+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "e77e2cd1dfea7943",
+"title": "Soupçon de financement libyen: \"On va sauver Sarko devant la Cour de cassation\", assure Jean-Michel Darrois, avocat de Nicolas Sarkozy",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-soupcon-de-financement-libyen-on-va-sauver-sarko-devant-la-cour-de-cassation-assure-jean-michel-darrois-avocat-de-nicolas-sarkozy_VN-202611300557.html",
+"summary": "La cour d'appel de Paris rend ce lundi sa décision sur le procès du financement libyen de la campagne présidentielle de 2007, aboutissement de plus de dix ans de procédure judiciaire.",
+"source": "BFMTV",
+"date": "2026-11-30T14:59:29+00:00",
+"added": "2026-11-30T15:51:11+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Jean-Michel Darrois"
+},
+{
+"id": "cc29012bb6215a35",
+"title": "\"La situation mérite que les enquêtes soient élargies\" : les Écologistes et La France insoumise réagissent à la contamination aux PFAS dans l’Indre",
+"link": "https://www.lanouvellerepublique.fr/indre/commune/arthon/la-situation-merite-que-les-enquetes-soient-elargies-les-ecologistes-et-la-france-insoumise-reagissent-a-la-contamination-aux-pfas-dans-l-indre-1796050770",
+"summary": "Les Écologistes demandent notamment une expertise pour vérifier si la couche d’argile est suffisamment protectrice pour l’eau potable. © (Photo illustration NR, Thierry Roulliaud)\nC’est à travers deux communiqués que les Écologistes de l’Indre et les Insoumis de l’Indre ont réagi à la contamination record aux PFAS en…",
+"source": "La Nouvelle République",
+"date": "2026-11-30T14:59:20+00:00",
+"added": "2026-11-30T15:51:11+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "2c5e95d983e9443d",
+"title": "Présidentielle. De passage à Saint-Lô, Édouard Philippe veut « l’ordre et le progrès » et une école « où l’on se sent bien »",
+"link": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-de-passage-a-saint-lo-edouard-philippe-veut-lordre-et-le-progres-et-une-ecole-ou-lon-se-sent-bien-89bc04e0-eb3c-11f1-8e4e-f44a9b15a834",
+"summary": "",
+"source": "Ouest-France",
+"date": "2026-11-30T14:41:44+00:00",
+"added": "2026-11-30T15:51:11+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Édouard Philippe"
+},
+{
 "id": "3051c814a16a250a",
 "title": "Éco-régions, sortie \"progressive\" du nucléaire... Les principales mesures du programme de Jean-Luc Mélenchon pour une \"bifurcation écologique\"",
 "link": "https://www.bfmtv.com/politique/elections/presidentielle/eco-regions-sortie-progressive-du-nucleaire-les-principales-mesures-du-programme-de-jean-luc-melenchon-pour-une-bifurcation-ecologique_AN-202611300525.html",
@@ -114,7 +401,9 @@
 "date": "2026-11-30T13:53:30+00:00",
 "added": "2026-11-30T14:18:41+00:00",
 "official": false,
-"also": [],
+"also": [
+"Le Télégramme"
+],
 "base": [
 "partis"
 ],
@@ -293,7 +582,9 @@
 "date": "2026-11-30T12:28:41+00:00",
 "added": "2026-11-30T14:18:41+00:00",
 "official": false,
-"also": [],
+"also": [
+"franceinfo"
+],
 "base": [
 "elysee"
 ],
@@ -326,6 +617,28 @@
 "speaker": "Bruno Retailleau"
 },
 {
+"id": "de234521ced458bb",
+"title": "Qui est Alberto Nuñez Feijoo, le très discret conservateur qui devrait succéder à Pedro Sanchez au poste de Premier ministre en Espagne",
+"link": "https://www.franceinfo.fr/monde/espagne/qui-est-alberto-nunez-feijoo-le-tres-discret-conservateur-qui-devrait-succeder-a-pedro-sanchez-au-poste-de-premier-ministre-en-espagne_8306535.html",
+"summary": "Activez les notifications franceinfo et ne manquez rien de l’actualité\nVous pouvez changer d’avis à tout moment dans les réglages de votre navigateur.",
+"source": "franceinfo",
+"date": "2026-11-30T12:02:28+00:00",
+"added": "2026-11-30T15:51:11+00:00",
+"official": false,
+"also": [],
+"base": [
+"matinales"
+],
+"filtered": true,
+"topics": [
+"matinales",
+"elysee",
+"gouvernement"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "2814d11ed709436d",
 "title": "« Je fais tout cela par cohérence » : après sa défaite, Sanchez démissionne de la tête du parti socialiste espagnol",
 "link": "https://www.lesechos.fr/monde/europe/je-fais-tout-cela-par-coherence-apres-sa-defaite-sanchez-demissionne-de-la-tete-du-parti-socialiste-espagnol-2265268",
@@ -336,7 +649,10 @@
 "official": false,
 "also": [
 "BFMTV",
-"Midi Libre"
+"Midi Libre",
+"La Montagne",
+"Sud Ouest",
+"Le Figaro"
 ],
 "base": [
 "partis"
@@ -418,7 +734,9 @@
 "date": "2026-11-30T11:21:05+00:00",
 "added": "2026-11-30T14:18:41+00:00",
 "official": false,
-"also": [],
+"also": [
+"Le Bien Public"
+],
 "base": [
 "matinales"
 ],
@@ -551,6 +869,26 @@
 "speaker": ""
 },
 {
+"id": "f8d58e3df72bd41d",
+"title": "Présidentielle 2027 : les artistes doivent-ils afficher leurs opinions politiques ? L'édito de Christophe Barbier",
+"link": "https://www.tf1info.fr/politique/elections/presidentielle/video-presidentielle-2027-les-artistes-doivent-ils-afficher-leurs-opinions-politiques-l-edito-de-christophe-barbier-2478935.html",
+"summary": "Les artistes devraient-ils afficher publiquement leur position politique ? Si certains préfèrent garder leurs convictions pour eux, d'autres n'hésitent pas à les dévoiler.",
+"source": "TF1 Info",
+"date": "2026-11-30T10:59:06+00:00",
+"added": "2026-11-30T15:51:11+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "fd9f7799b708ece5",
 "title": "Affaire libyenne : Sarkozy, Guéant et Hortefeux reconnus coupables d'association de malfaiteurs...",
 "link": "https://www.20minutes.fr/justice/4266817-20261130-direct-nicolas-sarkozy-ex-president-va-retourner-prison-affaire-financement-libyen?at_medium=display&at_campaign=149",
@@ -618,7 +956,9 @@
 "date": "2026-11-30T10:56:02+00:00",
 "added": "2026-11-30T14:18:41+00:00",
 "official": false,
-"also": [],
+"also": [
+"Le Parisien"
+],
 "base": [
 "partis"
 ],
@@ -2244,6 +2584,27 @@
 "speaker": ""
 },
 {
+"id": "d944f9fe9f576fb7",
+"title": "[Podcasts] Les news politiques : Marine Le Pen a réagi à la suite des violences autour de la convention nationale des jeunes du RN - 30/11",
+"link": "https://rmc.bfmtv.com/replay-emissions/5-7-le-morning-rmc/les-news-politiques-marine-le-pen-a-reagi-a-la-suite-des-violences-autour-de-la-convention-nationale-des-jeunes-du-rn-30-11_EN-202611300062.html",
+"summary": "La présidentielle a déjà commencé... Retrouvez toutes les petites infos coulisse de la campagne. Arthur Asquin voit tout, entend tout, et vous ne raterez rien, du lundi au vendredi, dans le Morning RMC !",
+"source": "RMC",
+"date": "2026-11-30T04:25:11+00:00",
+"added": "2026-11-30T15:51:11+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "8e0ba59707dff45a",
 "title": "Présidentielle 2027 : les candidats interpellés sur 12 mesures pour une « alimentation saine, durable et choisie »",
 "link": "https://www.lemonde.fr/planete/article/2026/11/30/presidentielle-2027-les-candidats-interpelles-sur-12-mesures-pour-une-alimentation-saine-durable-et-choisie_6816583_3244.html",
@@ -2336,7 +2697,8 @@
 "Sud Ouest",
 "Le Figaro",
 "Le Télégramme",
-"La Voix du Nord"
+"La Voix du Nord",
+"L'Humanité"
 ],
 "base": [
 "partis"
@@ -2365,6 +2727,26 @@
 "topics": [
 "elysee",
 "gouvernement"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "bbd96012a4033b3e",
+"title": "Disparition de Théodore Zeldin.",
+"link": "https://www.elysee.fr/emmanuel-macron/2026/11/29/disparition-de-theodore-zeldin",
+"summary": "Théodore Zeldin était un passeur de cultures, un historien de la France. Son œuvre aura profondément renouvelé l’historiographie française.",
+"source": "Élysée",
+"date": "2026-11-29T21:30:00+00:00",
+"added": "2026-11-30T15:51:11+00:00",
+"official": true,
+"also": [],
+"base": [
+"elysee"
+],
+"filtered": false,
+"topics": [
+"elysee"
 ],
 "natures": [],
 "speaker": ""
@@ -2454,6 +2836,26 @@
 "Citation"
 ],
 "speaker": "Claude Malhuret"
+},
+{
+"id": "f5f66d92bd255805",
+"title": "Disparition de Catherine Clément.",
+"link": "https://www.elysee.fr/emmanuel-macron/2026/11/29/disparition-de-catherine-clement",
+"summary": "Philosophe, romancière, essayiste, Catherine Clément s’est éteinte. Avec elle, la France perd une intellectuelle éprise de liberté et de vérité, qui nous laisse une œuvre foisonnante et novatrice.",
+"source": "Élysée",
+"date": "2026-11-29T20:55:00+00:00",
+"added": "2026-11-30T15:51:11+00:00",
+"official": true,
+"also": [],
+"base": [
+"elysee"
+],
+"filtered": false,
+"topics": [
+"elysee"
+],
+"natures": [],
+"speaker": ""
 },
 {
 "id": "a7bfa0803646c581",
@@ -2575,7 +2977,8 @@
 "added": "2026-11-29T21:35:43+00:00",
 "official": false,
 "also": [
-"Le HuffPost"
+"Le HuffPost",
+"Sud Ouest"
 ],
 "base": [
 "partis"
@@ -3365,7 +3768,9 @@
 "date": "2026-11-29T17:44:36+00:00",
 "added": "2026-11-29T19:42:47+00:00",
 "official": false,
-"also": [],
+"also": [
+"Le Parisien"
+],
 "base": [
 "presidentielle"
 ],
@@ -11349,6 +11754,25 @@
 "speaker": "Corentin Le Fur"
 },
 {
+"id": "a156019907c65a8a",
+"title": "Budget : le Sénat vote une baisse de la TVA pour relancer l’investissement locatif",
+"link": "https://www.publicsenat.fr/actualites/parlementaire/budget-le-senat-vote-une-baisse-de-la-tva-pour-relancer-linvestissement-locatif",
+"summary": "Le Sénat a voté jeudi 26 novembre au soir une baisse de TVA pour l'acquisition de logements dans le cadre du dispositif mis en place par le gouvernement pour relancer l'investissement locatif et la construction.",
+"source": "Public Sénat",
+"date": "2026-11-27T16:10:30+00:00",
+"added": "2026-11-30T15:51:11+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"gouvernement",
+"parlement"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "824aef43f74f234e",
 "title": "Présidentielle 2027 : en Loir-et-Cher, les comités de campagne et de soutien au candidat Glucksmann se mettent en place",
 "link": "https://www.lanouvellerepublique.fr/loir-et-cher/presidentielle-2027-en-loir-et-cher-les-comites-de-campagne-et-de-soutien-au-candidat-glucksmann-se-mettent-en-place-1795795707",
@@ -11444,584 +11868,6 @@
 "filtered": true,
 "topics": [
 "parlement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "3a96eb25b321af7c",
-"title": "Face à la menace de l’extrême droite, «si la gauche fait campagne contre la gauche, elle sera coupable»",
-"link": "https://www.liberation.fr/politique/election-presidentielle-de-2027-si-la-gauche-fait-campagne-contre-la-gauche-elle-sera-coupable-20261127_6ZUJYLYC5RHARIFBEZE5SAJLWI/",
-"summary": "Pour le député du groupe écolo et président du collectif de lutte contre l’extrême droite la Digue, Pouria Amirshahi, les progressistes doivent avant tout «proposer un projet politique, au-delà des programmes» pour contrer l’arrivée au pouvoir du RN.",
-"source": "Libération",
-"date": "2026-11-27T15:50:08+00:00",
-"added": "2026-11-27T17:44:55+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"parlement",
-"partis"
-],
-"natures": [
-"Citation"
-],
-"speaker": ""
-},
-{
-"id": "34e4f347f27b993e",
-"title": "Présidentielle 2027 : Capitalisation obligatoire, moins de normes… On vous résume le programme de David Lisnard",
-"link": "https://www.20minutes.fr/politique/4266335-20261127-presidentielle-2027-capitalisation-obligatoire-moins-normes-resume-programme-david-lisnard?at_medium=display&at_campaign=149",
-"summary": "Candidat à l’Élysée, David Lisnard, maire de Cannes et président de l’Association des maires de France, défend un programme très libéral sur l’économie, mais bien plus conservateur sur l’immigration et la justice des mineurs.",
-"source": "20 Minutes",
-"date": "2026-11-27T15:44:50+00:00",
-"added": "2026-11-27T15:48:23+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "e5cb2529a418c478",
-"title": "\"Si vous attendez de moi que je sache tout, ça n'arrivera jamais\": Teddy Riner, candidat à l'élection présidentielle, veut rassembler \"une équipe de France pour remettre le bateau à flot\"",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-si-vous-attendez-de-moi-que-je-sache-tout-ca-n-arrivera-jamais-teddy-riner-candidat-a-l-election-presidentielle-veut-rassembler-une-equipe-de-france-pour-remettre-le-bateau-a-flot_VN-202611270699.html",
-"summary": "Teddy Riner, candidat surprise à l'élection présidentielle, est ce vendredi à Béziers à l'invitation du maire Robert Ménard pour une visite de la prison avant de se rendre dans une cave coopérative.",
-"source": "BFMTV",
-"date": "2026-11-27T15:44:28+00:00",
-"added": "2026-11-27T15:48:23+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Teddy Riner"
-},
-{
-"id": "10794633ee460147",
-"title": "Pouvoir d'achat, sécurité, aller-retour dans l'Hexagone: Ce que promet Marine Le Pen aux outre-mer pour 2027",
-"link": "https://lcp.fr/actualites/pouvoir-d-achat-securite-aller-retour-dans-l-hexagone-ce-que-promet-marine-le-pen-aux",
-"summary": "Le Rassemblement national souhaite présenter une loi de programmation pour les outre-mer dès 2027 en cas de victoire de Marine Le Pen à la présidentielle, ont indiqué les cadres du parti lors d'une conférence de presse organisée ce vendredi 27 novembre.",
-"source": "LCP",
-"date": "2026-11-27T15:42:23+00:00",
-"added": "2026-11-27T15:48:23+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [
-"Annonce"
-],
-"speaker": "Marine Le Pen"
-},
-{
-"id": "fabe1f37f7d1ba6a",
-"title": "« Le consentement entre époux est nécessaire » : la fin du devoir conjugal est proche, après un accord trouvé entre députés et sénateurs",
-"link": "https://www.ouest-france.fr/societe/apres-un-accord-entre-deputees-et-senateurs-la-fin-du-devoir-conjugal-est-proche-95cee7c6-ea5f-11f1-8e4e-f44a9b15a834",
-"summary": "",
-"source": "Ouest-France",
-"date": "2026-11-27T15:41:00+00:00",
-"added": "2026-11-28T19:41:09+00:00",
-"official": false,
-"also": [],
-"base": [
-"parlement"
-],
-"filtered": true,
-"topics": [
-"parlement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "5a11ee91f7209fa7",
-"title": "Présidentielle 2027 : Bruno Retailleau dévoile son programme pour l’enseignement supérieur, en souhaitant la suppression de Parcoursup",
-"link": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/11/27/presidentielle-2027-bruno-retailleau-devoile-son-programme-pour-l-enseignement-superieur-en-souhaitant-la-suppression-de-parcoursup_6815889_6205049.html",
-"summary": "Le candidat Les Républicains souhaite aussi la sélection dès la première année d’études, la hausse des frais d’inscription ou la réduction drastique du nombre d’étudiants étrangers.",
-"source": "Le Monde",
-"date": "2026-11-27T15:39:16+00:00",
-"added": "2026-11-27T15:48:23+00:00",
-"official": false,
-"also": [
-"Le Figaro"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [
-"Annonce"
-],
-"speaker": ""
-},
-{
-"id": "e889ed9db6484664",
-"title": "“C’est une remarque profondément sexiste” : Laurent Wauquiez remet en cause la légitimité de la présidente de séance à l’Assemblée",
-"link": "https://www.lamontagne.fr/france-monde/faits-divers/cest-une-remarque-profondement-sexiste-laurent-wauquiez-remet-en-cause-la-legitimite-de-la-presidente-de-seance-a-lassemblee_15093853/",
-"summary": "",
-"source": "La Montagne",
-"date": "2026-11-27T15:39:00+00:00",
-"added": "2026-11-27T15:48:23+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"parlement",
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "706fd19a2b21dbaf",
-"title": "Il dénonçait l'obsession allemande pour l'austérité il y a 11 ans, maintenant qu'elle dépense, il s'inquiète de son armée: Mélenchon arrive dans une Allemagne en plein réarmement",
-"link": "https://www.bfmtv.com/economie/international/il-denoncait-l-obsession-allemande-pour-l-austerite-il-y-a-11-ans-maintenant-qu-elle-depense-il-s-inquiete-de-son-armee-melenchon-arrive-dans-une-allemagne-en-plein-rearmement_AV-202611270688.html",
-"summary": "Jean-Luc Mélenchon s’en est pris à l’ambition militaire allemande le 11 novembre dernier. Le chancelier Friedrich Merz veut faire de l’armée allemande la première armée conventionnelle d’Europe.",
-"source": "BFMTV",
-"date": "2026-11-27T15:31:03+00:00",
-"added": "2026-11-27T15:48:23+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "a9e98417de8dd99d",
-"title": "Présidentielle 2027 - Candidats, programmes… ce qu'il faut savoir à cinq mois du premier tour",
-"link": "https://www.lesechos.fr/elections/presidentielle/presidentielle-2027-calendrier-candidats-ce-qui-se-prepare-2231403",
-"summary": "",
-"source": "Les Echos",
-"date": "2026-11-27T15:31:00+00:00",
-"added": "2026-11-30T06:56:20+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "f559ea87fd237423",
-"title": "Présidentielle 2027 : Manon Aubry considère qu’« il y a une aspiration dans le pays » à une union « derrière un programme de rupture »",
-"link": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-manon-aubry-considere-qu-il-y-a-une-aspiration-dans-le-pays-a-une-union-derriere-un-programme-de-rupture-27-11-2026-J3B6FYXOOVHY5P7Q7XRB4CMSHE.php",
-"summary": "",
-"source": "Le Parisien",
-"date": "2026-11-27T15:15:01+00:00",
-"added": "2026-11-27T15:48:23+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Manon Aubry"
-},
-{
-"id": "4275407ce8a3a82a",
-"title": "Présidentielle 2027 : dans la Manche, trois comités se mobilisent autour de la candidature de Natacha Polony",
-"link": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-dans-la-manche-trois-comites-se-mobilisent-autour-de-la-candidature-de-natacha-polony-96bc51fc-e9c2-11f1-86c1-70195b4d2e52",
-"summary": "",
-"source": "Ouest-France",
-"date": "2026-11-27T15:13:04+00:00",
-"added": "2026-11-27T19:47:41+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "ab5a77687c6a365e",
-"title": "SONDAGE Présidentielle 2027 : David Lisnard a été testé pour la première fois au second tour face à Marine Le Pen, voici le score qu’il réalise",
-"link": "https://www.midilibre.fr/2026/11/27/sondage-presidentielle-2027-david-lisnard-a-ete-teste-pour-la-premiere-fois-au-second-tour-face-a-marine-le-pen-voici-le-score-quil-realise-13674472.php",
-"summary": "Le candidat Horizons Edouard Philippe recule de quatre points à 8 % des intentions de vote dans un sondage OpinionWay pour CNEWS publié jeudi.",
-"source": "Midi Libre",
-"date": "2026-11-27T15:08:00+00:00",
-"added": "2026-11-29T21:35:43+00:00",
-"official": false,
-"also": [
-"Le Parisien"
-],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "65b491b7a59fa70a",
-"title": "La Ligue des droits de l'Homme saisit la justice après l'installation d'une crèche dans une mairie des Vosges, l'édile RN de Nomexy assure que \"personne n'est venu nous reprocher cette crèche\"",
-"link": "https://www.bfmtv.com/politique/video-la-ligue-des-droits-de-l-homme-saisit-la-justice-apres-l-installation-d-une-creche-dans-une-mairie-des-vosges-l-edile-rn-de-nomexy-assure-que-personne-n-est-venu-nous-reprocher-cette-creche_VN-202611270669.html",
-"summary": "Yann Traiteur, maire RN de Nomexy, a fait installer une crèche de Noël à l'intérieur de la mairie. La Ligue des droits de l'Homme conteste cette installation au nom de la loi dur la séparation de l'Église et de l'État.",
-"source": "BFMTV",
-"date": "2026-11-27T15:06:06+00:00",
-"added": "2026-11-27T15:48:23+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [
-"Citation"
-],
-"speaker": ""
-},
-{
-"id": "2ca7f1ded92a2657",
-"title": "Présidentielle 2027 : Marine Le Pen prône une « autonomie économique » pour les territoires d’outre-mer et insiste sur leur importance stratégique",
-"link": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/11/27/presidentielle-2027-marine-le-pen-prone-une-autonomie-economique-pour-les-territoires-d-outre-mer-et-insiste-sur-leur-importance-strategique_6815880_6205049.html",
-"summary": "La candidate d’extrême droite a rappelé son « attachement viscéral aux outre-mer, des territoires éloignés, isolés, exposés et trop souvent oubliés ».",
-"source": "Le Monde",
-"date": "2026-11-27T15:04:58+00:00",
-"added": "2026-11-27T15:48:23+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Marine Le Pen"
-},
-{
-"id": "344b39b00c737f1a",
-"title": "Jean-Luc Mélenchon en Allemagne : pour Die Linke, l’allié français qu’on préfère cacher",
-"link": "https://www.liberation.fr/politique/elections/jean-luc-melenchon-en-allemagne-pour-die-linke-lallie-francais-quon-prefere-cacher-20261126_UDVDINBZPRCRDIN5S6WUHQGERQ/",
-"summary": "Lors de son déplacement ce vendredi 27 novembre à Berlin, le candidat LFI à la présidentielle a rencontré une dirigeante de Die Linke, son allié outre-Rhin.",
-"source": "Libération",
-"date": "2026-11-27T15:03:38+00:00",
-"added": "2026-11-29T15:31:41+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": "Die Linke"
-},
-{
-"id": "224058f6fdac9a0d",
-"title": "\"Il ne faut pas que les gens se fassent voler leur vote\", les communistes d’Indre-et-Loire se lancent dans la campagne présidentielle de 2027",
-"link": "https://www.lanouvellerepublique.fr/indre-et-loire/il-ne-faut-pas-que-les-gens-se-fassent-voler-leur-vote-les-communistes-d-indre-et-loire-se-lancent-dans-la-campagne-presidentielle-de-2027-1795791750",
-"summary": "Le Parti communiste en Indre-et-Loire se lance dans la campagne de Fabien Roussel, son candidat pour l’élection présidentielle 2027. © (Photo NR, Pierre Veillé)\nÀ gauche, il n’y a pas que Jean-Luc Mélenchon.",
-"source": "La Nouvelle République",
-"date": "2026-11-27T15:02:22+00:00",
-"added": "2026-11-27T15:48:23+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "643efe75468e29ee",
-"title": "Bercy abandonne ses redressements fiscaux en rafale contre les exploitants de montgolfières",
-"link": "https://www.lemonde.fr/politique/article/2026/11/27/bercy-abandonne-ses-redressements-fiscaux-en-rafale-contre-les-exploitants-de-montgolfieres_6815879_823448.html",
-"summary": "Depuis un an, Bercy avait lancé des contrôles en série contre ces entreprises, accusées de ne pas payer assez de TVA.",
-"source": "Le Monde",
-"date": "2026-11-27T15:00:07+00:00",
-"added": "2026-11-27T15:48:23+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"gouvernement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "de50ae9fecd35d1a",
-"title": "\"L’étau se resserre pour Jordan Bardella\", estime Stéphane Zumsteeg",
-"link": "https://www.franceinfo.fr/politique/jordan-bardella/l-etau-se-resserre-pour-jordan-bardella-estime-stephane-zumsteeg_8302980.html#xtor=RSS-3-%5Bpolitique%5D",
-"summary": "Stéphane Zumsteeg, directeur du département \"Opinion & Politique\" de l’institut de sondages Ipsos – BVA, compare vendredi 27 novembre sur franceinfo la position de Jordan Bardella à celle de François Fillon, alors favori des sondages mais finalement rattrapé par le \"Penelopegate\".",
-"source": "franceinfo",
-"date": "2026-11-27T15:00:02+00:00",
-"added": "2026-11-27T15:48:23+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Stéphane Zumsteeg"
-},
-{
-"id": "468c5802bbd66270",
-"title": "Présidentielle 2027 : la tribune de députés LR en soutien à David Lisnard sonne-t-elle le début d’un mouvement plus large en sa faveur ?",
-"link": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-la-tribune-de-deputes-lr-en-soutien-a-david-lisnard-sonne-t-elle-le-debut-dun-mouvement-plus-large-en-sa-faveur-c330a704-ea4b-11f1-bb2d-c71dc7920c2a",
-"summary": "",
-"source": "Ouest-France",
-"date": "2026-11-27T14:49:48+00:00",
-"added": "2026-11-27T15:48:23+00:00",
-"official": false,
-"also": [],
-"base": [
-"parlement"
-],
-"filtered": true,
-"topics": [
-"parlement",
-"partis",
-"presidentielle"
-],
-"natures": [
-"Tribune"
-],
-"speaker": ""
-},
-{
-"id": "195ceb39a3b77898",
-"title": "« Je vais aggraver les peines qui existent » : face aux polémiques Bardella et Moutouh, la violente charge de Marine Le Pen contre la presse",
-"link": "https://www.nicematin.com/societe/politique/je-vais-aggraver-les-peines-qui-existent-face-aux-polemiques-bardella-et-moutouh-la-violente-charge-de-marine-le-pen-contre-la-presse-10769366",
-"summary": "Face aux dernières révélations sur un possible informateur du RN au ministère de l’Intérieur et de nouveaux écrits antisémites attribués à Jordan Bardella, Marine Le Pen a contre-attaqué vendredi en promettant si elle est élue de mettre fin à « l’impunité totale » des journalistes, accusés de « violer le secret de…",
-"source": "Nice-Matin",
-"date": "2026-11-27T14:48:47+00:00",
-"added": "2026-11-27T15:48:23+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"gouvernement",
-"partis"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Marine Le Pen"
-},
-{
-"id": "cc5b77f6227100ce",
-"title": "Ian Boucard, député Droite Républicaine, appelle à \"un candidat unique de la droite et du centre\" pour \"éviter un second tour mortifère entre Marine Le Pen et Jean-Luc Mélenchon\"",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-ian-boucard-depute-droite-republicaine-appelle-a-un-candidat-unique-de-la-droite-et-du-centre-pour-eviter-un-second-tour-mortifere-entre-marine-le-pen-et-jean-luc-melenchon_VN-202611270647.html",
-"summary": "Plusieurs députés du groupe Droite républicaine ont appelé à le candidat Nouvelle Énergie à la présidentielle David Lisnard, à défaut de pas avoir une primaire de la droite du centre actée avec Bruno Retailleau, Gabriel Attal et Édouard Philippe.",
-"source": "BFMTV",
-"date": "2026-11-27T14:42:04+00:00",
-"added": "2026-11-27T15:48:23+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"parlement",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Ian Boucard"
-},
-{
-"id": "bb3e2299b29991c8",
-"title": "Bardella, Moutouh : face aux révélations, Le Pen attaque la presse",
-"link": "https://www.france24.com/fr/info-en-continu/20261127-bardella-moutouh-face-aux-r%C3%A9v%C3%A9lations-le-pen-attaque-la-presse",
-"summary": "",
-"source": "France 24",
-"date": "2026-11-27T14:41:31+00:00",
-"added": "2026-11-27T15:48:23+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "ef4b0bf7510790a5",
-"title": "Présidentielle 2027 : que proposent les différents candidats sur les retraites ?",
-"link": "https://www.lanouvellerepublique.fr/a-la-une/presidentielle-2027-que-proposent-les-differents-candidats-sur-les-retraites-1795790500",
-"summary": "Lors de la présentation de sa réforme des retraites, le 17 novembre 2026, Marine Le Pen a étrillé ses adversaires à la présidentielle.",
-"source": "La Nouvelle République",
-"date": "2026-11-27T14:41:29+00:00",
-"added": "2026-11-27T15:48:23+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "21c190c3129caae9",
-"title": "Présidentielle 2027 : si elle est élue en 2027, Marine Le Pen veut interdire aux journalistes de révéler les éléments d’une enquête en cours",
-"link": "https://www.midilibre.fr/2026/11/27/presidentielle-2027-si-elle-est-elue-en-2027-marine-le-pen-veut-interdire-aux-journalistes-de-reveler-les-elements-dune-enquete-en-cours-13674429.php",
-"summary": "Marine Le Pen a affirmé ce 27 novembre que, si elle était élue présidente, elle obligerait les journalistes à respecter le secret de l’instruction.",
-"source": "Midi Libre",
-"date": "2026-11-27T14:36:00+00:00",
-"added": "2026-11-27T15:48:23+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": "Marine Le Pen"
-},
-{
-"id": "de7cc927d56b40dd",
-"title": "L’antisémitisme de Jordan Bardella n’est pas antinomique avec son soutien à Israël",
-"link": "https://www.liberation.fr/politique/lantisemitisme-de-jordan-bardella-nest-pas-antinomique-avec-son-soutien-a-israel-20261127_BJVGP7BXDNCZDL6IZKXXIMM2AA/",
-"summary": "Le président du RN, voulant réfuter ses écrits passés, malgré de nouvelles preuves, invoque son soutien à l’Etat hébreu.",
-"source": "Libération",
-"date": "2026-11-27T14:29:22+00:00",
-"added": "2026-11-27T15:48:23+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "0d0fa616544b425e",
-"title": "Eric Zemmour placé sous le statut de témoin assisté dans l'affaire des prêts accordés au parti Reconquête",
-"link": "https://www.franceinfo.fr/politique/eric-zemmour/eric-zemmour-place-sous-le-statut-de-temoin-assiste-dans-l-affaire-des-prets-accordes-au-parti-reconquete_8303232.html#xtor=RSS-3-%5Bpolitique%5D",
-"summary": "Une information judiciaire a été ouverte en janvier 2025, après un signalement de la Commission nationale des comptes de campagne et des financements politiques.",
-"source": "franceinfo",
-"date": "2026-11-27T14:27:08+00:00",
-"added": "2026-11-27T15:48:23+00:00",
-"official": false,
-"also": [
-"Libération",
-"20 Minutes",
-"Le Parisien"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "8b5c5fabc82bf302",
-"title": "Présidentielle 2027 : après l’élan local, David Lisnard fait une percée chez les parlementaires et engrange les ralliements",
-"link": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-apres-l-elan-local-david-lisnard-fait-une-percee-chez-les-parlementaires-et-engrange-les-ralliements-20261127",
-"summary": "Pour sauvegarder un article vous devez être connecté, vous pourrez ainsi les consulter sur tous vos appareils.",
-"source": "Le Figaro",
-"date": "2026-11-27T14:26:21+00:00",
-"added": "2026-11-27T15:48:23+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"parlement",
-"presidentielle"
-],
-"natures": [],
-"speaker": "David Lisnard"
-},
-{
-"id": "67db17bbc527984a",
-"title": "\"Franc-Jeu\". Avec Thierry Breton",
-"link": "https://www.franceinfo.fr/replay-magazine/france-2/franc-jeu/franc-jeu-avec-thierry-breton_8301996.html#xtor=RSS-3-%5Bpolitique%5D",
-"summary": "Dans la perspective de l'élection présidentielle de 2027, à travers des interviews et des débats, Benjamin Duhamel interroge celles et ceux qui participent aux choix proposés aux Français pour l’avenir du pays.",
-"source": "franceinfo",
-"date": "2026-11-27T14:24:26+00:00",
-"added": "2026-11-27T15:48:23+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
 ],
 "natures": [],
 "speaker": ""
