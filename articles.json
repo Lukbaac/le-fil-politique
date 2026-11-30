@@ -1,5 +1,365 @@
 [
 {
+"id": "bd0e29fbef7b307b",
+"title": "Raphaël Glucksmann dans OSS 117 ? Les internautes pensent l'avoir repéré",
+"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZFVUQm4tS3g0blBHTDlLYjdXWWxhNENVZ0hIUDdlSkFSWUwzZ19qWVBFaHJZd2lvNk82LUx5Z0ozb0o5R3dQaEg3NHd1dEtkQjMyaU8wSXo5NXdLdHBYWERXZDM2MHlPbmJ3S1BYUnBQcWdzV1JYVjY0MEFkUVZBOEJtbkZuMlNqUnNGbXZXZ1FjZHpDMXVHVHNWRjZIcENxeFExWV9QUHhGOHpISm13LVUxeGJKRkZkVGhwa2lCRElWYkY3VlI4?oc=5",
+"summary": "",
+"source": "Le Dauphiné Libéré",
+"date": "2026-11-30T10:05:48+00:00",
+"added": "2026-11-30T10:06:22+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "258347ede9f27e8e",
+"title": "Présidentielle 2027 : Le Pen toujours en tête, Mélenchon à plus de 20%, Lisnard plus que jamais 3e homme, les enseignements d’un nouveau sondage",
+"link": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-pen-toujours-en-tete-melenchon-a-plus-de-20-lisnard-plus-que-jamais-3e-homme-les-enseignements-dun-nouveau-sondage-30-11-2026-QH3U44JDGNBXNK2FPPHNBCSGK4.php",
+"summary": "",
+"source": "Le Parisien",
+"date": "2026-11-30T10:02:08+00:00",
+"added": "2026-11-30T10:06:22+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "1d3d79b924cd9802",
+"title": "Jean-Pierre Farandou: \"Ce budget doit nous permettre de montrer aux Français que nous savons être efficaces avec l'argent des contribuables\"",
+"link": "https://www.bfmtv.com/politique/gouvernement/video-jean-pierre-farandou-ce-budget-doit-nous-permettre-de-montrer-aux-francais-que-nous-savons-etre-efficaces-avec-l-argent-des-contribuables_VN-202611300362.html",
+"summary": "Le ministre du Travail et des Solidarités, Jean-Pierre Farandou, s'exprime lors du débat au Sénat sur le projet de budget 2027 et les crédits de la mission travail, emploi et administration des ministères sociaux lundi 30 novembre.",
+"source": "BFMTV",
+"date": "2026-11-30T09:57:51+00:00",
+"added": "2026-11-30T10:06:22+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"gouvernement",
+"parlement"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Jean-Pierre Farandou"
+},
+{
+"id": "f2f8cac7b3ab3766",
+"title": "Présidentielle 2027. Dans le Finistère, les soutiens de Raphaël Glucksmann lancent leur comité de campagne",
+"link": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-dans-le-finistere-les-soutiens-de-raphael-glucksmann-lancent-leur-comite-de-campagne-aa186966-ebcf-11f1-8e4e-f44a9b15a834",
+"summary": "",
+"source": "Ouest-France",
+"date": "2026-11-30T09:53:20+00:00",
+"added": "2026-11-30T10:06:22+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "c659d0dae8200ade",
+"title": "Comment les affaires d’antisémitisme au RN instillent le doute chez l’électorat juif",
+"link": "https://www.la-croix.com/politique/comment-les-affaires-d-antisemitisme-au-rn-instillent-le-doute-chez-lelectorat-juif-20261130",
+"summary": "L’accumulation des affaires d’antisémitisme mettant en cause des cadres du Rassemblement national, dont Jordan Bardella, met à mal la dynamique de dédiabolisation du parti d’extrême droite.",
+"source": "La Croix",
+"date": "2026-11-30T09:50:23+00:00",
+"added": "2026-11-30T10:06:22+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "e0f3c48af74d632f",
+"title": "Budget 2027: Sébastien Lecornu entame une semaine de consultations politiques pour tenter de trouver un compromis",
+"link": "https://lcp.fr/actualites/budget-2027-sebastien-lecornu-entame-une-semaine-de-consultations-politiques-pour-tenter",
+"summary": "À partir de ce lundi 30 novembre et jusqu'à jeudi, le Premier ministre, Sébastien Lecornu, va recevoir à Matignon les responsables des partis et groupes politiques du Parlement.",
+"source": "LCP",
+"date": "2026-11-30T09:41:06+00:00",
+"added": "2026-11-30T10:06:22+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"gouvernement",
+"parlement"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "0b7adb2a9a9ac798",
+"title": "Jordan Bardella attendu aux Antilles pour défendre le programme présidentiel du RN",
+"link": "https://www.franceinfo.fr/politique/front-national/jordan-bardella-attendu-aux-antilles-pour-defendre-le-programme-presidentiel-du-rn_8306631.html#xtor=RSS-3-%5Bpolitique%5D",
+"summary": "Pour le Rassemblement national, l'enjeu est fort en Martinique et en Guadeloupe. Marine Le Pen y avait fait de très bons scores lors de la précédente élection présidentielle.",
+"source": "franceinfo",
+"date": "2026-11-30T09:38:09+00:00",
+"added": "2026-11-30T10:06:22+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "2be6aa0ead320468",
+"title": "\"Qu'il dise s'il est candidat ou pas\" à l'élection présidentielle, lance Olivier Faure au sujet de François Hollande, dénonçant la \"confusion\"",
+"link": "https://www.franceinfo.fr/politique/qu-il-dise-s-il-est-candidat-ou-pas-a-l-election-presidentielle-lance-olivier-faure-au-sujet-de-francois-hollande-denoncant-la-confusion_8306568.html#xtor=RSS-3-%5Bpolitique%5D",
+"summary": "Alors que l'ancien Président de la République François Hollande multiplie les déplacements et entretient le suspense sur une possible candidature à la présidentielle, le premier secrétaire du Parti socialiste appelle à plus de clarté.",
+"source": "franceinfo",
+"date": "2026-11-30T09:29:04+00:00",
+"added": "2026-11-30T10:06:22+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"partis",
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Olivier Faure"
+},
+{
+"id": "69c1339d2a01a569",
+"title": "Après huit ans de socialisme en Espagne, le triomphe de la droite espagnole rebat les cartes dans le pays",
+"link": "https://www.franceinfo.fr/monde/espagne/apres-huit-ans-de-socialisme-en-espagne-le-triomphe-de-la-droite-espagnole-rebat-les-cartes-dans-le-pays_8306685.html#xtor=RSS-3-%5Bpolitique%5D",
+"summary": "Les Espagnols ont tranché : au pouvoir depuis huit ans, le Premier ministre socialiste Pedro Sánchez a reconnu sa défaite.",
+"source": "franceinfo",
+"date": "2026-11-30T09:21:36+00:00",
+"added": "2026-11-30T10:06:22+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"gouvernement",
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "5371971286d3f291",
+"title": "«Est-ce que cette stratégie du chaos voulue par Jean-Luc Mélenchon sert aussi Emmanuel Macron ?», interroge Paul Amar",
+"link": "https://www.cnews.fr/france/2026-11-30/est-ce-que-cette-strategie-du-chaos-voulue-par-jean-luc-melenchon-sert-aussi",
+"summary": "Je pose la question», a lancé Paul Amar, journaliste, évoquant notamment les violences qui ont ciblé des participants au banquet du Canon français.",
+"source": "CNews",
+"date": "2026-11-30T09:13:44+00:00",
+"added": "2026-11-30T10:06:22+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"elysee",
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "98969c474108b743",
+"title": "Des territoires partagés entre LFI et le RN : Jordan Bardella se rend aux Antilles pour convaincre les ultramarins",
+"link": "https://www.europe1.fr/politique/des-territoires-partages-entre-lfi-et-le-rn-jordan-bardella-se-rend-aux-antilles-pour-convaincre-les-ultramarins-1247506",
+"summary": "Le président du Rassemblement national Jordan Bardella se rend cette semaine aux Antilles. Le patron du parti à la flamme se rend en Martinique puis en Guadeloupe à la rencontre des habitants.",
+"source": "Europe 1",
+"date": "2026-11-30T09:06:00+00:00",
+"added": "2026-11-30T10:06:22+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "4ccd10dc4f23e09b",
+"title": "Banquet du Canon français: \"Une violence politique s'installe\", estime Thibault de Montbrial",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-banquet-du-canon-francais-une-violence-politique-s-installe-estime-thibault-de-montbrial_VN-202611300333.html",
+"summary": "Thibault de Montbrial, président du mouvement Concorde et avocat, était l’invité du Face-à-Face sur BFMTV et RMC ce lundi 30 novembre.",
+"source": "BFMTV",
+"date": "2026-11-30T09:05:15+00:00",
+"added": "2026-11-30T10:06:22+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"matinales"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Thibault de Montbrial"
+},
+{
+"id": "b88260a3e0c3769f",
+"title": "Présidentielle : des scientifiques et associations appellent à faire de l’alimentation « une priorité politique »",
+"link": "https://www.la-croix.com/sante/presidentielle-des-scientifiques-et-associations-appellent-a-faire-de-l-alimentation-une-priorite-politique-20261130",
+"summary": "Face à la progression des maladies chroniques et à la contamination par les pesticides, des centaines de scientifiques et d’associations dévoilent lundi 30 novembre douze propositions pour transformer en profondeur le système alimentaire français.",
+"source": "La Croix",
+"date": "2026-11-30T09:03:40+00:00",
+"added": "2026-11-30T10:06:22+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "9b1db529133b1836",
+"title": "Mélenchon vs Glucksmann : le match des programmes écolos",
+"link": "https://www.nouvelobs.com/politique/20261130.OBS121461/melenchon-vs-glucksmann-le-match-des-programmes-ecolos.html",
+"summary": "Les candidats Raphaël Glucksmann (Place publique) et Jean-Luc Mélenchon (LFI) l’ont bien compris : la question de l’écologie est, à gauche, l’un des enjeux de la campagne présidentielle.",
+"source": "Le Nouvel Obs",
+"date": "2026-11-30T09:00:11+00:00",
+"added": "2026-11-30T10:06:22+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "0383c55410349e05",
+"title": "\"On va y arriver\": Manon Aubry affirme que l'accord entre LFI et les Écologistes est \"en bonne voie\"",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/on-va-y-arriver-manon-aubry-affirme-que-l-accord-lfi-et-les-ecologistes-est-en-bonne-voie_AN-202611300324.html",
+"summary": "Deux semaines après la main tendue des Écologistes à La France insoumise, Manon Aubry se montre confiante quant à l'issue des négociations, qui pourraient aboutir à une coalition en vue de la présidentielle.",
+"source": "BFMTV",
+"date": "2026-11-30T08:51:59+00:00",
+"added": "2026-11-30T10:06:22+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Manon Aubry"
+},
+{
+"id": "a79ef99030038125",
+"title": "Présidentielle 2027 : David Lisnard confirme sa dynamique face à Édouard Phillipe derrière le duel Le Pen-Mélenchon, selon un nouveau sondage",
+"link": "https://www.rtl.fr/actu/politique/presidentielle-2027-david-lisnard-confirme-sa-dynamique-face-a-edouard-phillipe-derriere-le-duel-le-pen-melenchon-selon-un-nouveau-sondage-7900701840",
+"summary": "La dynamique se confirme pour Nouvelle Énergie. David Lisnard devance Édouard Philippe dans un nouveau sondage Cluster17 pour Politico publié lundi 30 novembre, si l'on compare leurs scores respectifs dans une configuration où l'un se désiste pour l'autre et représente seul la droite et le centre.",
+"source": "RTL",
+"date": "2026-11-30T08:48:30+00:00",
+"added": "2026-11-30T10:06:22+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": "David Lisnard"
+},
+{
+"id": "4ad6494ebdcca957",
+"title": "Présidentielle 2027 : le défilé des candidats dans les outre-mer, terres de suffrages convoités",
+"link": "https://www.lemonde.fr/politique/article/2026/11/30/presidentielle-2027-le-chasse-croise-des-candidats-dans-les-outre-mer-terres-de-suffrages-convoites_6816608_823448.html",
+"summary": "Plusieurs candidats sont attendus ces prochaines semaines dans les territoires ultramarins où le taux d’abstention, plus élevé que dans l’Hexagone, représente une réserve de voix que l’on cherche à séduire à grand renfort de promesses et de déclarations d’amour.",
+"source": "Le Monde",
+"date": "2026-11-30T08:30:09+00:00",
+"added": "2026-11-30T10:06:22+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "38b7439b59eb5fca",
+"title": "Compromis sur le budget 2027 : \"Il n'y a aucun tabou, si ce n'est l'atteinte d'un déficit à 5% et le principe de stabilité fiscale\", souligne le ministre Mathieu Lefèvre",
+"link": "https://www.franceinfo.fr/politique/compromis-sur-le-budget-2027-il-n-y-a-aucun-tabou-si-ce-n-est-l-atteinte-d-un-deficit-a-5-et-le-principe-de-stabilite-fiscale-souligne-le-ministre-mathieu-lefevre_8306595.html#xtor=RSS-3-%5Bpolitique%5D",
+"summary": "Invité des \"4V\" ce lundi, le ministre délégué à la Transition écologique et porte-parole par intérim du gouvernement assure que de nombreux sujets pourront être mis sur la table, lors des discussions cette semaine pour trouver un compromis sur le budget entre les groupes parlementaires et le Premier ministre Sébastien…",
+"source": "franceinfo",
+"date": "2026-11-30T08:27:41+00:00",
+"added": "2026-11-30T10:06:22+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"gouvernement"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "edb677863c474977",
 "title": "Législatives en Espagne, budget, présidentielle... Le \"8h30 franceinfo\" d'Olivier Faure",
 "link": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/legislatives-en-espagne-budget-presidentielle-le-8h30-franceinfo-d-olivier-faure_8284076.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -50,7 +410,11 @@
 "date": "2026-11-30T08:14:14+00:00",
 "added": "2026-11-30T08:23:37+00:00",
 "official": false,
-"also": [],
+"also": [
+"CNews",
+"Europe 1",
+"RMC"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -525,7 +889,9 @@
 "date": "2026-11-30T06:25:58+00:00",
 "added": "2026-11-30T06:56:20+00:00",
 "official": false,
-"also": [],
+"also": [
+"Midi Libre"
+],
 "base": [
 "partis"
 ],
@@ -652,6 +1018,27 @@
 "base": [],
 "filtered": true,
 "topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "154e8d721910f439",
+"title": "Présidentielle 2027 : dîner autour de Gérard Larcher ; Teddy Riner ira « au bout »",
+"link": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
+"summary": "Marine Le Pen a souligné dimanche soir « le résultat historique » historique du parti d’extrême droite Vox aux élections législative espagnoles.",
+"source": "La Croix",
+"date": "2026-11-30T06:11:16+00:00",
+"added": "2026-11-30T10:06:22+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"parlement",
 "presidentielle"
 ],
 "natures": [],
@@ -1112,7 +1499,8 @@
 "official": false,
 "also": [
 "Sud Ouest",
-"RFI"
+"RFI",
+"Le Figaro"
 ],
 "base": [],
 "filtered": true,
@@ -1221,7 +1609,8 @@
 "also": [
 "Libération",
 "RTL",
-"Sud Ouest"
+"Sud Ouest",
+"CNews"
 ],
 "base": [],
 "filtered": true,
@@ -1302,7 +1691,9 @@
 "date": "2026-11-29T20:43:27+00:00",
 "added": "2026-11-29T21:35:43+00:00",
 "official": false,
-"also": [],
+"also": [
+"Le HuffPost"
+],
 "base": [
 "partis"
 ],
@@ -2036,6 +2427,30 @@
 "parlement"
 ],
 "natures": [],
+"speaker": ""
+},
+{
+"id": "f568a3650945aa56",
+"title": "\"Je ne désespère pas de la justice, c'est la dernière ligne droite\", réagit la fille de l'ancien ministre Robert Boulin après une nouvelle autopsie",
+"link": "https://www.franceinfo.fr/faits-divers/je-ne-desespere-pas-de-la-justice-c-est-la-derniere-ligne-droite-reagit-la-fille-de-l-ancien-ministre-robert-boulin-apres-une-nouvelle-autopsie_8306040.html",
+"summary": "Activez les notifications franceinfo et ne manquez rien de l’actualité\nVous pouvez changer d’avis à tout moment dans les réglages de votre navigateur.",
+"source": "franceinfo",
+"date": "2026-11-29T17:44:51+00:00",
+"added": "2026-11-30T10:06:22+00:00",
+"official": false,
+"also": [],
+"base": [
+"matinales"
+],
+"filtered": true,
+"topics": [
+"matinales",
+"gouvernement"
+],
+"natures": [
+"Citation",
+"Réaction"
+],
 "speaker": ""
 },
 {
@@ -12170,494 +12585,5 @@
 "Réaction"
 ],
 "speaker": "Marine Le Pen"
-},
-{
-"id": "7a9100fdecb51a2a",
-"title": "Présidentielle 2027 : Nicolas Dupont-Aignan veut arrêter l’aide française à l’Ukraine, accusée d’« alimenter le conflit »",
-"link": "https://www.lemonde.fr/politique/article/2026/11/27/presidentielle-2027-nicolas-dupont-aignan-veut-arreter-l-aide-francaise-a-l-ukraine-accusee-d-alimenter-le-conflit_6815835_823448.html",
-"summary": "Alors que le sujet divise les prétendants à l’Elysée, Nicolas Dupont-Aignan fait de l’arrêt du soutien français un axe central de sa campagne présidentielle.",
-"source": "Le Monde",
-"date": "2026-11-27T10:00:31+00:00",
-"added": "2026-11-27T11:43:54+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Nicolas Dupont-Aignan"
-},
-{
-"id": "f3435da0c0373b53",
-"title": "La proposition avait provoqué la fureur de Canal+ : les sénateurs suppriment le doublement de la TVA sur les services de télévision payante du projet de buget pour 2027",
-"link": "https://www.bfmtv.com/economie/economie-social/la-proposition-avait-provoque-la-fureur-de-canal-les-senateurs-suppriment-le-doublement-de-la-tva-sur-les-services-de-television-payante-du-projet-de-buget-pour-2027_AV-202611270452.html",
-"summary": "Le mécontentement de Canal+ a été entendu par les sénateurs.",
-"source": "BFMTV",
-"date": "2026-11-27T09:59:56+00:00",
-"added": "2026-11-27T15:48:23+00:00",
-"official": false,
-"also": [],
-"base": [
-"parlement"
-],
-"filtered": true,
-"topics": [
-"parlement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "d6b63fc56f17ecb2",
-"title": "Découvrez les archives du Sénat concernant votre département",
-"link": "https://www.senat.fr//salle-de-presse/communiques-de-presse/presse/27-11-2026/decouvrez-les-archives-du-senat-concernant-votre-departement.html",
-"summary": "Le Sénat a mis en ligne une carte interactive qui permet d’accéder à ses archives classées par département.",
-"source": "Sénat – Communiqués",
-"date": "2026-11-27T09:54:58+00:00",
-"added": "2026-11-27T11:43:54+00:00",
-"official": true,
-"also": [],
-"base": [
-"parlement"
-],
-"filtered": false,
-"topics": [
-"parlement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "1417f8c37156ab03",
-"title": "Présidentielle 2027 : Sarah Knafo dans les starting-blocks pour 2032 ? Eric Zemmour annonce que sa compagne est \"prête\" à prendre son relai",
-"link": "https://www.midilibre.fr/2026/11/27/presidentielle-2027-sarah-knafo-dans-les-starting-blocks-pour-2032-eric-zemmour-annonce-que-sa-compagne-est-prete-a-prendre-son-relai-13674052.php",
-"summary": "Éric Zemmour a annoncé jeudi 26 novembre que la présidentielle de 2027 serait sa \"dernière campagne\". Le candidat Reconquête laisse entendre que Sarah Knafo pourrait prendre le relais en 2032.",
-"source": "Midi Libre",
-"date": "2026-11-27T09:54:00+00:00",
-"added": "2026-11-27T17:44:55+00:00",
-"official": false,
-"also": [
-"Ouest-France",
-"RTL",
-"Le Figaro"
-],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [
-"Citation",
-"Annonce"
-],
-"speaker": "Éric Zemmour"
-},
-{
-"id": "7191b1045f6a8de6",
-"title": "Procureur surpris au RN : pour Darmanin, Le Pen a \"du mal à comprendre la différence\" entre \"un fonctionnaire qui travaille pour un parti ou ce pourquoi il est payé\"",
-"link": "https://www.rtl.fr/actu/politique/procureur-surpris-au-rn-pour-darmanin-le-pen-a-du-mal-a-comprendre-la-difference-entre-un-fonctionnaire-qui-travaille-pour-un-parti-ou-ce-pourquoi-il-est-paye-7900701207",
-"summary": "Le ministre de la Justice Gérald Darmanin, le 27 novembre 2026, sur RTL\n\"Un problème immense\" : Darmanin assure sur RTL que Lisnard \"n'est plus dans son espace politique\" en refusant de choisir entre Philippe et Le Pen\n\"Un problème immense\" : Darmanin assure sur RTL que Lisnard \"n'est plus dans son espace politique\"…",
-"source": "RTL",
-"date": "2026-11-27T09:48:23+00:00",
-"added": "2026-11-27T11:43:54+00:00",
-"official": false,
-"also": [],
-"base": [
-"matinales"
-],
-"filtered": true,
-"topics": [
-"matinales",
-"gouvernement",
-"partis"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Gérald Darmanin"
-},
-{
-"id": "fd6cbb6e119b1432",
-"title": "400.000 invités, 500 cuisiniers... Un mariage hors norme organisé par un député pour sa fille dans l'État le plus pauvre de l'Inde",
-"link": "https://www.bfmtv.com/international/asie/inde/400-000-invites-500-cuisiniers-un-mariage-hors-norme-organise-par-un-depute-pour-sa-fille-dans-l-etat-le-plus-pauvre-d-inde_AD-202611270437.html",
-"summary": "Une jeune mariée issue de la communauté tribale autochtone des Bhil, en Inde, participe à une cérémonie de mariage collectif à Ahmedabad, le 25 janvier 2026. - Shammi MEHRA\nMême au pays des mariages, c'est sûrement un record.",
-"source": "BFMTV",
-"date": "2026-11-27T09:39:43+00:00",
-"added": "2026-11-27T09:54:14+00:00",
-"official": false,
-"also": [],
-"base": [
-"matinales"
-],
-"filtered": true,
-"topics": [
-"matinales",
-"parlement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "2833718f4a8f8749",
-"title": "Écrits antisémites attribués à Jordan Bardella : \"On voit ici le vrai visage du Rassemblement national\", selon l'eurodéputée LFI Manon Aubry",
-"link": "https://www.franceinfo.fr/politique/jordan-bardella/propos-antisemites-attribues-a-jordan-bardella/ecrits-antisemites-attribues-a-jordan-bardella-on-voit-ici-le-vrai-visage-du-rassemblement-national-selon-l-eurodeputee-lfi-manon-aubry_8302719.html#xtor=RSS-3-%5Bpolitique%5D",
-"summary": "Mediapart et \"Le Monde\" ont révélé, jeudi, de nouveaux éléments incriminant le président du RN, qui récuse ces accusations d'antisémitisme.",
-"source": "franceinfo",
-"date": "2026-11-27T09:36:46+00:00",
-"added": "2026-11-27T09:54:14+00:00",
-"official": false,
-"also": [
-"BFMTV"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Jordan Bardella"
-},
-{
-"id": "aa35c2226fcd36c3",
-"title": "Logement : « Les solutions de Marine Le Pen sont à côté de la plaque »",
-"link": "https://www.mediapart.fr/journal/economie-et-social/271126/logement-les-solutions-de-marine-le-pen-sont-cote-de-la-plaque",
-"summary": "La crise du logement a été omniprésente au congrès des maires de France. Pour le vice-président de l’Association des maires de France, Thierry Repentin, les propositions du RN sont à mille lieues des attentes des maires.",
-"source": "Mediapart",
-"date": "2026-11-27T09:34:35+00:00",
-"added": "2026-11-27T14:11:00+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "7c452d817fcff39f",
-"title": "Agriculture, guerre en Ukraine, présidentielle en France... On vous explique pourquoi les négociations sur le budget de l'Union européenne sont dans l'impasse",
-"link": "https://www.franceinfo.fr/monde/europe/union-europeenne/agriculture-guerre-en-ukraine-presidentielle-en-france-on-vous-explique-pourquoi-les-negociations-sur-le-budget-de-l-union-europeenne-sont-dans-l-impasse_8302635.html#xtor=RSS-3-%5Bpolitique%5D",
-"summary": "Réunis lors d'un sommet européen jeudi, les dirigeants des Vingt-Sept ont bataillé sur le projet de budget de l'UE.",
-"source": "franceinfo",
-"date": "2026-11-27T09:30:55+00:00",
-"added": "2026-11-27T09:54:14+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "99d496a9cc85591a",
-"title": "Israël : Eisenkot et le parti de gauche nouent un accord de coalition, la « fin du gouvernement Netanyahou » est proche",
-"link": "https://www.20minutes.fr/monde/4266196-20261127-israel-eisenkot-parti-gauche-nouent-accord-coalition-fin-gouvernement-netanyahou-proche?at_medium=display&at_campaign=149",
-"summary": "Alors que les deux formations, qui font partie du même bloc d’opposition à Benyamin Netanyahu, avaient suspendu leurs discussions mardi sur fond de désaccords dans la formation d’un nouveau gouvernement en Israël, les choses semblent bouger.",
-"source": "20 Minutes",
-"date": "2026-11-27T09:30:10+00:00",
-"added": "2026-11-29T19:42:47+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"gouvernement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "3a28fa6c3a7997bf",
-"title": "Présidentielle 2027: pour la députée Danielle Simonnet, la volonté de LFI est de \"poursuivre l'esprit des purges\"",
-"link": "https://www.bfmtv.com/politique/direct-presidentielle-2027-a-bruxelles-emmanuel-macron-tacle-la-drole-d-arrogance-de-marine-le-pen-et-reagit-aux-propos-de-teddy-riner_LN-202611270192.html",
-"summary": "La campagne présidentielle continue de battre son plein au lendemain de la clôture du salon des maires entre déplacements de candidats et chasse aux parrainages.",
-"source": "BFMTV",
-"date": "2026-11-27T09:29:11+00:00",
-"added": "2026-11-27T09:54:14+00:00",
-"official": false,
-"also": [
-"LCP",
-"CNews"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"parlement",
-"partis",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Danielle Simonnet"
-},
-{
-"id": "d78dbe428ac1904d",
-"title": "Crèche polémique à Perpignan: \"Elle est une attraction pour ces Fêtes de fin d'année en centre-ville\", assure le maire RN Louis Aliot",
-"link": "https://www.bfmtv.com/politique/video-creche-polemique-a-perpignan-elle-est-une-attraction-pour-ces-fetes-de-fin-d-annee-en-centre-ville-assure-le-maire-rn-louis-aliot_VN-202611270429.html",
-"summary": "À Perpignan, le maire RN Louis Aliot a décidé de l'installation d'une crèche colossale sur la voie publique avec des santons de plusieurs mètres de haut.",
-"source": "BFMTV",
-"date": "2026-11-27T09:24:59+00:00",
-"added": "2026-11-27T09:54:14+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Louis Aliot"
-},
-{
-"id": "57700307d02f789b",
-"title": "Présidentielle 2027 : en cas de second tour entre Mélenchon et Le Pen, Benoît Payan annonce qu’il votera « sans problème » pour l’Insoumis",
-"link": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-en-cas-de-second-tour-entre-melenchon-et-le-pen-benoit-payan-annonce-quil-votera-sans-probleme-pour-linsoumis-27-11-2026-XUMI2DOVNVBGNEIQENV3IVV6P4.php",
-"summary": "",
-"source": "Le Parisien",
-"date": "2026-11-27T09:20:37+00:00",
-"added": "2026-11-27T09:54:14+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [
-"Citation",
-"Annonce"
-],
-"speaker": "Benoît Payan"
-},
-{
-"id": "6d5c5d0e1169b521",
-"title": "\"La pire arnaque de la vie politique française\": Bruno Le Maire appelle les électeurs à \"ne pas tomber dans le panneau du Rassemblement national\"",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/la-pire-arnaque-de-la-vie-politique-francaise-bruno-le-maire-appelle-a-les-electeurs-a-ne-pas-tomber-dans-le-panneau-du-rassemblement-national_AV-202611270414.html",
-"summary": "L'ancien ministre de l'Économie affirme sur BFMTV-RMC ce vendredi qu'en cas de second tour de l'élection présidentielle opposant Jean-Luc Mélenchon à Marine Le Pen, il votera blanc ou ne votera pas.",
-"source": "BFMTV",
-"date": "2026-11-27T09:01:34+00:00",
-"added": "2026-11-27T09:54:14+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"gouvernement",
-"partis",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Bruno Le Maire"
-},
-{
-"id": "017f2c4dfdc586c5",
-"title": "De Philippe à Zemmour en passant par Lisnard, la « révolution du bon sens » pave le chemin vers l’autoritarisme",
-"link": "https://www.humanite.fr/politique/bruno-retailleau/de-philippe-a-zemmour-en-passant-par-lisnard-la-revolution-du-bon-sens-pave-le-chemin-vers-lautoritarisme",
-"summary": "Dans Le Figaro Magazine de ce vendredi 27 novembre, David Lisnard lâche sans ciller : « Il faut que la souveraineté populaire maîtrise les conditions du peuplement », avant d’épingler ces « 87 % (de) regroupement familial, de l’immigration de peuplement ».",
-"source": "L'Humanité",
-"date": "2026-11-27T09:00:00+00:00",
-"added": "2026-11-27T11:43:54+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "edd79bf12b909b7a",
-"title": "Présidentielle 2027 : Gérald Darmanin appelle Edouard Philippe à présenter « un projet, une vision »",
-"link": "https://www.lemonde.fr/politique/article/2026/11/27/presidentielle-2027-gerald-darmanin-appelle-edouard-philippe-a-presenter-un-projet-une-vision_6815820_823448.html",
-"summary": "Le garde des sceaux, soutien du candidat Horizons, s’en est pris au candidat libéral David Lisnard, fustigeant le refus du maire de Cannes d’exprimer une préférence entre Edouard Philippe et la candidate de l’extrême droite, Marine Le Pen.",
-"source": "Le Monde",
-"date": "2026-11-27T08:51:22+00:00",
-"added": "2026-11-27T09:54:14+00:00",
-"official": false,
-"also": [
-"Libération",
-"Sud Ouest"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Gérald Darmanin"
-},
-{
-"id": "9907746454441ca7",
-"title": "Élection présidentielle: faut-il revoir le système des 500 parrainages d'élus?",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-election-presidentielle-faut-il-revoir-le-systeme-des-500-parrainages-d-elus_VN-202611270399.html",
-"summary": "Pour se présenter à l'élection présidentielle, 500 parrainages d'élus sont nécessaires. Ces signatures ne sont pas celles de citoyens ordinaires.",
-"source": "BFMTV",
-"date": "2026-11-27T08:44:23+00:00",
-"added": "2026-11-27T09:54:14+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "68454a54b59ac21e",
-"title": "Présidentielle 2027 : David Lisnard «n’est plus dans mon espace politique», déclare Gérald Darmanin",
-"link": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-david-lisnard-n-est-plus-dans-mon-espace-politique-declare-gerald-darmanin-20261127",
-"summary": "Pour sauvegarder un article vous devez être connecté, vous pourrez ainsi les consulter sur tous vos appareils.",
-"source": "Le Figaro",
-"date": "2026-11-27T08:36:14+00:00",
-"added": "2026-11-27T09:54:14+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Gérald Darmanin"
-},
-{
-"id": "6657b17056a9f0fd",
-"title": "Négociations annuelles entre la grande distribution et l'industrie agroalimentaire : \"Le sujet des prix ne peut pas devenir une guerre contre nos producteurs\", avertit la ministre de l'Agriculture",
-"link": "https://www.franceinfo.fr/politique/negociations-annuelles-entre-la-grande-distribution-et-l-industrie-agroalimentaire-le-sujet-des-prix-ne-peut-pas-devenir-une-guerre-contre-nos-producteurs-avertit-la-ministre-de-l-agriculture_8302668.html#xtor=RSS-3-%5Bpolitique%5D",
-"summary": "Invitée des \"4 Vérités\" vendredi 27 novembre, la ministre Annie Genevard s'est exprimée en amont du lancement, mardi 1er décembre, des négociations commerciales annuelles qui fixeront les prix dans les rayons pour les mois à venir.",
-"source": "franceinfo",
-"date": "2026-11-27T08:30:53+00:00",
-"added": "2026-11-27T09:54:14+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"matinales",
-"gouvernement"
-],
-"natures": [
-"Citation"
-],
-"speaker": ""
-},
-{
-"id": "84821a3c47d9a0b9",
-"title": "Entre Emmanuel Macron et les maires, une décennie de défiance",
-"link": "https://www.lemonde.fr/politique/article/2026/11/27/entre-emmanuel-macron-et-les-maires-une-decennie-de-defiance_6815818_823448.html",
-"summary": "En clôture du congrès des maires, Sébastien Lecornu a délaissé le traditionnel discours aux élus pour un débat télévisé avec le président de l’Association des maires de France, David Lisnard, et le président du Sénat, Gérard Larcher.",
-"source": "Le Monde",
-"date": "2026-11-27T08:30:03+00:00",
-"added": "2026-11-27T09:54:14+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"parlement",
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "6af3ee163d594dc5",
-"title": "Perpignan : « Ca fait parler…» La mairie RN installe des statues XXL de la Nativité et suscite des réactions contrastée",
-"link": "https://www.20minutes.fr/politique/4266190-20261127-perpignan-ca-fait-parler-mairie-rn-installe-statues-xxl-nativite-suscite-diverses-reactions?at_medium=display&at_campaign=149",
-"summary": "Des personnages XXL qui font beaucoup jaser à Perpignan. La mairie RN a choisi d’ériger sur une place de la ville trois statues géantes de l’enfant-Jésus et de ses parents Marie et Joseph.",
-"source": "20 Minutes",
-"date": "2026-11-27T08:26:24+00:00",
-"added": "2026-11-27T09:54:14+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "2db2a59b59ddcab6",
-"title": "Mairie de Limoges incendiée : un député LFI de Haute-Vienne demande à l'Etat de prendre en charge à 100% la restauration du bâtiment",
-"link": "https://www.franceinfo.fr/societe/mobilisation-du-17-octobre/mairie-de-limoges-incendiee-un-depute-lfi-de-haute-vienne-demande-a-l-etat-de-prendre-en-charge-a-100-la-restauration-du-batiment_8302698.html",
-"summary": "Activez les notifications franceinfo et ne manquez rien de l’actualité\nVous pouvez changer d’avis à tout moment dans les réglages de votre navigateur.",
-"source": "franceinfo",
-"date": "2026-11-27T08:25:47+00:00",
-"added": "2026-11-27T09:54:14+00:00",
-"official": false,
-"also": [],
-"base": [
-"matinales"
-],
-"filtered": true,
-"topics": [
-"matinales",
-"parlement",
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "da876ee95e027faf",
-"title": "Ukraine, accusations contre Jordan Bardella... Le \"8h30 franceinfo\" de Manon Aubry",
-"link": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/ukraine-accusations-contre-jordan-bardella-le-8h30-franceinfo-de-manon-aubry_8280272.html#xtor=RSS-3-%5Bpolitique%5D",
-"summary": "Activez les notifications franceinfo et ne manquez rien de l’actualité\nVous pouvez changer d’avis à tout moment dans les réglages de votre navigateur.",
-"source": "franceinfo",
-"date": "2026-11-27T08:25:01+00:00",
-"added": "2026-11-27T09:54:14+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"matinales",
-"partis"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Manon Aubry"
 }
 ]
