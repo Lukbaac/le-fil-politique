@@ -1,5 +1,113 @@
 [
 {
+"id": "47eab2ba3ba96726",
+"title": "Présidentielle 2027 : avant sa visite à Rome avec Giorgia Meloni, Marine Le Pen affirme partager sa vision d’une “Europe des Nations”",
+"link": "https://www.sudouest.fr/politique/marine-le-pen/presidentielle-2027-avant-sa-visite-a-rome-avec-giorgia-meloni-marine-le-pen-affirme-partager-sa-vision-d-une-europe-des-nations-31777840.php",
+"summary": "",
+"source": "Sud Ouest",
+"date": "2026-12-04T06:42:02+00:00",
+"added": "2026-12-04T06:44:35+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Marine Le Pen"
+},
+{
+"id": "b9e71a9044c7e8db",
+"title": "EDITO. Jean-Luc Mélenchon veut \"tout conflictualiser\" dans la société : jusqu'au repas de Noël ?",
+"link": "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-jean-luc-melenchon-veut-tout-conflictualiser-dans-la-societe-jusqu-au-repas-de-noel_8290994.html#xtor=RSS-3-%5Bpolitique%5D",
+"summary": "La France insoumise incite ses jeunes électeurs à profiter des vacances de fin d'année pour convaincre leurs aînés, quitte à jouer le chantage affectif.",
+"source": "franceinfo",
+"date": "2026-12-04T06:30:49+00:00",
+"added": "2026-12-04T06:44:35+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Jean-Luc Mélenchon"
+},
+{
+"id": "98b76c7a1b036318",
+"title": "Présidentielle 2027 : « Je ferai tout pour éviter que le Rassemblement national soit à la tête du pays », dit le président de la Martinique",
+"link": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-je-ferai-tout-pour-eviter-que-le-rassemblement-national-soit-a-la-tete-du-pays-dit-le-president-de-la-martinique-65e55f2e-ef1c-11f1-abac-4b71c6510ef6",
+"summary": "",
+"source": "Ouest-France",
+"date": "2026-12-04T06:30:44+00:00",
+"added": "2026-12-04T06:44:35+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": ""
+},
+{
+"id": "3cf64f5d7b9e7d79",
+"title": "Dans une lettre au Premier ministre, les sénateurs socialistes enjoignent le gouvernement à « renouer avec la promesse républicaine d’égalité des chances »",
+"link": "https://www.publicsenat.fr/actualites/politique/dans-une-lettre-au-premier-ministre-les-senateurs-socialistes-enjoignent-le-gouvernement-a-renouer-avec-la-promesse-republicaine-degalite-des-chances",
+"summary": "À quelques heures de l’examen du budget de l’Éducation nationale, les sénateurs socialistes appellent le Premier ministre à être « à la hauteur des attentes de la jeunesse ».",
+"source": "Public Sénat",
+"date": "2026-12-04T06:30:00+00:00",
+"added": "2026-12-04T06:44:35+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"gouvernement",
+"parlement",
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "038261d8bd9e8587",
+"title": "Jordan Bardella agressé en Guadeloupe : «Le préfet nous a laissés dans cette situation pendant 45 minutes, avec nos voitures encerclées par les militants», témoigne ce député du RN",
+"link": "https://www.cnews.fr/france/2026-12-04/jordan-bardella-agresse-en-guadeloupe-le-prefet-nous-laisses-dans-cette-situation",
+"summary": "«Le préfet nous a laissés dans cette situation pendant 45 minutes, avec nos voitures encerclées par les militants», a témoigné Yoann Gilet, député du RN, ce vendredi matin sur CNEWS après l'agression de Jordan Bardella en Guadeloupe.",
+"source": "CNews",
+"date": "2026-12-04T06:24:27+00:00",
+"added": "2026-12-04T06:44:35+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"parlement",
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "2962652523f10d07",
 "title": "Présidentielle 2027 : candidats, déclarations… Le programme de cette journée",
 "link": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
@@ -30,7 +138,9 @@
 "also": [
 "Le Figaro",
 "RTL",
-"Le Parisien"
+"Le Parisien",
+"RMC",
+"Nice-Matin"
 ],
 "base": [],
 "filtered": true,
@@ -92,7 +202,11 @@
 "date": "2026-12-04T06:13:36+00:00",
 "added": "2026-12-04T06:21:35+00:00",
 "official": false,
-"also": [],
+"also": [
+"Le Monde",
+"Ouest-France",
+"CNews"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -178,6 +292,26 @@
 "topics": [
 "partis",
 "presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "f03948524854f9ac",
+"title": "Raffarin, Villepin, Mélenchon… ces “Français pandas” qui flirtent avec la Chine de Xi Jinping",
+"link": "https://www.nouvelobs.com/monde/20261204.OBS133444/raffarin-villepin-melenchon-ces-francais-pandas-qui-flirtent-avec-la-chine-de-xi-jinping.html",
+"summary": "",
+"source": "Le Nouvel Obs",
+"date": "2026-12-04T06:00:10+00:00",
+"added": "2026-12-04T06:44:35+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
 ],
 "natures": [],
 "speaker": ""
@@ -808,7 +942,10 @@
 "date": "2026-12-03T20:36:00+00:00",
 "added": "2026-12-04T06:21:35+00:00",
 "official": false,
-"also": [],
+"also": [
+"Le Parisien",
+"Le Figaro"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -1833,6 +1970,25 @@
 "speaker": ""
 },
 {
+"id": "e6c180f824bf42cb",
+"title": "Bruno Retailleau",
+"link": "https://www.bfmtv.com/politique/gouvernement/bruno-retailleau_DN-202410030418.html",
+"summary": "Bruno Retailleau est le candidat des Républicains pour l'élection présidentielle de 2027. Avant cela, il a notamment été nommé ministre de l’Intérieur du gouvernement de Michel Barnier le 22 septembre 2024.",
+"source": "BFMTV",
+"date": "2026-12-03T17:36:50+00:00",
+"added": "2026-12-04T06:44:35+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"gouvernement",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "51e2584f5df6c1d9",
 "title": "Présidentielle: Gérard Larcher a réuni les cadres des Républicains alors que la campagne de Bruno Retailleau a \"du mal à décoller\"",
 "link": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-gerard-larcher-a-reuni-les-cadres-des-republicains-alors-que-la-campagne-de-bruno-retailleau-a-du-mal-a-decoller_AN-202612030737.html",
@@ -2073,7 +2229,8 @@
 "also": [
 "franceinfo",
 "Libération",
-"BFMTV"
+"BFMTV",
+"Franceinfo"
 ],
 "base": [],
 "filtered": true,
@@ -4585,6 +4742,26 @@
 "speaker": ""
 },
 {
+"id": "0a85f9e14d4f80e0",
+"title": "Bardella en Guadeloupe : le RN fait campagne sur l'eau, la vie chère et l'insécurité",
+"link": "https://www.france24.com/fr/info-en-continu/20261203-bardella-en-guadeloupe-le-rn-fait-campagne-sur-l-eau-la-vie-ch%C3%A8re-et-l-ins%C3%A9curit%C3%A9",
+"summary": "",
+"source": "France 24",
+"date": "2026-12-03T09:33:28+00:00",
+"added": "2026-12-04T06:44:35+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "937715d81c6383b0",
 "title": "\"Ça, c'est pour quand on reviendra\" : à cinq mois de la fin de son mandat, Emmanuel Macron se prépare à l'après-Élysée… avec 2032 déjà dans le viseur",
 "link": "https://www.rtl.fr/actu/politique/ca-c-est-pour-quand-on-reviendra-a-cinq-mois-de-la-fin-de-son-mandat-emmanuel-macron-se-prepare-a-l-apres-elysee-avec-2032-deja-dans-le-viseur-7900703285",
@@ -7066,6 +7243,27 @@
 "speaker": ""
 },
 {
+"id": "188b2ea6d759e489",
+"title": "David Lisnard redonne des couleurs à l'OAT",
+"link": "https://www.lesechos.fr/finance-marches/marches-financiers/david-lisnard-redonne-des-couleurs-a-loat-2265847",
+"summary": "",
+"source": "Les Echos",
+"date": "2026-12-02T17:14:33+00:00",
+"added": "2026-12-04T06:44:35+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "5945011e15b47475",
 "title": "Mélenchon-Glucksmann : le choc de deux générations d'électeurs de gauche",
 "link": "https://www.lesechos.fr/elections/presidentielle/melenchon-glucksmann-le-choc-de-deux-generations-delecteurs-de-gauche-2265845",
@@ -7127,6 +7325,27 @@
 "speaker": ""
 },
 {
+"id": "1f84aa1dfd9c0982",
+"title": "Cotes d’avenir des personnalités politiques : David Lisnard confirme son incroyable percée, Édouard Philippe poursuit son décrochage",
+"link": "https://www.lefigaro.fr/elections/presidentielles/sondages/cotes-d-avenir-des-personnalites-politiques-david-lisnard-confirme-son-incroyable-percee-edouard-philippe-poursuit-son-decrochage-20261202",
+"summary": "Pour sauvegarder un article vous devez être connecté, vous pourrez ainsi les consulter sur tous vos appareils.",
+"source": "Le Figaro",
+"date": "2026-12-02T17:00:00+00:00",
+"added": "2026-12-04T06:44:35+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": "David Lisnard"
+},
+{
 "id": "d23ff3199b7a4a49",
 "title": "La proposition de loi RN-UDR sur les peines planchers rejetée en commission au Sénat",
 "link": "https://www.publicsenat.fr/actualites/societe/la-proposition-de-loi-rn-udr-sur-les-peines-planchers-rejetee-en-commission-au-senat",
@@ -7165,6 +7384,24 @@
 "Citation"
 ],
 "speaker": "Alexandre Portier"
+},
+{
+"id": "b42908229c57e60e",
+"title": "Marine Tondelier et Jean-Luc Mélenchon balaient les premiers soupçons sur le non-respect de leur accord de coalition",
+"link": "https://www.lefigaro.fr/politique/marine-tondelier-et-jean-luc-melenchon-balaient-les-premiers-soupcons-sur-le-non-respect-de-l-accord-de-coalition-20261202",
+"summary": "La secrétaire nationale des Écologistes se félicite d’une publication de Jean-Luc Mélenchon, dans laquelle il dit être «personnellement engagé par l’accord, au mot près».",
+"source": "Le Figaro",
+"date": "2026-12-02T16:46:40+00:00",
+"added": "2026-12-04T06:44:35+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
 },
 {
 "id": "78d8db0cae217fbe",
@@ -7513,6 +7750,27 @@
 "Citation"
 ],
 "speaker": "Emmanuel Macron"
+},
+{
+"id": "faa6b946919f99e6",
+"title": "Se fier aux sondages de janvier ? Ces deux précédents dont la droite devrait se souvenir",
+"link": "https://www.huffingtonpost.fr/politique/article/se-fier-aux-sondages-de-la-presidentielle-pour-choisir-en-janvier-ces-precedents-que-la-droite-devrait-prendre-en-compte_368365.html",
+"summary": "L’organisation d’une primaire de la droite avant 2027 tient de plus en plus du fantasme. À quatre mois et demi du premier tour, le dîner organisé par Gérard Larcher n’a permis aucune avancée sur la désignation d’un candidat unique, chacun campant sur ses positions.",
+"source": "Le HuffPost",
+"date": "2026-12-02T15:15:07+00:00",
+"added": "2026-12-04T06:44:35+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"parlement",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
 },
 {
 "id": "ef4028f473b15077",
@@ -8357,7 +8615,8 @@
 "Le Bien Public",
 "L'Est Républicain",
 "La Voix du Nord",
-"TF1 Info"
+"TF1 Info",
+"Franceinfo"
 ],
 "base": [],
 "filtered": true,
@@ -9020,6 +9279,25 @@
 "filtered": true,
 "topics": [
 "presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "f05b1ae36c1d08c9",
+"title": "Patrick Sébastien l’assure, des membres de LFI ont voulu interdire certains de ses spectacles",
+"link": "https://www.20minutes.fr/politique/4267316-20261202-patrick-sebastien-assure-membres-lfi-voulu-interdire-certains-spectacles?at_medium=display&at_campaign=149",
+"summary": "Invité ce mardi soir sur le plateau de BFM TV pour participer à l’émission 100 % Mabrouk, Patrick Sébastien s’est exprimé sur la situation politique en France.",
+"source": "20 Minutes",
+"date": "2026-12-02T10:48:59+00:00",
+"added": "2026-12-04T06:44:35+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"matinales",
+"partis"
 ],
 "natures": [],
 "speaker": ""
@@ -9769,6 +10047,26 @@
 "Citation"
 ],
 "speaker": "Gérard Larcher"
+},
+{
+"id": "726e6a96082f775c",
+"title": "Présidentielle 2027 : Christophe Barbier décrypte sur LCI la dynamique de la \"fusée Lisnard\"",
+"link": "https://www.tf1info.fr/politique/elections/presidentielle/video-presidentielle-2027-christophe-barbier-decrypte-la-dynamique-de-la-fusee-lisnard-en-course-pour-atteindre-le-second-tour-2479397.html",
+"summary": "David Lisnard est bien dans la course pour une qualification au second tour de l'élection présidentielle. Le maire de Cannes n'en finit plus de monter dans les sondages, comme le montre le dernier baromètre Ifop-Fiducial pour LCI, Le Figaro et Sud Radio sur les intentions de vote.",
+"source": "TF1 Info",
+"date": "2026-12-02T09:20:36+00:00",
+"added": "2026-12-04T06:44:35+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
 },
 {
 "id": "0823648673840f4a",
@@ -11019,6 +11317,26 @@
 "speaker": ""
 },
 {
+"id": "38b24e63005ae83a",
+"title": "À suivre Loïc de la Mornais : David Lisnard devance Jean-Luc Mélenchon dans un sondage de la présidentielle 2027",
+"link": "https://www.franceinfo.fr/politique/david-lisnard/a-suivre-loic-de-la-mornais-david-lisnard-devance-jean-luc-melenchon-dans-un-sondage-de-la-presidentielle-2027_8310570.html",
+"summary": "Activez les notifications franceinfo et ne manquez rien de l’actualité\nVous pouvez changer d’avis à tout moment dans les réglages de votre navigateur.",
+"source": "franceinfo",
+"date": "2026-12-02T05:54:16+00:00",
+"added": "2026-12-04T06:44:35+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "2071b8e9a251be9e",
 "title": "\"Je pense que la primaire ne se fera pas\" : pourquoi la droite et le centre restent dans l'impasse pour la présidentielle 2027",
 "link": "https://www.rtl.fr/actu/politique/je-pense-que-la-primaire-ne-se-fera-pas-pourquoi-la-droite-et-le-centre-restent-dans-l-impasse-pour-la-presidentielle-2027-7900702709",
@@ -12236,7 +12554,8 @@
 "franceinfo",
 "Valeurs actuelles",
 "Euronews",
-"Le Télégramme"
+"Le Télégramme",
+"Franceinfo"
 ],
 "base": [
 "presidentielle"
@@ -13751,6 +14070,24 @@
 "speaker": "Bruno Retailleau"
 },
 {
+"id": "c02ec8a9ff8bef97",
+"title": "Nicolas Sarkozy : une condamnation moins sévère sur le plan pénal mais plus dure sur le plan moral",
+"link": "https://www.lefigaro.fr/actualite-france/nicolas-sarkozy-une-condamnation-moins-severe-sur-le-plan-penal-mais-intraitable-sur-le-plan-moral-20261130",
+"summary": "DÉCRYPTAGE - L’ancien président de la République a à nouveau été condamné, lundi, à 5 ans de prison ferme pour « association de malfaiteurs » dans l’affaire du financement libyen.",
+"source": "Le Figaro",
+"date": "2026-12-01T15:11:27+00:00",
+"added": "2026-12-04T06:44:35+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "b6899db731ca4505",
 "title": "David Lisnard: \"Il faut que l'État revienne à un rôle, non pas de planification, mais pour créer l'agilité du tourisme, qu'il nous laisse investir\"",
 "link": "https://www.bfmtv.com/politique/elections/presidentielle/video-david-lisnard-il-faut-que-l-etat-revienne-a-un-role-non-pas-de-planification-mais-pour-creer-l-agilite-du-tourisme-qu-il-nous-laisse-investir_VN-202612010621.html",
@@ -14579,6 +14916,25 @@
 "filtered": true,
 "topics": [
 "partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "3a08c3f71128dd3b",
+"title": "\"Je n’ai jamais interféré dans la vie politique américaine\": le message d’Emmanuel Macron à Donald Trump",
+"link": "https://lcp.fr/actualites/je-n-ai-jamais-interfere-dans-la-vie-politique-americaine-le-message-d-emmanuel-macron-a",
+"summary": "Dans une interview donnée à Politico, diffusée le 1 er décembre, le président Emmanuel Macron charge Donald Trump pour son ingérence dans la politique française, à six mois de l'élection présidentielle.",
+"source": "LCP",
+"date": "2026-12-01T12:31:52+00:00",
+"added": "2026-12-04T06:44:35+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"presidentielle"
 ],
 "natures": [],
 "speaker": ""
@@ -16381,6 +16737,27 @@
 "speaker": "David Lisnard"
 },
 {
+"id": "a436aea57078c7eb",
+"title": "Le député Eric Bothorel proposé à la tête de l'Arcep par Emmanuel Macron",
+"link": "https://lcp.fr/actualites/le-depute-eric-bothorel-propose-a-la-tete-de-l-arcep-par-emmanuel-macron-446149",
+"summary": "Le député des Côtes-d'Armor Eric Bothorel (apparenté Ensemble pour la République) est proposé par Emmanuel Macron pour prendre la tête de l'Autorité de régulation des communications électroniques, des postes et de la distribution de la presse (ARCEP).",
+"source": "LCP",
+"date": "2026-12-01T07:48:01+00:00",
+"added": "2026-12-04T06:44:35+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"parlement"
+],
+"natures": [
+"Annonce"
+],
+"speaker": ""
+},
+{
 "id": "290066668ad39642",
 "title": "Présidentielle 2027 : «Je crois dans le génie français et jusqu’au bout, je me battrai pour le défendre», assure Fabien Roussel",
 "link": "https://www.europe1.fr/politique/presidentielle-2027-je-crois-dans-le-genie-francais-et-jusquau-bout-je-me-battrai-pour-le-defendre-assure-fabien-roussel-1248349",
@@ -16901,111 +17278,5 @@
 ],
 "natures": [],
 "speaker": "Emmanuel Macron"
-},
-{
-"id": "3c02c4a4fbd1b03c",
-"title": "\"Ça va juste plonger des personnes dans la misère\" : des milliers de personnes handicapées privées de 600 euros de revenu par mois",
-"link": "https://www.franceinfo.fr/sante/handicap/ca-va-juste-plonger-des-personnes-dans-la-misere-des-milliers-de-personnes-handicapees-privees-de-600-euros-de-revenu-par-mois_8307357.html#xtor=RSS-3-%5Bpolitique%5D",
-"summary": "Le Sénat vient de rejeter la prolongation du cumul de deux allocations, AAH et l'ASS, privant environ 8 000 personnes de 600 euros par mois, avec des conséquences très concrètes pour les allocataires concernés.",
-"source": "franceinfo",
-"date": "2026-12-01T06:42:39+00:00",
-"added": "2026-12-01T07:52:18+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"parlement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "1b2bc794db92563f",
-"title": "Brav-M, Canon français, médias... Ce que Jean-Luc Mélenchon veut interdire une fois installé à l’Élysée",
-"link": "https://www.europe1.fr/politique/brav-m-canon-francais-medias-ce-que-jean-luc-melenchon-veut-interdire-une-fois-installe-a-lelysee-1248082",
-"summary": "Il est en tête des sondages à gauche et même qualifié pour le second tour dans toutes les configurations possibles.",
-"source": "Europe 1",
-"date": "2026-12-01T06:42:01+00:00",
-"added": "2026-12-01T07:52:18+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"elysee",
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": "Jean-Luc Mélenchon"
-},
-{
-"id": "c2f17d4c4ecb0300",
-"title": "\"Couscous de la République\" ou \"pot de la liberté\": Raphaël Glucksmann prône des \"banquets festifs\" en réponse à \"l'entreprise idéologique\" derrière le Canon Français",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/couscous-de-la-republique-ou-pot-de-la-liberte-raphael-glucksmann-prone-des-banquets-festifs-en-reponse-a-l-entreprise-ideologique-derriere-le-canon-francais_AV-202612010191.html",
-"summary": "Le candidat social-démocrate prône \"la célébration de nos valeurs\" et appelle à ne pas être \"naïf\" face à \"l'entreprise idéologique\" que représenteraient les banquets du Canon français.",
-"source": "BFMTV",
-"date": "2026-12-01T06:33:51+00:00",
-"added": "2026-12-01T07:52:18+00:00",
-"official": false,
-"also": [
-"Midi Libre"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Raphaël Glucksmann"
-},
-{
-"id": "76bc893c7c1f1376",
-"title": "[Podcasts] Demanche pirate le Face à Face : Éric Ciotti - 01/12",
-"link": "https://rmc.bfmtv.com/replay-emissions/apolline-matin/demanche-pirate-le-face-a-face-eric-ciotti-01-12_EN-202612010187.html",
-"summary": "Tous les matins, Arnaud Demanche pirate le Face à Face. L'humoriste anticipe et détourne l'interview à venir de l'invité politique d'Apolline de Malherbe.",
-"source": "RMC",
-"date": "2026-12-01T06:30:57+00:00",
-"added": "2026-12-01T07:52:18+00:00",
-"official": false,
-"also": [],
-"base": [
-"matinales"
-],
-"filtered": true,
-"topics": [
-"matinales",
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "b94cff4502483d1d",
-"title": "La condamnation de Nicolas Sarkozy est \"évidemment très lourde, mais il faut respecter l'État de droit\", réagit Jordan Bardella",
-"link": "https://www.franceinfo.fr/politique/la-condamnation-de-nicolas-sarkozy-est-evidemment-tres-lourde-mais-il-faut-respecter-l-etat-de-droit-reagit-jordan-bardella_8308041.html#xtor=RSS-3-%5Bpolitique%5D",
-"summary": "Le président du Rassemblement national commente, au micro de franceinfo, la condamnation de l'ex-Président de la République pour association de malfaiteur.",
-"source": "franceinfo",
-"date": "2026-12-01T06:26:07+00:00",
-"added": "2026-12-01T07:52:18+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"matinales",
-"elysee",
-"partis"
-],
-"natures": [
-"Citation",
-"Réaction"
-],
-"speaker": "Jordan Bardella"
 }
 ]
