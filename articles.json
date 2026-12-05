@@ -1,5 +1,356 @@
 [
 {
+"id": "eb6aeaea8d8d7556",
+"title": "Présidentielle 2027 : jets d’œufs et projectiles, Éric Zemmour chassé par des manifestants à Amiens, il se réfugie dans une cathédrale",
+"link": "https://www.midilibre.fr/2026/12/05/presidentielle-2027-jets-doeufs-et-projectiles-eric-zemmour-chasse-par-des-manifestants-a-amiens-il-se-refugie-dans-une-cathedrale-13688358.php",
+"summary": "Éric Zemmour a écourté ce samedi 5 décembre sa visite au marché de Noël d’Amiens, visé par des slogans hostiles et des jets de projectiles, a constaté l’AFP.",
+"source": "Midi Libre",
+"date": "2026-12-05T17:28:00+00:00",
+"added": "2026-12-05T17:36:53+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "5c7613d4b6695124",
+"title": "\"Il faut s'ouvrir sans se dénaturer\" : au Havre, les partisans de Jean-Luc Mélenchon espèrent que le ralliement s'imposera largement à gauche avant la présidentielle",
+"link": "https://www.franceinfo.fr/elections/il-faut-s-ouvrir-sans-se-denaturer-au-havre-les-partisans-de-jean-luc-melenchon-esperent-que-le-ralliement-s-imposera-largement-a-gauche-avant-la-presidentielle_8316252.html#xtor=RSS-3-%5Bpolitique%5D",
+"summary": "Après avoir reçu le soutien des députés communistes et du parti Génération.s, La France insoumise a conclu un protocole d'accord avec Les Ecologistes.",
+"source": "franceinfo",
+"date": "2026-12-05T17:24:47+00:00",
+"added": "2026-12-05T17:36:53+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"parlement",
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "e882cdcd062ae05f",
+"title": "Au Havre, Jean-Luc Mélenchon appelle ses électeurs à \"entrer en état d'alerte électoral\"",
+"link": "https://www.franceinfo.fr/elections/au-havre-jean-luc-melenchon-appelle-ses-electeurs-a-entrer-en-etat-d-alerte-electoral_8316417.html",
+"summary": "Activez les notifications franceinfo et ne manquez rien de l’actualité\nVous pouvez changer d’avis à tout moment dans les réglages de votre navigateur.",
+"source": "franceinfo",
+"date": "2026-12-05T17:18:52+00:00",
+"added": "2026-12-05T17:36:53+00:00",
+"official": false,
+"also": [
+"Midi Libre"
+],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Jean-Luc Mélenchon"
+},
+{
+"id": "1b01cd00a82d0157",
+"title": "Eric Zemmour, chahuté à Amiens, trouve refuge dans la cathédrale",
+"link": "https://www.liberation.fr/politique/elections/eric-zemmour-chahute-a-amiens-trouve-refuge-dans-la-cathedrale-20261205_BGOYFSQ63RDKFMDP5JFXNP53MY/",
+"summary": "Le candidat d’extrême droite a été pris à partie par plusieurs dizaines de manifestants, ce samedi 5 décembre, à proximité du célèbre édifice religieux.",
+"source": "Libération",
+"date": "2026-12-05T17:09:37+00:00",
+"added": "2026-12-05T17:36:53+00:00",
+"official": false,
+"also": [
+"Ouest-France",
+"Le Télégramme"
+],
+"base": [],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "804c46389e8b8e00",
+"title": "Présidentielle: Jean-Luc Mélenchon estime \"qu'il fait bon d'être bousculé par les siens\", après l'appel de Mathilde Panot à convaincre les grands-parents de voter LFI",
+"link": "https://www.bfmtv.com/politique/la-france-insoumise/presidentielle-jean-luc-melenchon-estime-qu-il-fait-bon-d-etre-bouscule-par-les-siens-apres-l-appel-de-mathilde-panot-a-convaincre-les-grands-parents-de-voter-lfi_AV-202612050349.html",
+"summary": "Jean-Luc Mélenchon a évoqué, ce samedi lors d'un meeting au Havre (Seine-Maritime), la polémique autour des propos de Mathilde Panot sur le fait de convaincre les grands-parents de voter LFI à la présidentielle.",
+"source": "BFMTV",
+"date": "2026-12-05T17:06:47+00:00",
+"added": "2026-12-05T17:36:53+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Jean-Luc Mélenchon"
+},
+{
+"id": "1dd113a180151a75",
+"title": "« Il a fallu prendre le temps » : Raphaël Glucksmann, un meeting pour (vraiment) lancer sa campagne",
+"link": "https://www.lepoint.fr/politique/il-a-fallu-prendre-le-temps-raphael-glucksmann-un-meeting-pour-vraiment-lancer-sa-campagne-YAZSYZLN4FEBNJCTDN4SKIA2EM/",
+"summary": "",
+"source": "Le Point",
+"date": "2026-12-05T17:00:00+00:00",
+"added": "2026-12-05T17:36:53+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [
+"Discours"
+],
+"speaker": ""
+},
+{
+"id": "d737297b5673b749",
+"title": "« Jésus est antifasciste » : œufs, projectiles… Éric Zemmour chahuté lors d’un déplacement à Amiens",
+"link": "https://www.leparisien.fr/elections/presidentielle/jesus-est-antifasciste-oeufs-projectiles-eric-zemmour-chahute-lors-dun-deplacement-a-amiens-05-12-2026-FVFWUJGD7NARRHFBKAGIWXMHIA.php",
+"summary": "",
+"source": "Le Parisien",
+"date": "2026-12-05T16:52:12+00:00",
+"added": "2026-12-05T17:36:53+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "01901db5ee74b442",
+"title": "Présidentielle 2027 : Le candidat d’extrême droite Éric Zemmour, chahuté au marché de Noël d’Amiens, écourte sa visite",
+"link": "https://www.20minutes.fr/politique/4268071-20261205-presidentielle-2027-candidat-extreme-droite-eric-zemmour-chahute-marche-noel-amiens-ecourte-visite?at_medium=display&at_campaign=149",
+"summary": "Il a dû faire demi-tour. En déplacement au marché de Noël d’Amiens samedi, le candidat Reconquête à la présidentielle Éric Zemmour a dû écourter sa visite, ciblé par des slogans hostiles et des jets de projectiles, a constaté un correspondant de l’AFP.",
+"source": "20 Minutes",
+"date": "2026-12-05T16:51:43+00:00",
+"added": "2026-12-05T17:36:53+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "b7571761c1a99e9f",
+"title": "Jean-Luc Mélenchon, en meeting au Havre, estime qu'il y a un \"alignement entre Marine Le Pen et David Lisnard\"",
+"link": "https://www.franceinfo.fr/politique/melenchon/jean-luc-melenchon-en-meeting-au-havre-estime-qu-il-y-a-un-alignement-entre-marine-le-pen-et-david-lisnard_8316354.html#xtor=RSS-3-%5Bpolitique%5D",
+"summary": "Le tribun a aussi appelé à \"élargir\" la \"base électorale\" de La France insoumise, alors que certains sondages le montrent menacé par le candidat de droite libérale pour une qualification au second tour.",
+"source": "franceinfo",
+"date": "2026-12-05T16:36:18+00:00",
+"added": "2026-12-05T17:36:53+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [
+"Citation",
+"Discours"
+],
+"speaker": "Jean-Luc Mélenchon"
+},
+{
+"id": "03d83a8fdc566af1",
+"title": "\"Nous allons guérir le pays à coups de démocratie à la place de l'autorité absolue\", déclare Jean-Luc Mélenchon, candidat LFI à la présidentielle",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-nous-allons-guerir-le-pays-a-coups-de-democratie-a-la-place-de-l-autorite-absolue-declare-jean-luc-melenchon-candidat-lfi-a-la-presidentielle_VN-202612050338.html",
+"summary": "Jean-Luc Mélenchon tient ce samedi un nouveau meeting au Havre, ville dirigée par un autre candidat à la présidentielle, Édouard Philippe.",
+"source": "BFMTV",
+"date": "2026-12-05T16:31:46+00:00",
+"added": "2026-12-05T17:36:53+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Jean-Luc Mélenchon"
+},
+{
+"id": "cf42f31cd13bfd45",
+"title": "Travail, nucléaire, Trappes: la prise de parole de Jean-Luc Mélenchon, candidat LFI à la présidentielle",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-travail-nucleaire-trappes-la-prise-de-parole-de-jean-luc-melenchon-candidat-lfi-a-la-presidentielle_VN-202612050356.html",
+"summary": "Jean-Luc Mélenchon a tenu ce samedi un nouveau meeting au Havre, ville dirigée par un autre candidat à la présidentielle, Édouard Philippe.",
+"source": "BFMTV",
+"date": "2026-12-05T16:20:18+00:00",
+"added": "2026-12-05T17:36:53+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "5bbeba046d2dda17",
+"title": "«Ces gens détruisent tout» : au Havre, Jean-Luc Mélenchon snobe Édouard Philippe et charge David Lisnard",
+"link": "https://www.lefigaro.fr/elections/presidentielles/ces-gens-detruisent-tout-au-havre-jean-luc-melenchon-snobe-edouard-philippe-et-charge-david-lisnard-20261205",
+"summary": "Pour sauvegarder un article vous devez être connecté, vous pourrez ainsi les consulter sur tous vos appareils.",
+"source": "Le Figaro",
+"date": "2026-12-05T16:20:13+00:00",
+"added": "2026-12-05T17:36:53+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [
+"Citation"
+],
+"speaker": "David Lisnard"
+},
+{
+"id": "9c9159fb3c789bae",
+"title": "« Tous les droitards ne sont pas des fachos » : Jean-Luc Mélenchon appelle « ceux qui ne sont pas de (son) bord » à ne pas s’allier à Marine Le Pen",
+"link": "https://www.leparisien.fr/elections/presidentielle/tous-les-droitards-ne-sont-pas-des-fachos-jean-luc-melenchon-appelle-ceux-qui-ne-sont-pas-de-son-bord-a-ne-pas-sallier-a-marine-le-pen-05-12-2026-2YZ4OG7MEZGE3DKDAT5NBEAACE.php",
+"summary": "",
+"source": "Le Parisien",
+"date": "2026-12-05T16:12:08+00:00",
+"added": "2026-12-05T17:36:53+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Jean-Luc Mélenchon"
+},
+{
+"id": "4f65d279961b850d",
+"title": "Face à \"une France en récession\", Jean-Luc Mélenchon, candidat LFI à l'élection présidentielle, \"veut relancer une consommation populaire”",
+"link": "https://www.bfmtv.com/politique/la-france-insoumise/video-face-a-une-france-en-recession-jean-luc-melenchon-candidat-lfi-a-l-election-presidentielle-veut-relancer-une-consommation-populaire_VN-202612050331.html",
+"summary": "Après une démonstration de force au Bourget le mois dernier (20.000 spectateurs), Jean-Luc Mélenchon met le cap sur la Normandie pour un nouveau meeting.",
+"source": "BFMTV",
+"date": "2026-12-05T16:09:21+00:00",
+"added": "2026-12-05T17:36:53+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "c81a778e06a2c91f",
+"title": "\"On est au seuil d’une guerre généralisée\", observe Jean-Luc Mélenchon, candidat LFI à l'élection présidentielle",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-on-est-au-seuil-d-une-guerre-generalisee-observe-jean-luc-melenchon-candidat-lfi-a-l-election-presidentielle_VN-202612050330.html",
+"summary": "Jean-Luc Mélenchon tient samedi un nouveau meeting au Havre, ville dirigée par un autre candidat à la présidentielle, Édouard Philippe.",
+"source": "BFMTV",
+"date": "2026-12-05T16:04:13+00:00",
+"added": "2026-12-05T17:36:53+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "916a258667ec8302",
+"title": "Quand Marine Le Pen est en visite à Rome, l'histoire n'est pas loin",
+"link": "https://www.franceinfo.fr/replay-radio/l-info-de-l-histoire/quand-marine-le-pen-est-en-visite-a-rome-l-histoire-n-est-pas-loin_8293193.html#xtor=RSS-3-%5Bpolitique%5D",
+"summary": "Marine Le Pen se rend à Rome pour rencontrer Giorgia Meloni, et prononcer un discours à la fête de la jeunesse du parti de la Première ministre italienne.",
+"source": "franceinfo",
+"date": "2026-12-05T16:00:04+00:00",
+"added": "2026-12-05T17:36:53+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"gouvernement",
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "a37f5f681c65d654",
+"title": "Jean-Luc Mélenchon, candidat insoumis à la présidentielle, réitère \"qu'il faut augmenter le Smic et les salaires\"",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-jean-luc-melenchon-candidat-insoumis-a-la-presidentielle-reitere-qu-il-faut-augmenter-le-smic-et-les-salaires_VN-202612050327.html",
+"summary": "Jean-Luc Mélenchon tient samedi un nouveau meeting au Havre, ville dirigée par un autre candidat à la présidentielle, Édouard Philippe.",
+"source": "BFMTV",
+"date": "2026-12-05T15:54:17+00:00",
+"added": "2026-12-05T17:36:53+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "5600d7984f21dceb",
 "title": "Présidentielle 2027: Jean-Luc Mélenchon appelle à \"élargir la base électorale\" de LFI",
 "link": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-jean-luc-melenchon-appelle-a-elargir-la-base-electorale-de-lfi_VN-202612050326.html",
@@ -11,7 +362,10 @@
 "also": [
 "L'Opinion",
 "France 24",
-"Sud Ouest"
+"Sud Ouest",
+"Le Télégramme",
+"Le Dauphiné Libéré",
+"La Nouvelle République"
 ],
 "base": [],
 "filtered": true,
@@ -328,7 +682,9 @@
 "date": "2026-12-05T14:35:37+00:00",
 "added": "2026-12-05T14:42:28+00:00",
 "official": false,
-"also": [],
+"also": [
+"TF1 Info"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -483,7 +839,9 @@
 "also": [
 "BFMTV",
 "Ouest-France",
-"Europe 1"
+"Europe 1",
+"Libération",
+"20 Minutes"
 ],
 "base": [],
 "filtered": true,
@@ -703,6 +1061,28 @@
 "elysee"
 ],
 "natures": [],
+"speaker": ""
+},
+{
+"id": "5d1cd92e57442a2d",
+"title": "Présidentielle 2027 : \"Dans son programme, Lisnard a tout pour plaire au patronat\", analyse sur LCI David Revault d'Allonnes",
+"link": "https://www.tf1info.fr/politique/elections/presidentielle/video-presidentielle-2027-dans-son-programme-david-lisnard-a-tout-pour-plaire-au-patronat-analyse-sur-lci-david-revault-d-allonnes-2480035.html",
+"summary": "Patrick Martin, le patron du Medef, a dit tout le bien qu'il pensait de David Lisnard - \"sa philosophie s'inscrit dans cette perspective de liberté dont le pays a besoin\".",
+"source": "TF1 Info",
+"date": "2026-12-05T11:14:52+00:00",
+"added": "2026-12-05T17:36:53+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
 "speaker": ""
 },
 {
@@ -1570,6 +1950,29 @@
 "source": "RMC",
 "date": "2026-12-05T06:41:54+00:00",
 "added": "2026-12-05T14:42:28+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [
+"Discours"
+],
+"speaker": ""
+},
+{
+"id": "d9cfacb86b3bc270",
+"title": "Mélenchon ce samedi, Glucksmann et Roussel dimanche : un week-end de meeting pour la gauche",
+"link": "https://www.ledauphine.com/elections/2026/12/05/melenchon-ce-samedi-glucksmann-et-roussel-dimanche-un-week-end-de-meeting-pour-la-gauche",
+"summary": "Jean-Luc Mélenchon n’a pas choisi Le Havre (Seine-Maritime) par hasard pour tenir son meeting, ce samedi. La date avait été fixée dès la rentrée, avec l’idée de défier sur ses terres l’un de ses principaux adversaires potentiels au second tour de la présidentielle : Édouard Philippe.",
+"source": "Le Dauphiné Libéré",
+"date": "2026-12-05T06:30:56+00:00",
+"added": "2026-12-05T17:36:53+00:00",
 "official": false,
 "also": [],
 "base": [
@@ -2741,6 +3144,27 @@
 "speaker": ""
 },
 {
+"id": "85b52db3da526545",
+"title": "Proposition de renouvellement de Benoît Cœuré à la présidence de l’autorité de la concurrence.",
+"link": "https://www.elysee.fr/emmanuel-macron/2026/12/04/proposition-de-renouvellement-de-benoit-coeure-a-la-presidence-de-lautorite-de-la-concurrence",
+"summary": "Le Président de la République envisage, sur proposition du Premier ministre, de renouveler M. Benoît Cœuré en qualité de président de l’Autorité de la concurrence.",
+"source": "Élysée",
+"date": "2026-12-04T18:20:00+00:00",
+"added": "2026-12-05T17:36:53+00:00",
+"official": true,
+"also": [],
+"base": [
+"elysee"
+],
+"filtered": false,
+"topics": [
+"elysee",
+"gouvernement"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "c1017519f0d48286",
 "title": "Présidentielle 2027 : les candidats s’accordent sur le besoin d’une IA « souveraine », malgré quelques divergences",
 "link": "https://www.lemonde.fr/politique/article/2026/12/04/presidentielle-2027-les-candidats-s-accordent-sur-le-besoin-d-une-ia-souveraine-malgre-quelques-divergences_6818293_823448.html",
@@ -2754,6 +3178,27 @@
 "filtered": true,
 "topics": [
 "presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "1f309819b6dfd18d",
+"title": "Proposition de nomination d’Hervé Chneiweiss comme président du Comité consultatif national d’éthique pour les sciences de la vie et de la santé.",
+"link": "https://www.elysee.fr/emmanuel-macron/2026/12/04/proposition-de-nomination-dherve-chneiweiss-comme-president-du-comite-consultatif-national-dethique-pour-les-sciences-de-la-vie-et-de-la-sante",
+"summary": "Le Président de la République envisage, sur proposition du Premier ministre, de nommer M. Hervé Chneiweiss, en qualité de président du Comité consultatif national d’éthique pour les sciences de la vie et de la santé.",
+"source": "Élysée",
+"date": "2026-12-04T18:15:00+00:00",
+"added": "2026-12-05T17:36:53+00:00",
+"official": true,
+"also": [],
+"base": [
+"elysee"
+],
+"filtered": false,
+"topics": [
+"elysee",
+"gouvernement"
 ],
 "natures": [],
 "speaker": ""
@@ -3595,6 +4040,26 @@
 "topics": [
 "gouvernement",
 "presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "47a4107f041e2b26",
+"title": "Déclaration conjointe de Downing Street et du Palais de l’Élysée.",
+"link": "https://www.elysee.fr/emmanuel-macron/2026/12/04/declaration-conjointe-de-downing-street-et-du-palais-de-lelysee",
+"summary": "Les accusations formulées par la Fédération de Russie et la convocation qui s’est ensuivie, ce jour, des ambassadeurs britannique et français à Moscou, marquent un nouveau point bas pour le Kremlin et constituent manifestement une manœuvre visant à détourner l’attention de nos efforts pour parvenir à une paix juste et…",
+"source": "Élysée",
+"date": "2026-12-04T16:00:00+00:00",
+"added": "2026-12-05T17:36:53+00:00",
+"official": true,
+"also": [],
+"base": [
+"elysee"
+],
+"filtered": false,
+"topics": [
+"elysee"
 ],
 "natures": [],
 "speaker": ""
@@ -6194,7 +6659,9 @@
 "date": "2026-12-04T07:42:31+00:00",
 "added": "2026-12-04T09:51:30+00:00",
 "official": false,
-"also": [],
+"also": [
+"Le Progrès"
+],
 "base": [
 "presidentielle"
 ],
@@ -7636,7 +8103,8 @@
 "official": false,
 "also": [
 "La Nouvelle République",
-"Le Télégramme"
+"Le Télégramme",
+"Midi Libre"
 ],
 "base": [],
 "filtered": true,
@@ -7921,7 +8389,9 @@
 "date": "2026-12-03T20:30:04+00:00",
 "added": "2026-12-04T06:21:35+00:00",
 "official": false,
-"also": [],
+"also": [
+"Le Figaro"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -14665,413 +15135,6 @@
 "topics": [
 "gouvernement",
 "parlement",
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "cc56601c77f0d7b2",
-"title": "Marschall Truchot : Hortefeux, \"Je soutiens Bruno Retailleau\" - 02/12",
-"link": "https://www.bfmtv.com/replay-emissions/bfm-story/video-marschall-truchot-hortefeux-je-soutiens-bruno-retailleau-02-12_VN-202612020764.html",
-"summary": "VIDÉO - Marschall Truchot, du lundi au jeudi de 17h à 18h45 avec Olivier Truchot & Alain Marschall. Deux heures pour faire un tour complet de l’actualité en présence d’invités pour expliquer et débattre sur les grands sujets qui ont marqué la journée.",
-"source": "BFMTV",
-"date": "2026-12-02T17:32:02+00:00",
-"added": "2026-12-03T18:34:05+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "dd01f395373dadd7",
-"title": "Macron imagine le jour d’après",
-"link": "https://www.lepoint.fr/politique/macron-imagine-le-jour-dapres-BVPH4FIJJJES5HKJLHAIFWRJJ4/",
-"summary": "",
-"source": "Le Point",
-"date": "2026-12-02T17:30:00+00:00",
-"added": "2026-12-03T18:34:05+00:00",
-"official": false,
-"also": [],
-"base": [
-"elysee"
-],
-"filtered": true,
-"topics": [
-"elysee"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "17dee1a686d50412",
-"title": "Cyrielle Chatelain, cheffe des députés écolos : «L’idée de cet accord n’est pas de se fondre dans les insoumis»",
-"link": "https://www.liberation.fr/politique/cyrielle-chatelain-cheffe-des-deputes-ecolos-lidee-de-cet-accord-nest-pas-de-se-fondre-dans-les-insoumis-20261202_GFH3I5FV3RFIDCG2BATM3CVKGQ/",
-"summary": "La présidente du groupe écologiste à l’Assemblée nationale, dont la niche parlementaire a lieu ce jeudi 3 décembre, se félicite auprès de «Libé» de l’accord conclu par les verts avec Jean-Luc Mélenchon pour la présidentielle.",
-"source": "Libération",
-"date": "2026-12-02T17:22:12+00:00",
-"added": "2026-12-03T18:34:05+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"parlement",
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "6f7060847df170fa",
-"title": "Mélenchon et les médias : raisons et déraisons d’une acrimonie",
-"link": "https://www.mediapart.fr/journal/politique/021226/melenchon-et-les-medias-raisons-et-deraisons-d-une-acrimonie",
-"summary": "Le candidat insoumis multiplie ces temps-ci les attaques, souvent virulentes, contre les journalistes et assume sa volonté de « ne rien laisser passer ».",
-"source": "Mediapart",
-"date": "2026-12-02T17:19:58+00:00",
-"added": "2026-12-03T18:34:05+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "188b2ea6d759e489",
-"title": "David Lisnard redonne des couleurs à l'OAT",
-"link": "https://www.lesechos.fr/finance-marches/marches-financiers/david-lisnard-redonne-des-couleurs-a-loat-2265847",
-"summary": "",
-"source": "Les Echos",
-"date": "2026-12-02T17:14:33+00:00",
-"added": "2026-12-04T06:44:35+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "5945011e15b47475",
-"title": "Mélenchon-Glucksmann : le choc de deux générations d'électeurs de gauche",
-"link": "https://www.lesechos.fr/elections/presidentielle/melenchon-glucksmann-le-choc-de-deux-generations-delecteurs-de-gauche-2265845",
-"summary": "",
-"source": "Les Echos",
-"date": "2026-12-02T17:09:47+00:00",
-"added": "2026-12-03T18:34:05+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "18f20fde1ccb9c83",
-"title": "Budget 2027 : 49.3, ordonnances, loi spéciale… Quelle serait l’option préférable pour Sébastien Lecornu ?",
-"link": "https://www.publicsenat.fr/actualites/politique/budget-2027-49-3-ordonnances-loi-speciale-quelle-serait-loption-preferable-pour-sebastien-lecornu",
-"summary": "Dans un long entretien au Figaro, le Premier ministre s’est dit prêt à engager la responsabilité de son gouvernement pour faire passer le budget de l’État et celui de la Sécurité sociale.",
-"source": "Public Sénat",
-"date": "2026-12-02T17:05:20+00:00",
-"added": "2026-12-03T18:34:05+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"gouvernement",
-"parlement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "3305b61f9b26a434",
-"title": "Sommet des Tech Creators.",
-"link": "https://www.elysee.fr/emmanuel-macron/2026/12/02/sommet-des-tech-creators",
-"summary": "Le Président de la République et le Premier ministre du Royaume des Pays-Bas Rob Jetten coprésident le Sommet Tech Creators le mercredi 2 décembre 2026 au Palais de l'Élysée.",
-"source": "Élysée",
-"date": "2026-12-02T17:05:00+00:00",
-"added": "2026-12-03T18:34:05+00:00",
-"official": true,
-"also": [],
-"base": [
-"elysee"
-],
-"filtered": false,
-"topics": [
-"elysee",
-"gouvernement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "1f84aa1dfd9c0982",
-"title": "Cotes d’avenir des personnalités politiques : David Lisnard confirme son incroyable percée, Édouard Philippe poursuit son décrochage",
-"link": "https://www.lefigaro.fr/elections/presidentielles/sondages/cotes-d-avenir-des-personnalites-politiques-david-lisnard-confirme-son-incroyable-percee-edouard-philippe-poursuit-son-decrochage-20261202",
-"summary": "Pour sauvegarder un article vous devez être connecté, vous pourrez ainsi les consulter sur tous vos appareils.",
-"source": "Le Figaro",
-"date": "2026-12-02T17:00:00+00:00",
-"added": "2026-12-04T06:44:35+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": "David Lisnard"
-},
-{
-"id": "ab6eeda95ccd30f7",
-"title": "Présidentielle 2027 : Gabriel Attal entend mener sa campagne « jusqu’à son terme »",
-"link": "https://www.la-croix.com/politique/presidentielle-2027-gabriel-attal-entend-mener-sa-campagne-jusqu-a-son-terme-20261202",
-"summary": "Le candidat de Renaissance à l’élection présidentielle, Gabriel Attal, a présenté mercredi 2 décembre 2026 sa « vision pour la France ».",
-"source": "La Croix",
-"date": "2026-12-02T16:57:00+00:00",
-"added": "2026-12-05T15:57:04+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "d23ff3199b7a4a49",
-"title": "La proposition de loi RN-UDR sur les peines planchers rejetée en commission au Sénat",
-"link": "https://www.publicsenat.fr/actualites/societe/la-proposition-de-loi-rn-udr-sur-les-peines-planchers-rejetee-en-commission-au-senat",
-"summary": "Le texte du sénateur Laurent Castillo (UDR) sur les peines planchers n’a pas été adopté en commission des lois ce 2 décembre.",
-"source": "Public Sénat",
-"date": "2026-12-02T16:51:57+00:00",
-"added": "2026-12-03T18:34:05+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"parlement",
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "2cdbbb8c5f3db8b1",
-"title": "Pour protéger \"l'aléa sportif\" dans le football, le député Alexandre Portier veut interdire la multipropriété",
-"link": "https://lcp.fr/actualites/pour-proteger-l-alea-sportif-dans-le-football-le-depute-alexandre-portier-veut-interdire",
-"summary": "Le président de la commission des affaires culturelles et de l'éducation, Alexandre Portier (Droite républicaine), veut pousser le gouvernement à agir au niveau européen pour interdire la multipropriété dans le football.",
-"source": "LCP",
-"date": "2026-12-02T16:50:15+00:00",
-"added": "2026-12-03T18:34:05+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"gouvernement",
-"parlement"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Alexandre Portier"
-},
-{
-"id": "b42908229c57e60e",
-"title": "Marine Tondelier et Jean-Luc Mélenchon balaient les premiers soupçons sur le non-respect de leur accord de coalition",
-"link": "https://www.lefigaro.fr/politique/marine-tondelier-et-jean-luc-melenchon-balaient-les-premiers-soupcons-sur-le-non-respect-de-l-accord-de-coalition-20261202",
-"summary": "La secrétaire nationale des Écologistes se félicite d’une publication de Jean-Luc Mélenchon, dans laquelle il dit être «personnellement engagé par l’accord, au mot près».",
-"source": "Le Figaro",
-"date": "2026-12-02T16:46:40+00:00",
-"added": "2026-12-04T06:44:35+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "78d8db0cae217fbe",
-"title": "Joachim Le Floch-Imad : «La France insoumise est un parti qui n’a que la division à la bouche»",
-"link": "https://www.cnews.fr/videos/france/2026-12-02/joachim-le-floch-imad-la-france-insoumise-est-un-parti-qui-na-que-la",
-"summary": "Invité sur le plateau de CNEWS, ce mercredi, l’essayiste et enseignant, Joachim Le Floch-Imad, évoque le parti de Jean-Luc Mélenchon.",
-"source": "CNews",
-"date": "2026-12-02T16:46:03+00:00",
-"added": "2026-12-03T18:34:05+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"matinales",
-"partis"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Joachim Le Floch-Imad"
-},
-{
-"id": "4ea30e78c2322bf5",
-"title": "« J'ai hâte d'en faire davantage » : Emmanuel Macron ne dit pas non à une nouvelle candidature à l'Elysée",
-"link": "https://www.lesechos.fr/economie-france/conjoncture/jai-hate-den-faire-davantage-emmanuel-macron-ne-dit-pas-non-a-une-nouvelle-candidature-a-lelysee-2265830",
-"summary": "",
-"source": "Les Echos",
-"date": "2026-12-02T16:42:11+00:00",
-"added": "2026-12-03T18:34:05+00:00",
-"official": false,
-"also": [],
-"base": [
-"elysee"
-],
-"filtered": true,
-"topics": [
-"elysee",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Emmanuel Macron"
-},
-{
-"id": "57ba753819bbc6e4",
-"title": "SONDAGE - De plus en plus de confiance envers les Régions, de moins en moins envers l’État",
-"link": "https://www.europe1.fr/societe/sondage-de-plus-en-plus-de-confiance-envers-les-regions-de-moins-en-moins-envers-letat-1249664",
-"summary": "Alors que se tiendra le 22e Congrès des Régions de France, ce mercredi 3 décembre 2026 à Dijon, l’Ifop a publié ce mardi 1er décembre la deuxième vague du Baromètre de la France des Régions.",
-"source": "Europe 1",
-"date": "2026-12-02T16:38:00+00:00",
-"added": "2026-12-03T18:34:05+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "501508977fe0a8e5",
-"title": "Sophia Aram : Le Pen-Mélenchon, la peste ou le choléra",
-"link": "https://www.lepoint.fr/video/c/sophia-aram-le-pen-melenchon-la-peste-ou-le-cholera-BLS5CZMK7NFPJKPEAQ7YUB4WGA/",
-"summary": "",
-"source": "Le Point",
-"date": "2026-12-02T16:30:46+00:00",
-"added": "2026-12-03T18:34:05+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "8b355e1e793be04c",
-"title": "Attaqué par le RN, Gérard Larcher jure avoir payé de sa poche le dîner avec les candidats de la droite et du centre",
-"link": "https://www.liberation.fr/politique/attaque-par-le-rn-gerard-larcher-jure-avoir-paye-de-sa-poche-le-diner-avec-les-candidats-de-la-droite-et-du-centre-20261202_LJMRV5F4AZH6PLVNR76QJKT2HY/",
-"summary": "",
-"source": "Libération",
-"date": "2026-12-02T16:13:00+00:00",
-"added": "2026-12-04T15:25:06+00:00",
-"official": false,
-"also": [],
-"base": [
-"parlement"
-],
-"filtered": true,
-"topics": [
-"parlement",
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "4977f30717216896",
-"title": "Présidentielle : l’Arcom entend faire «respecter le silence électoral» pendant les mobilisations du 1er Mai à la veille du second tour",
-"link": "https://www.liberation.fr/politique/elections/presidentielle-larcom-entend-faire-respecter-le-silence-electoral-pendant-les-mobilisations-du-1er-mai-a-la-veille-du-second-tour-20261202_DBFRFHYBXRAR7OMZ6WZY6VRPHQ/",
-"summary": "En 2027, la fête des travailleurs tombera en pleine période de réserve.",
-"source": "Libération",
-"date": "2026-12-02T15:59:55+00:00",
-"added": "2026-12-03T18:34:05+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "faab25701ba17bc5",
-"title": "« S’il s’arrête, il est mort » : pourquoi Gabriel Attal s’accroche à son mirage présidentiel malgré les sondages",
-"link": "https://www.lepoint.fr/politique/presidentielle-2027-malgre-les-sondages-gabriel-attal-saccroche-a-son-mirage-N6C4ITQFLZE4ZDZRBCIH3V7JWY/",
-"summary": "",
-"source": "Le Point",
-"date": "2026-12-02T15:58:36+00:00",
-"added": "2026-12-03T18:34:05+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
 "partis",
 "presidentielle"
 ],
