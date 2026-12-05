@@ -1,5 +1,429 @@
 [
 {
+"id": "09d0a8850a7ca792",
+"title": "Agriculture : le Sénat rétablit à l’unanimité une subvention de 100 millions aux régions supprimée par le gouvernement",
+"link": "https://www.publicsenat.fr/actualites/parlementaire/agriculture-le-senat-retablit-a-lunanimite-une-subvention-de-100-millions-aux-regions-supprimee-par-le-gouvernement",
+"summary": "Lors de l’examen du budget de l’agriculture, le Sénat a rétabli à l’unanimité une dotation de 100 millions d’euros destinée aux régions pour financer l’installation de nouvelles exploitations.",
+"source": "Public Sénat",
+"date": "2026-12-05T00:19:10+00:00",
+"added": "2026-12-05T02:43:23+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"gouvernement",
+"parlement"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "4e373d5b568b51bf",
+"title": "Budget 2027 : le Sénat tente de nouveau de supprimer l’Agence Bio",
+"link": "https://www.ouest-france.fr/economie/budget-collectivites-etat/budget-2027-le-senat-tente-de-nouveau-de-supprimer-lagence-bio-32f97bfa-f038-11f1-bc2f-c3f38f7e51a5",
+"summary": "",
+"source": "Ouest-France",
+"date": "2026-12-04T23:54:35+00:00",
+"added": "2026-12-05T02:43:23+00:00",
+"official": false,
+"also": [],
+"base": [
+"parlement"
+],
+"filtered": true,
+"topics": [
+"parlement"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "708bc94342244077",
+"title": "\"Il est clair que la violence physique sur les personnes est intolérable\", affirme Alma Dufour, députée \"La France insoumise\" de Seine-Maritime",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-il-est-clair-que-la-violence-physique-sur-les-personnes-est-intolerable-affirme-alma-dufour-deputee-la-france-insoumise-de-seine-maritime_VN-202612040876.html",
+"summary": "Alma Dufour, députée \"La France insoumise\" de Seine-Maritime, était invitée sur le plateau de BFMTV, ce vendredi 4 décembre.",
+"source": "BFMTV",
+"date": "2026-12-04T22:38:08+00:00",
+"added": "2026-12-05T02:43:23+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"matinales",
+"parlement",
+"partis"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Alma Dufour"
+},
+{
+"id": "e46f0717e31c787e",
+"title": "Agriculture : le Sénat adopte le plan de relance de 340 millions d’euros du gouvernement",
+"link": "https://www.publicsenat.fr/actualites/parlementaire/agriculture-le-senat-adopte-le-plan-de-relance-de-340-millions-deuros-du-gouvernementbrouillon-auto",
+"summary": "Lors de l’examen du budget de l’agriculture pour 2027, la ministre Annie Genevard a introduit par voie d’amendement la suite du plan de relance agricole du gouvernement.",
+"source": "Public Sénat",
+"date": "2026-12-04T22:02:29+00:00",
+"added": "2026-12-05T02:43:23+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"gouvernement",
+"parlement"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "a13f03e50ab4cf3e",
+"title": "Frais de campagne du RN : deux anciens proches de Marine Le Pen mis en examen pour \"détournement de fonds publics\"",
+"link": "https://www.tf1info.fr/justice-faits-divers/frais-de-campagne-du-rn-deux-anciens-proches-de-marine-le-pen-mis-en-examen-pour-detournement-de-fonds-publics-2480011.html",
+"summary": "Frédéric Chatillon et Axel Loustau, figures emblématiques de l'ex-GUD et anciens proches de Marine Le Pen (nouvelle fenêtre), ont été mis en examen ce vendredi 4 décembre.",
+"source": "TF1 Info",
+"date": "2026-12-04T21:33:36+00:00",
+"added": "2026-12-05T02:43:23+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "964b3a70e543f08c",
+"title": "« Un climat de terreur » : au Sénat, Boualem Sansal défend la liberté d’expression et s’en prend à Jean-Luc Mélenchon",
+"link": "https://www.valeursactuelles.com/societe/lfi-est-un-parti-ami-de-lalgerie-au-senat-boualem-sansal-defend-la-liberte-dexpression-et-sen-prend-a-jean-luc-melenchon",
+"summary": "« La liberté porte en ce jour le nom de Boualem Sansal. » Le 12 novembre 2025, c’est en ces termes que le président du Sénat Gérard Larcher avait salué celui dont le calvaire prenait alors fin.",
+"source": "Valeurs actuelles",
+"date": "2026-12-04T21:02:41+00:00",
+"added": "2026-12-05T02:43:23+00:00",
+"official": false,
+"also": [],
+"base": [
+"parlement"
+],
+"filtered": true,
+"topics": [
+"parlement",
+"partis"
+],
+"natures": [
+"Citation",
+"Réaction"
+],
+"speaker": "Boualem Sansal"
+},
+{
+"id": "405ea5915f241a04",
+"title": "Glucksmann en meeting, Hollande en embuscade",
+"link": "https://www.franceinfo.fr/elections/glucksmann-en-meeting-hollande-en-embuscade_8315301.html#xtor=RSS-3-%5Bpolitique%5D",
+"summary": "Le candidat du Parti socialiste à la présidentielle tiendra son premier meeting dimanche 6 décembre, à Paris. Une prestation qui sera observée de près par François Hollande...",
+"source": "franceinfo",
+"date": "2026-12-04T21:00:02+00:00",
+"added": "2026-12-05T02:43:23+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [
+"Discours"
+],
+"speaker": ""
+},
+{
+"id": "c32d590a7d4dcaa9",
+"title": "Malmené en Guadeloupe, Jordan Bardella s’en prend à « l’État, qui a laissé pourrir la situation »",
+"link": "https://www.sudouest.fr/politique/jordan-bardella/malmene-en-guadeloupe-jordan-bardella-s-en-prend-a-l-etat-qui-a-laisse-pourrir-la-situation-31790236.php",
+"summary": "",
+"source": "Sud Ouest",
+"date": "2026-12-04T20:38:59+00:00",
+"added": "2026-12-05T02:43:23+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "09c454e06b09f0e9",
+"title": "REPORTAGE. \"C'est un sujet qui a un impact tellement fort\" : un collectif réclame une convention citoyenne sur l'IA",
+"link": "https://www.franceinfo.fr/internet/intelligence-artificielle/reportage-c-est-un-sujet-qui-a-un-impact-tellement-fort-un-collectif-reclame-une-convention-citoyenne-sur-l-ia_8315292.html#xtor=RSS-3-%5Bpolitique%5D",
+"summary": "Alors que cinq candidats à la présidentielle ont débattu de l'IA à Paris ce vendredi, le collectif \"IA : réveillons-nous\", soutenu par le mathématicien Cédric Villani, notamment, demande que les citoyens définissent eux-mêmes les réglementations.",
+"source": "franceinfo",
+"date": "2026-12-04T20:32:05+00:00",
+"added": "2026-12-05T02:43:23+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": ""
+},
+{
+"id": "f431a427114875e5",
+"title": "Les élus girondins tentent de peser sur l’issue du projet de loi logement",
+"link": "https://www.lemonde.fr/societe/article/2026/12/04/les-elus-girondins-tentent-de-peser-sur-l-issue-du-projet-de-loi-logement_6818302_3224.html",
+"summary": "Le ministre du logement a réuni en visioconférence vendredi 4 décembre les maires et parlementaires des régions sinistrées par les incendies.",
+"source": "Le Monde",
+"date": "2026-12-04T20:30:07+00:00",
+"added": "2026-12-05T02:43:23+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"gouvernement",
+"parlement"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "e755bdef9c9add26",
+"title": "Malmené en Guadeloupe, Bardella renvoie la faute sur la préfecture et pointe des « manquements »",
+"link": "https://www.20minutes.fr/politique/4267990-20261204-malmene-guadeloupe-bardella-renvoie-faute-prefecture-pointe-manquements?at_medium=display&at_campaign=149",
+"summary": "Jordan Bardella a indiqué vendredi sur BFMTV qu’il déposait plainte pour « violences » après sa prise à partie en Guadeloupe.",
+"source": "20 Minutes",
+"date": "2026-12-04T20:22:08+00:00",
+"added": "2026-12-05T02:43:23+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "b0984b89e6b7be14",
+"title": "Présidentielle: Jordan Bardella apporte son soutien aux organisateurs du Canon français",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-la-course-a-l-elysee-continue-un-debat-sur-l-intelligence-artificielle-autour-de-cinq-candidats-organise-sur-bfmtv_LN-202612040184.html",
+"summary": "Dans le cadre de la campagne présidentielle, BFMTV diffuse à 21h un débat sur l'intelligence artificielle ce vendredi 4 décembre avec Raphaël Glucksmann, Gabriel Attal, Édouard Philippe, Bruno Retailleau et Marine Le Pen.",
+"source": "BFMTV",
+"date": "2026-12-04T20:17:23+00:00",
+"added": "2026-12-05T02:43:23+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "a0ee043d6d5a0391",
+"title": "Intelligence artificielle: fonction publique, modèle social, Europe... Ce qu'il faut retenir du débat présidentiel sur l'IA",
+"link": "https://lcp.fr/actualites/intelligence-artificielle-fonction-publique-modele-social-europe-ce-qu-il-faut-retenir",
+"summary": "Ce vendredi 4 décembre, Marine Le Pen, Edouard Philippe, Raphaël Glucksmann, Gabriel Attal, et Bruno Retailleau, ont débattu à propos de l'intelligence artificielle sur le plateau de BFMTV.",
+"source": "LCP",
+"date": "2026-12-04T20:11:54+00:00",
+"added": "2026-12-05T02:43:23+00:00",
+"official": false,
+"also": [
+"Sud Ouest"
+],
+"base": [],
+"filtered": true,
+"topics": [
+"matinales",
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "d4232a7ac8505d3b",
+"title": "Mathilde Panot (LFI) déclare que \"la consigne\" n'est pas \"de ne pas aller voir les grands-parents\" mais de \"convaincre partout, tout le temps, y compris dans les repas de Noël\"",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-mathilde-panot-lfi-declare-que-la-consigne-n-est-pas-de-ne-pas-aller-voir-les-grands-parents-mais-de-convaincre-partout-tout-le-temps-y-compris-dans-les-repas-de-noel_VN-202612040819.html",
+"summary": "Mathilde Panot, députée et présidente du groupe LFI à l'Assemblée nationale, s'exprime lors de la réunion publique du parti à Lyon, ce vendredi 4 décembre, sur la polémique autour de son invitation aux jeunes à convaincre leurs parents et grands-parents de voter LFI.",
+"source": "BFMTV",
+"date": "2026-12-04T20:06:09+00:00",
+"added": "2026-12-05T02:43:23+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"parlement",
+"partis"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Mathilde Panot"
+},
+{
+"id": "c77ba719867d8b4d",
+"title": "«Plan Gutenberg», «plan Vauban», «Etats-Unis d’Europe» : au Grand Palais, cinq candidats à la présidentielle débattent d’IA",
+"link": "https://www.liberation.fr/economie/economie-numerique/plan-gutenberg-plan-vauban-etats-unis-deurope-au-grand-palais-cinq-candidats-a-la-presidentielle-debattent-dia-20261204_W7Q2GJ6ZRJENRDGPLP7EUUYVZI/",
+"summary": "Ce vendredi 4 décembre, Raphaël Glucksmann, Gabriel Attal, Edouard Philippe, Bruno Retailleau et Marine Le Pen ont échangé leurs points de vue et divergences sur l’intelligence artificielle à l’occasion du salon Adopt AI, à Paris.",
+"source": "Libération",
+"date": "2026-12-04T20:04:31+00:00",
+"added": "2026-12-05T02:43:23+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "a914f2efda32abad",
+"title": "Présidentielle 2027: \"Rien n'est écrit\", estime Thierry Breton",
+"link": "https://www.bfmtv.com/politique/video-presidentielle-2027-rien-n-est-ecrit-estime-thierry-breton_VN-202612040813.html",
+"summary": "Thierry Breton, ancien ministre de l'Économie, ancien commissaire européen, était l'invité de Marc Fauvelle sur BFMTV.",
+"source": "BFMTV",
+"date": "2026-12-04T19:43:27+00:00",
+"added": "2026-12-05T02:43:23+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"matinales",
+"gouvernement",
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Thierry Breton"
+},
+{
+"id": "73cf34213df75248",
+"title": "Bardella et le paradoxe antillais",
+"link": "https://www.letelegramme.fr/france/bardella-et-le-paradoxe-antillais-7172662.php",
+"summary": "",
+"source": "Le Télégramme",
+"date": "2026-12-04T19:42:37+00:00",
+"added": "2026-12-05T02:43:23+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "8d65b4e8bff873b9",
+"title": "\"On ne sera pas dissous dans LFI\", les écologistes de Loir-et-Cher saluent l’accord passé avec Jean-Luc Mélenchon",
+"link": "https://www.lanouvellerepublique.fr/blois/on-ne-sera-pas-dissous-dans-lfi-les-ecologistes-de-loir-et-cher-saluent-l-accord-passe-avec-jean-luc-melenchon-1796412902",
+"summary": "Nicolas Orgelet, Rachel Copin et François Thiollet veulent faire barrage à l’extrême droite. © (Photo NR, Jérôme Dutac)\nL’accord de coalition trouvé entre les Écologistes et la France insoumise en vue de la présidentielle a été annoncé par Marine Tondelier au 20 heures de France 2 lundi 30 novembre 2026.",
+"source": "La Nouvelle République",
+"date": "2026-12-04T19:34:53+00:00",
+"added": "2026-12-05T02:43:23+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "5c175b8c4d5bd852",
+"title": "Emploi, régulation, projets européens : ce qu’il faut retenir du débat sur l’IA entre candidats à la présidentielle",
+"link": "https://www.lanouvellerepublique.fr/a-la-une/emploi-regulation-projets-europeens-ce-qu-il-faut-retenir-du-debat-sur-l-ia-entre-candidats-a-la-presidentielle-1796412688",
+"summary": "Marine Le Pen, Bruno Retailleau, Gabriel Attal, Édouard Philippe et Raphaël Glucksmann ont pu confronter leur point de vue sur l’intelligence artificielle. © (Photo AFP)\nIls sont tous favorables au développement de l’intelligence artificielle, mais avec quels moyens et quel encadrement ?",
+"source": "La Nouvelle République",
+"date": "2026-12-04T19:31:11+00:00",
+"added": "2026-12-05T02:43:23+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "b17608922af59c0a",
+"title": "Le militant suédois Andreas Malm arrêté et expulsé de France, LFI dénonce un \"scandale politique\"",
+"link": "https://www.franceinfo.fr/politique/la-france-insoumise/le-militant-suedois-andreas-malm-arrete-et-expulse-de-france-lfi-denonce-un-scandale-politique_8315337.html#xtor=RSS-3-%5Bpolitique%5D",
+"summary": "Andreas Malm, maître de conférences et militant écologiste et pro-palestinien, a été expulsé par les autorités françaises vers la Suède vendredi 4 décembre.",
+"source": "franceinfo",
+"date": "2026-12-04T19:30:21+00:00",
+"added": "2026-12-05T02:43:23+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [
+"Réaction"
+],
+"speaker": ""
+},
+{
+"id": "6844566cd35bd84e",
+"title": "États-Unis : l’affaire Nvidia, un exemple de la fracture croissante entre Trump et les républicains",
+"link": "https://www.sudouest.fr/international/etats-unis-l-affaire-nvidia-un-exemple-de-la-fracture-croissante-entre-trump-et-les-republicains-31789517.php",
+"summary": "",
+"source": "Sud Ouest",
+"date": "2026-12-04T19:26:39+00:00",
+"added": "2026-12-05T02:43:23+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "82e3500f192972a5",
 "title": "Attentat de Trappes : \"Après l'hommage d'aujourd'hui, j'espère que chacun d'entre nous fait son examen de conscience\", réagit Nathalie Loiseau, porte-parole d'Édouard Philippe",
 "link": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/attentat-de-trappes-apres-l-hommage-d-aujourd-hui-j-espere-que-chacun-d-entre-nous-fait-son-examen-de-conscience-reagit-nathalie-loiseau-porte-parole-d-edouard-philippe_8315319.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -21,6 +445,29 @@
 "speaker": "Nathalie Loiseau"
 },
 {
+"id": "b080167bc22b9b07",
+"title": "Présidentielle 2027 : « On a voulu créer le Tinder de la politique », il propose de trouver son candidat des élections",
+"link": "https://www.estrepublicain.fr/videos/presidentielle-2027-on-a-voulu-creer-le-tinder-de-la-politique-il-propose-de-trouver-son-candidat-des-elections-3pk0lpf",
+"summary": "Avec son application, Sami propose de trouver son candidat pour la présidentielle de 2027 comme on trouve un match : en swipant les propositions.",
+"source": "L'Est Républicain",
+"date": "2026-12-04T19:19:55+00:00",
+"added": "2026-12-05T02:43:23+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [
+"Citation",
+"Annonce"
+],
+"speaker": ""
+},
+{
 "id": "03a247968eb6bd46",
 "title": "Présidentielle 2027 : Edouard Philippe doit « sortir ses tripes » dans sa campagne, exhorte Gérald Darmanin",
 "link": "https://www.lemonde.fr/politique/article/2026/12/04/presidentielle-2027-edouard-philippe-doit-sortir-ses-tripes-dans-sa-campagne-exhorte-gerald-darmanin_6818299_823448.html",
@@ -29,7 +476,10 @@
 "date": "2026-12-04T19:10:24+00:00",
 "added": "2026-12-04T19:31:30+00:00",
 "official": false,
-"also": [],
+"also": [
+"BFMTV",
+"Le Parisien"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -42,6 +492,28 @@
 "speaker": "Gérald Darmanin"
 },
 {
+"id": "a4b85a6865e8e86e",
+"title": "Faux appel entre Emmanuel Macron et Andy Burnham: Thierry Breton évoque \"une fake news grotesque\"",
+"link": "https://www.bfmtv.com/politique/video-faux-appel-entre-emmanuel-macron-et-andy-burnham-thierry-breton-evoque-une-fake-news-grotesque_VN-202612040796.html",
+"summary": "Thierry Breton, ancien ministre de l'Économie et ancien commissaire européen, était l'invité de Marc Fauvelle sur BFMTV.",
+"source": "BFMTV",
+"date": "2026-12-04T19:08:42+00:00",
+"added": "2026-12-05T02:43:23+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"matinales",
+"elysee",
+"gouvernement"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Thierry Breton"
+},
+{
 "id": "2e0f7658048458bd",
 "title": "Présidentielle 2027 : Que retenir du débat sur l’IA entre Attal, Glucksmann, Le Pen, Philippe et Retailleau ?",
 "link": "https://www.20minutes.fr/politique/4267980-20261204-presidentielle-2027-retenir-debat-ia-entre-attal-glucksmann-pen-philippe-retailleau?at_medium=display&at_campaign=149",
@@ -50,7 +522,9 @@
 "date": "2026-12-04T19:06:31+00:00",
 "added": "2026-12-04T19:31:30+00:00",
 "official": false,
-"also": [],
+"also": [
+"BFMTV"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -117,6 +591,68 @@
 "speaker": ""
 },
 {
+"id": "0614b4431da3d374",
+"title": "L’émission de Carole Guessler « La Parole est à vous… » avec Raphaël Glucksmann va être tournée à Cambrai",
+"link": "https://www.lavoixdunord.fr/1760987/article/2026-12-04/l-emission-de-carole-guessler-la-parole-est-vous-avec-raphael-glucksmann-va-etre",
+"summary": "",
+"source": "La Voix du Nord",
+"date": "2026-12-04T19:00:00+00:00",
+"added": "2026-12-05T02:43:23+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Raphaël Glucksmann"
+},
+{
+"id": "bc9a770ca3c8f1ea",
+"title": "« Une extraordinaire révolution » : le grand oral des candidats à la présidentielle sur l’IA",
+"link": "https://www.lefigaro.fr/elections/presidentielles/une-extraordinaire-revolution-le-grand-oral-des-candidats-a-la-presidentielle-sur-l-ia-20261204",
+"summary": "Pour sauvegarder un article vous devez être connecté, vous pourrez ainsi les consulter sur tous vos appareils.",
+"source": "Le Figaro",
+"date": "2026-12-04T18:45:00+00:00",
+"added": "2026-12-05T02:43:23+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "0755c21b838921cc",
+"title": "Jordan Bardella, président du RN, souhaite \"rétablir la sécurité dans nos territoires d'Outre-mer\"",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-jordan-bardella-president-du-rn-souhaite-retablir-la-securite-dans-nos-territoires-d-outre-mer_VN-202612040782.html",
+"summary": "VIDÉO - Jordan Bardella, président du RN, a donné une interview à BFMTV ce vendredi 4 décembre depuis la Guadeloupe.",
+"source": "BFMTV",
+"date": "2026-12-04T18:40:34+00:00",
+"added": "2026-12-05T02:43:23+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Jordan Bardella"
+},
+{
 "id": "6dafb5ecae29f6d0",
 "title": "« Si on n'a pas plus de souplesse, on regardera passer les trains » : les candidats à la présidentielle s'affrontent dans un grand oral sur l'IA",
 "link": "https://www.lesechos.fr/elections/presidentielle/si-on-na-pas-plus-de-souplesse-on-regardera-passer-les-trains-les-candidats-a-la-presidentielle-saffrontent-dans-un-grand-oral-sur-lia-2266342",
@@ -154,6 +690,50 @@
 ],
 "natures": [],
 "speaker": ""
+},
+{
+"id": "6c75609369bc2182",
+"title": "Guillaume Tabard : «La double fragilité du vainqueur de la primaire de la gauche»",
+"link": "https://www.lefigaro.fr/politique/guillaume-tabard-la-double-fragilite-du-vainqueur-de-la-primaire-20261204",
+"summary": "Pour sauvegarder un article vous devez être connecté, vous pourrez ainsi les consulter sur tous vos appareils.",
+"source": "Le Figaro",
+"date": "2026-12-04T18:30:04+00:00",
+"added": "2026-12-05T02:43:23+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Guillaume Tabard"
+},
+{
+"id": "9edbe11ebde9763a",
+"title": "\"Quand on n'est pas capable de condamner clairement des violences qui sont commises contre des opposants politiques alors c'est la porte ouverte à toutes les dérives\", déclare Jordan Bardella (RN) à propos du ministre des Affaires étrangères",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-quand-on-n-est-pas-capable-de-condamner-clairement-des-violences-qui-sont-commises-contre-des-opposants-politiques-alors-c-est-la-porte-ouverte-a-toutes-les-derives-declare-jordan-bardella-rn-a-propos-du-ministre-des-affaires-etrangeres_VN-202612040776.html",
+"summary": "Alors qu'il se rendait dans les locaux de la chaîne de télévision Guadeloupe la Première, le convoi de Jordan Bardella a été bloqué par un groupe de personnes venant protester contre sa venue sur l'île.",
+"source": "BFMTV",
+"date": "2026-12-04T18:28:45+00:00",
+"added": "2026-12-05T02:43:23+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"gouvernement",
+"partis"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Jordan Bardella"
 },
 {
 "id": "b28e32d81e19a126",
@@ -196,6 +776,27 @@
 "Citation"
 ],
 "speaker": "Philippe de Villiers"
+},
+{
+"id": "2d492b777b517c40",
+"title": "Justice : le Sénat adopte les crédits en hausse, la gauche dénonce le manque de moyens alloués à l’aide juridictionnelle et à la mise en œuvre de la loi intégrale",
+"link": "https://www.publicsenat.fr/actualites/politique/justice-le-senat-adopte-les-credits-en-hausse-la-gauche-denonce-le-manque-de-moyens-alloues-a-laide-juridictionnelle-et-a-la-mise-en-oeuvre-de-la-loi-integrale",
+"summary": "Vendredi soir, le Sénat a adopté les crédits du ministère de la Justice, rare ministère à bénéficier de crédits en hausse de 4 % par rapport à l’année dernière.",
+"source": "Public Sénat",
+"date": "2026-12-04T18:27:31+00:00",
+"added": "2026-12-05T02:43:23+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"gouvernement",
+"parlement"
+],
+"natures": [
+"Réaction"
+],
+"speaker": ""
 },
 {
 "id": "7d250c05eb29c652",
@@ -335,6 +936,47 @@
 "speaker": ""
 },
 {
+"id": "bd2992b9d237a670",
+"title": "Présidentielle 2027 : former 20 millions de salariés, souveraineté numérique, cybersécurité… Les 5 candidats débattent de l’IA",
+"link": "https://www.lamontagne.fr/france-monde/actualites/presidentielle-2027-former-20-millions-de-salaries-souverainete-numerique-cybersecurite-les-5-candidats-debattent-de-lia_15100432/",
+"summary": "",
+"source": "La Montagne",
+"date": "2026-12-04T17:58:00+00:00",
+"added": "2026-12-05T02:43:23+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "2b945c736a6860a9",
+"title": "Présidentielle 2027. Face aux géants américains et chinois, ceux qui veulent diriger la France cherchent leur stratégie pour l’IA",
+"link": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-face-aux-geants-americains-et-chinois-ceux-qui-veulent-diriger-la-france-cherchent-leur-strategie-pour-lia-11dde2a4-effb-11f1-92a4-d1a3d49e8576",
+"summary": "",
+"source": "Ouest-France",
+"date": "2026-12-04T17:56:50+00:00",
+"added": "2026-12-05T02:43:23+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "e541f44c77493158",
 "title": "SONDAGE Présidentielle 2027 : faire barrage à LFI plutôt qu’au RN ? L’écart se resserre, la défiance vis-à-vis de Jean-Luc Mélenchon en baisse",
 "link": "https://www.midilibre.fr/2026/12/04/sondage-presidentielle-2027-faire-barrage-a-lfi-plutot-quau-rn-lecart-se-resserre-la-defiance-vis-a-vis-de-jean-luc-melenchon-en-baisse-13686608.php",
@@ -401,7 +1043,9 @@
 "date": "2026-12-04T17:31:42+00:00",
 "added": "2026-12-04T19:31:30+00:00",
 "official": false,
-"also": [],
+"also": [
+"Libération"
+],
 "base": [
 "partis"
 ],
@@ -414,6 +1058,26 @@
 "Citation"
 ],
 "speaker": "Raphaël Glucksmann"
+},
+{
+"id": "4d5fa9b843325139",
+"title": "Vers un retrait de son pourvoi en cassation ? Marine Le Pen face au risque, toujours réel, de l’inéligibilité",
+"link": "https://www.nouvelobs.com/politique/20261204.OBS138069/vers-un-retrait-de-son-pourvoi-en-cassation-marine-le-pen-face-au-risque-toujours-reel-de-l-ineligibilite.html",
+"summary": "",
+"source": "Le Nouvel Obs",
+"date": "2026-12-04T17:30:26+00:00",
+"added": "2026-12-05T02:43:23+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
 },
 {
 "id": "e24efb18d8d86251",
@@ -467,7 +1131,9 @@
 "date": "2026-12-04T17:23:33+00:00",
 "added": "2026-12-04T19:31:30+00:00",
 "official": false,
-"also": [],
+"also": [
+"franceinfo"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -550,7 +1216,10 @@
 "added": "2026-12-04T19:31:30+00:00",
 "official": false,
 "also": [
-"RTL"
+"RTL",
+"Libération",
+"La Croix",
+"RFI"
 ],
 "base": [],
 "filtered": true,
@@ -599,6 +1268,27 @@
 "speaker": ""
 },
 {
+"id": "f8d54aa37d4d1e82",
+"title": "Bruno Retailleau, candidat Les Républicains, en réunion publique en Vendée dans le cadre de la campagne présidentielle 2027",
+"link": "https://www.ouest-france.fr/pays-de-la-loire/vendee/bruno-retailleau-candidat-les-republicains-en-reunion-publique-en-vendee-dans-le-cadre-de-la-campagne-presidentielle-2027-80348594-effd-11f1-92a4-d1a3d49e8576",
+"summary": "",
+"source": "Ouest-France",
+"date": "2026-12-04T16:57:36+00:00",
+"added": "2026-12-05T02:43:23+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "536bdf50ce7817fc",
 "title": "Jensen Huang, PDG de Nvidia, secoué par les sénateurs américains",
 "link": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-jensen-huang-pdg-de-nvidia-secoue-par-les-senateurs-americains_VN-202612040684.html",
@@ -637,6 +1327,24 @@
 "Réaction"
 ],
 "speaker": ""
+},
+{
+"id": "9223a7e487ccc8bf",
+"title": "Chat GPT: Gabriel Attal raconte le moment où il a envoyé une photo à l'intelligence artificielle",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-chat-gpt-gabriel-attal-raconte-le-moment-ou-il-a-envoye-une-photo-a-l-intelligence-artificielle_VN-202612040676.html",
+"summary": "Réunis au Grand Palais pour un débat organisé par BFMTV en marge du sommet Adopt AI, cinq candidats ont présenté leurs visions de l’intelligence artificielle.",
+"source": "BFMTV",
+"date": "2026-12-04T16:50:56+00:00",
+"added": "2026-12-05T02:43:23+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": "Gabriel Attal"
 },
 {
 "id": "7390bf276edb105e",
@@ -703,6 +1411,42 @@
 "speaker": "Raphaël Glucksmann"
 },
 {
+"id": "7bdaec29e21269de",
+"title": "Reconnaissance faciale: Édouard Philippe favorable à une \"autorisation particulière\" au cas par cas",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-reconnaissance-faciale-edouard-philippe-favorable-a-une-autorisation-particuliere-au-cas-par-cas_VN-202612040662.html",
+"summary": "Gabriel Attal, Raphaël Glucksmann, Marine Le Pen, Edouard Philippe et Bruno Retailleau sont réunis aujourd'hui, au Grand Palais, qui accueille le salon Adopt AI, pour débattre de l'intelligence artificielle.",
+"source": "BFMTV",
+"date": "2026-12-04T16:35:57+00:00",
+"added": "2026-12-05T02:43:23+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "51bc6e980a157b4b",
+"title": "Handicap : pourquoi le rejet de la prolongation du cumul entre ASS et AAH, voté au Sénat, inquiète les personnes concernées",
+"link": "https://www.publicsenat.fr/actualites/politique/handicap-pourquoi-le-rejet-de-la-prolongation-du-cumul-entre-ass-et-aah-vote-au-senat-inquiete-les-personnes-concernees",
+"summary": "Le Sénat a rejeté en début de semaine un amendement déposé par un sénateur du Parti radical de gauche, Ahmed Laouedj, qui visait à prolonger une exception, qui permettait depuis 10 ans de cumuler deux aides pour les personnes en situation de handicap, l’ASS et l’AAH.",
+"source": "Public Sénat",
+"date": "2026-12-04T16:35:50+00:00",
+"added": "2026-12-05T02:43:23+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"parlement"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "141f1f8bdd03acf9",
 "title": "Frédéric Chatillon, ex-GUD et proche de Marine Le Pen, mis en examen pour blanchiment et détournement de fonds",
 "link": "https://www.lamontagne.fr/france-monde/faits-divers/frederic-chatillon-ex-gud-et-proche-de-marine-le-pen-mis-en-examen-pour-blanchiment-et-detournement-de-fonds_15100373/",
@@ -762,6 +1506,27 @@
 "natures": [
 "Discours"
 ],
+"speaker": ""
+},
+{
+"id": "e387c8dd4893db65",
+"title": "Résultats élection présidentielle 2027 à Beaumont-les-Autels (28420)",
+"link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQb2dCREYxem9oS3Zld1lwWWx2Rm8yUHpiTF9vUGItemhYS25NSlNvcUpVM001dDlNSG5nd2VHQ3JIa0dUX0ZPV2otTnZfbHBmTGlYWW5hXzJJQ3Y2M01QblhQSm9yTnA4ZVpEV2NFLUxyTDNTMVBtenVSRlM5TDJGZ1pfU0Z1SUdkeEhSckxxTEdpeFNxOTRZVGdzekpXVEFqUy1lSEZqUDB5WlVwNjBmM0w1WjJBaXNqbzF1RkN2MFhxbmc5T3puWQ?oc=5",
+"summary": "",
+"source": "Le Parisien",
+"date": "2026-12-04T16:19:16+00:00",
+"added": "2026-12-05T02:43:23+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
 "speaker": ""
 },
 {
@@ -1195,6 +1960,30 @@
 "speaker": "Raphaël Gluksmann"
 },
 {
+"id": "b717ce421dbbfda6",
+"title": "VIDÉO - Présidentielle 2027 : François Hollande est l'invité de LCI, en association avec \"Les Entretiens\"",
+"link": "https://www.tf1info.fr/politique/elections/presidentielle/direct-video-presidentielle-2027-francois-hollande-invite-de-lci-ce-vendredi-4-decembre-a-17-heures-en-association-avec-les-entretiens-2479953.html",
+"summary": "François Hollande est l'invité politique de LCI ce vendredi après-midi. L'ancien président de la République répondra aux questions de Darius Rochebin à partir de 17 heures, dans le cadre d'un entretien en association avec \"Les Entretiens (nouvelle fenêtre)\".",
+"source": "TF1 Info",
+"date": "2026-12-04T14:53:08+00:00",
+"added": "2026-12-05T02:43:23+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"matinales",
+"elysee",
+"presidentielle"
+],
+"natures": [
+"Interview"
+],
+"speaker": ""
+},
+{
 "id": "1aaaee440496795f",
 "title": "Présidentielle 2027. Le dernier candidat à avoir fait campagne à Château-Gontier était… Édouard Balladur, en 1995 !",
 "link": "https://www.ouest-france.fr/pays-de-la-loire/chateau-gontier-sur-mayenne-53200/presidentielle-2027-le-dernier-candidat-a-avoir-fait-campagne-a-chateau-gontier-etait-edouard-balladur-en-1995-f2da7068-efcb-11f1-bc2f-c3f38f7e51a5",
@@ -1398,6 +2187,27 @@
 "source": "Midi Libre",
 "date": "2026-12-04T14:21:00+00:00",
 "added": "2026-12-04T15:25:06+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "c219340f81e8ac8a",
+"title": "\"Une atmosphère de tension systématique\" : la campagne pour la présidentielle de 2027 est-elle plus violente que les précédentes ?",
+"link": "https://www.rtl.fr/actu/politique/une-atmosphere-de-tension-systematique-la-campagne-pour-la-presidentielle-de-2027-est-elle-plus-violente-que-les-precedentes-7900703853",
+"summary": "Marine Le Pen et Jean-Luc Mélenchon le 16 novembre 2026 sur LCI\nUne campagne présidentielle plus violente que les précédentes ?",
+"source": "RTL",
+"date": "2026-12-04T14:14:09+00:00",
+"added": "2026-12-05T02:43:23+00:00",
 "official": false,
 "also": [],
 "base": [
@@ -2069,7 +2879,8 @@
 "franceinfo",
 "Sud Ouest",
 "BFMTV",
-"Le Dauphiné Libéré"
+"Le Dauphiné Libéré",
+"L'Est Républicain"
 ],
 "base": [
 "presidentielle"
@@ -3220,7 +4031,9 @@
 "date": "2026-12-04T07:47:39+00:00",
 "added": "2026-12-04T09:51:30+00:00",
 "official": false,
-"also": [],
+"also": [
+"Ouest-France"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -3462,6 +4275,26 @@
 "Citation"
 ],
 "speaker": "Sébastien Lecornu"
+},
+{
+"id": "c31ef447efceb276",
+"title": "Emmanuel Macron annoncera le 8 décembre les sites choisis pour la deuxième vague de réacteurs nucléaires d’EDF",
+"link": "https://www.ouest-france.fr/environnement/nucleaire/emmanuel-macron-annoncera-le-8-decembre-les-sites-choisis-pour-la-deuxieme-vague-de-reacteurs-nucleaires-dedf-bf565672-ef39-11f1-abac-4b71c6510ef6",
+"summary": "",
+"source": "Ouest-France",
+"date": "2026-12-04T07:00:34+00:00",
+"added": "2026-12-05T02:43:23+00:00",
+"official": false,
+"also": [],
+"base": [
+"elysee"
+],
+"filtered": true,
+"topics": [
+"elysee"
+],
+"natures": [],
+"speaker": ""
 },
 {
 "id": "71209bc535b8e0c3",
@@ -4138,6 +4971,27 @@
 "speaker": ""
 },
 {
+"id": "d414cc4befd536cd",
+"title": "Présidentielle 2027 : Philippe doit « sortir ses tripes », Glucksmann ne veut pas être « le parti de l'interdiction »",
+"link": "https://www.20minutes.fr/politique/4267613-20261204-direct-presidentielle-2027-jordan-bardella-chahute-guadeloupe-tweets-surgis-passe?at_medium=display&at_campaign=149",
+"summary": "Jordan Bardella a dénoncé vendredi soir des « manquements » de la part de l'État dans la gestion de l'incident survenu la veille en Guadeloupe où une cinquantaine de personnes ont tenté de l'empêcher de se rendre sur le plateau de la chaîne de télévision publique locale.",
+"source": "20 Minutes",
+"date": "2026-12-04T05:49:24+00:00",
+"added": "2026-12-05T02:43:23+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"matinales",
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Raphaël Glucksmann"
+},
+{
 "id": "1a2380c24b8477dd",
 "title": "Jordan Bardella chahuté en Guadeloupe, le président du RN dénonce un \"guet-apens\" et annonce déposer des plaintes",
 "link": "https://www.bfmtv.com/politique/front-national/jordan-bardella-chahute-en-guadeloupe-le-president-du-rn-denonce-un-guet-apens-et-annonce-deposer-des-plaintes_AV-202612040136.html",
@@ -4150,7 +5004,9 @@
 "CNews",
 "RTL",
 "TF1 Info",
-"Le Dauphiné Libéré"
+"Le Dauphiné Libéré",
+"Libération",
+"Le Nouvel Obs"
 ],
 "base": [],
 "filtered": true,
@@ -4266,6 +5122,26 @@
 "speaker": ""
 },
 {
+"id": "ee1c7f32f2d9859e",
+"title": "Le patron de Nvidia passe un “sale quart d’heure” devant les sénateurs américains",
+"link": "https://www.courrierinternational.com/article/economie-le-patron-de-nvidia-passe-un-sale-quart-d-heure-devant-les-senateurs-americains_292515",
+"summary": "",
+"source": "Courrier international",
+"date": "2026-12-04T05:09:38+00:00",
+"added": "2026-12-05T02:43:23+00:00",
+"official": false,
+"also": [],
+"base": [
+"parlement"
+],
+"filtered": true,
+"topics": [
+"parlement"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "587f3ded8f711844",
 "title": "Au gouvernement, le bilan très critiqué d’Aurore Bergé en matière de lutte contre le racisme",
 "link": "https://www.lemonde.fr/politique/article/2026/12/04/au-gouvernement-le-bilan-tres-critique-d-aurore-berge-en-matiere-de-lutte-contre-le-racisme_6818187_823448.html",
@@ -4301,7 +5177,8 @@
 "20 Minutes",
 "Euronews",
 "BFMTV",
-"TF1 Info"
+"TF1 Info",
+"franceinfo"
 ],
 "base": [],
 "filtered": true,
@@ -4351,6 +5228,27 @@
 "speaker": ""
 },
 {
+"id": "4a78c4984321836d",
+"title": "Résultats élection présidentielle 2027 à Beaufort-en-Santerre (80170)",
+"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVDQtdkYxUXZuZXYwcXBlRW9NQkVUQXEtZHRDZl8weVM3NWxDeHloZ0p2ODdEU2YtX01JTl9LcjE1ZklKRENSc1Y3Y3Y1U2M2anlTTnhNVnVfSTBoWHBXQ01QaVNzNHBpS2hYNzZXcXhwUmdEakotWUNIS1p2b1RyNjdzNzdTV1NQcm1iRDU2M3o4TXhYSS12M2JncFlPREFoOE9uSkZYaFpjNXN6YmI0YTlhdVJKUQ?oc=5",
+"summary": "",
+"source": "Le Parisien",
+"date": "2026-12-04T03:26:06+00:00",
+"added": "2026-12-05T02:43:23+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "18d65b5c91c39fc7",
 "title": "Sondage présidentielle 2027 : une enquête classe les candidats suscitant le plus de rejet",
 "link": "https://www.leparisien.fr/elections/presidentielle/sondage-presidentielle-2027-une-enquete-classe-les-candidats-suscitant-le-plus-de-rejet-04-12-2026-PJ4WBRABHNFD3GRIJSSJ7N44CI.php",
@@ -4369,6 +5267,28 @@
 ],
 "natures": [],
 "speaker": ""
+},
+{
+"id": "72bc106dafd7e250",
+"title": "Auvergne-Rhône-Alpes. Laurent Wauquiez : « On s’impose comme le moteur industriel de la France »",
+"link": "https://www.ledauphine.com/economie/2026/12/04/laurent-wauquiez-on-s-impose-comme-le-moteur-industriel-de-la-france",
+"summary": "« Hors Île-de-France, Auvergne Rhône-Alpes est encore une fois sur la première marche du podium : on s’impose clairement comme étant le moteur industriel de la France.",
+"source": "Le Dauphiné Libéré",
+"date": "2026-12-04T01:31:36+00:00",
+"added": "2026-12-05T02:43:23+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Laurent Wauquiez"
 },
 {
 "id": "25fc84fcb6eae0e0",
@@ -4653,6 +5573,31 @@
 "speaker": ""
 },
 {
+"id": "ccc52d9889718f73",
+"title": "Invité politique - Coalition Écologistes-LFI: «On n’a pas d’autres choix que d’avancer vers une coalition de toute la gauche», assure le député Benoît Biteau",
+"link": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-politique/20261203-coalition-%C3%A9cologistes-lfi-on-n-a-pas-d-autres-choix-que-d-avancer-vers-une-coalition-de-toute-la-gauche-assure-le-d%C3%A9put%C3%A9-beno%C3%AEt-biteau",
+"summary": "Les adhérents et militants écologistes sont appelés à voter du 10 au 13 décembre sur le projet de coalition entre leur parti et la France insoumise, projet négocié par Marine Tondelier qui vante un « accord historique », là où une partie des écologistes comme Yannick Jadot dénonce « une véritable trahison ».",
+"source": "RFI",
+"date": "2026-12-03T21:16:20+00:00",
+"added": "2026-12-05T02:43:23+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"matinales",
+"parlement",
+"partis"
+],
+"natures": [
+"Citation",
+"Interview"
+],
+"speaker": "Benoît Biteau"
+},
+{
 "id": "34bff59125711974",
 "title": "Macron lance France 2050 et tacle la campagne présidentielle",
 "link": "https://www.20minutes.fr/politique/4267756-20261203-macron-lance-france-2050-tacle-campagne-presidentielle?at_medium=display&at_campaign=149",
@@ -4735,6 +5680,27 @@
 "speaker": ""
 },
 {
+"id": "f6cf0b672ede1809",
+"title": "Résultats élection présidentielle 2027 à Saint-Germain-les-Paroisses (01300)",
+"link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdEJ1UnVHZ2NVMGdxMG5OT3pvdlFyeHdFNGY5NXpCbHVESkZPWGhpdTdxaVZDdDNieU44MlZFS19LRTAzQ3BaN0FTcTNvWlRxOHZiYVZ1V2JFaTRHbkptU2pVZ3QyYkEtaEhNQXpmLTllTmRzLWE4REdRRGxsQnZnVWMzODVsVUNPQlI5TGF1NU1JT1FWY1ZzYlkxTUlNcDRsZE8yWm50NFAwT1puYU1nTmdOdjh6NWJ4b182bFRfY3JNM2s?oc=5",
+"summary": "",
+"source": "Le Parisien",
+"date": "2026-12-03T20:53:49+00:00",
+"added": "2026-12-05T02:43:23+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "2f2ca773a612acce",
 "title": "«Le plus raté de la Ve République» : sous pression, Édouard Philippe amorce sa rupture avec Emmanuel Macron",
 "link": "https://www.europe1.fr/politique/le-plus-rate-de-la-ve-republique-sous-pression-edouard-philippe-amorce-sa-rupture-avec-emmanuel-macron-1250717",
@@ -4755,6 +5721,29 @@
 ],
 "natures": [],
 "speaker": ""
+},
+{
+"id": "736acc372873f0fb",
+"title": "Macron critique une campagne présidentielle portée sur « la polémique du jour ou du lendemain dont on ne parlera pas la semaine prochaine",
+"link": "https://www.letelegramme.fr/elections/presidentielle/macron-critique-une-campagne-presidentielle-portee-sur-la-polemique-du-jour-ou-du-lendemain-dont-on-ne-parlera-pas-la-semaine-prochaine-7172029.php",
+"summary": "",
+"source": "Le Télégramme",
+"date": "2026-12-03T20:34:04+00:00",
+"added": "2026-12-05T02:43:23+00:00",
+"official": false,
+"also": [],
+"base": [
+"elysee"
+],
+"filtered": true,
+"topics": [
+"elysee",
+"presidentielle"
+],
+"natures": [
+"Réaction"
+],
+"speaker": "Emmanuel Macron"
 },
 {
 "id": "4649ef14e6161f79",
@@ -5358,7 +6347,8 @@
 "added": "2026-12-03T18:34:05+00:00",
 "official": false,
 "also": [
-"Ouest-France"
+"Ouest-France",
+"L'Est Républicain"
 ],
 "base": [
 "partis"
@@ -6983,7 +7973,9 @@
 "date": "2026-12-03T15:02:50+00:00",
 "added": "2026-12-03T18:34:05+00:00",
 "official": false,
-"also": [],
+"also": [
+"Sud Ouest"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -7302,6 +8294,26 @@
 "base": [],
 "filtered": true,
 "topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "37db7006d62e5da6",
+"title": "\"Si Edouard Philippe laisse tomber, il y a un espace\": et si Sébastien Lecornu était le candidat surprise du bloc central?",
+"link": "https://rmc.bfmtv.com/actualites/politique/si-edouard-philippe-laisse-tomber-il-y-a-un-espace-et-si-sebastien-lecornu-etait-le-candidat-surprise-du-bloc-central_AV-202612030575.html",
+"summary": "Sébastien Lecornu envisage de remanier le gouvernement début janvier pour permettre aux ministres qui le souhaitent de s'engager pleinement dans la campagne présidentielle, et faire au passage quelques économies, selon des sources concordantes à l'AFP, confirmant une information du Parisien.",
+"source": "RMC",
+"date": "2026-12-03T14:21:20+00:00",
+"added": "2026-12-05T02:43:23+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"gouvernement",
 "presidentielle"
 ],
 "natures": [],
@@ -9212,6 +10224,26 @@
 "speaker": "François Hollande"
 },
 {
+"id": "32061b1f3128a2d7",
+"title": "Qu’est-ce que le DPI-A adopté par les députés pour éviter la multiplication des fausses couches lors des PMA",
+"link": "https://www.humanite.fr/feminisme/assemblee-nationale/quest-ce-que-le-dpi-a-adopte-par-les-deputes-pour-eviter-la-multiplication-des-fausses-couches-lors-des-pma",
+"summary": "Le diagnostic préimplantatoire des aneuploïdies (DPI-A) permet de vérifier qu’un embryon, obtenu par fécondation in vitro (FIV), n’a pas un nombre anormal de chromosomes – cause majeure d’arrêt précoce de grossesse – avant de l’implanter dans l’utérus lors d’une PMA.",
+"source": "L'Humanité",
+"date": "2026-12-03T08:31:56+00:00",
+"added": "2026-12-05T02:43:23+00:00",
+"official": false,
+"also": [],
+"base": [
+"parlement"
+],
+"filtered": true,
+"topics": [
+"parlement"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "7dacc5be534e5f8e",
 "title": "Madagascar: l’Assemblée nationale relance des enquêtes sur la gestion du chef de l’État déchu Andry Rajoelina",
 "link": "https://www.rfi.fr/fr/afrique/20261203-madagascar-l-assembl%C3%A9e-nationale-relance-des-enqu%C3%AAtes-sur-la-gestion-du-chef-de-l-%C3%A9tat-d%C3%A9chu-andry-rajoelina",
@@ -9604,6 +10636,26 @@
 ],
 "natures": [],
 "speaker": ""
+},
+{
+"id": "a87fa1f8c546d2f3",
+"title": "Après France 2030, Emmanuel Macron veut lancer France 2050",
+"link": "https://www.franceinfo.fr/replay-radio/le-decryptage-eco/information-franceinfo-apres-france-2030-emmanuel-macron-veut-lancer-france-2050_8289191.html",
+"summary": "Activez les notifications franceinfo et ne manquez rien de l’actualité\nVous pouvez changer d’avis à tout moment dans les réglages de votre navigateur.",
+"source": "franceinfo",
+"date": "2026-12-03T07:01:26+00:00",
+"added": "2026-12-05T02:43:23+00:00",
+"official": false,
+"also": [],
+"base": [
+"elysee"
+],
+"filtered": true,
+"topics": [
+"elysee"
+],
+"natures": [],
+"speaker": "Emmanuel Macron"
 },
 {
 "id": "51ef52f9fbb0be40",
@@ -12654,6 +13706,26 @@
 "speaker": ""
 },
 {
+"id": "0af8ac05ff583df8",
+"title": "Lisnard peut aller au 2e tour s’il est seul à droite, selon un sondage",
+"link": "https://www.20minutes.fr/politique/4267351-20261202-presidentielle-2027-sondage-qualifie-lisnard-deuxieme-tour-seul-candidat-droite",
+"summary": "Un sondage, publié mardi soir, donne pour la première fois le candidat libéral David Lisnard au second tour de l’élection présidentielle.",
+"source": "20 Minutes",
+"date": "2026-12-02T13:42:00+00:00",
+"added": "2026-12-05T02:43:23+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "50f04f5f6188f583",
 "title": "Présidentielle 2027 : Gabriel Attal veut mener sa campagne « jusqu’à son terme », malgré des sondages défavorables, et continue de plaider pour une primaire",
 "link": "https://www.lemonde.fr/politique/article/2026/12/02/presidentielle-2027-gabriel-attal-entend-mener-sa-campagne-jusqu-a-son-terme-et-continue-de-plaider-pour-une-primaire_6817554_823448.html",
@@ -13640,6 +14712,32 @@
 "speaker": "Édouard Philippe"
 },
 {
+"id": "81bb102926e9bfe6",
+"title": "Présidentielle française : David Lisnard donné au second tour, selon un sondage",
+"link": "https://fr.euronews.com/2026/12/02/presidentielle-david-lisnard-donne-au-second-tour-selon-un-sondage",
+"summary": "L'adversaire de Marine Le Pen au second tour de la présidentielle pourrait ne pas être celui qu'annonçaient jusqu'ici les enquêtes d'opinion.",
+"source": "Euronews",
+"date": "2026-12-02T10:35:17+00:00",
+"added": "2026-12-05T02:43:23+00:00",
+"official": false,
+"also": [
+"franceinfo",
+"Valeurs actuelles",
+"La Nouvelle République",
+"Nice-Matin",
+"Le Télégramme"
+],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "254ee112b94d45a8",
 "title": "Sondage présidentielle 2027: les électeurs de Marine Le Pen et de Jean-Luc Mélenchon sont les plus sûrs de leur choix",
 "link": "https://www.leparisien.fr/elections/presidentielle/sondage-presidentielle-2027-les-electeurs-de-marine-le-pen-et-de-jean-luc-melenchon-sont-les-plus-surs-de-leur-choix-02-12-2026-PJ6UF3KCNNE4PASFNI4X44SUJ4.php",
@@ -14463,6 +15561,25 @@
 "filtered": true,
 "topics": [
 "partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "887b55aafb1eadbc",
+"title": "Sébastien Lecornu au Figaro : « L’absence de budget provoquerait un désordre absolu, une dinguerie »",
+"link": "https://www.lefigaro.fr/politique/sebastien-lecornu-au-figaro-l-absence-de-budget-provoquerait-un-desordre-absolu-une-dinguerie-20261201",
+"summary": "ENTRETIEN EXCLUSIF - Le premier ministre met en garde les oppositions alors que l’examen du budget 2027 entre dans sa dernière phase.",
+"source": "Le Figaro",
+"date": "2026-12-02T08:52:25+00:00",
+"added": "2026-12-05T02:43:23+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"gouvernement"
 ],
 "natures": [],
 "speaker": ""
@@ -15863,566 +16980,6 @@
 "filtered": true,
 "topics": [
 "presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "908cf52b158ca3f7",
-"title": "Alexis Kohler : le tout-puissant secrétaire général de l’Élysée mis en examen",
-"link": "https://www.tf1info.fr/actualite/alexis-kohler-mis-en-examen-le-tout-puissant-secretaire-general-de-l-elysee-proche-de-macron-dans-le-viseur-de-la-justice-13104/",
-"summary": "Alexis Kohler va quitter en avril les fonctions de secrétaire général de l'Élysée. Il occupait ce poste depuis huit ans, soit depuis la première élection d'Emmanuel Macron à la présidence de la République.",
-"source": "TF1 Info",
-"date": "2026-12-02T01:30:18+00:00",
-"added": "2026-12-03T18:34:05+00:00",
-"official": false,
-"also": [],
-"base": [
-"elysee"
-],
-"filtered": true,
-"topics": [
-"elysee"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "94e6035775dce7cf",
-"title": "APL : le Sénat modifie les règles de calcul pour les étudiants rattachés au foyer fiscal de leurs parents",
-"link": "https://www.publicsenat.fr/actualites/politique/apl-le-senat-modifie-les-regles-de-calcul-pour-les-etudiants-rattaches-au-foyer-fiscal-de-leurs-parents",
-"summary": "Les sénateurs ont remanié cette nuit les dispositions relatives aux aides personnelles au logement (APL), dans le projet de budget 2027.",
-"source": "Public Sénat",
-"date": "2026-12-02T01:21:11+00:00",
-"added": "2026-12-02T09:15:10+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"parlement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "acba80233faffd87",
-"title": "Sébastien Lecornu prêt à recourir au 49.3 pour faire passer les budgets de l’Etat et de la Sécurité sociale",
-"link": "https://www.lemonde.fr/politique/article/2026/12/02/sebastien-lecornu-pret-a-recourir-au-49-3-pour-faire-passer-les-budgets-de-l-etat-et-de-la-securite-sociale_6817375_823448.html",
-"summary": "Le premier ministre répète vouloir un budget « dans les temps, avant Noël », conforme à l’objectif que s’est fixé le gouvernement de ramener le déficit public à 5 % en 2027, malgré un contexte économique dégradé.",
-"source": "Le Monde",
-"date": "2026-12-02T01:17:28+00:00",
-"added": "2026-12-02T07:50:15+00:00",
-"official": false,
-"also": [
-"Libération"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"gouvernement",
-"parlement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "ab52df5dcc2eec36",
-"title": "Emmanuel Macron n’écarte pas l’idée de se représenter à partir de 2032",
-"link": "https://www.lemonde.fr/politique/article/2026/12/02/emmanuel-macron-n-ecarte-pas-l-idee-de-se-representer-en-2032_6817342_823448.html",
-"summary": "Limité à deux mandats d’affilée mais autorisé à concourir en 2032, le président de la République a déclaré au média américain « Politico » qu’il ne savait pas encore s’il serait « la bonne personne au bon moment ».",
-"source": "Le Monde",
-"date": "2026-12-02T00:57:50+00:00",
-"added": "2026-12-02T07:50:15+00:00",
-"official": false,
-"also": [
-"CNews"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "bca81a4a3ff0b124",
-"title": "Emmanuel Macron est sûr qu'il battrait Marine Le Pen s'il pouvait se représenter",
-"link": "https://www.france24.com/fr/france/20261202-emmanuel-macron-certain-de-battre-marine-le-pen-s-il-pouvait-se-repr%C3%A9senter",
-"summary": "",
-"source": "France 24",
-"date": "2026-12-02T00:13:31+00:00",
-"added": "2026-12-03T18:34:05+00:00",
-"official": false,
-"also": [],
-"base": [
-"elysee"
-],
-"filtered": true,
-"topics": [
-"elysee",
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "7cd2a95cdbb91f36",
-"title": "Présidentielle 2027 : le sondage Ifop pour LCI du 1er décembre 2026",
-"link": "https://www.tf1info.fr/player/9854589c-9abc-458a-9f8f-776dea787583/",
-"summary": "",
-"source": "TF1 Info",
-"date": "2026-12-01T23:55:16+00:00",
-"added": "2026-12-02T07:50:15+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "f68cf5b96ba2e733",
-"title": "David Lisnard placé au second tour de l'élection présidentielle selon un dernier sondage: \"5 ans en arrière au même moment, Valérie Pécresse était à 21%\", rappelle Aleksandar Nikolic, porte-parole du RN",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-david-lisnard-place-au-second-tour-de-l-election-presidentielle-selon-un-dernier-sondage-5-ans-en-arriere-au-meme-moment-valerie-pecresse-etait-a-21-rappelle-aleksandar-nikolic-porte-parole-du-rn_VN-202612010979.html",
-"summary": "Aleksandar Nikolic, porte-parole du RN et député européen, était invité sur le plateau de BFMTV, ce mardi 1er décembre.",
-"source": "BFMTV",
-"date": "2026-12-01T22:54:31+00:00",
-"added": "2026-12-02T07:50:15+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"matinales",
-"parlement",
-"partis",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Aleksandar Nikolic"
-},
-{
-"id": "703a1077460b5740",
-"title": "Sébastien Lecornu souhaite une adoption du budget 2027 \"avant Noël\" et affirme ne pas exclure le recours au 49.3",
-"link": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/sebastien-lecornu-souhaite-une-adoption-du-budget-2027-avant-noel-et-affirme-ne-pas-exclure-le-recours-au-49-3_8310135.html#xtor=RSS-3-%5Bpolitique%5D",
-"summary": "Le Premier ministre évoquera lors du Conseil des ministres, mercredi, \"la perspective d'engager la responsabilité du gouvernement\" pour adopter le budget 2027.",
-"source": "franceinfo",
-"date": "2026-12-01T22:46:36+00:00",
-"added": "2026-12-02T07:50:15+00:00",
-"official": false,
-"also": [
-"Le Parisien"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"gouvernement",
-"parlement"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Sébastien Lecornu"
-},
-{
-"id": "ea87381533168b63",
-"title": "Présidentielle: \"L'idée d'un second tour entre David Lisnard et Marine Le Pen est un vrai cauchemar\", assure Hendrik Davi, député \"L'Après\" des Bouches-du-Rhône",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-l-idee-d-un-second-tour-entre-david-lisnard-et-marine-le-pen-est-un-vrai-cauchemar-assure-hendrik-davi-depute-l-apres-des-bouches-du-rhone_VN-202612010972.html",
-"summary": "Hendrik Davi, député \"L'Après\" des Bouches-du-Rhône, était invité sur le plateau de BFMTV, ce mardi 1er décembre.",
-"source": "BFMTV",
-"date": "2026-12-01T22:29:57+00:00",
-"added": "2026-12-02T07:50:15+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"matinales",
-"parlement",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Hendrik Davi"
-},
-{
-"id": "bf50fc95d822faf3",
-"title": "Un « colis suspect » signalé sur une base aérienne au Royaume-Uni, annonce le ministère britannique de la Défense",
-"link": "https://www.ouest-france.fr/europe/royaume-uni/un-colis-suspect-signale-sur-une-base-aerienne-au-royaume-uni-annonce-le-ministere-britannique-de-la-defense-1332e0fc-edce-11f1-a017-cdc15e202018",
-"summary": "",
-"source": "Ouest-France",
-"date": "2026-12-01T21:46:36+00:00",
-"added": "2026-12-02T07:50:15+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"gouvernement"
-],
-"natures": [
-"Annonce"
-],
-"speaker": ""
-},
-{
-"id": "f8e733c48121aaf5",
-"title": "Finances publiques : Ne pas voter le budget 2027 « serait l’ultime dinguerie dans cette période », prévient Lecornu",
-"link": "https://www.20minutes.fr/economie/4267228-20261201-finances-publiques-voter-budget-2027-ultime-dinguerie-periode-previent-lecornu?at_medium=display&at_campaign=149",
-"summary": "Pas question de laisser la France sans budget. Dans un entretien accordé au Figaro, publié mardi, le Premier ministre Sébastien Lecornu met en garde contre les conséquences d’un échec des discussions budgétaires.",
-"source": "20 Minutes",
-"date": "2026-12-01T21:34:01+00:00",
-"added": "2026-12-02T07:50:15+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"gouvernement"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Sébastien Lecornu"
-},
-{
-"id": "517133efb3dd60ff",
-"title": "Présidentielle: \"Cette séquence électorale est imprévisible\", observe Olivier Besancenot, membre du Nouveau Parti anticapitaliste",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-cette-sequence-electorale-est-imprevisible-observe-olivier-besancenot-membre-du-nouveau-parti-anticapitaliste_VN-202612010946.html",
-"summary": "Gabriel Attal, David Lisnard, Édouard Philippe et Bruno Retailleau n'ont pas réussi à trouver de solution pour désigner un candidat unique pour la droite et le centre à la présidentielle française ce lundi.",
-"source": "BFMTV",
-"date": "2026-12-01T21:22:03+00:00",
-"added": "2026-12-02T07:50:15+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "c14411878a633be0",
-"title": "Présidentielle 2027 : La lettre ouverte de Teddy Riner aux Français serait rédigée avec l’IA",
-"link": "https://www.20minutes.fr/politique/4267227-20261201-presidentielle-2027-lettre-ouverte-teddy-riner-francais-redigee-ia?at_medium=display&at_campaign=149",
-"summary": "Un premier couac dans la communication de Teddy Riner ? Le candidat à la présidentielle de 2027 est soupçonné d’avoir utilisé l’intelligence artificielle pour rédiger sa lettre ouverte aux Français.",
-"source": "20 Minutes",
-"date": "2026-12-01T21:11:43+00:00",
-"added": "2026-12-02T07:50:15+00:00",
-"official": false,
-"also": [
-"Midi Libre"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [
-"Tribune"
-],
-"speaker": ""
-},
-{
-"id": "f89dd0ff450569eb",
-"title": "\"Ceux qui refusent la primaire de la droite et du centre sont irresponsables\", estime Jad Zahab, le porte-parole de Gabriel Attal",
-"link": "https://www.franceinfo.fr/politique/ceux-qui-refusent-la-primaire-de-la-droite-et-du-centre-sont-irresponsables-estime-jad-zahad-le-porte-parole-de-gabriel-attal_8310090.html",
-"summary": "Activez les notifications franceinfo et ne manquez rien de l’actualité\nVous pouvez changer d’avis à tout moment dans les réglages de votre navigateur.",
-"source": "Franceinfo",
-"date": "2026-12-01T21:10:21+00:00",
-"added": "2026-12-04T09:51:30+00:00",
-"official": false,
-"also": [],
-"base": [
-"gouvernement"
-],
-"filtered": true,
-"topics": [
-"gouvernement",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Jad Zahab"
-},
-{
-"id": "85e70459ffcd4d1d",
-"title": "Présidentielle 2027 : Prisca Thévenot reconnaît que le camp du centre est «inaudible»",
-"link": "https://www.europe1.fr/politique/presidentielle-2027-prisca-thevenot-reconnait-que-le-camp-du-centre-est-inaudible-1248911",
-"summary": "Invitée d’Europe 1 mardi 1er décembre, Prisca Thévenot a reconnu les difficultés rencontrées par sa famille politique à quelques mois de l’élection présidentielle.",
-"source": "Europe 1",
-"date": "2026-12-01T20:43:56+00:00",
-"added": "2026-12-02T07:50:15+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Prisca Thévenot"
-},
-{
-"id": "5a13bcb4a3e762fe",
-"title": "Présidentielle 2027 : LFI plaide pour un droit de vote dès 16 ans, Sébastien Lecornu remet le débat à plus tard",
-"link": "https://www.liberation.fr/politique/elections/presidentielle-2027-lfi-plaide-pour-un-droit-de-vote-des-16-ans-sebastien-lecornu-remet-le-debat-a-plus-tard-20261201_7TIWE7YKZRGD5B6WOBMNLWBR44/",
-"summary": "Le Premier ministre considère le débat autour de l’âge du vote comme «noble» mais estime qu’il ne pourra être tranché avant le printemps 2027.",
-"source": "Libération",
-"date": "2026-12-01T20:31:06+00:00",
-"added": "2026-12-02T07:50:15+00:00",
-"official": false,
-"also": [
-"franceinfo"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"gouvernement",
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "f1bf8519b4676794",
-"title": "Grenoble va rompre son jumelage avec une ville israélienne en raison de la «gravité des crimes commis à Gaza»",
-"link": "https://www.liberation.fr/politique/grenoble-va-rompre-son-jumelage-avec-une-ville-israelienne-en-raison-de-la-gravite-des-crimes-commis-a-gaza-20261201_AUBIKYE7CJEMHB55W6LJUECUJY/",
-"summary": "La municipalité annonce ce mardi 1er décembre dans un communiqué cette «décision difficile». Depuis plusieurs mois, le groupe LFI au conseil municipal de Grenoble demandait la révocation de ce partenariat.",
-"source": "Libération",
-"date": "2026-12-01T20:23:21+00:00",
-"added": "2026-12-02T07:50:15+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "4bb0b2b2f64f8b45",
-"title": "Présidentielle 2027 : entre les générations, la discorde Mélenchon",
-"link": "https://www.liberation.fr/idees-et-debats/editorial/presidentielle-2027-entre-les-generations-la-discorde-melenchon-20261201_OSINQ7OVRVBGZINB7E45V6QYNU/",
-"summary": "Les tensions entre les jeunes électeurs et leurs aînés, parents ou proches, sont plus électriques que jamais en cette fin d’année marquée par la mobilisation lycéenne et étudiante et face à l’ampleur des crises.",
-"source": "Libération",
-"date": "2026-12-01T20:03:52+00:00",
-"added": "2026-12-02T07:50:15+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "98c812c01090b4e3",
-"title": "Accord LFI-Les Écologistes : les concessions sur l’international seront-elles respectées ?",
-"link": "https://www.france24.com/fr/france/20261201-presidentielle-2027-accord-la-france-insoumise-les-ecologistes-doutes-concessions-jean-luc-melenchon-personnellement-engage-marine-tondelier",
-"summary": "",
-"source": "France 24",
-"date": "2026-12-01T20:02:58+00:00",
-"added": "2026-12-02T07:50:15+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "b6e67ccd3b67b496",
-"title": "Indemnisation des victimes d'essais nucléaires: au terme d'un bras de fer avec le gouvernement, les députés adoptent définitivement le texte",
-"link": "https://lcp.fr/actualites/indemnisation-des-victimes-d-essais-nucleaires-au-terme-d-un-bras-de-fer-avec-le",
-"summary": "Le gouvernement a tenté sans succès, ce mardi 1er décembre, de modifier en profondeur la proposition de loi \"visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation\".",
-"source": "LCP",
-"date": "2026-12-01T20:00:52+00:00",
-"added": "2026-12-02T07:50:15+00:00",
-"official": false,
-"also": [
-"Le Monde"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"gouvernement",
-"parlement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "0d025b70b5a7997a",
-"title": "« Coalition des démocrates et républicains » : Des députés macronistes créent une association pour organiser la primaire",
-"link": "https://www.20minutes.fr/politique/4267199-20261201-coalition-democrates-republicains-deputes-macronistes-creent-association-organiser-primaire?at_medium=display&at_campaign=149",
-"summary": "«Maintenant, il faut arrêter de jouer aux cons, c’est ce qu’on se dit entre nous. » Au sein des macronistes, les atermoiements sur la primaire pour départager les candidats du bloc central commencent à en agacer plus d’un.",
-"source": "20 Minutes",
-"date": "2026-12-01T20:00:08+00:00",
-"added": "2026-12-02T07:50:15+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"parlement",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "98bd290411168f37",
-"title": "\"Je vais saisir la Cour de justice de la République pour savoir si Monsieur Farandou a utilisé des moyens publics pour faire une note de campagne électorale contre Marine Le Pen\", annonce Jean-Philippe Tanguy, député RN",
-"link": "https://www.bfmtv.com/replay-emissions/100-mabrouk/video-je-vais-saisir-la-cour-de-justice-de-la-republique-pour-savoir-si-monsieur-farandou-a-utilise-des-moyens-publics-pour-faire-une-note-de-campagne-electorale-contre-marine-le-pen-annonce-jean-philippe-tanguy-depute-rn_VN-202612010876.html",
-"summary": "VIDÉO - Jean-Philippe Tanguy, président délégué du groupe RN à l'Assemblée nationale, était l'invité de BFMTV ce mardi 1er décembre.",
-"source": "BFMTV",
-"date": "2026-12-01T19:58:16+00:00",
-"added": "2026-12-02T07:50:15+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"matinales",
-"parlement",
-"partis"
-],
-"natures": [
-"Citation",
-"Annonce"
-],
-"speaker": "Jean-Philippe Tanguy"
-},
-{
-"id": "cb03bc37660cd1ce",
-"title": "Présidentielle : à droite, Edouard Philippe bousculé par la surprise David Lisnard",
-"link": "https://www.liberation.fr/politique/presidentielle-a-droite-edouard-philippe-bouscule-par-la-surprise-david-lisnard-20261201_NO74X4FGIRDIHNV522RVGOBCCQ/",
-"summary": "Longtemps favori, le maire du Havre décline dans les sondages et ne peut plus ignorer son rival cannois. Les deux candidats aux styles radicalement contraires n’envisagent pour l’instant aucun compromis.",
-"source": "Libération",
-"date": "2026-12-01T19:43:00+00:00",
-"added": "2026-12-02T07:50:15+00:00",
-"official": false,
-"also": [
-"Le Parisien"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "2ac4173d98d5ea6b",
-"title": "Primaire, débats, sondages et guerre de tweets : entre David Lisnard et Édouard Philippe, le duel se durcit",
-"link": "https://www.leparisien.fr/elections/presidentielle/primaire-debats-sondages-et-guerre-de-tweets-entre-david-lisnard-et-edouard-philippe-le-duel-se-durcit-01-12-2026-WPFCRAONVNACVHRGRTH27OSZUY.php",
-"summary": "",
-"source": "Le Parisien",
-"date": "2026-12-01T19:40:19+00:00",
-"added": "2026-12-02T09:15:10+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "c5231167c46ceecd",
-"title": "\"Si j'avais été maire j'aurais fait exactement ce qu'il a fait\": Jean-Philippe Tanguy, député RN, dénonce une décision \"incompréhensible\" après la condamnation de Robert Ménard",
-"link": "https://www.bfmtv.com/politique/front-national/video-si-j-avais-ete-maire-j-aurais-fait-exactement-ce-qu-il-a-fait-jean-philippe-tanguy-depute-rn-denonce-une-decision-incomprehensible-apres-la-condamnation-de-robert-menard_VN-202612010868.html",
-"summary": "Le tribunal correctionnel de Montpellier a reconnu Robert Ménard coupable et l'a condamné à 10.000 euros d'amende et un an d'inéligibilité.",
-"source": "BFMTV",
-"date": "2026-12-01T19:37:45+00:00",
-"added": "2026-12-02T07:50:15+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"parlement",
-"partis"
-],
-"natures": [
-"Citation",
-"Réaction"
-],
-"speaker": "Jean-Philippe Tanguy"
-},
-{
-"id": "059987c213a01249",
-"title": "Présidentielle 2027 : une campagne marquée par une fracture générationnelle renforcée",
-"link": "https://www.liberation.fr/politique/presidentielle-2027-une-campagne-marquee-par-une-fracture-generationnelle-renforcee-20261201_QF5TKWR2KBD77IIWHQHHTSUJEY/",
-"summary": "Le clivage générationnel, que l’on observait déjà en 2022, s’est accentué. A cinq mois du scrutin, Jean-Luc Mélenchon domine chez les 18-24 ans et le Rassemblement national est en forte progression chez les retraités.",
-"source": "Libération",
-"date": "2026-12-01T19:35:00+00:00",
-"added": "2026-12-02T07:50:15+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "044354b41ad33d43",
-"title": "Manifestations du 1ᵉʳ décembre : entre épuisement et espoir de rebond, des cortèges gagnés par l’essoufflement",
-"link": "https://www.lemonde.fr/politique/article/2026/12/01/mobilisations-sociales-entre-epuisement-et-espoir-de-rebond-des-corteges-gagnes-par-l-essoufflement_6817282_823448.html",
-"summary": "Mardi 1ᵉʳ décembre, la mobilisation à l’appel de l’intersyndicale de la fonction publique, rejointe par les salariés du privé, a rassemblé 48 000 personnes, selon le ministère de l’intérieur, plus de 100 000, selon la CGT.",
-"source": "Le Monde",
-"date": "2026-12-01T19:32:07+00:00",
-"added": "2026-12-02T07:50:15+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"gouvernement"
 ],
 "natures": [],
 "speaker": ""

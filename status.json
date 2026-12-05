@@ -15,157 +15,162 @@
 "name": "LCP",
 "ok": true,
 "items": 100,
-"new": 2
+"new": 1
 },
 {
 "name": "Public Sénat",
 "ok": true,
 "items": 60,
-"new": 0
+"new": 4
 },
 {
 "name": "Le Monde",
 "ok": true,
 "items": 20,
-"new": 6
+"new": 1
 },
 {
 "name": "franceinfo",
 "ok": true,
 "items": 20,
-"new": 7
+"new": 3
 },
 {
 "name": "Le Figaro",
 "ok": true,
 "items": 20,
-"new": 2
+"new": 1
 },
 {
 "name": "Libération",
 "ok": true,
 "items": 50,
-"new": 5
+"new": 1
 },
 {
 "name": "La Croix",
 "ok": true,
 "items": 50,
-"new": 1
+"new": 0
 },
 {
 "name": "L'Express",
 "ok": true,
 "items": 100,
-"new": 1
+"new": 0
 },
 {
 "name": "BFMTV",
 "ok": true,
 "items": 30,
-"new": 4
+"new": 9
 },
 {
 "name": "20 Minutes",
 "ok": true,
 "items": 20,
-"new": 4
+"new": 2
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 37,
-"new": 0
+"items": 64,
+"new": 3
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 27,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": false,
-"error": "HTTP Error 429: Too Many Requests"
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 45,
+"items": 44,
 "new": 1
 },
 {
 "name": "Google Actualités",
-"ok": false,
-"error": "HTTP Error 429: Too Many Requests"
+"ok": true,
+"items": 60,
+"new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
 "items": 46,
-"new": 5
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 100,
-"new": 7
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 100,
-"new": 7
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 100,
-"new": 6
-},
-{
-"name": "Google Actualités",
-"ok": false,
-"error": "HTTP Error 429: Too Many Requests"
-},
-{
-"name": "Google Actualités",
-"ok": false,
-"error": "HTTP Error 429: Too Many Requests"
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 27,
 "new": 0
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 55,
+"new": 1
 },
 {
 "name": "Google Actualités",
 "ok": true,
 "items": 47,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": false,
-"error": "HTTP Error 429: Too Many Requests"
+"new": 3
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 42,
-"new": 0
+"items": 100,
+"new": 4
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 41,
+"items": 100,
+"new": 3
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 100,
+"new": 2
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 70,
+"new": 3
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 38,
+"new": 3
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 40,
+"new": 1
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 48,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
 "items": 100,
+"new": 5
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 33,
 "new": 0
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 55,
+"new": 0
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 100,
+"new": 2
 }
 ]
