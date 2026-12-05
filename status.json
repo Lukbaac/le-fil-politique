@@ -21,31 +21,31 @@
 "name": "Public Sénat",
 "ok": true,
 "items": 60,
-"new": 4
+"new": 1
 },
 {
 "name": "Le Monde",
 "ok": true,
 "items": 20,
-"new": 1
+"new": 10
 },
 {
 "name": "franceinfo",
 "ok": true,
 "items": 20,
-"new": 3
+"new": 8
 },
 {
 "name": "Le Figaro",
 "ok": true,
 "items": 20,
-"new": 1
+"new": 0
 },
 {
 "name": "Libération",
 "ok": true,
 "items": 50,
-"new": 1
+"new": 6
 },
 {
 "name": "La Croix",
@@ -63,7 +63,7 @@
 "name": "BFMTV",
 "ok": true,
 "items": 30,
-"new": 9
+"new": 12
 },
 {
 "name": "20 Minutes",
@@ -74,25 +74,25 @@
 {
 "name": "Google Actualités",
 "ok": true,
+"items": 55,
+"new": 2
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 36,
+"new": 2
+},
+{
+"name": "Google Actualités",
+"ok": true,
 "items": 64,
-"new": 3
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 44,
-"new": 1
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 60,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 46,
+"items": 40,
 "new": 0
 },
 {
@@ -104,8 +104,20 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 47,
+"items": 46,
 "new": 3
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 100,
+"new": 7
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 100,
+"new": 11
 },
 {
 "name": "Google Actualités",
@@ -116,61 +128,49 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 100,
+"items": 86,
+"new": 4
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 37,
+"new": 3
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 36,
+"new": 0
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 59,
 "new": 3
 },
 {
 "name": "Google Actualités",
 "ok": true,
 "items": 100,
-"new": 2
+"new": 6
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 70,
-"new": 3
+"items": 16,
+"new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 38,
-"new": 3
+"items": 61,
+"new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 40,
+"items": 76,
 "new": 1
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 48,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 100,
-"new": 5
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 33,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 55,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 100,
-"new": 2
 }
 ]
