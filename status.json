@@ -3,7 +3,7 @@
 "name": "Élysée",
 "ok": true,
 "items": 50,
-"new": 1
+"new": 0
 },
 {
 "name": "Sénat – Communiqués",
@@ -15,43 +15,43 @@
 "name": "LCP",
 "ok": true,
 "items": 100,
-"new": 4
+"new": 2
 },
 {
 "name": "Public Sénat",
 "ok": true,
 "items": 60,
-"new": 2
+"new": 6
 },
 {
 "name": "Le Monde",
 "ok": true,
 "items": 20,
-"new": 8
+"new": 5
 },
 {
 "name": "franceinfo",
 "ok": true,
 "items": 20,
-"new": 10
+"new": 2
 },
 {
 "name": "Le Figaro",
 "ok": true,
 "items": 20,
-"new": 0
+"new": 2
 },
 {
 "name": "Libération",
 "ok": true,
 "items": 50,
-"new": 10
+"new": 1
 },
 {
 "name": "La Croix",
 "ok": true,
 "items": 50,
-"new": 4
+"new": 0
 },
 {
 "name": "L'Express",
@@ -62,114 +62,113 @@
 "name": "BFMTV",
 "ok": true,
 "items": 30,
-"new": 21
+"new": 4
 },
 {
 "name": "20 Minutes",
 "ok": true,
 "items": 20,
-"new": 8
+"new": 1
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 43,
-"new": 8
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 45,
-"new": 3
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 59,
-"new": 4
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 54,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 56,
-"new": 2
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 47,
-"new": 2
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 100,
-"new": 20
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 100,
-"new": 18
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 100,
-"new": 8
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 67,
-"new": 11
+"items": 61,
+"new": 5
 },
 {
 "name": "Google Actualités",
 "ok": true,
 "items": 44,
-"new": 3
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 35,
 "new": 1
 },
 {
 "name": "Google Actualités",
-"ok": true,
-"items": 60,
-"new": 10
+"ok": false,
+"error": "HTTP Error 429: Too Many Requests"
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 100,
-"new": 17
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 46,
+"items": 62,
 "new": 2
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 57,
-"new": 1
+"items": 55,
+"new": 2
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 50,
+"new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
 "items": 100,
 "new": 1
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 100,
+"new": 3
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 100,
+"new": 2
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 63,
+"new": 1
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 44,
+"new": 0
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 41,
+"new": 1
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 61,
+"new": 2
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 100,
+"new": 2
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 46,
+"new": 0
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 59,
+"new": 0
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 100,
+"new": 0
 }
 ]
