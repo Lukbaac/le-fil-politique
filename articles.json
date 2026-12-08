@@ -1,5 +1,227 @@
 [
 {
+"id": "0c38f73509b60a4e",
+"title": "Budget 2027 : le Rassemblement national déposera un amendement pour « rétablir totalement » l’abattement des retraités",
+"link": "https://www.letelegramme.fr/france/budget-2027-le-rassemblement-national-deposera-un-amendement-pour-retablir-totalement-labattement-des-retraites-7175901.php",
+"summary": "",
+"source": "Le Télégramme",
+"date": "2026-12-08T20:52:26+00:00",
+"added": "2026-12-08T21:01:39+00:00",
+"official": false,
+"also": [
+"La Provence"
+],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"parlement",
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "56b96f99bf4e7167",
+"title": "Mort de Quentin Deranque : les révélations de l’enquête accentuent la pression sur le député Raphaël Arnault, toujours soutenu par LFI",
+"link": "https://www.lemonde.fr/politique/article/2026/12/08/mort-de-quentin-deranque-les-revelations-de-l-enquete-accentuent-la-pression-sur-le-depute-raphael-arnault-toujours-soutenu-par-lfi_6819554_823448.html",
+"summary": "Mardi 8 décembre, la présidente du groupe LFI, pressée de questions, a accusé la presse de contribuer à la « violation du secret de l’enquête ».",
+"source": "Le Monde",
+"date": "2026-12-08T20:50:43+00:00",
+"added": "2026-12-08T21:01:39+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"parlement",
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "9bdeaeea34afad03",
+"title": "Budget 2027: après le déclenchement du 49.3, Marine Le Pen annonce \"déposer deux amendements dès demain matin\"",
+"link": "https://www.bfmtv.com/politique/video-budget-2027-apres-le-declenchement-du-49-3-marine-le-pen-annonce-deposer-deux-amendements-des-demain-matin_VN-202612080869.html",
+"summary": "Le Premier ministre Sébastien Lecornu a engagé mardi la responsabilité du gouvernement sur le budget de la Sécurité sociale, le premier 49.3 d'une longue série pour faire adopter les textes budgétaires avant Noël, espérant la clémence du RN dans cette séquence à haut risque.",
+"source": "BFMTV",
+"date": "2026-12-08T20:33:20+00:00",
+"added": "2026-12-08T21:01:39+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"gouvernement",
+"parlement",
+"partis"
+],
+"natures": [
+"Citation",
+"Annonce"
+],
+"speaker": "Marine Le Pen"
+},
+{
+"id": "4686f03b27cb924e",
+"title": "49.3, motions de censure, référendums...Yaël Braun-Pivet dénonce 'la verticalité du pouvoir\"",
+"link": "https://www.bfmtv.com/politique/video-49-3-motions-de-censure-referendums-yael-braun-pivet-denonce-la-verticalite-du-pouvoir_VN-202612080876.html",
+"summary": "Le Premier ministre Sébastien Lecornu a engagé mardi la responsabilité du gouvernement sur le budget de la Sécurité sociale, le premier 49.3 d'une longue série pour faire adopter les textes budgétaires avant Noël, espérant la clémence du RN dans cette séquence à haut risque.",
+"source": "BFMTV",
+"date": "2026-12-08T20:31:07+00:00",
+"added": "2026-12-08T21:01:39+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"gouvernement",
+"parlement",
+"partis"
+],
+"natures": [
+"Réaction"
+],
+"speaker": "Yaël Braun-Pivet"
+},
+{
+"id": "779aa6e1638e5227",
+"title": "Budget: Yaël Braun-Pivet évoque un \"constat d'échec\" après le recours au 49.3 mais appelle à la \"responsabilité de chacun\"",
+"link": "https://www.bfmtv.com/politique/parlement/budget-yael-braun-pivet-evoque-un-constat-d-echec-apres-le-recours-au-49-3-mais-appelle-a-la-responsabilite-de-chacun_AV-202612080861.html",
+"summary": "La présidente de l'Assemblée nationale dit sur BFMTV espérer que les députés \"ne censureront pas le gouvernement\" après son utilisation du 49.3 pour faire adopter la première partie du budget de la sécurité sociale.",
+"source": "BFMTV",
+"date": "2026-12-08T20:21:04+00:00",
+"added": "2026-12-08T21:01:39+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"gouvernement",
+"parlement"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Yaël Braun-Pivet"
+},
+{
+"id": "c599fa5ad17a6739",
+"title": "Après l’émission « La parole est à vous » avec Raphaël Glucksmann tournée à Cambrai, les participants réagissent",
+"link": "https://www.lavoixdunord.fr/1762153/article/2026-12-08/apres-l-emission-la-parole-est-vous-avec-raphael-glucksmann-tournee-cambrai-les",
+"summary": "",
+"source": "La Voix du Nord",
+"date": "2026-12-08T20:00:00+00:00",
+"added": "2026-12-08T21:01:39+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Raphaël Glucksmann"
+},
+{
+"id": "b7071e1352670070",
+"title": "Raphaël Glucksmann peut-il vraiment “instaurer la proportionnelle avant toute élection législative” s’il l’emporte en 2027 ?",
+"link": "https://www.nouvelobs.com/politique/20261208.OBS177975/raphael-glucksmann-peut-il-vraiment-instaurer-la-proportionnelle-avant-toute-election-legislative-s-il-l-emporte-en-2027.html",
+"summary": "",
+"source": "Le Nouvel Obs",
+"date": "2026-12-08T19:30:06+00:00",
+"added": "2026-12-08T21:01:39+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "cdc2157b9b6e4fa0",
+"title": "Gadi Eisenkot annonce qu'il créera une commission d'enquête sur le 7-Octobre dès sa prise de fonction comme Premier ministre d'Israël",
+"link": "https://www.franceinfo.fr/monde/israel/des-sa-prise-de-fonction-comme-premier-ministre-israelien-gadi-eisenkot-creera-une-commission-d-enquete-sur-le-7-octobre_8320650.html",
+"summary": "Activez les notifications franceinfo et ne manquez rien de l’actualité\nVous pouvez changer d’avis à tout moment dans les réglages de votre navigateur.",
+"source": "Franceinfo",
+"date": "2026-12-08T19:18:43+00:00",
+"added": "2026-12-08T21:01:39+00:00",
+"official": false,
+"also": [],
+"base": [
+"matinales"
+],
+"filtered": true,
+"topics": [
+"matinales",
+"elysee",
+"gouvernement",
+"parlement"
+],
+"natures": [
+"Annonce"
+],
+"speaker": "Gadi Eisenkot"
+},
+{
+"id": "43cbf388caff3cde",
+"title": "Budget de la Sécurité sociale : \"Le gouvernement ne doit pas croire qu'il a un chèque en blanc\", prévient le député RN Gaëtan Dussausaye",
+"link": "https://www.franceinfo.fr/economie/budget/budget-de-la-securite-sociale-le-gouvernement-ne-doit-pas-croire-qu-il-a-un-cheque-en-blanc-previent-le-depute-rn-gaetan-dussausaye_8320662.html#xtor=RSS-3-%5Bpolitique%5D",
+"summary": "Après le recours au 49.3 par Sébastien Lecornu sur le budget de la Sécurité sociale, le député du Rassemblement national des Vosges et porte-parole de la campagne de Marine Le Pen, Gaëtan Dussausaye, assure attendre le texte définitif avant de se prononcer sur les motions de censure, mardi 8 décembre, dans le \"Duel\"…",
+"source": "franceinfo",
+"date": "2026-12-08T19:15:34+00:00",
+"added": "2026-12-08T21:01:39+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"gouvernement",
+"parlement",
+"partis"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Gaëtan Dussausaye"
+},
+{
+"id": "df83abf651075dd2",
+"title": "Immigration : Raphaël Glucksmann veut “sortir de l’hypocrisie”",
+"link": "https://www.franceinfo.fr/elections/immigration-raphael-glucksmann-veut-sortir-de-l-hypocrisie_8320683.html#xtor=RSS-3-%5Bpolitique%5D",
+"summary": "”Il faut sortir de l’hypocrisie” concernant l’immigration. Raphaël Glucksmann, candidat PS/Place publique à la présidentielle, était l’invité de l’émission “La parole est à vous” sur France Télévisions, mardi 8 décembre.",
+"source": "franceinfo",
+"date": "2026-12-08T19:10:48+00:00",
+"added": "2026-12-08T21:01:39+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"matinales",
+"partis",
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Raphaël Glucksmann"
+},
+{
 "id": "1cb44cc5e9e7ef12",
 "title": "Maud Bregeon : « La filière nucléaire ne se remettrait pas de l'arrivée au pouvoir de Jean-Luc Mélenchon",
 "link": "https://www.lesechos.fr/industrie-services/energie-environnement/maud-bregeon-la-filiere-nucleaire-ne-se-remettrait-pas-de-larrivee-au-pouvoir-de-jean-luc-melenchon-2266915",
@@ -49,7 +271,11 @@
 "date": "2026-12-08T18:48:15+00:00",
 "added": "2026-12-08T19:07:08+00:00",
 "official": false,
-"also": [],
+"also": [
+"Le Monde",
+"Le Figaro",
+"L'Opinion"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -89,7 +315,9 @@
 "date": "2026-12-08T18:28:26+00:00",
 "added": "2026-12-08T19:07:08+00:00",
 "official": false,
-"also": [],
+"also": [
+"Ouest-France"
+],
 "base": [
 "partis"
 ],
@@ -250,7 +478,9 @@
 "date": "2026-12-08T17:55:16+00:00",
 "added": "2026-12-08T19:07:08+00:00",
 "official": false,
-"also": [],
+"also": [
+"BFMTV"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -332,7 +562,9 @@
 "date": "2026-12-08T17:43:48+00:00",
 "added": "2026-12-08T19:07:08+00:00",
 "official": false,
-"also": [],
+"also": [
+"Ouest-France"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -392,7 +624,9 @@
 "date": "2026-12-08T17:39:44+00:00",
 "added": "2026-12-08T19:07:08+00:00",
 "official": false,
-"also": [],
+"also": [
+"LCP"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -595,7 +829,8 @@
 "also": [
 "Le Parisien",
 "Sud Ouest",
-"Le Figaro"
+"Le Figaro",
+"20 Minutes"
 ],
 "base": [],
 "filtered": true,
@@ -641,7 +876,9 @@
 "date": "2026-12-08T17:04:26+00:00",
 "added": "2026-12-08T17:11:46+00:00",
 "official": false,
-"also": [],
+"also": [
+"Le Dauphiné Libéré"
+],
 "base": [
 "presidentielle"
 ],
@@ -940,7 +1177,9 @@
 "date": "2026-12-08T16:17:56+00:00",
 "added": "2026-12-08T17:11:46+00:00",
 "official": false,
-"also": [],
+"also": [
+"Franceinfo"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -1606,7 +1845,8 @@
 "added": "2026-12-08T17:11:46+00:00",
 "official": false,
 "also": [
-"Euronews"
+"Euronews",
+"BFMTV"
 ],
 "base": [],
 "filtered": true,
@@ -3615,6 +3855,29 @@
 "speaker": "Marine Le Pen"
 },
 {
+"id": "3cad7b282c32b7c7",
+"title": "Présidentielle: Édouard Philippe estime que c'est \"à la fin du mois de février\" qu'il faudra décider \"qui doit être\" sur la ligne de départ",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-edouard-philippe-estime-que-c-est-a-la-fin-du-mois-de-fevrier-qu-il-faudra-decider-qui-doit-etre-sur-la-ligne-de-depart_AD-202612080273.html",
+"summary": "Le candidat Horizons à la présidentielle Édouard Philippe a expliqué mardi 8 décembre sur RTL qu'il continuerait à être \"(lui)-même\" sans \"forcer (sa) nature\", estimant que c'est \"à la fin du mois de février\" qu'il faudra décider \"qui doit être\" sur la ligne de départ.",
+"source": "BFMTV",
+"date": "2026-12-08T08:08:59+00:00",
+"added": "2026-12-08T21:01:39+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Édouard Philippe"
+},
+{
 "id": "9b99a6cc2963c9b5",
 "title": "Budget 2027 : \"Censurer le gouvernement, c'est prendre la responsabilité d'une crise politique\", prévient Jean-Pierre Farandou, ministre du Travail et des Solidarités",
 "link": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-mardi-08-decembre-2026_8290976.html",
@@ -3801,7 +4064,9 @@
 "date": "2026-12-08T07:22:17+00:00",
 "added": "2026-12-08T17:11:46+00:00",
 "official": false,
-"also": [],
+"also": [
+"Franceinfo"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -4182,7 +4447,9 @@
 "date": "2026-12-08T06:00:00+00:00",
 "added": "2026-12-08T19:07:08+00:00",
 "official": false,
-"also": [],
+"also": [
+"Libération"
+],
 "base": [
 "parlement"
 ],
@@ -4751,7 +5018,8 @@
 "official": false,
 "also": [
 "LCP",
-"franceinfo"
+"franceinfo",
+"Franceinfo"
 ],
 "base": [],
 "filtered": true,
@@ -4971,7 +5239,8 @@
 "official": false,
 "also": [
 "franceinfo",
-"Le Télégramme"
+"Le Télégramme",
+"Franceinfo"
 ],
 "base": [],
 "filtered": true,
@@ -6369,7 +6638,8 @@
 "Midi Libre",
 "franceinfo",
 "CNews",
-"RFI"
+"RFI",
+"Franceinfo"
 ],
 "base": [],
 "filtered": true,
@@ -7471,7 +7741,8 @@
 "added": "2026-12-07T17:33:18+00:00",
 "official": false,
 "also": [
-"franceinfo"
+"franceinfo",
+"Franceinfo"
 ],
 "base": [
 "partis"
@@ -10545,7 +10816,9 @@
 "date": "2026-12-07T05:00:01+00:00",
 "added": "2026-12-08T19:07:08+00:00",
 "official": false,
-"also": [],
+"also": [
+"France 24"
+],
 "base": [
 "partis"
 ],
@@ -13928,7 +14201,8 @@
 "Sud Ouest",
 "Le Télégramme",
 "Le Nouvel Obs",
-"Europe 1"
+"Europe 1",
+"Franceinfo"
 ],
 "base": [],
 "filtered": true,
@@ -16092,412 +16366,5 @@
 "Citation"
 ],
 "speaker": "Jérôme Guedj"
-},
-{
-"id": "b5468be6f3dfffcb",
-"title": "Marine Le Pen accuse LFI de «complicité» avec les violences",
-"link": "https://www.europe1.fr/politique/marine-le-pen-accuse-lfi-de-complicite-avec-les-violences-1251896",
-"summary": "Marine Le Pen a accusé samedi La France insoumise de \"complicité\" avec les violences dans une allusion notamment à la cinquantaine de personnes qui ont tenté jeudi à Pointe-à-Pitre d'empêcher Jordan Bardella de se rendre sur un plateau de la télévision.",
-"source": "Europe 1",
-"date": "2026-12-05T21:01:32+00:00",
-"added": "2026-12-06T00:41:00+00:00",
-"official": false,
-"also": [
-"Le Figaro"
-],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [
-"Citation",
-"Réaction"
-],
-"speaker": "Marine Le Pen"
-},
-{
-"id": "62484f810747a735",
-"title": "187 parlementaires de la droite et du centre réclament un débat entre leurs quatre candidats pour éviter un second tour « entre la colère et la démagogie »",
-"link": "https://www.latribune.fr/article/la-tribune-dimanche/politique/55570544120168/187-parlementaires-de-la-droite-et-du-centre-reclament-un-debat-entre-leurs-quatre-candidats-pour-eviter-un-second-tour-entre-la-colere-et-la-demagogie",
-"summary": "Antoine Vermorel, Laurence Garnier, Olga Givernet, Laurent Marcangeli et 183 parlementaires de la droite et du centre\nLaurent Marcangeli, député Horizons Corse du sud, Laurence Garnier, sénatrice LR Loire-Atlantique et Antoine Vermorel, député LR de la Loire.",
-"source": "La Tribune",
-"date": "2026-12-05T21:00:00+00:00",
-"added": "2026-12-06T00:41:00+00:00",
-"official": false,
-"also": [
-"Le Bien Public"
-],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"parlement",
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "eb149e50c0a947f2",
-"title": "\"Sauf si je gagne\" : Marine Le Pen annonce qu'elle ne se présentera plus à une élection présidentielle en cas de défaite en 2027",
-"link": "https://www.rtl.fr/actu/politique/sauf-si-je-gagne-marine-le-pen-annonce-qu-elle-ne-se-presentera-plus-a-une-election-presidentielle-en-cas-de-defaite-en-2027-7900704191",
-"summary": "Le Rassemblement national va-t-il devoir présenter un nouveau candidat pour l'élection présidentielle de 2032 ?",
-"source": "RTL",
-"date": "2026-12-05T20:54:35+00:00",
-"added": "2026-12-06T00:41:00+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [
-"Citation",
-"Annonce"
-],
-"speaker": "Marine Le Pen"
-},
-{
-"id": "8e54077978bc1f09",
-"title": "Au Havre, Mélenchon attaque Lisnard et s’adresse aux “droitards qui ne sont pas tous fachos”",
-"link": "https://www.nouvelobs.com/politique/20261205.OBS149888/au-havre-melenchon-attaque-lisnard-et-s-adresse-aux-droitards-qui-ne-sont-pas-tous-fachos.html",
-"summary": "",
-"source": "Le Nouvel Obs",
-"date": "2026-12-05T20:54:33+00:00",
-"added": "2026-12-06T00:41:00+00:00",
-"official": false,
-"also": [
-"Le Monde",
-"RFI"
-],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Jean-Luc Mélenchon"
-},
-{
-"id": "84e62b19dfe5145a",
-"title": "Présidentielle 2027 : pour Laurent Wauquiez, Bruno Retailleau est \"le candidat légitime des Républicains\"",
-"link": "https://www.rtl.fr/actu/politique/presidentielle-2027-pour-laurent-wauquiez-bruno-retailleau-est-le-candidat-legitime-des-republicains-7900633940",
-"summary": "Non, il n'ajoutera pas son nom à la longue liste des aspirants candidats à droite pour l'élection présidentielle de 2027.",
-"source": "RTL",
-"date": "2026-12-05T20:53:34+00:00",
-"added": "2026-12-06T15:58:27+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Laurent Wauquiez"
-},
-{
-"id": "dfd0c71ec32054a4",
-"title": "“Oui, je peux vous le dire tranquillement” : Marine Le Pen assure que cette campagne présidentielle sera sa dernière si elle perd",
-"link": "https://www.lamontagne.fr/france-monde/actualites/oui-je-peux-vous-le-dire-tranquillement-marine-le-pen-assure-que-cette-campagne-presidentielle-sera-sa-derniere-si-elle-perd_15101373/",
-"summary": "“J’ai hérité il y a 20 ans de 25 hectares” : dans le Cantal, les propriétaires de forêts font face à la sécheresse\nBœuf bourguignon, boudin noir et coquillettes : le succès des bouillons inspire l’ouverture d'un restaurant au centre de Brive\nUn jeune automobiliste de 22 ans tué dans un accident de la circulation dans…",
-"source": "La Montagne",
-"date": "2026-12-05T20:52:46+00:00",
-"added": "2026-12-06T00:41:00+00:00",
-"official": false,
-"also": [
-"Le Télégramme",
-"La Voix du Nord"
-],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Marine Le Pen"
-},
-{
-"id": "579d427a7d3c224d",
-"title": "Au Havre, Jean-Luc Mélenchon veut installer le match avec l’ultralibéralisme de Lisnard et Le Pen",
-"link": "https://www.mediapart.fr/journal/politique/051226/au-havre-jean-luc-melenchon-veut-installer-le-match-avec-l-ultraliberalisme-de-lisnard-et-le-pen",
-"summary": "En meeting dans la ville d’Édouard Philippe, Jean-Luc Mélenchon a insisté sur l’enjeu historique du scrutin présidentiel à venir.",
-"source": "Mediapart",
-"date": "2026-12-05T20:52:30+00:00",
-"added": "2026-12-06T00:41:00+00:00",
-"official": false,
-"also": [
-"L'Humanité",
-"franceinfo",
-"Libération",
-"Le Parisien"
-],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": "Jean-Luc Mélenchon"
-},
-{
-"id": "e2e5d44bbf5e3ca0",
-"title": "Jordan Bardella pris à partie en Guadeloupe: \"Je n'ai fait preuve d'aucune violence\", assure Yoann Gillet, directeur adjoint de la campagne de Marine Le Pen",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-jordan-bardella-pris-a-partie-en-guadeloupe-je-n-ai-fait-preuve-d-aucune-violence-assure-yoann-gillet-directeur-adjoint-de-la-campagne-de-marine-le-pen_VN-202612050430.html",
-"summary": "Alors qu'il se rendait dans les locaux de la chaîne de télévision Guadeloupe la Première, le convoi de Jordan Bardella a été bloqué par un groupe de personnes venant protester contre sa venue sur l'île.",
-"source": "BFMTV",
-"date": "2026-12-05T20:48:48+00:00",
-"added": "2026-12-06T00:41:00+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Yoann Gillet"
-},
-{
-"id": "a94e00f2f5c527b9",
-"title": "«Ces gens-là vont nous rendre des comptes» : BFMTV interrompt le discours de Jean-Luc Mélenchon après des critiques envers la chaîne",
-"link": "https://www.lefigaro.fr/medias/ces-gens-la-vont-nous-rendre-des-comptes-bfmtv-interrompt-le-discours-de-jean-luc-melenchon-apres-des-critiques-envers-la-chaine-20261205",
-"summary": "Pour sauvegarder un article vous devez être connecté, vous pourrez ainsi les consulter sur tous vos appareils.",
-"source": "Le Figaro",
-"date": "2026-12-05T20:47:13+00:00",
-"added": "2026-12-06T00:41:00+00:00",
-"official": false,
-"also": [
-"Libération",
-"Marianne",
-"Le Nouvel Obs"
-],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [
-"Discours"
-],
-"speaker": ""
-},
-{
-"id": "e29d7217c645bad2",
-"title": "Présidentielle 2027 : « Ça manque un peu de finesse »... Marine Le Pen déplore le « côté un peu lourd » d’anciens tweets de David Lisnard",
-"link": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ca-manque-un-peu-de-finesse-marine-le-pen-deplore-le-cote-un-peu-lourd-danciens-tweets-de-david-lisnard-05-12-2026-R3FENNZTQZHDVBCKXZ6WQAMKH4.php",
-"summary": "",
-"source": "Le Parisien",
-"date": "2026-12-05T20:36:46+00:00",
-"added": "2026-12-06T00:41:00+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Marine Le Pen"
-},
-{
-"id": "510c46668b031684",
-"title": "La pression est sur Raphaël Glucksmann",
-"link": "https://www.lanouvellerepublique.fr/a-la-une/la-pression-est-sur-raphael-glucksmann-1796500581",
-"summary": "Jean-Luc Mélenchon a-t-il déjà plié le match à gauche ? Le leader insoumis est devant ses concurrents dans les sondages, il compile les ralliements, à l’instar de celui de Marine Tondelier, et démontre à Saint-Denis, Clermont ou samedi au Havre la dynamique militante qui est la sienne dans les meetings.",
-"source": "La Nouvelle République",
-"date": "2026-12-05T19:56:20+00:00",
-"added": "2026-12-06T00:41:00+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "5b7ca6c0deafa0d6",
-"title": "Faut-il abaisser le droit de vote à 16 ans ?: \"Notre jeunesse aujourd'hui s'exprime\", observe Alexis Corbière, député L'Après",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-faut-il-abaisser-le-droit-de-vote-a-16-ans-notre-jeunesse-aujourd-hui-s-exprime-observe-alexis-corbiere-depute-l-apres_VN-202612050417.html",
-"summary": "Jean-Luc Mélenchon a tenu ce samedi un nouveau meeting au Havre, ville dirigée par un autre candidat à la présidentielle, Édouard Philippe.",
-"source": "BFMTV",
-"date": "2026-12-05T19:51:29+00:00",
-"added": "2026-12-06T00:41:00+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"parlement",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "03ad657e77326141",
-"title": "Dans une vidéo générée par IA, Gabriel Attal, candidat à l'élection présidentielle, souhaite verser 1.000 euros sur un fonds pour chaque enfant pour financer sa retraite par capitalisation",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-dans-une-video-generee-par-ia-gabriel-attal-candidat-a-l-election-presidentielle-souhaite-verser-1-000-euros-sur-un-fonds-pour-chaque-enfant-pour-financer-sa-retraite-par-capitalisation_VN-202612050416.html",
-"summary": "Dans une vidéo générée par IA, Gabriel Attal, candidat à l'élection présidentielle, souhaite verser 1.000 euros sur un fonds pour chaque enfant pour financer sa retraite par capitalisation",
-"source": "BFMTV",
-"date": "2026-12-05T19:50:30+00:00",
-"added": "2026-12-06T00:41:00+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": "Gabriel Attal"
-},
-{
-"id": "7cb1907fc7db4247",
-"title": "Au Havre, Mélenchon sonne « l'état d'alerte électorale » face aux « super-miléistes Le Pen et Lisnard »",
-"link": "https://www.lesechos.fr/politique-societe/politique/au-havre-melenchon-sonne-letat-dalerte-electorale-face-aux-super-mileistes-le-pen-et-lisnard-2266396",
-"summary": "",
-"source": "Les Echos",
-"date": "2026-12-05T19:49:16+00:00",
-"added": "2026-12-06T00:41:00+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "1634345c573a3198",
-"title": "«Ça passe ou ça casse» : en baisse dans les sondages, Raphaël Glucksmann joue gros à son premier grand meeting",
-"link": "https://www.europe1.fr/politique/ca-passe-ou-ca-casse-en-baisse-dans-les-sondages-raphael-glucksmann-joue-gros-a-son-premier-grand-meeting-1251857",
-"summary": "Raphaël Glucksmann, candidat socialiste à l'élection présidentielle de 2027, tient un meeting crucial ce dimanche, porte de la Villette à Paris.",
-"source": "Europe 1",
-"date": "2026-12-05T19:45:00+00:00",
-"added": "2026-12-06T00:41:00+00:00",
-"official": false,
-"also": [
-"Libération",
-"France 24",
-"Euronews",
-"Sud Ouest",
-"RMC"
-],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [
-"Discours"
-],
-"speaker": ""
-},
-{
-"id": "54ef834334d03d37",
-"title": "« On va gagner ! » : au Havre, Mélenchon se voit déjà au second tour",
-"link": "https://www.lepoint.fr/politique/on-va-gagner-au-havre-melenchon-se-voit-deja-au-second-tour-45LE7Y7IMRBHXNIJTRFNIK6YYE/",
-"summary": "",
-"source": "Le Point",
-"date": "2026-12-05T19:14:36+00:00",
-"added": "2026-12-06T00:41:00+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "5826af1c07620b33",
-"title": "Vote de confiance obligatoire, proportionnelle intégrale, suppression du 49.3... Yaël Braun-Pivet présente un projet de réforme institutionnelle pour un \"big bang démocratique\"",
-"link": "https://www.franceinfo.fr/politique/parlement-francais/assemblee-nationale/vote-de-confiance-obligatoire-proportionnelle-integrale-suppression-du-49-3-yael-braun-pivet-presente-un-projet-de-reforme-institutionnelle-pour-un-big-bang-democratique_8316486.html#xtor=RSS-3-%5Bpolitique%5D",
-"summary": "\"Ce sont les leçons que je tire d'une décennie passée à l'Assemblée\", explique auprès du quotidien \"Ouest-France\" la présidente de l'Assemblée nationale, qui veut \"améliorer la pratique d'un pouvoir à bout de souffle\".",
-"source": "franceinfo",
-"date": "2026-12-05T19:14:20+00:00",
-"added": "2026-12-06T00:41:00+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"parlement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "1dbc4ff9b7844fcc",
-"title": "2027 : Lisnard peut-il dépasser Mélenchon ? - 05/12",
-"link": "https://www.bfmtv.com/replay-emissions/fauvelle-week-end/video-2027-lisnard-peut-il-depasser-melenchon-05-12_VN-202612050404.html",
-"summary": "VIDÉO - Retrouvez le replay de Fauvelle Week-end sur BFMTV.",
-"source": "BFMTV",
-"date": "2026-12-05T19:10:42+00:00",
-"added": "2026-12-06T00:41:00+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
 }
 ]
