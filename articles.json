@@ -1,5 +1,947 @@
 [
 {
+"id": "a4a6f3d38708cc1b",
+"title": "Budget 2027 : pas d’accord entre députés et sénateurs, un nouveau 49.3 se profile à l’Assemblée",
+"link": "https://www.publicsenat.fr/actualites/politique/budget-2027-pas-daccord-entre-deputes-et-senateurs-un-nouveau-49-3-se-profile-a-lassemblee",
+"summary": "Comme l’an dernier, le terrain d’entente entre les deux chambres du Parlement s’est révélé introuvable sur le projet de loi de finances (PLF).",
+"source": "Public Sénat",
+"date": "2026-12-09T21:35:16+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"parlement"
+],
+"filtered": true,
+"topics": [
+"parlement"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "44eae0f18ba01d4c",
+"title": "Budget 2027 : malgré l'échec de la CMP, les choix courageux du Sénat doivent désormais guider le Gouvernement",
+"link": "https://www.senat.fr//salle-de-presse/communiques-de-presse/presse/09-12-2026/budget-2027-malgre-lechec-de-la-cmp-les-choix-courageux-du-senat-doivent-desormais-guider-le-gouvernement.html",
+"summary": "Réunie le 9 décembre au soir à l’Assemblée nationale, la commission mixte paritaire sur le projet de loi de finances pour 2027 n’est pas parvenue à un accord.",
+"source": "Sénat – Communiqués",
+"date": "2026-12-09T21:32:21+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": true,
+"also": [],
+"base": [
+"parlement"
+],
+"filtered": false,
+"topics": [
+"gouvernement",
+"parlement"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "3e732c346f7f32d5",
+"title": "«Nous sommes bien trop nombreuses à subir ce poison» : à Clichy, concorde et questions après l’agression de Julie Martinez",
+"link": "https://www.liberation.fr/politique/nous-sommes-bien-trop-nombreuses-a-subir-ce-poison-a-clichy-concorde-et-questions-apres-lagression-de-julie-martinez-20261209_OKNGTC72F5BYDHDOD3QHWQ4YM4/",
+"summary": "Une semaine après l’attaque dont a été victime l’élue d’opposition, une centaine de personnes se sont réunies dans la ville des Hauts-de-Seine pour lui témoigner leur soutien, à l’appel du Parti socialiste.",
+"source": "Libération",
+"date": "2026-12-09T21:22:05+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "ea57b8b8bf645374",
+"title": "A La Courneuve, le retrait de l’alcool des colis de Noël aux seniors n’échappe pas à la polémique",
+"link": "https://www.liberation.fr/politique/a-la-courneuve-le-retrait-de-lalcool-des-colis-de-noel-aux-seniors-nechappe-pas-a-la-polemique-20261209_CHRX5LJX4BCI5NGPNVHJYNFTSA/",
+"summary": "Le maire LFI de la commune de Seine-Saint-Denis, Aly Diouara, défend ce mercredi «un choix de santé publique et de bonne utilisation de l’argent public».",
+"source": "Libération",
+"date": "2026-12-09T21:18:08+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "f81cf0f954c08e3b",
+"title": "Retraites : Jean-Luc Mélenchon dévoile sa pension et s’invite dans la bataille de l’abattement fiscal",
+"link": "https://www.lefigaro.fr/politique/retraites-jean-luc-melenchon-devoile-sa-pension-et-s-invite-dans-la-bataille-de-l-abattement-fiscal-20261209",
+"summary": "Pour sauvegarder un article vous devez être connecté, vous pourrez ainsi les consulter sur tous vos appareils.",
+"source": "Le Figaro",
+"date": "2026-12-09T21:09:06+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [
+"Interview",
+"Annonce"
+],
+"speaker": ""
+},
+{
+"id": "6c7a1196b4bf5c4f",
+"title": "Présidentielle 2027 : Marine Le Pen a « abandonné l’idée » d’apprendre l’anglais et parlera français si elle est élue",
+"link": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-a-abandonne-lidee-dapprendre-langlais-et-parlera-francais-si-elle-est-elue-09-12-2026-GKLL3YGQ25EO3ANVESMK6LCQBM.php",
+"summary": "",
+"source": "Le Parisien",
+"date": "2026-12-09T20:58:00+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "30be9fe9fb3ffb18",
+"title": "Betchat (09160) - Résultats de l'élection présidentielle 2027",
+"link": "https://www.lefigaro.fr/elections/resultats/presidentielle/occitanie-76/ariege-09/betchat-09054",
+"summary": "L'élection présidentielle 2027 se tiendra les 18 avril et 2 mai 2027. Retrouvez les résultats à Betchat dès la fermeture des bureaux de vote : scores, participation et détail des résultats.",
+"source": "Le Figaro",
+"date": "2026-12-09T20:50:06+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "68142123464f783c",
+"title": "Budget 2027 : pas de censure du Rassemblement national, pour l’instant",
+"link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/budget-2027-pas-de-censure-du-rassemblement-national-pour-l-instant_8322321.html#xtor=RSS-3-%5Bpolitique%5D",
+"summary": "Les impôts des retraités peuvent-ils faire tomber le gouvernement de Sébastien Lecornu ? Pour l’heure, le Rassemblement national annonce qu’il ne votera pas les motions de censure déposées par la gauche.",
+"source": "franceinfo",
+"date": "2026-12-09T20:37:35+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"gouvernement",
+"parlement",
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "fff15060edb5477e",
+"title": "Saint-Jean-d'Aigues-Vives (09300) - Résultats de l'élection présidentielle 2027",
+"link": "https://www.lefigaro.fr/elections/resultats/presidentielle/occitanie-76/ariege-09/saint-jean-d-aigues-vives-09262",
+"summary": "L'élection présidentielle 2027 se tiendra les 18 avril et 2 mai 2027. Retrouvez les résultats à Saint-Jean-d'Aigues-Vives dès la fermeture des bureaux de vote : scores, participation et détail des résultats.",
+"source": "Le Figaro",
+"date": "2026-12-09T20:34:24+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "36ab710ca26d11d9",
+"title": "\"Un problème de modèle\": Jean-Louis Borloo, ancien ministre, évoque le système politique français",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-un-probleme-de-modele-jean-louis-borloo-ancien-ministre-evoque-le-systeme-politique-francais_VN-202612090880.html",
+"summary": "Invité sur l'antenne de BFMTV ce mercredi 9 décembre 2026, l'ancien ministre et ancien maire de Valenciennes a dressé un constat sévère sur l'état de la cohésion nationale et des services publics.",
+"source": "BFMTV",
+"date": "2026-12-09T20:33:51+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"gouvernement"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Jean-Louis Borloo"
+},
+{
+"id": "7552793da88dc462",
+"title": "L’UE ou l’Union eurasiatique ? L’Arménie organisera un référendum en 2027, annonce le premier ministre",
+"link": "https://www.lefigaro.fr/international/l-ue-ou-l-union-eurasiatique-l-armenie-organisera-un-referendum-en-2027-annonce-le-premier-ministre-20261209",
+"summary": "Pour sauvegarder un article vous devez être connecté, vous pourrez ainsi les consulter sur tous vos appareils.",
+"source": "Le Figaro",
+"date": "2026-12-09T20:30:39+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"gouvernement"
+],
+"natures": [
+"Annonce"
+],
+"speaker": ""
+},
+{
+"id": "f38eb77f122c342a",
+"title": "Après la révélation des propos antisémites de Jordan Bardella, le RN doute de sa défense : « S’il a tort, c’est très grave et il s’est suicidé »",
+"link": "https://www.lemonde.fr/politique/article/2026/12/09/apres-la-revelation-des-propos-antisemites-de-jordan-bardella-le-rn-doute-de-sa-defense-s-il-a-tort-c-est-tres-grave-et-il-s-est-suicide_6819844_823448.html",
+"summary": "Rares sont les élus d’extrême droite à défendre la thèse du complot portée par Jordan Bardella, dont le destin semble désormais à la merci de l’enquête judiciaire ouverte pour « faux ».",
+"source": "Le Monde",
+"date": "2026-12-09T20:29:23+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "a65940eafe8175cf",
+"title": "Maure (64460) - Résultats de l'élection présidentielle 2027",
+"link": "https://www.lefigaro.fr/elections/resultats/presidentielle/nouvelle-aquitaine-75/pyrenees-atlantiques-64/maure-64372",
+"summary": "L'élection présidentielle 2027 se tiendra les 18 avril et 2 mai 2027. Retrouvez les résultats à Maure dès la fermeture des bureaux de vote : scores, participation et détail des résultats.",
+"source": "Le Figaro",
+"date": "2026-12-09T20:28:51+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "2214be396be4ae40",
+"title": "Urepel (64430) - Résultats de l'élection présidentielle 2027",
+"link": "https://www.lefigaro.fr/elections/resultats/presidentielle/nouvelle-aquitaine-75/pyrenees-atlantiques-64/urepel-64543",
+"summary": "L'élection présidentielle 2027 se tiendra les 18 avril et 2 mai 2027. Retrouvez les résultats à Urepel dès la fermeture des bureaux de vote : scores, participation et détail des résultats.",
+"source": "Le Figaro",
+"date": "2026-12-09T20:28:03+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "eba7965184fe29b8",
+"title": "Rieux-en-Val (11220) - Résultats de l'élection présidentielle 2027",
+"link": "https://www.lefigaro.fr/elections/resultats/presidentielle/occitanie-76/aude-11/rieux-en-val-11314",
+"summary": "L'élection présidentielle 2027 se tiendra les 18 avril et 2 mai 2027. Retrouvez les résultats à Rieux-en-Val dès la fermeture des bureaux de vote : scores, participation et détail des résultats.",
+"source": "Le Figaro",
+"date": "2026-12-09T20:25:37+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "d234362662ec0b4a",
+"title": "Monléon-Magnoac (65670) - Résultats de l'élection présidentielle 2027",
+"link": "https://www.lefigaro.fr/elections/resultats/presidentielle/occitanie-76/hautes-pyrenees-65/monleon-magnoac-65315",
+"summary": "L'élection présidentielle 2027 se tiendra les 18 avril et 2 mai 2027. Retrouvez les résultats à Monléon-Magnoac dès la fermeture des bureaux de vote : scores, participation et détail des résultats.",
+"source": "Le Figaro",
+"date": "2026-12-09T20:25:22+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "1708ab26af01e55b",
+"title": "Sahorre (66360) - Résultats de l'élection présidentielle 2027",
+"link": "https://www.lefigaro.fr/elections/resultats/presidentielle/occitanie-76/pyrenees-orientales-66/sahorre-66166",
+"summary": "L'élection présidentielle 2027 se tiendra les 18 avril et 2 mai 2027. Retrouvez les résultats à Sahorre dès la fermeture des bureaux de vote : scores, participation et détail des résultats.",
+"source": "Le Figaro",
+"date": "2026-12-09T20:24:27+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "f55ca18218802357",
+"title": "Mijanès (09460) - Résultats de l'élection présidentielle 2027",
+"link": "https://www.lefigaro.fr/elections/resultats/presidentielle/occitanie-76/ariege-09/mijanes-09193",
+"summary": "L'élection présidentielle 2027 se tiendra les 18 avril et 2 mai 2027. Retrouvez les résultats à Mijanès dès la fermeture des bureaux de vote : scores, participation et détail des résultats.",
+"source": "Le Figaro",
+"date": "2026-12-09T20:23:23+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "2d80e7f77befa2fd",
+"title": "Présidentielle et retraites : les candidats doivent penser à l’avenir",
+"link": "https://www.lanouvellerepublique.fr/a-la-une/presidentielle-et-retraites-les-candidats-doivent-penser-a-l-avenir-1796847802",
+"summary": "Le message est limpide : pas touche aux retraités.",
+"source": "La Nouvelle République",
+"date": "2026-12-09T20:23:12+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "a2ddc8e376a9f3ac",
+"title": "Lafitte-Vigordane (31390) - Résultats de l'élection présidentielle 2027",
+"link": "https://www.lefigaro.fr/elections/resultats/presidentielle/occitanie-76/haute-garonne-31/lafitte-vigordane-31261",
+"summary": "L'élection présidentielle 2027 se tiendra les 18 avril et 2 mai 2027. Retrouvez les résultats à Lafitte-Vigordane dès la fermeture des bureaux de vote : scores, participation et détail des résultats.",
+"source": "Le Figaro",
+"date": "2026-12-09T20:19:05+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "6a4aff0a5adc364f",
+"title": "« Un courage incroyable » : le président du Sénat Gérard Larcher adresse un message aux proches du Toulonnais Michel Bonnus",
+"link": "https://www.nicematin.com/societe/politique/je-souhaite-dire-la-part-que-le-senat-prend-a-leur-tristesse-et-a-leur-chagrin-gerard-larcher-adresse-un-message-aux-proches-de-michel-bonnus-10773908",
+"summary": "Discours annoncé, discours prononcé. Avant les questions au gouvernement depuis le Sénat ce mercredi, Gérard Larcher a exceptionnellement ouvert la séance en demandant aux nombreux élus présents de se lever.",
+"source": "Nice-Matin",
+"date": "2026-12-09T20:05:51+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"parlement"
+],
+"filtered": true,
+"topics": [
+"gouvernement",
+"parlement"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "3921deb9e798db1e",
+"title": "Jean-Luc Mélenchon : quel rapport aux médias ?",
+"link": "https://www.franceinfo.fr/politique/melenchon/jean-luc-melenchon-quel-rapport-aux-medias_8322300.html#xtor=RSS-3-%5Bpolitique%5D",
+"summary": "Lors d'un meeting au Havre (Seine-Maritime), samedi 5 décembre, Jean-Luc Mélenchon s'en est de nouveau pris à BFMTV, qui a interrompu la diffusion de son discours.",
+"source": "franceinfo",
+"date": "2026-12-09T20:00:06+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "d94be05a2ca2a19d",
+"title": "« Je serais parti si j'avais eu le moindre doute sur le fait qu'Emmanuel Macron jouait avec l'extrême droite... » : Marc Ferracci, député (Renaissance)",
+"link": "https://www.franceinfo.fr/politique/emmanuel-macron/je-serais-parti-si-j-avais-eu-le-moindre-doute-sur-le-fait-qu-emmanuel-macron-jouait-avec-l-extreme-droite-marc-ferracci-depute-renaissance_8322288.html#xtor=RSS-3-%5Bpolitique%5D",
+"summary": "Marc Ferracci est député Ensemble pour la République des Français établis hors de France (6ème circonscription).",
+"source": "franceinfo",
+"date": "2026-12-09T20:00:03+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"parlement",
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "c5b51be85c2dc596",
+"title": "Palau-de-Cerdagne (66340) - Résultats de l'élection présidentielle 2027",
+"link": "https://www.lefigaro.fr/elections/resultats/presidentielle/occitanie-76/pyrenees-orientales-66/palau-de-cerdagne-66132",
+"summary": "L'élection présidentielle 2027 se tiendra les 18 avril et 2 mai 2027. Retrouvez les résultats à Palau-de-Cerdagne dès la fermeture des bureaux de vote : scores, participation et détail des résultats.",
+"source": "Le Figaro",
+"date": "2026-12-09T19:54:06+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "c9cb0a709e473c46",
+"title": "Égat (66120) - Résultats de l'élection présidentielle 2027",
+"link": "https://www.lefigaro.fr/elections/resultats/presidentielle/occitanie-76/pyrenees-orientales-66/egat-66064",
+"summary": "L'élection présidentielle 2027 se tiendra les 18 avril et 2 mai 2027. Retrouvez les résultats à Égat dès la fermeture des bureaux de vote : scores, participation et détail des résultats.",
+"source": "Le Figaro",
+"date": "2026-12-09T19:52:49+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "2e0a8c88f8722a02",
+"title": "Angoustrine-Villeneuve-des-Escaldes (66760) - Résultats de l'élection présidentielle 2027",
+"link": "https://www.lefigaro.fr/elections/resultats/presidentielle/occitanie-76/pyrenees-orientales-66/angoustrine-villeneuve-des-escaldes-66005",
+"summary": "L'élection présidentielle 2027 se tiendra les 18 avril et 2 mai 2027. Retrouvez les résultats à Angoustrine-Villeneuve-des-Escaldes dès la fermeture des bureaux de vote : scores, participation et détail des résultats.",
+"source": "Le Figaro",
+"date": "2026-12-09T19:52:12+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "08c39fb14feacd13",
+"title": "Nucléaire: que proposent les candidats à l'élection présidentielle?",
+"link": "https://www.bfmtv.com/politique/video-nucleaire-que-proposent-les-candidats-a-l-election-presidentielle_VN-202612090845.html",
+"summary": "Emmanuel Macron vient d’annoncer de nouveaux réacteurs nucléaires, sauf que dans 6 mois, ce n’est plus lui à la tête de l’État.",
+"source": "BFMTV",
+"date": "2026-12-09T19:51:50+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "d1ebdab895d75c52",
+"title": "Font-Romeu-Odeillo-Via (66120) - Résultats de l'élection présidentielle 2027",
+"link": "https://www.lefigaro.fr/elections/resultats/presidentielle/occitanie-76/pyrenees-orientales-66/font-romeu-odeillo-via-66124",
+"summary": "L'élection présidentielle 2027 se tiendra les 18 avril et 2 mai 2027. Retrouvez les résultats à Font-Romeu-Odeillo-Via dès la fermeture des bureaux de vote : scores, participation et détail des résultats.",
+"source": "Le Figaro",
+"date": "2026-12-09T19:51:44+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "0e940549d9aa6868",
+"title": "Présidentielle 2027. Le candidat Bruno Retailleau attendu en Normandie ce vendredi, avec des étapes en Seine-Maritime et dans le Calvados",
+"link": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-le-candidat-bruno-retailleau-attendu-en-normandie-ce-vendredi-avec-des-etapes-en-seine-maritime-et-dans-le-calvados-68f39b4c-f406-11f1-af69-3079f260c458",
+"summary": "",
+"source": "Ouest-France",
+"date": "2026-12-09T19:51:06+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "adc21e41c766212e",
+"title": "Bourg-Madame (66760) - Résultats de l'élection présidentielle 2027",
+"link": "https://www.lefigaro.fr/elections/resultats/presidentielle/occitanie-76/pyrenees-orientales-66/bourg-madame-66025",
+"summary": "L'élection présidentielle 2027 se tiendra les 18 avril et 2 mai 2027. Retrouvez les résultats à Bourg-Madame dès la fermeture des bureaux de vote : scores, participation et détail des résultats.",
+"source": "Le Figaro",
+"date": "2026-12-09T19:50:52+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "32f64c43af35f988",
+"title": "Présidentielle 2027: Yaël Braun-Pivet assure qu’il n’« est pas impossible » qu’elle soit candidate, mais que « ce n’est pas d’actualité »",
+"link": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-yael-braun-pivet-assure-quil-n-est-pas-impossible-quelle-soit-candidate-mais-que-ce-nest-pas-dactualite-09-12-2026-W2L64UWEDBF6XDHV4CYZCSRMSU.php",
+"summary": "",
+"source": "Le Parisien",
+"date": "2026-12-09T19:35:58+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"parlement",
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Yaël Braun-Pivet"
+},
+{
+"id": "6e1136993d25f77e",
+"title": "Pas de « trash » ni de « clash » : Édouard Philippe, le pari de la stature présidentielle pour tenter de rebondir",
+"link": "https://www.lefigaro.fr/elections/presidentielles/pas-de-trash-ni-de-clash-edouard-philippe-le-pari-de-la-stature-presidentielle-pour-tenter-de-rebondir-20261209",
+"summary": "Pour sauvegarder un article vous devez être connecté, vous pourrez ainsi les consulter sur tous vos appareils.",
+"source": "Le Figaro",
+"date": "2026-12-09T19:31:10+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "0db67392b528ff6c",
+"title": "Violences sexuelles: vers l'adoption définitive d'une loi pour avertir les victimes avant la sortie de prison de leur agresseur",
+"link": "https://lcp.fr/actualites/violences-sexuelles-vers-l-adoption-definitive-d-une-loi-pour-avertir-les-victimes-avant",
+"summary": "Lors d'une réunion de conciliation, mardi 8 décembre, députés et sénateurs se sont mis d'accord sur une version commune de la proposition de loi visant à \"garantir l’information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur\".",
+"source": "LCP",
+"date": "2026-12-09T19:30:03+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"parlement"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "7b3a32d577ebf013",
+"title": "La rencontre Macron-Zelensky qui devait avoir lieu jeudi «reportée», elle se tiendra «prochainement» (Élysée)",
+"link": "https://www.rfi.fr/fr/en-bref/20261209-la-rencontre-macron-zelensky-qui-devait-avoir-lieu-jeudi-report%C3%A9e-elle-se-tiendra-prochainement-%C3%A9lys%C3%A9e",
+"summary": "",
+"source": "RFI",
+"date": "2026-12-09T19:28:02+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"elysee"
+],
+"filtered": true,
+"topics": [
+"elysee"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "2e0d64d8af197fbe",
+"title": "Bolquère (66210) - Résultats de l'élection présidentielle 2027",
+"link": "https://www.lefigaro.fr/elections/resultats/presidentielle/occitanie-76/pyrenees-orientales-66/bolquere-66020",
+"summary": "L'élection présidentielle 2027 se tiendra les 18 avril et 2 mai 2027. Retrouvez les résultats à Bolquère dès la fermeture des bureaux de vote : scores, participation et détail des résultats.",
+"source": "Le Figaro",
+"date": "2026-12-09T19:27:23+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "07a3bd7f8475df82",
+"title": "Caudiès-de-Conflent (66360) - Résultats de l'élection présidentielle 2027",
+"link": "https://www.lefigaro.fr/elections/resultats/presidentielle/occitanie-76/pyrenees-orientales-66/caudies-de-conflent-66047",
+"summary": "L'élection présidentielle 2027 se tiendra les 18 avril et 2 mai 2027. Retrouvez les résultats à Caudiès-de-Conflent dès la fermeture des bureaux de vote : scores, participation et détail des résultats.",
+"source": "Le Figaro",
+"date": "2026-12-09T19:26:03+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "0cc5fd75cdad6ec3",
+"title": "Nyer (66360) - Résultats de l'élection présidentielle 2027",
+"link": "https://www.lefigaro.fr/elections/resultats/presidentielle/occitanie-76/pyrenees-orientales-66/nyer-66123",
+"summary": "L'élection présidentielle 2027 se tiendra les 18 avril et 2 mai 2027. Retrouvez les résultats à Nyer dès la fermeture des bureaux de vote : scores, participation et détail des résultats.",
+"source": "Le Figaro",
+"date": "2026-12-09T19:23:58+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "bcc3cee3b71a0370",
+"title": "L'Hospitalet-près-l'Andorre (09390) - Résultats de l'élection présidentielle 2027",
+"link": "https://www.lefigaro.fr/elections/resultats/presidentielle/occitanie-76/ariege-09/l-hospitalet-pres-l-andorre-09139",
+"summary": "L'élection présidentielle 2027 se tiendra les 18 avril et 2 mai 2027. Retrouvez les résultats à L'Hospitalet-près-l'Andorre dès la fermeture des bureaux de vote : scores, participation et détail des résultats.",
+"source": "Le Figaro",
+"date": "2026-12-09T19:23:55+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "1313aed399b93b59",
+"title": "Planès (66210) - Résultats de l'élection présidentielle 2027",
+"link": "https://www.lefigaro.fr/elections/resultats/presidentielle/occitanie-76/pyrenees-orientales-66/planes-66142",
+"summary": "L'élection présidentielle 2027 se tiendra les 18 avril et 2 mai 2027. Retrouvez les résultats à Planès dès la fermeture des bureaux de vote : scores, participation et détail des résultats.",
+"source": "Le Figaro",
+"date": "2026-12-09T19:23:20+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "2f4c4b618b0ed2d6",
+"title": "Eyne (66800) - Résultats de l'élection présidentielle 2027",
+"link": "https://www.lefigaro.fr/elections/resultats/presidentielle/occitanie-76/pyrenees-orientales-66/eyne-66075",
+"summary": "L'élection présidentielle 2027 se tiendra les 18 avril et 2 mai 2027. Retrouvez les résultats à Eyne dès la fermeture des bureaux de vote : scores, participation et détail des résultats.",
+"source": "Le Figaro",
+"date": "2026-12-09T19:22:27+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "cdea37491ede04ef",
+"title": "Luzenac (09250) - Résultats de l'élection présidentielle 2027",
+"link": "https://www.lefigaro.fr/elections/resultats/presidentielle/occitanie-76/ariege-09/luzenac-09176",
+"summary": "L'élection présidentielle 2027 se tiendra les 18 avril et 2 mai 2027. Retrouvez les résultats à Luzenac dès la fermeture des bureaux de vote : scores, participation et détail des résultats.",
+"source": "Le Figaro",
+"date": "2026-12-09T19:22:26+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "fb991bec13ad1dcf",
+"title": "Saint-Pierre-dels-Forcats (66210) - Résultats de l'élection présidentielle 2027",
+"link": "https://www.lefigaro.fr/elections/resultats/presidentielle/occitanie-76/pyrenees-orientales-66/saint-pierre-dels-forcats-66188",
+"summary": "L'élection présidentielle 2027 se tiendra les 18 avril et 2 mai 2027. Retrouvez les résultats à Saint-Pierre-dels-Forcats dès la fermeture des bureaux de vote : scores, participation et détail des résultats.",
+"source": "Le Figaro",
+"date": "2026-12-09T19:21:43+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "afbb8ca41a2efda8",
+"title": "Saint-Laurent-de-Cerdans (66260) - Résultats de l'élection présidentielle 2027",
+"link": "https://www.lefigaro.fr/elections/resultats/presidentielle/occitanie-76/pyrenees-orientales-66/saint-laurent-de-cerdans-66179",
+"summary": "L'élection présidentielle 2027 se tiendra les 18 avril et 2 mai 2027. Retrouvez les résultats à Saint-Laurent-de-Cerdans dès la fermeture des bureaux de vote : scores, participation et détail des résultats.",
+"source": "Le Figaro",
+"date": "2026-12-09T19:21:25+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "9d160c2988f60524",
+"title": "Coustouges (66260) - Résultats de l'élection présidentielle 2027",
+"link": "https://www.lefigaro.fr/elections/resultats/presidentielle/occitanie-76/pyrenees-orientales-66/coustouges-66061",
+"summary": "L'élection présidentielle 2027 se tiendra les 18 avril et 2 mai 2027. Retrouvez les résultats à Coustouges dès la fermeture des bureaux de vote : scores, participation et détail des résultats.",
+"source": "Le Figaro",
+"date": "2026-12-09T19:21:23+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "ec5b1521bcb5255c",
+"title": "Unac (09250) - Résultats de l'élection présidentielle 2027",
+"link": "https://www.lefigaro.fr/elections/resultats/presidentielle/occitanie-76/ariege-09/unac-09318",
+"summary": "L'élection présidentielle 2027 se tiendra les 18 avril et 2 mai 2027. Retrouvez les résultats à Unac dès la fermeture des bureaux de vote : scores, participation et détail des résultats.",
+"source": "Le Figaro",
+"date": "2026-12-09T19:20:46+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "3f18f07de5af2b0d",
+"title": "Collioure (66190) - Résultats de l'élection présidentielle 2027",
+"link": "https://www.lefigaro.fr/elections/resultats/presidentielle/occitanie-76/pyrenees-orientales-66/collioure-66053",
+"summary": "L'élection présidentielle 2027 se tiendra les 18 avril et 2 mai 2027. Retrouvez les résultats à Collioure dès la fermeture des bureaux de vote : scores, participation et détail des résultats.",
+"source": "Le Figaro",
+"date": "2026-12-09T19:20:46+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "70a1e3b341db47a7",
+"title": "Savignac-les-Ormeaux (09110) - Résultats de l'élection présidentielle 2027",
+"link": "https://www.lefigaro.fr/elections/resultats/presidentielle/occitanie-76/ariege-09/savignac-les-ormeaux-09283",
+"summary": "L'élection présidentielle 2027 se tiendra les 18 avril et 2 mai 2027. Retrouvez les résultats à Savignac-les-Ormeaux dès la fermeture des bureaux de vote : scores, participation et détail des résultats.",
+"source": "Le Figaro",
+"date": "2026-12-09T19:19:55+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "d7872d4cc3220e2f",
 "title": "Présidentielle : Bruno Retailleau droit dans ses bottes gaulliennes",
 "link": "https://www.liberation.fr/politique/elections/presidentielle-bruno-retailleau-droit-dans-ses-bottes-gaulliennes-20261209_TZ2HGLSRUZGNJMWMP4ESIKEWNA/",
@@ -28,7 +970,8 @@
 "added": "2026-12-09T19:27:31+00:00",
 "official": false,
 "also": [
-"CNews"
+"CNews",
+"Ouest-France"
 ],
 "base": [],
 "filtered": true,
@@ -258,7 +1201,8 @@
 "also": [
 "BFMTV",
 "Le Télégramme",
-"Europe 1"
+"Europe 1",
+"Le Monde"
 ],
 "base": [],
 "filtered": true,
@@ -325,7 +1269,10 @@
 "date": "2026-12-09T18:24:57+00:00",
 "added": "2026-12-09T19:27:31+00:00",
 "official": false,
-"also": [],
+"also": [
+"Libération",
+"Le Parisien"
+],
 "base": [
 "partis"
 ],
@@ -609,6 +1556,24 @@
 "speaker": ""
 },
 {
+"id": "eb5f0df39c006a5a",
+"title": "APL, retraites, fonctionnaires… Que contient le budget adopté par le Sénat pour 2027 ?",
+"link": "https://www.publicsenat.fr/actualites/parlementaire/apl-retraites-fonctionnaires-que-contient-le-budget-adopte-par-le-senat-pour-2027",
+"summary": "Les sénateurs ont adopté ce mercredi 9 décembre le projet de loi de finances pour 2027. La copie élaborée par la Chambre haute a été largement remaniée par la droite, avec 3,5 milliards d’euros d’économies supplémentaires par rapport aux objectifs initialement fixés par le gouvernement.",
+"source": "Public Sénat",
+"date": "2026-12-09T18:02:10+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"parlement"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "92645eb4edc32a65",
 "title": "Présidentielle 2027. Faut-il changer les dates de l’élection ? Les parlementaires de la Sarthe prennent position",
 "link": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-faut-il-changer-les-dates-de-lelection-les-parlementaires-de-la-sarthe-prennent-position-46d61b86-e748-11f1-afa7-9a0bb82a33d1",
@@ -709,6 +1674,26 @@
 "speaker": ""
 },
 {
+"id": "f638cb7f484597dd",
+"title": "Du métal remplacé par du carton et 40% de hausse de prix: le patron d'Intermarché sort une boîte de biscuits bien connue devant les sénateurs pour s'insurger contre les industriels",
+"link": "https://www.bfmtv.com/economie/entreprises/du-metal-remplace-par-du-carton-et-40-de-hausse-de-prix-le-patron-d-intermarche-sort-une-boite-de-biscuits-bien-connue-devant-les-senateurs-pour-s-insurger-contre-les-industriels_AV-202612090744.html",
+"summary": "Le patron d'Intermarché accuse les industriels d'utiliser la \"shrinkflation\" pour réclamer des hausses de prix.",
+"source": "BFMTV",
+"date": "2026-12-09T17:45:36+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"parlement"
+],
+"filtered": true,
+"topics": [
+"parlement"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "824b3dd624f8509b",
 "title": "Grossesse \"à haut risque\", suspect sous contrôle judiciaire, patrouilles de surveillance… Une semaine après l'agression de Julie Martinez à Clichy, où en est l'affaire ?",
 "link": "https://www.franceinfo.fr/faits-divers/grossesse-a-haut-risque-suspect-sous-controle-judiciaire-patrouilles-de-surveillance-une-semaine-apres-l-agression-de-julie-martinez-a-clichy-ou-en-est-l-affaire_8321643.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -759,7 +1744,9 @@
 "date": "2026-12-09T17:37:16+00:00",
 "added": "2026-12-09T19:27:31+00:00",
 "official": false,
-"also": [],
+"also": [
+"20 Minutes"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -880,7 +1867,9 @@
 "date": "2026-12-09T17:23:17+00:00",
 "added": "2026-12-09T19:27:31+00:00",
 "official": false,
-"also": [],
+"also": [
+"Europe 1"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -1073,7 +2062,10 @@
 "date": "2026-12-09T16:49:55+00:00",
 "added": "2026-12-09T19:27:31+00:00",
 "official": false,
-"also": [],
+"also": [
+"Le Figaro",
+"RTL"
+],
 "base": [
 "partis"
 ],
@@ -1410,6 +2402,28 @@
 "speaker": ""
 },
 {
+"id": "74948b5c7b17e3bf",
+"title": "Motion de censure : « Le gouvernement n’écoute pas le premier parti de France et se met lui-même dans une fragilité », estime le sénateur RN Aymeric Durox",
+"link": "https://www.publicsenat.fr/actualites/politique/motion-de-censure-le-gouvernement-necoute-pas-le-premier-parti-de-france-et-se-met-lui-meme-dans-une-fragilite-estime-le-senateur-rn-aymeric-durox",
+"summary": "À la sortie des questions au gouvernement, le sénateur RN Aymeric Durox a laissé planer le suspense sur les intentions de ses collègues parlementaires vendredi, lors de l’examen des motions de censure sur le projet de budget de la Sécurité sociale.",
+"source": "Public Sénat",
+"date": "2026-12-09T16:24:36+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"gouvernement",
+"parlement",
+"partis"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Aymeric Durox"
+},
+{
 "id": "9d936cf0e2f84527",
 "title": "Présidentielle 2027 : « Les Français trancheront », face à « la percée » de David Lisnard, Édouard Philippe persiste et signe",
 "link": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-les-francais-trancheront-face-a-la-percee-de-david-lisnard-edouard-philippe-persiste-et-signe-09-12-2026-QLU7CILKZ5DXTF72XUHDWYCIGQ.php",
@@ -1454,6 +2468,26 @@
 "speaker": ""
 },
 {
+"id": "23b1a3ecd55d94b1",
+"title": "Négociations commerciales entre distributeurs et industriels : « On est un amortisseur de l’inflation en France », assure Thierry Cotillard le président du groupement Les Mousquetaires",
+"link": "https://www.publicsenat.fr/actualites/economie/negociations-commerciales-entre-distributeurs-et-industriels-on-est-un-amortisseur-de-linflation-en-france-assure-thierry-cotillard-le-president-du-groupement-les-mousquetair",
+"summary": "Auditionné par la commission des affaires économiques du Sénat, le président du groupement Les Mousquetaires est revenu sur les marges réalisées sur les produits alimentaires par les acteurs de la grande distribution.",
+"source": "Public Sénat",
+"date": "2026-12-09T16:15:24+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"parlement"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Thierry Cotillard"
+},
+{
 "id": "0c7274a016b9d124",
 "title": "Censure du budget: \"Je trouve qu'on a des discussions de boutiquiers\", déplore Jonas Haddad (LR)",
 "link": "https://www.bfmtv.com/politique/les-republicains/video-censure-du-budget-je-trouve-qu-on-a-des-discussions-de-boutiquiers-deplore-jonas-haddad-lr_VN-202612090655.html",
@@ -1475,6 +2509,26 @@
 "Citation"
 ],
 "speaker": "Jonas Haddad"
+},
+{
+"id": "e7939d748594069c",
+"title": "Mouvement lycéen et étudiant : « Pourquoi aura-t-il fallu une crise et la menace d’une censure pour que le gouvernement agisse ? »",
+"link": "https://www.publicsenat.fr/actualites/politique/mouvement-lyceen-et-etudiant-pourquoi-aura-t-il-fallu-une-crise-et-la-menace-dune-censure-pour-que-le-gouvernement-agisse-interroge-colombe-brossel",
+"summary": "Lors des questions au gouvernement au Sénat ce mercredi, la sénatrice socialiste Colombe Brossel a pris la parole pour saluer les avancées obtenues grâce à la mobilisation des lycéens et des étudiants depuis plus de deux mois, sous les clameurs d’indignation de ses collègues de droite.",
+"source": "Public Sénat",
+"date": "2026-12-09T16:11:50+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"gouvernement",
+"parlement",
+"partis"
+],
+"natures": [],
+"speaker": ""
 },
 {
 "id": "70e64440c1dd844d",
@@ -1525,7 +2579,10 @@
 "date": "2026-12-09T15:54:23+00:00",
 "added": "2026-12-09T19:27:31+00:00",
 "official": false,
-"also": [],
+"also": [
+"Le Parisien",
+"Sud Ouest"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -1588,7 +2645,9 @@
 "date": "2026-12-09T15:52:01+00:00",
 "added": "2026-12-09T19:27:31+00:00",
 "official": false,
-"also": [],
+"also": [
+"Public Sénat"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -1671,7 +2730,9 @@
 "date": "2026-12-09T15:41:13+00:00",
 "added": "2026-12-09T19:27:31+00:00",
 "official": false,
-"also": [],
+"also": [
+"RFI"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -1832,7 +2893,9 @@
 "date": "2026-12-09T15:13:36+00:00",
 "added": "2026-12-09T19:27:31+00:00",
 "official": false,
-"also": [],
+"also": [
+"La Nouvelle République"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -1934,7 +2997,8 @@
 "added": "2026-12-09T19:27:31+00:00",
 "official": false,
 "also": [
-"La Nouvelle République"
+"La Nouvelle République",
+"Le Nouvel Obs"
 ],
 "base": [],
 "filtered": true,
@@ -2087,6 +3151,26 @@
 "partis"
 ],
 "natures": [],
+"speaker": ""
+},
+{
+"id": "4ad5a5f5fe1db016",
+"title": "En cas de guerre, « comment nos concitoyens s’organiseraient et survivraient ? » : un rapport choc du Sénat alerte sur les « nombreuses défaillances » de la résilience du pays",
+"link": "https://www.publicsenat.fr/actualites/international/en-cas-de-guerre-comment-nos-concitoyens-sorganiseraient-et-survivraient-un-rapport-choc-du-senat-alerte-sur-les-nombreuses-defaillances",
+"summary": "Face à l’impréparation du pays pour répondre, au sein de sa population, en cas de conflit de haute intensité, un rapport du Sénat fait 46 propositions.",
+"source": "Public Sénat",
+"date": "2026-12-09T14:49:07+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"parlement"
+],
+"natures": [
+"Citation"
+],
 "speaker": ""
 },
 {
@@ -2468,6 +3552,24 @@
 "speaker": "Pierre Jouvet"
 },
 {
+"id": "55c7eb4f58daa826",
+"title": "« Pas de diplôme au rabais, pas d’étudiant abandonné » : France Universités fixe sa ligne pour sortir de la crise étudiante",
+"link": "https://www.publicsenat.fr/actualites/parlementaire/pas-de-diplome-au-rabais-pas-detudiant-abandonne-france-universites-fixe-sa-ligne-pour-sortir-de-la-crise-etudiante",
+"summary": "Auditionné mercredi 9 décembre par la commission de la culture du Sénat, Lamri Adoui, président de France Universités, a fixé les termes de la sortie de crise qui secoue les campus depuis plusieurs semaines et a exclu tout « diplôme au rabais » tout en réclamant que l'État soutienne les universités, et que personne ne…",
+"source": "Public Sénat",
+"date": "2026-12-09T13:32:54+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"parlement"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "79834158c29d6bb0",
 "title": "Présidentielle 2027 : «Édouard Philippe a eu sa chance, il a eu son coup à jouer», estime Gérard Carreyrou",
 "link": "https://www.europe1.fr/politique/presidentielle-2027-edouard-philippe-a-eu-sa-chance-il-a-eu-son-coup-a-jouer-estime-gerard-carreyrou-1254482",
@@ -2784,6 +3886,26 @@
 "speaker": "Gabriel Attal"
 },
 {
+"id": "ebe36a5ef9cfb2a6",
+"title": "La Poste : le Sénat alerte sur la nécessité de sauver le maillage postal, « une mission de service public nécessaire »",
+"link": "https://www.publicsenat.fr/actualites/politique/la-poste-le-senat-alerte-sur-la-necessite-de-sauver-le-maillage-postal-une-mission-de-service-public-necessaire",
+"summary": "Le maintien d’un réseau postal sur l’ensemble du territoire est menacé par l’insuffisance de son financement dans un contexte de forte baisse de la fréquentation, alerte ce mercredi le rapport « Sauver la présence postale dans les territoires » de la délégation aux collectivités territoriales du Sénat.",
+"source": "Public Sénat",
+"date": "2026-12-09T11:45:28+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"parlement"
+],
+"natures": [
+"Citation"
+],
+"speaker": ""
+},
+{
 "id": "3d12fa45a737537d",
 "title": "Le ministre de l’Économie annonce une prévision de croissance en baisse à 0,2% en 2026 et 0,5% en 2027",
 "link": "https://www.publicsenat.fr/actualites/economie/le-ministre-de-leconomie-annonce-une-prevision-de-croissance-en-baisse-a-02-en-2026-et-05-en-2027",
@@ -2870,6 +3992,24 @@
 "speaker": ""
 },
 {
+"id": "7392e703263ba7c8",
+"title": "Agenda 2050 — Epi#004:AGENDA 2050 2026/2027 – Démographie",
+"link": "https://www.publicsenat.fr/emission/agenda-2050/epi-004-agenda-2050-2026-2027-demographie-e4",
+"summary": "Et si on se posait un peu pour imaginer demain ?",
+"source": "Public Sénat",
+"date": "2026-12-09T10:53:15+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"parlement"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "af77122c06b82de3",
 "title": "Présidentielle 2027 : les socialistes sont « à nouveau tenus par La France insoumise », estime Gabriel Attal",
 "link": "https://www.leparisien.fr/politique/presidentielle-2027-les-socialistes-sont-a-nouveau-tenus-par-la-france-insoumise-estime-gabriel-attal-09-12-2026-UZCDU777IFBFVLUQK2OX5HOMSE.php",
@@ -2906,7 +4046,8 @@
 "franceinfo",
 "France 24",
 "TF1 Info",
-"Le Figaro"
+"Le Figaro",
+"Public Sénat"
 ],
 "base": [],
 "filtered": true,
@@ -2993,7 +4134,9 @@
 "date": "2026-12-09T10:33:00+00:00",
 "added": "2026-12-09T19:27:31+00:00",
 "official": false,
-"also": [],
+"also": [
+"Nice-Matin"
+],
 "base": [
 "gouvernement"
 ],
@@ -3178,6 +4321,28 @@
 "Citation"
 ],
 "speaker": "Emmanuel Rivière"
+},
+{
+"id": "048bdced794eeed1",
+"title": "Négociations commerciales entre industriels et distributeurs : Michel-Edouard Leclerc dénonce un « système rigide » dominé par « le lobby de l’agoalimentaire »",
+"link": "https://www.publicsenat.fr/actualites/economie/negociations-commerciales-entre-industriels-et-distributeurs-michel-edouard-leclerc-denonce-un-systeme-rigide-domine-par-le-lobby-de-lagoalimentaire",
+"summary": "Invité de la matinale de Public Sénat, le président du comité stratégique des centres E. Leclerc, Michel-Edouard Leclerc s’est inquiété du recul du pouvoir d’achat.",
+"source": "Public Sénat",
+"date": "2026-12-09T09:25:10+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"matinales",
+"parlement"
+],
+"natures": [
+"Citation",
+"Réaction"
+],
+"speaker": "Michel-Edouard Leclerc"
 },
 {
 "id": "4b8707bf5210fcd5",
@@ -3818,6 +4983,26 @@
 "speaker": "Édouard Philippe"
 },
 {
+"id": "9da7c0fc18b44f52",
+"title": "Présidentielle 2027 : semaine décisive pour David Lisnard, sous le feu des critiques",
+"link": "https://www.sudouest.fr/politique/presidentielle-2027-semaine-decisive-pour-david-lisnard-sous-le-feu-des-critiques-31845944.php",
+"summary": "",
+"source": "Sud Ouest",
+"date": "2026-12-09T07:52:33+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": "David Lisnard"
+},
+{
 "id": "48905e17bfd7d2e5",
 "title": "Édouard Philippe, candidat Horizons à l'élection présidentielle, assure que l'école est \"la première priorité\" et veut donner \"une beaucoup plus grande autonomie aux établissements scolaires\"",
 "link": "https://www.bfmtv.com/politique/elections/presidentielle/video-edouard-philippe-candidat-horizons-a-l-election-presidentielle-assure-que-l-ecole-est-la-premiere-priorite-et-veut-donner-une-beaucoup-plus-grande-autonomie-aux-etablissements-scolaires_VN-202612090268.html",
@@ -4263,6 +5448,26 @@
 "speaker": ""
 },
 {
+"id": "763f30c7a456e00e",
+"title": "Fillon, Hamon, Zemmour, Pécresse... Pourquoi les sondages à quatre mois de la présidentielle ne prédisent pas forcément le résultat",
+"link": "https://www.rtl.fr/actu/politique/fillon-hamon-zemmour-pecresse-pourquoi-les-sondages-a-quatre-mois-de-la-presidentielle-ne-predisent-pas-forcement-le-resultat-7900705096",
+"summary": "",
+"source": "RTL",
+"date": "2026-12-09T06:02:00+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "b476101d11efb33c",
 "title": "Ordre, austérité, 17 octobre… On a lu pour vous «le Pari de la vérité» d’Edouard Philippe",
 "link": "https://www.liberation.fr/politique/elections/ordre-austerite-17-octobre-on-a-lu-pour-vous-le-pari-de-la-verite-dedouard-philippe-20261209_CY3P6ODTXZDNJBCGWKQHKX4VQE/",
@@ -4291,7 +5496,9 @@
 "date": "2026-12-09T05:56:37+00:00",
 "added": "2026-12-09T19:27:31+00:00",
 "official": false,
-"also": [],
+"also": [
+"20 Minutes"
+],
 "base": [
 "parlement"
 ],
@@ -4392,7 +5599,16 @@
 "date": "2026-12-09T05:28:13+00:00",
 "added": "2026-12-09T19:27:31+00:00",
 "official": false,
-"also": [],
+"also": [
+"Public Sénat",
+"La Nouvelle République",
+"Europe 1",
+"BFMTV",
+"Midi Libre",
+"L'Opinion",
+"La Provence",
+"Le Télégramme"
+],
 "base": [
 "presidentielle"
 ],
@@ -8985,6 +10201,29 @@
 "speaker": ""
 },
 {
+"id": "daa86fce1862942e",
+"title": "Présidentielle 2027 : un nouveau sondage révèle \"un retournement inédit\" pour David Lisnard face à Marine Le Pen",
+"link": "https://www.rtl.fr/actu/politique/une-fusee-qui-reste-tres-fragile-un-sondage-donne-david-lisnard-gagnant-dans-l-hypothese-d-un-second-tour-contre-marine-le-pen-7900704876",
+"summary": "",
+"source": "RTL",
+"date": "2026-12-08T07:13:53+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [
+"Midi Libre",
+"Euronews"
+],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "3202a70659a64f26",
 "title": "Face à la crise énergétique, Emmanuel Macron obtient un premier feu vert européen pour relancer le nucléaire",
 "link": "https://www.franceinfo.fr/environnement/energie/nucleaire/face-a-la-crise-energetique-emmanuel-macron-veut-relancer-le-nucleaire-mais-attend-encore-le-feu-vert-europeen_8319483.html",
@@ -9491,6 +10730,68 @@
 "filtered": true,
 "topics": [
 "partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "8e07c29a48473821",
+"title": "Présidentielle 2027 : selon notre sondage exclusif, Lisnard dépasserait Le Pen au second tour",
+"link": "https://www.nouvelobs.com/politique/20261208.OBS172070/presidentielle-2027-selon-notre-sondage-exclusif-lisnard-depasserait-le-pen-au-second-tour.html",
+"summary": "",
+"source": "Le Nouvel Obs",
+"date": "2026-12-08T04:00:19+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "d8b8ca3d8a2261c8",
+"title": "Sondage Présidentielle 2027. David Lisnard devance Édouard Philippe à droite et serait aujourd’hui le seul à battre Marine Le Pen",
+"link": "https://www.ouest-france.fr/elections/presidentielle/sondage-presidentielle-2027-david-lisnard-devance-edouard-philippe-a-droite-et-serait-aujourdhui-le-seul-a-battre-marine-le-pen-6dbef220-f22b-11f1-bc2f-c3f38f7e51a5",
+"summary": "",
+"source": "Ouest-France",
+"date": "2026-12-08T04:00:06+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "ffde03ed61abac89",
+"title": "Sondage : la « fusée Lisnard » bouscule le jeu à droite et fait chuter Édouard Philippe",
+"link": "https://www.publicsenat.fr/actualites/politique/sondage-la-fusee-lisnard-bouscule-le-jeu-a-droite-et-fait-chuter-edouard-philippe",
+"summary": "Selon le dernier sondage Odoxa pour Public Sénat, la presse régionale et Le Nouvel Obs, le maire de Cannes recueillerait 17,5 % des intentions de vote dans une configuration où il serait en concurrence avec Édouard Philippe.",
+"source": "Public Sénat",
+"date": "2026-12-08T04:00:00+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [
+"Sud Ouest"
+],
+"base": [],
+"filtered": true,
+"topics": [
+"parlement",
 "presidentielle"
 ],
 "natures": [],
@@ -13517,6 +14818,27 @@
 "speaker": ""
 },
 {
+"id": "cab8dea735733165",
+"title": "Mort de Quentin Deranque: pour Yaël Braun-Pivet, le député Raphaël Arnault (LFI) \"devrait lui-même démissionner de son mandat\"",
+"link": "https://lcp.fr/actualites/mort-de-quentin-deranque-pour-yael-braun-pivet-le-depute-raphael-arnault-lfi-devrait-lui",
+"summary": "Raphaël Arnault (La France insoumise) \"devrait lui-même démissionner de son mandat\", a estimé Yaël Braun-Pivet, ce lundi 7 décembre, après des révélations du Figaro dévoilant des messages entre le député et des suspects impliqués dans la mort de Quentin Deranque en février à Lyon.",
+"source": "LCP",
+"date": "2026-12-07T12:27:18+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"parlement",
+"partis"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Yaël Braun-Pivet"
+},
+{
 "id": "5c3376fd7be2e650",
 "title": "Extrêmes droites: l'alliance défendue par Marine Le Pen à Rome pourrait bouleverser l'Union européenne",
 "link": "https://www.rfi.fr/fr/podcasts/la-fabrique-du-monde/20261207-extr%C3%AAmes-droites-l-alliance-d%C3%A9fendue-par-marine-le-pen-%C3%A0-rome-pourrait-bouleverser-l-union-europ%C3%A9enne",
@@ -13591,6 +14913,27 @@
 "topics": [
 "partis",
 "presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "0e0809952020f9b4",
+"title": "Yaël Braun-Pivet rejoint les appels à la démission de Raphaël Arnault",
+"link": "https://www.valeursactuelles.com/politique/yael-braun-pivet-rejoint-les-appels-a-la-demission-du-depute-lfi-raphael-arnault-jean-luc-melenchon-monte-au-creneau",
+"summary": "« Il devrait lui-même démissionner de son mandat parce qu’il n’est pas capable de représenter dignement les Français. »",
+"source": "Valeurs actuelles",
+"date": "2026-12-07T12:00:00+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"gouvernement"
+],
+"filtered": true,
+"topics": [
+"gouvernement",
+"parlement"
 ],
 "natures": [],
 "speaker": ""
@@ -14165,6 +15508,27 @@
 "speaker": ""
 },
 {
+"id": "ca77c0b8975267a3",
+"title": "Présidentielle 2027: Raphaël Glucksmann promet la proportionnelle avant de dissoudre l’Assemblée",
+"link": "https://lcp.fr/actualites/presidentielle-2027-raphael-glucksmann-promet-la-proportionnelle-avant-de-dissoudre-l",
+"summary": "Raphaël Glucksmann, s'il est élu président, fera voter la proportionnelle avant de dissoudre l'Assemblée nationale afin qu'elle soit \"représentative des choix du peuple français\" et que \"les partis puissent défendre leurs idées sans avoir à se compromettre dans des marchandages piteux\", a-t-il annoncé dimanche à son…",
+"source": "LCP",
+"date": "2026-12-07T10:26:06+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"parlement",
+"presidentielle"
+],
+"natures": [
+"Annonce"
+],
+"speaker": "Raphaël Glucksmann"
+},
+{
 "id": "15a1796cca36f9c5",
 "title": "[Podcasts] David Lisnard, le cauchemar de Marine Le Pen ? - 07/12",
 "link": "https://rmc.bfmtv.com/replay-emissions/les-grandes-gueules/david-lisnard-le-cauchemar-de-marine-le-pen-07-12_EN-202612070389.html",
@@ -14388,6 +15752,43 @@
 "Citation"
 ],
 "speaker": "Raphaël Glucksmann"
+},
+{
+"id": "fbdc13b5b3f2c3eb",
+"title": "« Il y a de grandes chances que l’on aille au 49.3 dès cette semaine » : à l’Assemblée, dernière ligne droite pour le budget",
+"link": "https://www.lefigaro.fr/politique/il-y-a-de-grandes-chances-que-l-on-aille-au-49-3-des-cette-semaine-a-l-assemblee-derniere-ligne-droite-pour-le-budget-20261206",
+"summary": "RÉCIT - Alors que les discussions budgétaires n’avancent pas et que l’impossibilité d’un compromis est totale au Palais Bourbon, le gouvernement pourrait devoir passer en force très prochainement.",
+"source": "Le Figaro",
+"date": "2026-12-07T09:25:44+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"gouvernement",
+"parlement"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "1bacff0881720cf7",
+"title": "Retraités, entreprises, familles : ce que pourrait contenir le budget de l’État en cas de recours au 49.3",
+"link": "https://www.lefigaro.fr/conjoncture/retraites-entreprises-familles-ce-que-pourrait-contenir-le-budget-de-l-etat-en-cas-de-recours-au-49-3-20261206",
+"summary": "DÉCRYPTAGE - Aide aux agriculteurs, colères lycéennes… beaucoup d’annonces ont été faites depuis la présentation du budget début octobre.",
+"source": "Le Figaro",
+"date": "2026-12-07T09:24:29+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"parlement"
+],
+"natures": [],
+"speaker": ""
 },
 {
 "id": "e0fbe14cce0af04d",
@@ -15706,6 +17107,26 @@
 "speaker": ""
 },
 {
+"id": "7688f906c7e76d5d",
+"title": "Présidentielle: un nouveau sondage place David Lisnard au coude-à-coude avec Jean-Luc Mélenchon au premier tour et à égalité avec Marine Le Pen au second",
+"link": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-presidentielle-un-nouveau-sondage-place-david-lisnard-au-coude-a-coude-avec-jean-luc-melenchon-au-premier-tour-et-a-egalite-avec-marine-le-pen-au-second_VN-202612070063.html",
+"summary": "VIDÉO - David Lisnard talonne Jean-Luc Mélenchon pour accéder au second tour, selon un sondage Toluna Harris Interactive publié ce dimanche 6 décembre.",
+"source": "BFMTV",
+"date": "2026-12-07T05:12:47+00:00",
+"added": "2026-12-09T21:45:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "7872362f2678eda0",
 "title": "[Podcasts] Les news politiques : Raphaël Glucksmann organisait son premier grand meeting hier après-midi - 07/12",
 "link": "https://rmc.bfmtv.com/replay-emissions/5-7-le-morning-rmc/les-news-politiques-raphael-glucksmann-organisait-son-premier-grand-meeting-hier-apres-midi-07-12_EN-202612070059.html",
@@ -16155,377 +17576,5 @@
 ],
 "natures": [],
 "speaker": "Natacha Polony"
-},
-{
-"id": "5f0b1b3a63fa9046",
-"title": "« La République, c’est nous ! » : à la Villette, Glucksmann veut croire que « rien n’est joué »",
-"link": "https://www.mediapart.fr/journal/politique/061226/la-republique-c-est-nous-la-villette-glucksmann-veut-croire-que-rien-n-est-joue",
-"summary": "Se posant comme l’alternative à un « second tour suicidaire » entre Le Pen et Mélenchon, le candidat a livré un discours offensif contre le capitalisme algorithmique, et promis que lui à l’Élysée, il ne serait « ni César, ni petit père du peuple ».",
-"source": "Mediapart",
-"date": "2026-12-06T21:33:38+00:00",
-"added": "2026-12-07T00:48:22+00:00",
-"official": false,
-"also": [
-"Le Parisien"
-],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"elysee",
-"partis",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Raphaël Glucksmann"
-},
-{
-"id": "06299f0cca24ded5",
-"title": "Guerre en Ukraine : le soutien de la France à Kiev fait débat à l'approche de la présidentielle",
-"link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-le-soutien-de-la-france-a-kiev-fait-debat-a-l-approche-de-la-presidentielle_8317512.html#xtor=RSS-3-%5Bpolitique%5D",
-"summary": "À Gallargues-le-Montueux, dans le Gard, le soutien de la France à l'Ukraine divise les habitants à l'approche de la présidentielle.",
-"source": "franceinfo",
-"date": "2026-12-06T21:30:40+00:00",
-"added": "2026-12-07T00:48:22+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "ab931d24d60a472a",
-"title": "«Lisnard ? Je serais plus pour Retailleau» : quelles sont les intentions de vote des Parisiens à la présidentielle ?",
-"link": "https://www.europe1.fr/societe/lisnard-je-serais-plus-pour-retailleau-quelles-sont-les-intentions-de-vote-des-parisiens-a-la-presidentielle-1252262",
-"summary": "Alors que David Lisnard fait une percée ces derniers jours dans les sondages, à quelques mois de l'élection présidentielle de 2027, les Français s'apprêtent-ils à voter massivement pour le candidat de Nouvelle Énergie ?",
-"source": "Europe 1",
-"date": "2026-12-06T21:00:57+00:00",
-"added": "2026-12-07T00:48:22+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "0300b26daf71474f",
-"title": "présidentielle 2027 | Suivez la campagne, du décryptage de notre enquête électorale au premier meeting de Raphaël Glucksmann",
-"link": "https://www.lemonde.fr/politique/live/2026/12/06/en-direct-presidentielle-2027-suivez-la-campagne-du-decryptage-de-notre-enquete-electorale-au-premier-meeting-de-raphael-glucksmann_6818550_823448.html",
-"summary": "L’essayiste a tenté de battre le rappel de l’électorat socialiste, dimanche à Paris. Marine Le Pen était à Rome pour acter son rapprochement avec Giorgia Meloni.",
-"source": "Le Monde",
-"date": "2026-12-06T20:57:57+00:00",
-"added": "2026-12-07T00:48:22+00:00",
-"official": false,
-"also": [
-"France 24"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [
-"Discours"
-],
-"speaker": ""
-},
-{
-"id": "d1268cb37b7b27de",
-"title": "Procès du RN : Jean-Philippe Tanguy assure que les Français «jugeront» Marine Le Pen dans les urnes",
-"link": "https://www.europe1.fr/politique/proces-du-rn-jean-philippe-tanguy-assure-que-les-francais-jugeront-marine-le-pen-dans-les-urnes-970620",
-"summary": "Invité du \"Grand Rendez-vous\" ce dimanche 12 juillet, le député Rassemblement national Jean-Philippe Tanguy est revenu sur l'annonce du pourvoi de Marine Le Pen, après sa condamnation en appel dans l'affaire des assistants parlementaires du FN.",
-"source": "Europe 1",
-"date": "2026-12-06T20:57:12+00:00",
-"added": "2026-12-07T17:33:18+00:00",
-"official": false,
-"also": [],
-"base": [
-"matinales"
-],
-"filtered": true,
-"topics": [
-"matinales",
-"parlement",
-"partis"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Jean-Philippe Tanguy"
-},
-{
-"id": "6b48fb70c8b6a338",
-"title": "Marine Le Pen n’écarte plus ce scénario judiciaire pour préserver sa candidature",
-"link": "https://www.huffingtonpost.fr/politique/article/marine-le-pen-evoque-ce-scenario-judiciaire-qui-pourrait-compromettre-sa-candidature-a-la-presidentielle-de-2027_370493.html",
-"summary": "Et si une victoire devant la justice venait contrarier les ambitions présidentielles de Marine Le Pen ?",
-"source": "Le HuffPost",
-"date": "2026-12-06T20:52:40+00:00",
-"added": "2026-12-07T00:48:22+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "0dae22bd40b3ae22",
-"title": "Affaire Deranque : Arnault peut-il rester député ? - 06/12",
-"link": "https://www.bfmtv.com/replay-emissions/100-mabrouk/video-affaire-deranque-arnault-peut-il-rester-depute-06-12_VN-202612060432.html",
-"summary": "VIDÉO - Retrouvez le replay de 100% Mabrouk sur BFMTV.",
-"source": "BFMTV",
-"date": "2026-12-06T20:51:51+00:00",
-"added": "2026-12-07T00:48:22+00:00",
-"official": false,
-"also": [],
-"base": [
-"matinales"
-],
-"filtered": true,
-"topics": [
-"matinales",
-"parlement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "d818c648fef02a7e",
-"title": "Présidentielle: \"Édouard Philippe est au bout de la course\", observe Alain Minc, essayiste et auteur",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-edouard-philippe-est-au-bout-de-la-course-observe-alain-minc-essayiste-et-auteur_VN-202612060425.html",
-"summary": "Les meetings se poursuivent ce dimanche 6 décembre, à moins de cinq mois de la présidentielle, avec Raphaël Glucksmann (PS-Place publique) qui s'est exprimé à Paris, tandis que Fabien Roussel (PCF) était en meeting dans le Pas-de-Calais.",
-"source": "BFMTV",
-"date": "2026-12-06T20:49:37+00:00",
-"added": "2026-12-07T00:48:22+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "93647a58f1e33d02",
-"title": "\"La nouveauté de David Lisnard, contribue à expliquer cette dynamique\", observe Thibault de Montbrial, président du mouvement Concorde",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-la-nouveaute-de-david-lisnard-contribue-a-expliquer-cette-dynamique-observe-thibault-de-montbrial-president-du-mouvement-concorde_VN-202612060427.html",
-"summary": "Les meetings se poursuivent ce dimanche 6 décembre, à moins de cinq mois de la présidentielle, avec Raphaël Glucksmann (PS-Place publique) qui s'est exprimé à Paris, tandis que Fabien Roussel (PCF) était en meeting dans le Pas-de-Calais.",
-"source": "BFMTV",
-"date": "2026-12-06T20:48:43+00:00",
-"added": "2026-12-07T00:48:22+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "6a295315ace2fa42",
-"title": "\"Les politiques doivent faire une déclaration solennelle pour appeler à l'apaisement\", explique Thibault de Montbrial, président du mouvement Concorde",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-les-politiques-doivent-faire-une-declaration-solennelle-pour-appeler-a-l-apaisement-explique-thibault-de-montbrial-president-du-mouvement-concorde_VN-202612060426.html",
-"summary": "Les meetings se poursuivent ce dimanche 6 décembre, à moins de cinq mois de la présidentielle, avec Raphaël Glucksmann (PS-Place publique) qui s'est exprimé à Paris, tandis que Fabien Roussel (PCF) était en meeting dans le Pas-de-Calais.",
-"source": "BFMTV",
-"date": "2026-12-06T20:47:55+00:00",
-"added": "2026-12-07T00:48:22+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Thibault de Montbrial"
-},
-{
-"id": "350531e358e16346",
-"title": "Présidentielle 2027: en meeting dans le Nord, le communiste Fabien Roussel veut se démarquer et aller «jusqu'au bout",
-"link": "https://www.rfi.fr/fr/france/20261206-pr%C3%A9sidentielle-2027-en-meeting-dans-le-nord-le-communiste-fabien-roussel-veut-se-d%C3%A9marquer-et-aller-jusqu-au-bout",
-"summary": "",
-"source": "RFI",
-"date": "2026-12-06T20:41:25+00:00",
-"added": "2026-12-07T00:48:22+00:00",
-"official": false,
-"also": [
-"Le Télégramme"
-],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [
-"Discours"
-],
-"speaker": "Fabien Roussel"
-},
-{
-"id": "6b07a651a4ded977",
-"title": "Marine Le Pen et Jordan Bardella à Vannes le 16 janvier pour un meeting ? : « Pas de confirmation » pour le moment, selon nos informations",
-"link": "https://www.ouest-france.fr/politique/marine-le-pen/marine-le-pen-et-jordan-bardella-a-vannes-le-16-janvier-pour-un-meeting-pas-de-confirmation-pour-le-moment-selon-nos-informations-42213618-f1a5-11f1-bc2f-c3f38f7e51a5",
-"summary": "",
-"source": "Ouest-France",
-"date": "2026-12-06T20:37:56+00:00",
-"added": "2026-12-07T00:48:22+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [
-"Discours"
-],
-"speaker": ""
-},
-{
-"id": "ac8e0b9bda304c80",
-"title": "Présidentielle : en Italie, Marine Le Pen favorable à une Europe des Nations qui passerait par l'axe Paris-Rome-Madrid",
-"link": "https://www.europe1.fr/politique/presidentielle-en-italie-marine-le-pen-favorable-a-une-europe-des-nations-qui-passerait-par-laxe-paris-rome-madrid-1252250",
-"summary": "À l'occasion du festival politique « Atreju » en Italie, Marine Le Pen a été reçue à Rome par Giorgia Meloni, la présidente du Conseil italien.",
-"source": "Europe 1",
-"date": "2026-12-06T20:19:53+00:00",
-"added": "2026-12-07T00:48:22+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "0ac51f75fb1f0912",
-"title": "Rencontre entre Marine Le Pen et Giorgia Meloni : \"nous n'attendons pas que nos partenaires soient des clones\", commente la vice-présidente du RN, Edwige Diaz",
-"link": "https://www.franceinfo.fr/replay-magazine/franceinfo/le-grand-enjeu/rencontre-entre-marine-le-pen-et-giorgia-meloni-nous-n-attendons-pas-que-nos-partenaires-soient-des-clones-commente-la-vice-presidente-du-rn-edwige-diaz_8317437.html#xtor=RSS-3-%5Bpolitique%5D",
-"summary": "Edwige Diaz, présidente du groupe RN-UDR au Sénat et vice-présidente du Rassemblement national (RN), est l’invitée du \"Grand Enjeu\", ce dimanche 6 décembre.",
-"source": "franceinfo",
-"date": "2026-12-06T20:13:25+00:00",
-"added": "2026-12-07T00:48:22+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"parlement",
-"partis"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Giorgia Meloni"
-},
-{
-"id": "70fbfc1686b97f3b",
-"title": "Marine Le Pen invitée de LCI",
-"link": "https://www.tf1info.fr/player/03491bfa-22b1-4510-b697-0adc9f10843b/",
-"summary": "",
-"source": "TF1 Info",
-"date": "2026-12-06T19:45:53+00:00",
-"added": "2026-12-07T00:48:22+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"matinales",
-"partis"
-],
-"natures": [
-"Interview"
-],
-"speaker": ""
-},
-{
-"id": "5336a885a8895b89",
-"title": "Sondage présidentielle 2027 : Lisnard talonne Mélenchon, Glucksmann en embuscade, les enseignements d’une nouvelle étude d’opinion",
-"link": "https://www.leparisien.fr/elections/presidentielle/sondage-presidentielle-2027-lisnard-talonne-melenchon-glucksmann-en-embuscade-les-enseignements-dune-nouvelle-etude-dopinion-06-12-2026-VKB6CJEUZRBGVAZELEIEEXUHH4.php",
-"summary": "",
-"source": "Le Parisien",
-"date": "2026-12-06T19:43:24+00:00",
-"added": "2026-12-07T00:48:22+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "2db1e4405e7e9bdf",
-"title": "Pour son premier grand meeting, Raphaël Glucksmann se pose en défenseur de “la France Libre”",
-"link": "https://www.nouvelobs.com/politique/20261206.OBS159087/pour-son-premier-grand-meeting-raphael-glucksmann-se-pose-en-defenseur-de-la-france-libre.html",
-"summary": "",
-"source": "Le Nouvel Obs",
-"date": "2026-12-06T19:32:35+00:00",
-"added": "2026-12-07T00:48:22+00:00",
-"official": false,
-"also": [
-"France 24",
-"Sud Ouest",
-"TF1 Info"
-],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [
-"Discours"
-],
-"speaker": ""
 }
 ]
