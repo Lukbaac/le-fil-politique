@@ -1,5 +1,92 @@
 [
 {
+"id": "488a332cec309533",
+"title": "Présidentielle 2027 : \"Il faudra un seul candidat\" à droite, plaide de nouveau Bruno Retailleau",
+"link": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-plusieurs-candidats-sont-en-deplacement-vendredi-de-la-manche-aux-antilles_8324694.html",
+"summary": "Activez les notifications franceinfo et ne manquez rien de l’actualité\nVous pouvez changer d’avis à tout moment dans les réglages de votre navigateur.",
+"source": "franceinfo",
+"date": "2026-12-11T23:14:27+00:00",
+"added": "2026-12-11T23:56:58+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": ""
+},
+{
+"id": "2ef9019b068f93b3",
+"title": "\"Il est important de rappeler que les territoires ultramarins ne sont pas des sous-territoires de la France\", assure Xavier Iacovelli, président du groupe Démocrates et progressistes du Sénat",
+"link": "https://www.bfmtv.com/politique/video-il-est-important-de-rappeler-que-les-territoires-ultramarins-ne-sont-pas-des-sous-territoires-de-la-france-assure-xavier-iacovelli-president-du-groupe-democrates-et-progressistes-du-senat_VN-202612110919.html",
+"summary": "Emmanuel Macron a reconnu que ses résultats aux Antilles, où il est attendu ce vendredi 11 décembre pour une tournée-bilan avant de quitter l'Élysée, n'étaient \"pas à la hauteur\" face à la multitude de crises non réglées en dix ans.",
+"source": "BFMTV",
+"date": "2026-12-11T23:00:55+00:00",
+"added": "2026-12-11T23:56:58+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"parlement"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Xavier Iacovelli"
+},
+{
+"id": "a74dee1c091487c5",
+"title": "Jean-Luc Mélenchon souhaite \"bonne chance\" à Emmanuel Macron pour sa \"tournée d'excuses\" aux Antilles",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-jean-luc-melenchon-souhaite-bonne-chance-a-emmanuel-macron-pour-sa-tournee-d-excuses-aux-antilles_VN-202612110918.html",
+"summary": "Le candidat LFI à l'élection présidentielle Jean-Luc Mélenchon est arrivé en Martinique, ce vendredi 11 décembre.",
+"source": "BFMTV",
+"date": "2026-12-11T22:58:42+00:00",
+"added": "2026-12-11T23:56:58+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"partis",
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Jean-Luc Mélenchon"
+},
+{
+"id": "99395c860c02dfd0",
+"title": "Mélenchon/Macron : duel à distance en Martinique - 11/12",
+"link": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-melenchon-macron-duel-a-distance-en-martinique-11-12_VN-202612110914.html",
+"summary": "VIDÉO - Chaque week-end, Alice Darfeuille vous accompagne de 21h à 00h dans BFM Grand Soir.",
+"source": "BFMTV",
+"date": "2026-12-11T22:49:32+00:00",
+"added": "2026-12-11T23:56:58+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"elysee",
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "5a7af9f2446af1e3",
 "title": "\"Il faut un budget à la France pour la stabilité, mais on a une ligne depuis deux ans et demi\", explique Romain Eskenazi, député Socialistes et apparentés",
 "link": "https://www.bfmtv.com/politique/elections/presidentielle/video-il-faut-un-budget-a-la-france-pour-la-stabilite-mais-on-a-une-ligne-depuis-deux-ans-et-demi-explique-romain-eskenazi-depute-socialistes-et-apparentes_VN-202612110899.html",
@@ -297,7 +384,9 @@
 "date": "2026-12-11T20:30:48+00:00",
 "added": "2026-12-11T22:25:28+00:00",
 "official": false,
-"also": [],
+"also": [
+"LCP"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -700,7 +789,10 @@
 "date": "2026-12-11T19:30:02+00:00",
 "added": "2026-12-11T22:25:28+00:00",
 "official": false,
-"also": [],
+"also": [
+"Libération",
+"Europe 1"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -1168,7 +1260,11 @@
 "date": "2026-12-11T18:21:59+00:00",
 "added": "2026-12-11T22:25:28+00:00",
 "official": false,
-"also": [],
+"also": [
+"Libération",
+"L'Opinion",
+"Euronews"
+],
 "base": [
 "partis"
 ],
@@ -1419,7 +1515,8 @@
 "official": false,
 "also": [
 "Libération",
-"20 Minutes"
+"20 Minutes",
+"franceinfo"
 ],
 "base": [],
 "filtered": true,
@@ -1444,7 +1541,12 @@
 "date": "2026-12-11T17:20:50+00:00",
 "added": "2026-12-11T22:25:28+00:00",
 "official": false,
-"also": [],
+"also": [
+"LCP",
+"La Croix",
+"Sud Ouest",
+"RTL"
+],
 "base": [
 "partis"
 ],
@@ -1854,7 +1956,10 @@
 "date": "2026-12-11T16:23:31+00:00",
 "added": "2026-12-11T22:25:28+00:00",
 "official": false,
-"also": [],
+"also": [
+"20 Minutes",
+"BFMTV"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -1936,7 +2041,9 @@
 "date": "2026-12-11T16:18:19+00:00",
 "added": "2026-12-11T22:25:28+00:00",
 "official": false,
-"also": [],
+"also": [
+"La Croix"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -2178,7 +2285,11 @@
 "date": "2026-12-11T15:49:51+00:00",
 "added": "2026-12-11T22:25:28+00:00",
 "official": false,
-"also": [],
+"also": [
+"20 Minutes",
+"Ouest-France",
+"RMC"
+],
 "base": [
 "presidentielle"
 ],
@@ -2218,7 +2329,12 @@
 "date": "2026-12-11T15:46:51+00:00",
 "added": "2026-12-11T22:25:28+00:00",
 "official": false,
-"also": [],
+"also": [
+"LCP",
+"Libération",
+"CNews",
+"Europe 1"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -2479,7 +2595,8 @@
 "official": false,
 "also": [
 "La Croix",
-"BFMTV"
+"BFMTV",
+"RTL"
 ],
 "base": [],
 "filtered": true,
@@ -2664,7 +2781,8 @@
 "added": "2026-12-11T22:25:28+00:00",
 "official": false,
 "also": [
-"Europe 1"
+"Europe 1",
+"franceinfo"
 ],
 "base": [],
 "filtered": true,
@@ -2824,7 +2942,9 @@
 "date": "2026-12-11T12:42:30+00:00",
 "added": "2026-12-11T22:25:28+00:00",
 "official": false,
-"also": [],
+"also": [
+"France 24"
+],
 "base": [
 "partis"
 ],
@@ -2905,7 +3025,10 @@
 "date": "2026-12-11T12:09:43+00:00",
 "added": "2026-12-11T22:25:28+00:00",
 "official": false,
-"also": [],
+"also": [
+"Libération",
+"20 Minutes"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -2943,7 +3066,11 @@
 "date": "2026-12-11T12:00:00+00:00",
 "added": "2026-12-11T22:25:28+00:00",
 "official": false,
-"also": [],
+"also": [
+"Les Echos",
+"Le Parisien",
+"TF1 Info"
+],
 "base": [
 "partis"
 ],
@@ -3802,7 +3929,9 @@
 "date": "2026-12-11T08:33:22+00:00",
 "added": "2026-12-11T22:25:28+00:00",
 "official": false,
-"also": [],
+"also": [
+"Libération"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -3842,7 +3971,9 @@
 "date": "2026-12-11T08:06:37+00:00",
 "added": "2026-12-11T22:25:28+00:00",
 "official": false,
-"also": [],
+"also": [
+"Midi Libre"
+],
 "base": [
 "partis"
 ],
@@ -4022,7 +4153,9 @@
 "date": "2026-12-11T07:21:00+00:00",
 "added": "2026-12-11T22:25:28+00:00",
 "official": false,
-"also": [],
+"also": [
+"20 Minutes"
+],
 "base": [
 "partis"
 ],
@@ -4126,7 +4259,9 @@
 "date": "2026-12-11T06:57:19+00:00",
 "added": "2026-12-11T22:25:28+00:00",
 "official": false,
-"also": [],
+"also": [
+"RMC"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -4290,7 +4425,9 @@
 "date": "2026-12-11T06:22:12+00:00",
 "added": "2026-12-11T22:25:28+00:00",
 "official": false,
-"also": [],
+"also": [
+"20 Minutes"
+],
 "base": [
 "partis"
 ],
@@ -4404,6 +4541,26 @@
 "elysee",
 "gouvernement",
 "partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "f54bc30a301b6e94",
+"title": "VÉRIF' - \"Il se passe quelque chose\" : comment expliquer l'ascension de David Lisnard sur les réseaux sociaux",
+"link": "https://www.tf1info.fr/politique/verif-il-se-passe-quelque-chose-comment-expliquer-l-ascension-de-david-lisnard-candidat-a-la-presidentielle-de-2027-sur-les-reseaux-sociaux-2481076.html",
+"summary": "À quatre mois de l’échéance, il est vu comme la \"surprise\" de cette élection présidentielle. David Lisnard grimpe dans les sondages, qui le placent désormais (nouvelle fenêtre) en troisième homme de la campagne, mais gagne aussi du terrain en ligne.",
+"source": "TF1 Info",
+"date": "2026-12-11T06:00:00+00:00",
+"added": "2026-12-11T23:56:58+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
 "presidentielle"
 ],
 "natures": [],
@@ -9825,6 +9982,26 @@
 "elysee",
 "gouvernement",
 "parlement"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "f90ddeb7f4a17627",
+"title": "Sondage : Lisnard creuse l'écart avec Philippe - 09/12",
+"link": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-sondage-lisnard-creuse-l-ecart-avec-philippe-09-12_VN-202612090949.html",
+"summary": "VIDÉO - Chaque soir, Maxime Switek vous accompagne de 21h à 00h dans BFM Grand Soir.",
+"source": "BFMTV",
+"date": "2026-12-09T23:31:41+00:00",
+"added": "2026-12-11T23:56:58+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
 ],
 "natures": [],
 "speaker": ""
@@ -16050,6 +16227,25 @@
 "speaker": ""
 },
 {
+"id": "11258789831e8858",
+"title": "Budget 2027 : le jeu du RN, qui fait monter la pression pour obtenir des concessions sur les retraites",
+"link": "https://www.lefigaro.fr/politique/budget-2027-le-jeu-du-rn-qui-fait-monter-la-pression-pour-obtenir-des-concessions-sur-les-retraites-20261208",
+"summary": "DÉCRYPTAGE - Depuis plusieurs jours, Marine Le Pen et ses troupes laissent entendre qu’ils ne veulent pas « provoquer le chaos » et qu’ils ne censureront pas le gouvernement.",
+"source": "Le Figaro",
+"date": "2026-12-09T08:05:10+00:00",
+"added": "2026-12-11T23:56:58+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"gouvernement",
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "bbbb87b6b991f5fa",
 "title": "Pour financer sa campagne présidentielle, Édouard Philippe, candidat Horizons, assure \"pour l'instant\" avoir seulement utilisé \"les dons faits au parti\"",
 "link": "https://www.bfmtv.com/politique/elections/presidentielle/video-pour-financer-sa-campagne-presidentielle-edouard-philippe-candidat-horizons-assure-pour-l-instant-avoir-seulement-utilise-les-dons-faits-au-parti_VN-202612090292.html",
@@ -17254,25 +17450,6 @@
 "topics": [
 "parlement",
 "partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "7a24f25480b835be",
-"title": "En Israël, Netanyahu appelle à \"se battre\" si Eisenkot devient Premier ministre jeudi",
-"link": "https://www.france24.com/fr/moyen-orient/20261208-moyen-orient-en-direct-colere-hezbollah-rue-liban-paralysie-greve-generale-arabie-saoudite-yemen-houthis-iran-israel",
-"summary": "",
-"source": "France 24",
-"date": "2026-12-08T23:22:00+00:00",
-"added": "2026-12-10T21:21:39+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"gouvernement"
 ],
 "natures": [],
 "speaker": ""
