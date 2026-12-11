@@ -9,7 +9,8 @@
 "added": "2026-12-10T23:35:18+00:00",
 "official": false,
 "also": [
-"Libération"
+"Libération",
+"20 Minutes"
 ],
 "base": [],
 "filtered": true,
@@ -29,7 +30,9 @@
 "date": "2026-12-10T22:56:07+00:00",
 "added": "2026-12-10T23:35:18+00:00",
 "official": false,
-"also": [],
+"also": [
+"Franceinfo"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -432,7 +435,8 @@
 "official": false,
 "also": [
 "BFMTV",
-"franceinfo"
+"franceinfo",
+"Franceinfo"
 ],
 "base": [
 "matinales"
@@ -737,7 +741,8 @@
 "Le Télégramme",
 "La Voix du Nord",
 "Midi Libre",
-"Euronews"
+"Euronews",
+"Franceinfo"
 ],
 "base": [],
 "filtered": true,
@@ -1500,7 +1505,8 @@
 "Midi Libre",
 "Sud Ouest",
 "La Provence",
-"franceinfo"
+"franceinfo",
+"Franceinfo"
 ],
 "base": [],
 "filtered": true,
@@ -1529,6 +1535,27 @@
 "topics": [
 "parlement",
 "partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "afe6a4339fffa40e",
+"title": "Le Conseil de gouvernement approuve un projet de loi relatif à l’industrie cinématographique et à la réorganisation du CCM",
+"link": "https://libe.ma/le-conseil-de-gouvernement-approuve-un-projet-de-loi-relatif-a-lindustrie-cinematographique-et-a-la-reorganisation-du-ccm/",
+"summary": "Le Conseil de gouvernement, réuni jeudi, a approuvé le projet de loi n° 059.26, modifiant la loi n° 18.23 relative à l’industrie cinématographique et à la réorganisation du Centre cinématographique marocain (CCM).",
+"source": "libération",
+"date": "2026-12-10T17:27:06+00:00",
+"added": "2026-12-11T02:11:36+00:00",
+"official": false,
+"also": [],
+"base": [
+"gouvernement"
+],
+"filtered": true,
+"topics": [
+"gouvernement",
+"parlement"
 ],
 "natures": [],
 "speaker": ""
@@ -1714,6 +1741,27 @@
 "speaker": ""
 },
 {
+"id": "ed7b4f2f3fc67982",
+"title": "Présidentielle 2027 : Éric Zemmour à la peine pour réunir ses parrainages",
+"link": "https://www.valeursactuelles.com/clubvaleurs/politique/presidentielle-2027-ils-bluffent-le-chemin-de-croix-d-eric-zemmour-pour-reunir-ses-500-parrainages",
+"summary": "En 2022, les partisans de Reconquête inondaient les réseaux sociaux d’émojis fusée. Quatre ans plus tard, la fusée a disparu des écrans.",
+"source": "Valeurs actuelles",
+"date": "2026-12-10T17:00:00+00:00",
+"added": "2026-12-11T02:11:36+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "2c036d406e219318",
 "title": "Budget 2027 : le RN, nouveau « faiseur de roi » budgétaire de Sébastien Lecornu ?",
 "link": "https://www.publicsenat.fr/actualites/politique/budget-2027-le-rn-nouveau-faiseur-de-roi-budgetaire-de-sebastien-lecornu",
@@ -1890,7 +1938,8 @@
 "added": "2026-12-10T21:21:39+00:00",
 "official": false,
 "also": [
-"franceinfo"
+"franceinfo",
+"Franceinfo"
 ],
 "base": [
 "partis"
@@ -2974,7 +3023,8 @@
 "added": "2026-12-10T21:21:39+00:00",
 "official": false,
 "also": [
-"franceinfo"
+"franceinfo",
+"Franceinfo"
 ],
 "base": [],
 "filtered": true,
@@ -4115,7 +4165,8 @@
 "added": "2026-12-10T21:21:39+00:00",
 "official": false,
 "also": [
-"franceinfo"
+"franceinfo",
+"Franceinfo"
 ],
 "base": [],
 "filtered": true,
@@ -4261,6 +4312,30 @@
 ],
 "natures": [],
 "speaker": ""
+},
+{
+"id": "f71ee5b6d45f4c42",
+"title": "Victoire à la primaire sociale-démocrate : \"Enfin on a une gauche démocratique qui reprend de la vigueur et qui peut gagner l'élection présidentielle\", réagit Raphaël Glucksmann",
+"link": "https://www.franceinfo.fr/politique/raphael-glucksmann/victoire-a-la-primaire-sociale-democrate-enfin-on-a-une-gauche-democratique-qui-reprend-de-la-vigueur-et-qui-peut-gagner-l-election-presidentielle-reagit-raphael-glucksmann_8233474.html",
+"summary": "Activez les notifications franceinfo et ne manquez rien de l’actualité\nVous pouvez changer d’avis à tout moment dans les réglages de votre navigateur.",
+"source": "franceinfo",
+"date": "2026-12-10T08:32:24+00:00",
+"added": "2026-12-11T02:11:36+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [
+"Citation",
+"Réaction"
+],
+"speaker": "Raphaël Glucksmann"
 },
 {
 "id": "89b5733bfe9e049b",
@@ -5142,7 +5217,9 @@
 "date": "2026-12-10T00:36:45+00:00",
 "added": "2026-12-10T21:21:39+00:00",
 "official": false,
-"also": [],
+"also": [
+"Sud Ouest"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -5284,7 +5361,8 @@
 "CNews",
 "L'Humanité",
 "France 24",
-"Midi Libre"
+"Midi Libre",
+"Franceinfo"
 ],
 "base": [],
 "filtered": true,
@@ -7552,6 +7630,29 @@
 "speaker": ""
 },
 {
+"id": "da0e6b0daa8b0f8a",
+"title": "Budget 2027: avec \"plus de 4.000 euros de retraite\", Jean-Luc Mélenchon se dit prêt à \"payer davantage\", Guillaume Lacroix, président du Parti radical de gauche salue \"un super message\"",
+"link": "https://www.bfmtv.com/replay-emissions/100-mabrouk/video-budget-2027-avec-plus-de-4-000-euros-de-retraite-jean-luc-melenchon-se-dit-pret-a-payer-davantage-guillaume-lacroix-president-du-parti-radical-de-gauche-salue-un-super-message_VN-202612090801.html",
+"summary": "VIDÉO - Guillaume Lacroix, président du Parti radical de gauche, était invité dans 100% Mabrouk, mercredi 9 décembre.",
+"source": "BFMTV",
+"date": "2026-12-09T18:40:36+00:00",
+"added": "2026-12-11T02:11:36+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [
+"Citation",
+"Réaction"
+],
+"speaker": "Jean-Luc Mélenchon"
+},
+{
 "id": "b172e3b3f2c6914b",
 "title": "\"Un jour historique\", salue le mouvement Be Brave France après le vote de l'imprescriptibilité des crimes sexuels sur mineurs",
 "link": "https://www.franceinfo.fr/societe/enfance-et-adolescence/un-jour-historique-salue-le-mouvement-be-brave-france-apres-le-vote-de-l-imprescriptibilite-des-crimes-sexuels-sur-mineurs_8322147.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -9734,7 +9835,8 @@
 "added": "2026-12-09T19:27:31+00:00",
 "official": false,
 "also": [
-"franceinfo"
+"franceinfo",
+"Franceinfo"
 ],
 "base": [],
 "filtered": true,
@@ -10754,6 +10856,28 @@
 "Citation"
 ],
 "speaker": "Emmanuel Macron"
+},
+{
+"id": "c8fe80cd122e63ce",
+"title": "Retraites : le RN crie victoire et menace le gouvernement d'une motion de censure si l'abattement fiscal n'est pas rétabli",
+"link": "https://www.laprovence.com/article/politique/93031324208841/retraites-le-rn-menace-le-gouvernement-dune-motion-de-censure-si-labattement-fiscal-nest-pas-retabli",
+"summary": "Le Sénat a proposé diverses pistes d'économies supplémentaires, sur l'Aide médicale d'État pour les sans-papiers, le non-remplacement d'un fonctionnaire sur deux hors régalien et éducation nationale, le passage à trois jours de carence dans la fonction...",
+"source": "La Provence",
+"date": "2026-12-09T10:25:05+00:00",
+"added": "2026-12-11T02:11:36+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"gouvernement",
+"parlement",
+"partis"
+],
+"natures": [],
+"speaker": ""
 },
 {
 "id": "fa9e1bb86c83213f",
@@ -16263,6 +16387,26 @@
 "speaker": ""
 },
 {
+"id": "8d1148f7e065764f",
+"title": "\"Le compte n'y est pas\": les socialistes toujours pas convaincus par le budget du gouvernement",
+"link": "https://lcp.fr/actualites/le-compte-n-y-est-pas-les-socialistes-toujours-pas-convaincus-par-le-budget-du",
+"summary": "Reçus ce lundi à Matignon, les socialistes n'ont pas été convaincus par les \"mesures rectificatives\" du Budget, proposées par le gouvernement.",
+"source": "LCP",
+"date": "2026-12-08T09:10:44+00:00",
+"added": "2026-12-11T02:11:36+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"gouvernement",
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "faee1b0c06b91c0a",
 "title": "2027 : si Marine Le Pen gagne, Bally Bagayoko assure qu'il désobéira face à l'organisation d'un référendum sur l'immigration",
 "link": "https://www.europe1.fr/politique/2027-si-marine-le-pen-gagne-bally-bagayoko-assure-quil-desobeira-face-a-lorganisation-dun-referendum-sur-limmigration-1253348",
@@ -17692,66 +17836,5 @@
 ],
 "natures": [],
 "speaker": ""
-},
-{
-"id": "bd95ab7f35457075",
-"title": "Huit candidats à l’Élysée s’expliquent sur leurs rapports avec la presse",
-"link": "https://www.20minutes.fr/politique/4268554-20261208-presidentielle-2027-huit-candidats-expliquent-rapports-presse-lors-grand-oral",
-"summary": "A l’Elysée, qui choisit les journalistes chargés de suivre le président ? Les huit prétendants à la présidence réunis lundi à la mairie du 9e arrondissement de Paris se sont engagés à laisser ce choix aux rédactions et à répondre régulièrement à la presse.",
-"source": "20 Minutes",
-"date": "2026-12-08T01:33:00+00:00",
-"added": "2026-12-08T17:11:46+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"elysee",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "4dc7e3fec12d6481",
-"title": "Présidentielle 2027: de l'hostilité à sa défense, les candidats répondent sur leurs relations avec la presse",
-"link": "https://www.rfi.fr/fr/france/20261208-pr%C3%A9sidentielle-2027-de-l-hostilit%C3%A9-%C3%A0-sa-d%C3%A9fense-les-candidats-r%C3%A9pondent-sur-leurs-relations-avec-la-presse",
-"summary": "",
-"source": "RFI",
-"date": "2026-12-08T00:36:55+00:00",
-"added": "2026-12-08T17:11:46+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "a6eb510fde948397",
-"title": "Macron veut doter la France d'un nouveau programme nucléaire d'ampleur",
-"link": "https://www.france24.com/fr/info-en-continu/20261208-macron-va-donner-le-coup-d-envoi-du-nouveau-programme-nucl%C3%A9aire-en-france",
-"summary": "",
-"source": "France 24",
-"date": "2026-12-08T00:29:33+00:00",
-"added": "2026-12-08T19:07:08+00:00",
-"official": false,
-"also": [],
-"base": [
-"elysee"
-],
-"filtered": true,
-"topics": [
-"elysee"
-],
-"natures": [],
-"speaker": "Emmanuel Macron"
 }
 ]
