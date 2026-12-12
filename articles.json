@@ -3988,6 +3988,29 @@
 "speaker": "Bruno Retailleau"
 },
 {
+"id": "33c1048cba2da89e",
+"title": "Romain Eskenazi, député PS, \"appelle l'ensemble des députés de l'Assemblée\" à voter les motions de censure",
+"link": "https://www.bfmtv.com/politique/video-romain-eskenazi-depute-ps-appelle-l-ensemble-des-deputes-de-l-assemblee-a-voter-les-motions-de-censure_VN-202612110298.html",
+"summary": "VIDÉO - Deux jours après le déclenchement de l'article 49.3 de la Constitution pour tenter de faire passer le premier volet du budget de la Sécurité sociale, le gouvernement fait face ce vendredi 11 décembre à deux motions de censure déposées par le PS et LFI.",
+"source": "BFMTV",
+"date": "2026-12-11T08:04:39+00:00",
+"added": "2026-12-12T01:59:54+00:00",
+"official": false,
+"also": [],
+"base": [
+"matinales"
+],
+"filtered": true,
+"topics": [
+"matinales",
+"gouvernement",
+"parlement",
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "0031960d67e93fc2",
 "title": "Budget: Jean-Philippe Tanguy dit que le RN \"ne sauve pas le gouvernement\" en ne votant pas la censure ce vendredi, mais assure qu'elle reste \"sur la table\"",
 "link": "https://www.bfmtv.com/politique/front-national/budget-jean-philippe-tanguy-dit-que-le-rn-ne-sauve-pas-le-gouvernement-en-ne-votant-pas-la-censure-aujourd-hui-mais-assure-qu-elle-reste-sur-la-table_AV-202612110282.html",
@@ -9011,7 +9034,8 @@
 "also": [
 "Sud Ouest",
 "La Nouvelle République",
-"Ouest-France"
+"Ouest-France",
+"Nice-Matin"
 ],
 "base": [],
 "filtered": true,
@@ -17387,69 +17411,6 @@
 "elysee",
 "gouvernement",
 "parlement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "ba9542cb00067ab3",
-"title": "« On est dans une crise de croissance » : en rassemblant ses parlementaires, David Lisnard veut professionnaliser sa campagne",
-"link": "https://www.publicsenat.fr/actualites/politique/on-est-dans-une-crise-de-croissance-en-rassemblant-ses-parlementaires-david-lisnard-veut-professionnaliser-sa-campagne",
-"summary": "David Lisnard, qui a le vent en poupe dans les sondages, a rassemblé mardi soir, lors d’un « apéro-dinatoire », la « trentaine de parlementaires » de Nouvelle Energie, issus en majorité de la Haute assemblée.",
-"source": "Public Sénat",
-"date": "2026-12-09T01:15:53+00:00",
-"added": "2026-12-09T19:27:31+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"parlement",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "David Lisnard"
-},
-{
-"id": "1f50f4d1df791374",
-"title": "Budget : le RN entretient le suspense sur la censure, vote au Sénat",
-"link": "https://www.france24.com/fr/info-en-continu/20261209-budget-de-l-etat-le-s%C3%A9nat-vote-sa-copie-en-attendant-un-nouveau-49-3",
-"summary": "",
-"source": "France 24",
-"date": "2026-12-09T00:25:36+00:00",
-"added": "2026-12-09T19:27:31+00:00",
-"official": false,
-"also": [],
-"base": [
-"parlement"
-],
-"filtered": true,
-"topics": [
-"parlement",
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "8b02efb9e27c65ab",
-"title": "Le RN ne censurera pas le budget de la Sécu vendredi, le Sénat donne son feu vert à celui de l'État",
-"link": "https://www.france24.com/fr/france/20261209-le-rn-ne-censurera-pas-le-budget-de-la-s%C3%A9cu-vendredi-le-s%C3%A9nat-donne-son-feu-vert-%C3%A0-celui-de-l-%C3%A9tat",
-"summary": "",
-"source": "France 24",
-"date": "2026-12-09T00:25:36+00:00",
-"added": "2026-12-09T23:47:27+00:00",
-"official": false,
-"also": [],
-"base": [
-"parlement"
-],
-"filtered": true,
-"topics": [
-"parlement",
-"partis"
 ],
 "natures": [],
 "speaker": ""
