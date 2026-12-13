@@ -7,8 +7,9 @@
 },
 {
 "name": "Sénat – Communiqués",
-"ok": false,
-"error": "<urlopen error [Errno 101] Network is unreachable>"
+"ok": true,
+"items": 8,
+"new": 0
 },
 {
 "name": "LCP",
@@ -44,7 +45,7 @@
 "name": "Libération",
 "ok": true,
 "items": 50,
-"new": 1
+"new": 0
 },
 {
 "name": "La Croix",
@@ -55,13 +56,13 @@
 {
 "name": "L'Express",
 "ok": false,
-"error": "got more than 100 headers"
+"error": "HTTP Error 502: Bad Gateway"
 },
 {
 "name": "BFMTV",
 "ok": true,
 "items": 30,
-"new": 5
+"new": 1
 },
 {
 "name": "20 Minutes",
@@ -72,37 +73,43 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 59,
+"items": 58,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 32,
+"items": 30,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
 "items": 46,
-"new": 1
+"new": 2
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 54,
+"items": 56,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 48,
+"items": 49,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 42,
+"items": 41,
+"new": 0
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 100,
 "new": 0
 },
 {
@@ -114,61 +121,55 @@
 {
 "name": "Google Actualités",
 "ok": true,
+"items": 52,
+"new": 0
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 44,
+"new": 0
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 27,
+"new": 0
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 30,
+"new": 0
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 63,
+"new": 1
+},
+{
+"name": "Google Actualités",
+"ok": true,
 "items": 100,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 50,
+"items": 18,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 47,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 28,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 28,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 62,
-"new": 4
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 100,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 17,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 48,
+"items": 49,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
 "items": 100,
-"new": 2
+"new": 0
 }
 ]

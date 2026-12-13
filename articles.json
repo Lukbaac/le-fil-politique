@@ -1,5 +1,69 @@
 [
 {
+"id": "ac6c52830ebbad90",
+"title": "Pour ou contre un ralliement à Mélenchon? les Écologistes dans l'attente",
+"link": "https://www.laprovence.com/article/france-monde/399472735091414/pour-ou-contre-un-ralliement-a-melenchon-les-ecologistes-dans-lattente",
+"summary": "Jean-Luc Mélenchon, candidat du parti de gauche radicale La France insoumise (LFI) à l'élection présidentielle française de 2027, s'exprime lors d'un meeting de campagne au Havre, en Seine-Maritime, le 5 décembre 2026\nUn peu plus de 12.000 adhérents étaient invités, de jeudi 9H00 à dimanche 9H00, à voter pour ou…",
+"source": "La Provence",
+"date": "2026-12-12T23:47:00+00:00",
+"added": "2026-12-13T00:45:35+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "81503f111f3861c5",
+"title": "Sondage Elabe pour BFMTV: \"Raphaël Glucksmann a réussi son meeting la semaine dernière, il a une progression assez importante dans tous les sondages\", analyse Arthur Delaporte, député PS",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-sondage-elabe-pour-bfmtv-raphael-glucksmann-a-reussi-son-meeting-la-semaine-derniere-il-a-une-progression-assez-importante-dans-tous-les-sondages-analyse-arthur-delaporte-depute-ps_VN-202612120419.html",
+"summary": "Alors que Marine Le Pen continue de faire la course en tête, le maire de Cannes poursuit sa progression dans les intentions de vote, jusqu'à concurrencer Jean-Luc Mélenchon, d'après le dernier sondage Elabe pour BFMTV et La Tribune dimanche.",
+"source": "BFMTV",
+"date": "2026-12-12T22:54:42+00:00",
+"added": "2026-12-13T00:45:35+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"parlement",
+"partis",
+"presidentielle"
+],
+"natures": [
+"Citation",
+"Discours"
+],
+"speaker": "Arthur Delaporte"
+},
+{
+"id": "8cea173e9fb25e80",
+"title": "2027 : Mélenchon et Lisnard au coude-à-coude - 12/12",
+"link": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-2027-melenchon-et-lisnard-au-coude-a-coude-12-12_VN-202612120420.html",
+"summary": "VIDÉO - Chaque week-end, Alice Darfeuille vous accompagne de 21h à 00h dans BFM Grand Soir.",
+"source": "BFMTV",
+"date": "2026-12-12T22:53:41+00:00",
+"added": "2026-12-13T00:45:35+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "a318e705454b39a3",
 "title": "\"Raphaël Glucksmann a fait toute sa campagne de primaire sur un anti-mélenchonisme qui est une impasse\", déclare Sandrine Rousseau, députée Écologiste et Social de Paris",
 "link": "https://www.bfmtv.com/politique/elections/presidentielle/video-raphael-glucksmann-a-fait-toute-sa-campagne-de-primaire-sur-un-anti-melenchonisme-qui-est-une-impasse-declare-sandrine-rousseau-deputee-ecologiste-et-social-de-paris_VN-202612120413.html",
@@ -82,6 +146,26 @@
 "Réaction"
 ],
 "speaker": "Marine Tondelier"
+},
+{
+"id": "92b50c11c6e12f17",
+"title": "Budget : le gouvernement annonce la suppression de 4 800 postes pour maintenir l’objectif de déficit public à 5 % du PIB",
+"link": "https://www.sudouest.fr/politique/sebastien-lecornu/budget-le-gouvernement-annonce-la-suppression-de-4-800-postes-pour-maintenir-l-objectif-de-deficit-public-a-5-du-pib-31897507.php",
+"summary": "",
+"source": "Sud Ouest",
+"date": "2026-12-12T22:07:12+00:00",
+"added": "2026-12-13T00:45:35+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"gouvernement"
+],
+"natures": [
+"Annonce"
+],
+"speaker": ""
 },
 {
 "id": "6c9cd280e45f0e74",
@@ -181,7 +265,8 @@
 "Le Monde",
 "BFMTV",
 "La Provence",
-"Le Dauphiné Libéré"
+"Le Dauphiné Libéré",
+"La Tribune"
 ],
 "base": [
 "partis"
@@ -1036,7 +1121,8 @@
 "added": "2026-12-12T21:03:33+00:00",
 "official": false,
 "also": [
-"L'Est Républicain"
+"L'Est Républicain",
+"Le Progrès"
 ],
 "base": [
 "partis"
@@ -1140,7 +1226,8 @@
 "Le Dauphiné Libéré",
 "La Croix",
 "Europe 1",
-"TF1 Info"
+"TF1 Info",
+"L'Est Républicain"
 ],
 "base": [],
 "filtered": true,
@@ -1947,6 +2034,29 @@
 "Citation"
 ],
 "speaker": "Michel Onfray"
+},
+{
+"id": "7dbdd39a28eebb5b",
+"title": "Présidentielle 2027 : Jean-Luc Mélenchon veut créer un \"service public de la petite enfance\" et 500 000 places en crèche",
+"link": "https://www.franceinfo.fr/elections/presidentielle-2027-jean-luc-melenchon-veut-creer-un-service-public-de-la-petite-enfance-et-la-creation-de-500-000-places-de-creches_8279966.html",
+"summary": "Activez les notifications franceinfo et ne manquez rien de l’actualité\nVous pouvez changer d’avis à tout moment dans les réglages de votre navigateur.",
+"source": "Franceinfo",
+"date": "2026-12-12T11:57:40+00:00",
+"added": "2026-12-13T00:45:35+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Jean-Luc Mélenchon"
 },
 {
 "id": "e51167d2bcd76263",
@@ -3003,6 +3113,29 @@
 "Réaction"
 ],
 "speaker": "Emmanuel Macron"
+},
+{
+"id": "ed74b17fe0064adb",
+"title": "Procès pour corruption, mandat d'arrêt, commission d'enquête sur le 7-Octobre... Quelles suites pour Benjamin Netanyahu, évincé du pouvoir israélien?",
+"link": "https://www.bfmtv.com/international/moyen-orient/israel/proces-pour-corruption-mandat-d-arret-commission-d-enquete-sur-le-7-octobre-quelles-suites-pour-benjamin-netanyahu-evince-du-pouvoir-israelien_AN-202612120046.html",
+"summary": "Le Premier ministre sortant israélien Benjamin Netanyahu le 10 novembre 2026 à la Knesset à Jérusalem. Photo d'illustration - Photo par ILIA YEFIMOVICH / AFP\nBenjamin Netanyahu raccroche son costume de Premier ministre.",
+"source": "BFMTV",
+"date": "2026-12-12T05:55:00+00:00",
+"added": "2026-12-13T00:45:35+00:00",
+"official": false,
+"also": [],
+"base": [
+"matinales"
+],
+"filtered": true,
+"topics": [
+"matinales",
+"elysee",
+"gouvernement",
+"parlement"
+],
+"natures": [],
+"speaker": "Benjamin Netanyahu"
 },
 {
 "id": "41f6d37d20ddc04e",
@@ -6175,6 +6308,27 @@
 "filtered": false,
 "topics": [
 "parlement"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "e8ac370fcd466b31",
+"title": "La fiscalité des retraités va-t-elle faire tomber le gouvernement ? Lecornu abat ses dernières cartes, menacé par le RN de censure sur le budget",
+"link": "https://www.challenges.fr/politique/la-fiscalite-des-retraites-va-t-elle-faire-tomber-le-gouvernement-lecornu-abat-ses-dernieres-cartes-menace-par-le-rn-de-censure-sur-le-budget_647543",
+"summary": "S’il a échappé à la censure ce vendredi 11 décembre dans le cadre de l’examen du budget de la Sécurité sociale, Sébastien Lecornu se voit menacé par le RN sur le budget de l’État, la formation d’extrême droite étant vent debout contre l’abaissement du plafond de la niche fiscale dont bénéficient les retraités.",
+"source": "Challenges",
+"date": "2026-12-11T13:06:00+00:00",
+"added": "2026-12-13T00:45:35+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"gouvernement",
+"parlement",
+"partis"
 ],
 "natures": [],
 "speaker": ""
@@ -13593,157 +13747,5 @@
 ],
 "natures": [],
 "speaker": "David Lisnard"
-},
-{
-"id": "694aead60f23b7e1",
-"title": "Budget 2027 : Le RN de Marine Le Pen ne votera pas la censure vendredi, offrant un sursis à Lecornu",
-"link": "https://www.20minutes.fr/politique/4269032-20261210-budget-2027-rn-marine-pen-votera-censure-vendredi-offrant-sursis-lecornu?at_medium=display&at_campaign=149",
-"summary": "Le RN a annoncé mercredi qu’il ne voterait pas la censure sur le budget de la Sécurité sociale si les retraites sont indexées sur l’inflation.",
-"source": "20 Minutes",
-"date": "2026-12-10T00:36:45+00:00",
-"added": "2026-12-10T21:21:39+00:00",
-"official": false,
-"also": [
-"Sud Ouest"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"parlement",
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "2de732c5ce0a4e8e",
-"title": "budget 2027 : les députés et les sénateurs échouent à se mettre d’accord sur une version commune du projet de loi de finances ; le texte de retour à l’Assemblée vendredi",
-"link": "https://www.lemonde.fr/politique/live/2026/12/10/en-direct-budget-2027-les-deputes-et-les-senateurs-echouent-a-se-mettre-d-accord-sur-une-version-commune-du-projet-de-loi-de-finances-le-texte-de-retour-a-l-assemblee-vendredi_6819389_823448.html",
-"summary": "Sébastien Lecornu a engagé, mardi, la responsabilité du gouvernement sur l’article liminaire de la première partie du projet de budget de la « Sécu », déclenchant le dépôt de deux motions de censure, qui seront examinées vendredi à 9 heures.",
-"source": "Le Monde",
-"date": "2026-12-09T23:39:49+00:00",
-"added": "2026-12-09T23:47:27+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"gouvernement",
-"parlement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "f90ddeb7f4a17627",
-"title": "Sondage : Lisnard creuse l'écart avec Philippe - 09/12",
-"link": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-sondage-lisnard-creuse-l-ecart-avec-philippe-09-12_VN-202612090949.html",
-"summary": "VIDÉO - Chaque soir, Maxime Switek vous accompagne de 21h à 00h dans BFM Grand Soir.",
-"source": "BFMTV",
-"date": "2026-12-09T23:31:41+00:00",
-"added": "2026-12-11T23:56:58+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "56cfefa6b2b3e681",
-"title": "Présidentielle 2027 : les dates de l'élection seront fixées \"au plus tard\" fin janvier ou début février, annonce le ministre de l'Intérieur",
-"link": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-l-ecologiste-marine-tondelier-se-dit-fiere-de-l-alliance-avec-lfi_8321136.html",
-"summary": "Activez les notifications franceinfo et ne manquez rien de l’actualité\nVous pouvez changer d’avis à tout moment dans les réglages de votre navigateur.",
-"source": "Franceinfo",
-"date": "2026-12-09T23:27:01+00:00",
-"added": "2026-12-09T23:47:27+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"gouvernement",
-"partis",
-"presidentielle"
-],
-"natures": [
-"Citation",
-"Annonce"
-],
-"speaker": ""
-},
-{
-"id": "79bfc03903caeb5b",
-"title": "Dates de la présidentielle : \"Avec Raphaël Glucksmann, on est favorable à l'idée d'avancer l'élection\", explique Arthur Delaporte, porte-parole du groupe \"Parti Socialiste\" à l'Assemblée nationale",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-dates-de-la-presidentielle-avec-raphael-glucksmann-on-est-favorable-a-l-idee-d-avancer-l-election-explique-arthur-delaporte-porte-parole-du-groupe-parti-socialiste-a-l-assemblee-nationale_VN-202612090927.html",
-"summary": "Arthur Delaporte, porte-parole du groupe \"Parti Socialiste\" à l'Assemblée nationale, était invité sur le plateau de BFMTV, ce mercredi 9 décembre.",
-"source": "BFMTV",
-"date": "2026-12-09T23:02:19+00:00",
-"added": "2026-12-09T23:47:27+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"matinales",
-"parlement",
-"partis",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Arthur Delaporte"
-},
-{
-"id": "d6ac8580a66963f4",
-"title": "\"Cela fait cinq ans que je suis élue et je n'ai jamais pu voter un seul budget\", rappelle Cyrielle Chatelain, présidente du groupe \"Les Écologistes\" à l'Assemblée nationale",
-"link": "https://www.bfmtv.com/politique/video-cela-fait-cinq-ans-que-je-suis-elue-et-je-n-ai-jamais-pu-voter-un-seul-budget-rappelle-cyrielle-chatelain-presidente-du-groupe-les-ecologistes-a-l-assemblee-nationale_VN-202612090923.html",
-"summary": "Cyrielle Chatelain, députée et présidente du groupe \"Les Écologistes\" à l'Assemblée nationale, était invitée sur le plateau de BFMTV, ce mercredi 9 décembre.",
-"source": "BFMTV",
-"date": "2026-12-09T22:57:28+00:00",
-"added": "2026-12-09T23:47:27+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"matinales",
-"parlement",
-"partis"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Cyrielle Chatelain"
-},
-{
-"id": "96148828517ea500",
-"title": "Lurbe-Saint-Christau (64660) - Résultats de l'élection présidentielle 2027",
-"link": "https://www.lefigaro.fr/elections/resultats/presidentielle/nouvelle-aquitaine-75/pyrenees-atlantiques-64/lurbe-saint-christau-64360",
-"summary": "L'élection présidentielle 2027 se tiendra les 18 avril et 2 mai 2027. Retrouvez les résultats à Lurbe-Saint-Christau dès la fermeture des bureaux de vote : scores, participation et détail des résultats.",
-"source": "Le Figaro",
-"date": "2026-12-09T22:52:09+00:00",
-"added": "2026-12-09T23:47:27+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
 }
 ]
