@@ -1,5 +1,113 @@
 [
 {
+"id": "4f7085b241b6880b",
+"title": "\"Il fait le choix de dire que Quentin Deranque a été qualifié à tort de néonazi, donc ça en dit beaucoup sur la ligne de David Lisnard\", estime Dieynaba Diop, porte-parole du PS",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-il-fait-le-choix-de-dire-que-quentin-deranque-a-ete-qualifie-a-tort-de-neonazi-donc-ca-en-dit-beaucoup-sur-la-ligne-de-david-lisnard-estime-dieynaba-diop-porte-parole-du-ps_VN-202612140946.html",
+"summary": "VIDÉO - Dieynaba Diop, porte-parole du PS, était invitée sur le plateau de BFMTV, ce lundi 14 décembre.",
+"source": "BFMTV",
+"date": "2026-12-14T22:53:41+00:00",
+"added": "2026-12-15T02:49:03+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"matinales",
+"partis"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Dieynaba Diop"
+},
+{
+"id": "8c6d750e69e45ecd",
+"title": "Primaire de la droite et du centre: Bruno Retailleau est \"celui qui pose le moins de conditions\", assure Jonas Haddad, vice-président \"Les Républicains\" de la région Normandie et soutien de Bruno Retailleau",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-primaire-de-la-droite-et-du-centre-bruno-retailleau-est-celui-qui-pose-le-moins-de-conditions-assure-jonas-haddad-vice-president-les-republicains-de-la-region-normandie-et-soutien-de-bruno-retailleau_VN-202612140940.html",
+"summary": "Jonas Haddad, vice-président \"Les Républicains\" de la région Normandie et soutien de Bruno Retailleau, était invité sur le plateau de BFMTV, ce lundi 14 décembre.",
+"source": "BFMTV",
+"date": "2026-12-14T22:33:41+00:00",
+"added": "2026-12-15T02:49:03+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"matinales",
+"partis",
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Jonas Haddad"
+},
+{
+"id": "276f518b72146a55",
+"title": "Hausse de la CSG, durcissement des ALD, accidents du travail: le détail du budget du gouvernement",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-hausse-de-la-csg-durcissement-des-ald-accidents-du-travail-le-detail-du-budget-du-gouvernement_VN-202612140914.html",
+"summary": "Après avoir réchappé à quatre motions de censure de la gauche, le Premier ministre a aussitôt déclenché un nouveau 49.3 sur le budget de la Sécu, puis sur le budget de l'État.",
+"source": "BFMTV",
+"date": "2026-12-14T21:58:49+00:00",
+"added": "2026-12-15T02:49:03+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"gouvernement",
+"parlement"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "7f1ad17a28fbddfa",
+"title": "Hausse de la TVA pour la télévision payante: \"Comment peut-on dire à des entreprises qu'il y a une règle, et moins d'un an après la changer du tout au tout ?\", demande Christine Lavarde, rapporteure générale du Budget",
+"link": "https://www.bfmtv.com/politique/video-hausse-de-la-tva-pour-la-television-payante-comment-peut-on-dire-a-des-entreprises-qu-il-y-a-une-regle-et-moins-d-un-an-apres-la-changer-du-tout-au-tout-demande-christine-lavarde-rapporteure-generale-du-budget_VN-202612140913.html",
+"summary": "Christine Lavarde, sénatrice \"Les Républicains et rapporteure générale du Budget, était présente sur le plateau de BFMTV, ce lundi 14 décembre.",
+"source": "BFMTV",
+"date": "2026-12-14T21:57:16+00:00",
+"added": "2026-12-15T02:49:03+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"matinales",
+"parlement",
+"partis"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Christine Lavarde"
+},
+{
+"id": "49f5b762bef079e5",
+"title": "Budget: \"Ça va nous coûter cher la stabilité du gouvernement\", explique Olga Givernet, députée Renaissance",
+"link": "https://www.bfmtv.com/politique/gouvernement/video-budget-ca-va-nous-couter-cher-la-stabilite-du-gouvernement-explique-olga-givernet-deputee-renaissance_VN-202612140912.html",
+"summary": "Après avoir réchappé à quatre motions de censure de la gauche, le Premier ministre a aussitôt déclenché un nouveau 49.3 sur le budget de la Sécu, puis sur le budget de l'État.",
+"source": "BFMTV",
+"date": "2026-12-14T21:55:34+00:00",
+"added": "2026-12-15T02:49:03+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"gouvernement",
+"parlement",
+"partis"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Olga Givernet"
+},
+{
 "id": "beb3c35c65340a52",
 "title": "« Des gens de toutes les couleurs dans mon équipe » : Yanns, le rappeur de « Clic clic pan pan », répond à ceux qui critiquent sa proximité avec avec Jordan Bardella",
 "link": "https://www.leparisien.fr/culture-loisirs/musique/des-gens-de-toutes-les-couleurs-dans-mon-equipe-yanns-le-rappeur-de-clic-clic-pan-pan-repond-a-ceux-qui-critiquent-sa-proximite-avec-avec-jordan-bardella-14-12-2026-J4DEJFR5VVHUBF4L65HDJJG2OQ.php",
@@ -54,7 +162,9 @@
 "date": "2026-12-14T21:24:06+00:00",
 "added": "2026-12-14T23:27:40+00:00",
 "official": false,
-"also": [],
+"also": [
+"BFMTV"
+],
 "base": [
 "partis"
 ],
@@ -857,7 +967,10 @@
 "date": "2026-12-14T18:31:00+00:00",
 "added": "2026-12-14T23:27:40+00:00",
 "official": false,
-"also": [],
+"also": [
+"Public Sénat",
+"franceinfo"
+],
 "base": [
 "partis"
 ],
@@ -1125,6 +1238,24 @@
 "speaker": ""
 },
 {
+"id": "5d8c7e9cda4c164d",
+"title": "David Lisnard",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
+"summary": "David Lisnard est un homme politique français, candidat à l'élection présidentielle de 2027. Il a été élu maire de Cannes une première fois en 2014, avant d'être réélu en 2020 et 2026.",
+"source": "BFMTV",
+"date": "2026-12-14T17:43:03+00:00",
+"added": "2026-12-15T02:49:03+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "e325859bd87b14ae",
 "title": "Présidentielle 2027 : «Je ne travaille pas avec lui», Franck Tapiro précise son rôle aux côtés de David Lisnard",
 "link": "https://www.europe1.fr/politique/presidentielle-2027-je-ne-travaille-pas-avec-lui-franck-tapiro-precise-son-role-aux-cotes-de-david-lisnard-1257932",
@@ -1194,7 +1325,9 @@
 "date": "2026-12-14T17:35:00+00:00",
 "added": "2026-12-14T23:27:40+00:00",
 "official": false,
-"also": [],
+"also": [
+"franceinfo"
+],
 "base": [
 "partis"
 ],
@@ -1562,7 +1695,9 @@
 "date": "2026-12-14T16:46:09+00:00",
 "added": "2026-12-14T23:27:40+00:00",
 "official": false,
-"also": [],
+"also": [
+"France 24"
+],
 "base": [
 "partis"
 ],
@@ -1649,7 +1784,11 @@
 "CNews",
 "Sud Ouest",
 "Ouest-France",
-"Le Parisien"
+"Le Parisien",
+"LCP",
+"franceinfo",
+"La Nouvelle République",
+"20 Minutes"
 ],
 "base": [],
 "filtered": true,
@@ -2002,7 +2141,9 @@
 "date": "2026-12-14T15:10:27+00:00",
 "added": "2026-12-14T23:27:40+00:00",
 "official": false,
-"also": [],
+"also": [
+"Libération"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -2587,6 +2728,27 @@
 "speaker": "Charles Consigny"
 },
 {
+"id": "8280ee51a1802074",
+"title": "« Il a décidé de tout détruire autour de lui » : LFI part en croisade contre David Lisnard",
+"link": "https://www.lopinion.fr/politique/il-a-decide-de-tout-detruire-autour-de-lui-lfi-part-en-croisade-contre-david-lisnard",
+"summary": "La campagne présidentielle s’accélère. Au coude-à-coude dans les sondages, Jean-Luc Mélenchon et David Lisnard se livrent un duel à distance dans lequel chacun alerte, par meetings interposés, sur les dangers d’une victoire de son adversaire.",
+"source": "L'Opinion",
+"date": "2026-12-14T12:00:37+00:00",
+"added": "2026-12-15T02:49:03+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "6912e64ba65dd128",
 "title": "« Le RN vote contre les femmes » : avant de devenir Miss France, Shana Mendes avait partagé une publication critique à l’égard du Rassemblement national",
 "link": "https://www.leparisien.fr/elections/presidentielle/le-rn-vote-contre-les-femmes-avant-de-devenir-miss-france-shana-mendes-avait-partage-une-publication-critique-a-legard-du-rassemblement-national-14-12-2026-3PBT7FNRLFAPHK72WPENWUMDCU.php",
@@ -2801,7 +2963,9 @@
 "date": "2026-12-14T11:32:14+00:00",
 "added": "2026-12-14T23:27:40+00:00",
 "official": false,
-"also": [],
+"also": [
+"BFMTV"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -3174,7 +3338,11 @@
 "date": "2026-12-14T09:15:04+00:00",
 "added": "2026-12-14T23:27:40+00:00",
 "official": false,
-"also": [],
+"also": [
+"Franceinfo",
+"franceinfo",
+"La Nouvelle République"
+],
 "base": [
 "partis"
 ],
@@ -3932,6 +4100,26 @@
 "speaker": ""
 },
 {
+"id": "774eaa956d2e6224",
+"title": "Présidentielle 2027 : Gabriel Attal acte l'impossibilité d'une primaire de la droite et du centre et assure qu'il maintiendra sa candidature \"jusqu'au bout\"",
+"link": "https://www.franceinfo.fr/elections/presidentielle-en-meeting-en-martinique-jean-luc-melenchon-accuse-david-lisnard-de-vouloir-saccager-la-securite-sociale_8328261.html",
+"summary": "Activez les notifications franceinfo et ne manquez rien de l’actualité\nVous pouvez changer d’avis à tout moment dans les réglages de votre navigateur.",
+"source": "franceinfo",
+"date": "2026-12-14T05:57:40+00:00",
+"added": "2026-12-15T02:49:03+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "0a8b74fb4e92a162",
 "title": "Depuis la Martinique, Mélenchon répond point par point à Lisnard et lui donne un « 0/20 »",
 "link": "https://www.huffingtonpost.fr/politique/article/a-7-000-kilometres-de-distance-melenchon-repond-point-par-point-au-meeting-de-campagne-de-lisnard-et-lui-decerne-un-0-20_374090.html",
@@ -3940,7 +4128,10 @@
 "date": "2026-12-14T05:40:16+00:00",
 "added": "2026-12-14T23:27:40+00:00",
 "official": false,
-"also": [],
+"also": [
+"France 24",
+"Ouest-France"
+],
 "base": [
 "partis"
 ],
@@ -3996,6 +4187,28 @@
 "speaker": ""
 },
 {
+"id": "61677d1206b3cb22",
+"title": "Budget 2027 : le Premier ministre active le 49.3 sur le volet \"dépenses\" du projet de loi après l'adoption sans vote de la partie \"dépenses\"",
+"link": "https://www.franceinfo.fr/economie/budget/direct-budget-2027-sebastien-lecornu-doit-affronter-quatre-motions-de-censure-de-la-gauche-lundi_8328189.html",
+"summary": "Activez les notifications franceinfo et ne manquez rien de l’actualité\nVous pouvez changer d’avis à tout moment dans les réglages de votre navigateur.",
+"source": "franceinfo",
+"date": "2026-12-14T05:30:47+00:00",
+"added": "2026-12-15T02:49:03+00:00",
+"official": false,
+"also": [],
+"base": [
+"parlement"
+],
+"filtered": true,
+"topics": [
+"elysee",
+"gouvernement",
+"parlement"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "d59913c0b8583cbf",
 "title": "Retour annoncé de Sheikh Hasina: «L'ex-Première ministre se voit un peu en Jeanne d'Arc du Bangladesh",
 "link": "https://www.rfi.fr/fr/asie-pacifique/20261214-retour-annonc%C3%A9-de-sheikh-hasina-l-ex-premi%C3%A8re-ministre-se-voit-un-peu-en-jeanne-d-arc-du-bangladesh",
@@ -4046,7 +4259,8 @@
 "also": [
 "Franceinfo",
 "Le Figaro",
-"Le Parisien"
+"Le Parisien",
+"franceinfo"
 ],
 "base": [
 "partis"
@@ -4070,7 +4284,9 @@
 "date": "2026-12-14T05:20:03+00:00",
 "added": "2026-12-14T23:27:40+00:00",
 "official": false,
-"also": [],
+"also": [
+"La Croix"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -4750,7 +4966,8 @@
 "Le Figaro",
 "Midi Libre",
 "Le Parisien",
-"TF1 Info"
+"TF1 Info",
+"Franceinfo"
 ],
 "base": [],
 "filtered": true,
@@ -5035,7 +5252,8 @@
 "added": "2026-12-13T20:22:35+00:00",
 "official": false,
 "also": [
-"Franceinfo"
+"Franceinfo",
+"franceinfo"
 ],
 "base": [],
 "filtered": true,
@@ -7482,7 +7700,8 @@
 "added": "2026-12-13T20:22:35+00:00",
 "official": false,
 "also": [
-"Franceinfo"
+"Franceinfo",
+"franceinfo"
 ],
 "base": [],
 "filtered": true,
@@ -9692,6 +9911,28 @@
 "speaker": "Stéphanie Von Euw"
 },
 {
+"id": "b0705e885034119f",
+"title": "SONDAGE. David Lisnard en position d'être qualifié au second tour face à Marine Le Pen",
+"link": "https://www.latribune.fr/article/la-tribune-dimanche/politique/61239072637367/sondage-david-lisnard-en-position-detre-qualifie-au-second-tour-face-a-marine-le-pen",
+"summary": "",
+"source": "La Tribune",
+"date": "2026-12-12T18:44:47+00:00",
+"added": "2026-12-15T02:49:03+00:00",
+"official": false,
+"also": [
+"BFMTV"
+],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "ecb12bf6a78c9cee",
 "title": "Citoyens, élus : comment ont-ils jugé Édouard Philippe en campagne dans leur ville ?",
 "link": "https://www.ouest-france.fr/elections/presidentielle/citoyens-elus-comment-ont-ils-juge-edouard-philippe-en-campagne-dans-leur-ville-becd4554-f636-11f1-b219-3f5f3696a494",
@@ -11509,7 +11750,8 @@
 "Le Parisien",
 "Nice-Matin",
 "Europe 1",
-"Midi Libre"
+"Midi Libre",
+"Libération"
 ],
 "base": [
 "elysee"
@@ -12185,69 +12427,5 @@
 "Citation"
 ],
 "speaker": "Emmanuel Macron"
-},
-{
-"id": "cd0a268dc1783f16",
-"title": "Violences dans les lycées : Sébastien Lecornu soupçonne des complicités au sein de l'Éducation nationale",
-"link": "https://www.europe1.fr/politique/violences-dans-les-lycees-sebastien-lecornu-soupconne-des-complicites-au-sein-de-leducation-nationale-1228595",
-"summary": "Le Premier ministre accuse une infime minorité de personnels de l'Éducation nationale d'avoir facilité les violences commises dans certains établissements.",
-"source": "Europe 1",
-"date": "2026-12-12T02:39:55+00:00",
-"added": "2026-12-13T20:22:35+00:00",
-"official": false,
-"also": [],
-"base": [
-"matinales"
-],
-"filtered": true,
-"topics": [
-"matinales",
-"elysee",
-"gouvernement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "f3f33ca53eaa946a",
-"title": "L’ambassadeur israélien aux États-Unis, Yechiel Leiter, démissionne après l’arrivée au pouvoir du nouveau Premier ministre Gadi Eisenkot",
-"link": "https://www.ouest-france.fr/monde/israel/lambassadeur-israelien-aux-etats-unis-yechiel-leiter-demissionne-apres-larrivee-au-pouvoir-du-nouveau-premier-ministre-gadi-eisenkot-3fb7e860-f5c7-11f1-b219-3f5f3696a494",
-"summary": "",
-"source": "Ouest-France",
-"date": "2026-12-12T01:24:27+00:00",
-"added": "2026-12-13T20:22:35+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"gouvernement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "f9596e1a57f601e9",
-"title": "Présidentielle 2027 : \"Je ne veux pas d'une société où les grands médias sont contrôlés par quelques oligarques\", assure Raphaël Glucksmann",
-"link": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-je-ne-veux-pas-d-une-societe-ou-les-grands-medias-sont-controles-par-quelques-oligarques-assure-raphael-glucksmann_8279636.html",
-"summary": "Activez les notifications franceinfo et ne manquez rien de l’actualité\nVous pouvez changer d’avis à tout moment dans les réglages de votre navigateur.",
-"source": "franceinfo",
-"date": "2026-12-12T00:11:25+00:00",
-"added": "2026-12-12T21:03:33+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Raphaël Glucksmann"
 }
 ]
