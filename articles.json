@@ -1,5 +1,403 @@
 [
 {
+"id": "c41f87bb9d0fa680",
+"title": "Présidentielle 2027 : un consensus en vue pour avancer la présidentielle d’une semaine",
+"link": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-un-consensus-en-vue-pour-avancer-la-presidentielle-dune-semaine-15-12-2026-F7IHLSL2PVC3NEEILNNH73P2VQ.php",
+"summary": "",
+"source": "Le Parisien",
+"date": "2026-12-15T05:46:00+00:00",
+"added": "2026-12-15T05:55:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "a7f015659312c17e",
+"title": "Présidentielle 2027 : Gabriel Attal enterre sa primaire et justifie son maintien",
+"link": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/15/presidentielle-2027-gabriel-attal-enterre-sa-primaire-et-justifie-son-maintien_6821787_6205049.html",
+"summary": "Le candidat de Renaissance qui avait réclamé une primaire en constate l’impasse, après le refus d’Edouard Philippe d’y participer et l’échappée solitaire de David Lisnard.",
+"source": "Le Monde",
+"date": "2026-12-15T05:33:28+00:00",
+"added": "2026-12-15T05:55:32+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "4eca01638d69ecd8",
+"title": "Recours judiciaires de Marine Le Pen : quels sont les différents scénarios d’ici la présidentielle ?",
+"link": "https://www.sudouest.fr/ile-de-france/paris/recours-judiciaires-de-marine-le-pen-quels-sont-les-differents-scenarios-d-ici-la-presidentielle-31924347.php",
+"summary": "",
+"source": "Sud Ouest",
+"date": "2026-12-15T05:24:21+00:00",
+"added": "2026-12-15T05:55:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "a1f715b17175da7e",
+"title": "Des propos d'Étienne Blanc, porte-parole de David Lisnard, sur les décrets du maréchal Pétain concernant les Juifs refont surface",
+"link": "https://www.bfmtv.com/politique/video-des-propos-d-etienne-blanc-porte-parole-de-david-lisnard-sur-les-decrets-du-marechal-petain-concernant-les-juifs-refont-surface_VN-202612150078.html",
+"summary": "Les équipes de Gabriel Attal et d'Édouard Philippe ciblent Étienne Blanc, porte-parole de David Lisnard, qui a tenu des propos polémiques sur le régime de Vichy en 2021.",
+"source": "BFMTV",
+"date": "2026-12-15T05:22:41+00:00",
+"added": "2026-12-15T05:55:32+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "0e130c9e6fc82a36",
+"title": "Budget 2027 : comment Sébastien Lecornu a manœuvré pour faire passer les textes",
+"link": "https://www.la-croix.com/politique/budget-2027-comment-sebastien-lecornu-a-manouvre-pour-faire-passer-les-textes-20261214",
+"summary": "Le premier ministre a échappé à quatre motions de censure et a de nouveau engagé le 49.3, lundi 14 décembre, pour faire passer les textes du budget 2027, comptant sur l’indulgence du Rassemblement national.",
+"source": "La Croix",
+"date": "2026-12-15T05:20:13+00:00",
+"added": "2026-12-15T05:55:32+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"gouvernement",
+"parlement",
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "eb2c65dfdf424366",
+"title": "Présidentielle 2027 : « David Lisnard, en développant un discours simpliste mais positif autour de la baisse des normes, bouscule le jeu politique »",
+"link": "https://www.lemonde.fr/idees/article/2026/12/15/presidentielle-2027-david-lisnard-en-developpant-un-discours-simpliste-mais-positif-autour-de-la-baisse-des-normes-bouscule-le-jeu-politique_6821781_3232.html",
+"summary": "Le candidat libéral disputerait la deuxième place à Jean-Luc Mélenchon, derrière Marine Le Pen. Le centre se retrouve orphelin, mais plusieurs personnalités, comme François Hollande ou Xavier Bertrand, pourraient se dévoiler en janvier, rappelle Françoise Fressoz, éditorialiste au « Monde », dans sa chronique.",
+"source": "Le Monde",
+"date": "2026-12-15T05:05:30+00:00",
+"added": "2026-12-15T05:55:32+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [
+"Discours"
+],
+"speaker": ""
+},
+{
+"id": "e15a9d34c6f2b4e7",
+"title": "Education nationale : un quiz pour les candidats à la présidentielle",
+"link": "https://www.lepoint.fr/debats/presidentielle-2027-quand-les-agreges-font-passer-un-examen-aux-candidats-VS5X2DN45NDOJJBTCGJ6G27MCI/",
+"summary": "",
+"source": "Le Point",
+"date": "2026-12-15T05:03:09+00:00",
+"added": "2026-12-15T05:55:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "65f46177c4f87322",
+"title": "Vers de nouvelles dates pour la présidentielle ? On vous explique pourquoi les partis, reçus ce mardi par Laurent Nuñez, sont divisés sur le calendrier",
+"link": "https://www.franceinfo.fr/elections/vers-de-nouvelles-dates-pour-la-presidentielle-on-vous-explique-pourquoi-les-partis-recus-ce-mardi-par-laurent-nunez-sont-divises-sur-le-calendrier_8328471.html#xtor=RSS-3-%5Bpolitique%5D",
+"summary": "Le premier tour est actuellement fixé au 18 avril 2027 et le second au 2 mai, le lendemain des traditionnels défilés du 1er-Mai.",
+"source": "franceinfo",
+"date": "2026-12-15T05:02:06+00:00",
+"added": "2026-12-15T05:55:32+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "dfbb9da57a9c0e2b",
+"title": "Présidentielle 2027 : l’exécutif consulte sur un possible changement des dates de l’élection",
+"link": "https://www.la-croix.com/politique/presidentielle-2027-l-executif-consulte-sur-un-possible-changement-des-dates-de-lelection-20261214",
+"summary": "Le ministre de l’intérieur reçoit les formations politiques, ce mardi 15 décembre, afin de discuter des dates de l’élection présidentielle, actuellement prévues le 18 avril et le 2 mai 2027.",
+"source": "La Croix",
+"date": "2026-12-15T05:00:16+00:00",
+"added": "2026-12-15T05:55:32+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"gouvernement",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "a1a1762a4b20cc81",
+"title": "Présidentielle 2027. En chute libre dans l’adhésion qu’il suscite, Teddy Riner peut-il sauver une candidature en plein naufrage ?",
+"link": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-en-chute-libre-dans-ladhesion-quil-suscite-teddy-riner-peut-il-sauver-une-candidature-en-plein-naufrage-6c1a2da0-f7ca-11f1-a42a-9e0dd52ecb90",
+"summary": "",
+"source": "Ouest-France",
+"date": "2026-12-15T05:00:09+00:00",
+"added": "2026-12-15T05:55:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "b378538d1d18b719",
+"title": "Élection présidentielle 2027 : David Lisnard, vainqueur de la «campagne Tinder» ?",
+"link": "https://www.lefigaro.fr/elections/presidentielles/election-presidentielle-2027-david-lisnard-vainqueur-de-la-campagne-tinder-20261215",
+"summary": "ANALYSE - Les électeurs qui redoutent un duel Le Pen-Mélenchon au second tour se comportent comme s’ils faisaient défiler les candidatures sur une application de rencontres.",
+"source": "Le Figaro",
+"date": "2026-12-15T05:00:00+00:00",
+"added": "2026-12-15T05:55:32+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "bae2a7761358a843",
+"title": "Présidentielle 2027 : tous nos sondages pour le premier et le second tour",
+"link": "https://www.lexpress.fr/politique/elections/presidentielle-2027-tous-nos-sondages-pour-le-premier-et-le-second-tour-X7CI4QMTCNDCZNK3E5VUPLG6YQ/",
+"summary": "L'Express vous propose de prendre le pouls de l'opinion à travers un sondage exclusif réalisé par Toluna Harris Interactive, en partenariat avec RTL et M6.",
+"source": "L'Express",
+"date": "2026-12-15T04:40:00+00:00",
+"added": "2026-12-15T05:55:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "3d765d7ed971084c",
+"title": "Silence électoral le 1er Mai : comment vont faire les médias pour le second tour de la présidentielle ?",
+"link": "https://www.liberation.fr/economie/medias/silence-electoral-le-1er-mai-comment-vont-faire-les-medias-pour-le-second-tour-de-la-presidentielle-20261215_LKG7SLIYOBAUJGYFLRMBQIMW5Y/",
+"summary": "La période de réserve qui pourrait bien se tenir en pleine fête des travailleurs, à la veille de l’élection, s’annonce comme un casse-tête pour les chaînes d’information en continu.",
+"source": "Libération",
+"date": "2026-12-15T04:19:00+00:00",
+"added": "2026-12-15T05:55:32+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "2be13b1f8ee91e2f",
+"title": "Sondage : l’immigration et la réduction de la dette prennent trop de place dans la campagne présidentielle, selon les Français",
+"link": "https://www.publicsenat.fr/actualites/politique/sondage-limmigration-et-la-reduction-de-la-dette-prennent-trop-de-place-dans-la-campagne-presidentielle-selon-les-francais",
+"summary": "C’est un sondage qui confirme que l’élection présidentielle est bien « l’élection reine » de la Ve République.",
+"source": "Public Sénat",
+"date": "2026-12-15T04:03:01+00:00",
+"added": "2026-12-15T05:55:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "a31ab8b703486381",
+"title": "SONDAGE Présidentielle 2027 : la cote d’adhésion de David Lisnard continue de grimper tandis qu’Edouard Philippe et Teddy Riner s’effacent, selon cette étude",
+"link": "https://www.midilibre.fr/2026/12/15/sondage-presidentielle-2027-la-cote-dadhesion-de-david-lisnard-continue-de-grimper-tandis-quedouard-philippe-et-teddy-riner-seffacent-selon-cette-13703367.php",
+"summary": "Une nouvelle étude Odoxa-Mascaret pour Public Sénat, Le Nouvel Obs, Midi Libre et la presse quotidienne régionale fait une nouvelle fois état de l’envolée de David Lisnard.",
+"source": "Midi Libre",
+"date": "2026-12-15T04:01:00+00:00",
+"added": "2026-12-15T05:55:32+00:00",
+"official": false,
+"also": [
+"Public Sénat"
+],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"parlement",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "8ea7e1a56df40006",
+"title": "Présidentielle 2027. Une élection qui captive les Français, David Lisnard en dynamique... ce que révèle notre sondage",
+"link": "https://www.ledauphine.com/elections/2026/12/15/une-election-qui-captive-les-francais-david-lisnard-en-dynamique-ce-que-revele-notre-sondage",
+"summary": "Les Français sont très intéressés (81 %) par la présidentielle, selon notre baromètre Odoxa de décembre qui voit la cote d’adhésion de David Lisnard (Nouvelle Énergie) progresser fortement.",
+"source": "Le Dauphiné Libéré",
+"date": "2026-12-15T04:00:08+00:00",
+"added": "2026-12-15T05:55:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "9a8039f04912df09",
+"title": "Sondage présidentielle 2027. Lisnard talonne Le Pen et Bardella, envol de Mélenchon, Macron très impopulaire : le tour des cotes d’adhésion",
+"link": "https://www.ouest-france.fr/elections/presidentielle/sondage-presidentielle-2027-lisnard-talonne-le-pen-et-bardella-envol-de-melenchon-macron-tres-impopulaire-le-tour-des-cotes-dadhesion-de0b49d8-f7d1-11f1-a42a-9e0dd52ecb90",
+"summary": "",
+"source": "Ouest-France",
+"date": "2026-12-15T04:00:04+00:00",
+"added": "2026-12-15T05:55:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"elysee",
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "85cf0999f14be5c4",
+"title": "« Le hiatus est impressionnant » : les candidats à la présidentielle loin de vos préoccupations, selon notre sondage",
+"link": "https://www.letelegramme.fr/elections/sondages/le-hiatus-est-impressionnant-les-candidats-a-la-presidentielle-loin-de-vos-preoccupations-selon-notre-sondage-7179976.php",
+"summary": "",
+"source": "Le Télégramme",
+"date": "2026-12-15T04:00:02+00:00",
+"added": "2026-12-15T05:55:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "84c182398c0d2e5e",
+"title": "David Lisnard poursuit son décollage dans le baromètre Odoxa",
+"link": "https://www.lanouvellerepublique.fr/a-la-une/david-lisnard-poursuit-son-decollage-dans-le-barometre-odoxa-1797288593",
+"summary": "David Lisnard a tenu son premier grand meeting de campagne dimanche, à Lyon. © (Photo Hans Lucas via AFP)\nTroisième derrière Marine Le Pen (35 %) et Jordan Bardella (32 %) : David Lisnard monte pour la première fois en décembre 2026 sur le podium du palmarès de l’adhésion du baromètre Odoxa.",
+"source": "La Nouvelle République",
+"date": "2026-12-15T04:00:00+00:00",
+"added": "2026-12-15T05:55:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "65d191a2e438e5f8",
+"title": "Le Royaume-Uni annonce une visite inédite du premier ministre chinois Li Qiang en janvier",
+"link": "https://www.lefigaro.fr/international/le-royaume-uni-annonce-une-visite-inedite-du-premier-ministre-chinois-li-qiang-en-janvier-20261215",
+"summary": "Pour sauvegarder un article vous devez être connecté, vous pourrez ainsi les consulter sur tous vos appareils.",
+"source": "Le Figaro",
+"date": "2026-12-15T03:24:25+00:00",
+"added": "2026-12-15T05:55:32+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"gouvernement"
+],
+"natures": [
+"Annonce"
+],
+"speaker": ""
+},
+{
 "id": "4f7085b241b6880b",
 "title": "\"Il fait le choix de dire que Quentin Deranque a été qualifié à tort de néonazi, donc ça en dit beaucoup sur la ligne de David Lisnard\", estime Dieynaba Diop, porte-parole du PS",
 "link": "https://www.bfmtv.com/politique/elections/presidentielle/video-il-fait-le-choix-de-dire-que-quentin-deranque-a-ete-qualifie-a-tort-de-neonazi-donc-ca-en-dit-beaucoup-sur-la-ligne-de-david-lisnard-estime-dieynaba-diop-porte-parole-du-ps_VN-202612140946.html",
@@ -720,8 +1118,30 @@
 "date": "2026-12-14T19:23:33+00:00",
 "added": "2026-12-14T23:27:40+00:00",
 "official": false,
-"also": [],
+"also": [
+"BFMTV"
+],
 "base": [],
+"filtered": true,
+"topics": [
+"parlement"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "0db2b774ffdb306a",
+"title": "Violences sexuelles : les députés renforcent la protection des victimes mais échouent à garantir son efficacité",
+"link": "https://www.humanite.fr/societe/aide-aux-victimes/violences-sexuelles-les-deputes-renforcent-la-protection-des-victimes-mais-echouent-a-garantir-son-efficacite",
+"summary": "L’Assemblée nationale a adopté, lundi 14 décembre, une proposition de loi visant à informer et à protéger les victimes de violences sexistes et sexuelles lors de la libération de leur agresseur.",
+"source": "L'Humanité",
+"date": "2026-12-14T19:15:56+00:00",
+"added": "2026-12-15T05:55:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"parlement"
+],
 "filtered": true,
 "topics": [
 "parlement"
@@ -1788,7 +2208,9 @@
 "LCP",
 "franceinfo",
 "La Nouvelle République",
-"20 Minutes"
+"20 Minutes",
+"RMC",
+"TF1 Info"
 ],
 "base": [],
 "filtered": true,
@@ -2244,7 +2666,9 @@
 "date": "2026-12-14T14:51:13+00:00",
 "added": "2026-12-14T23:27:40+00:00",
 "official": false,
-"also": [],
+"also": [
+"franceinfo"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -2660,6 +3084,28 @@
 "speaker": ""
 },
 {
+"id": "d8a080b3382bb2c0",
+"title": "Présidentielle 2027 : «Je ne crois pas que ce soit une bulle médiatique», estime Luc Gras à propos de David Lisnard",
+"link": "https://www.europe1.fr/politique/presidentielle-2027-je-ne-crois-pas-que-ce-soit-une-bulle-mediatique-estime-luc-gras-a-propos-de-david-lisnard-1257731",
+"summary": "Au lendemain du premier grand meeting de David Lisnard à Lyon, le politologue Luc Gras s'est exprimé sur la progression du candidat de Nouvelle Énergie dans les sondages.",
+"source": "Europe 1",
+"date": "2026-12-14T12:15:00+00:00",
+"added": "2026-12-15T05:55:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Luc Gras"
+},
+{
 "id": "d303bc7c162c6040",
 "title": "Présidentielle 2027 : « Il y aura des candidats nouveaux » dans les prochaines semaines, estime François Bayrou",
 "link": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-il-y-aura-des-candidats-nouveaux-dans-les-prochaines-semaines-estime-francois-bayrou-14-12-2026-6XI3GAUBWJCCBBBUW4OR2EETCI.php",
@@ -2736,7 +3182,10 @@
 "date": "2026-12-14T12:00:37+00:00",
 "added": "2026-12-15T02:49:03+00:00",
 "official": false,
-"also": [],
+"also": [
+"franceinfo",
+"Le Parisien"
+],
 "base": [
 "partis"
 ],
@@ -3341,7 +3790,8 @@
 "also": [
 "Franceinfo",
 "franceinfo",
-"La Nouvelle République"
+"La Nouvelle République",
+"La Tribune"
 ],
 "base": [
 "partis"
@@ -4768,7 +5218,8 @@
 "Europe 1",
 "RTL",
 "CNews",
-"20 Minutes"
+"20 Minutes",
+"Le Monde"
 ],
 "base": [],
 "filtered": true,
@@ -8940,7 +9391,8 @@
 "franceinfo",
 "Le HuffPost",
 "Franceinfo",
-"La Nouvelle République"
+"La Nouvelle République",
+"Europe 1"
 ],
 "base": [],
 "filtered": true,
@@ -9259,7 +9711,8 @@
 "20 Minutes",
 "Sud Ouest",
 "Le HuffPost",
-"Le Progrès"
+"Le Progrès",
+"Le Bien Public"
 ],
 "base": [
 "partis"
@@ -12302,129 +12755,6 @@
 ],
 "natures": [
 "Réaction"
-],
-"speaker": "Emmanuel Macron"
-},
-{
-"id": "ed74b17fe0064adb",
-"title": "Procès pour corruption, mandat d'arrêt, commission d'enquête sur le 7-Octobre... Quelles suites pour Benjamin Netanyahu, évincé du pouvoir israélien?",
-"link": "https://www.bfmtv.com/international/moyen-orient/israel/proces-pour-corruption-mandat-d-arret-commission-d-enquete-sur-le-7-octobre-quelles-suites-pour-benjamin-netanyahu-evince-du-pouvoir-israelien_AN-202612120046.html",
-"summary": "Le Premier ministre sortant israélien Benjamin Netanyahu le 10 novembre 2026 à la Knesset à Jérusalem. Photo d'illustration - Photo par ILIA YEFIMOVICH / AFP\nBenjamin Netanyahu raccroche son costume de Premier ministre.",
-"source": "BFMTV",
-"date": "2026-12-12T05:55:00+00:00",
-"added": "2026-12-13T00:45:35+00:00",
-"official": false,
-"also": [],
-"base": [
-"matinales"
-],
-"filtered": true,
-"topics": [
-"matinales",
-"elysee",
-"gouvernement",
-"parlement"
-],
-"natures": [],
-"speaker": "Benjamin Netanyahu"
-},
-{
-"id": "41f6d37d20ddc04e",
-"title": "Présidentielle 2027 : David Lisnard, un vieux routier du libéralisme sous le costume de l’homme neuf",
-"link": "https://www.lemonde.fr/politique/article/2026/12/12/presidentielle-2027-david-lisnard-un-vieux-routier-du-liberalisme-decomplexe-sous-le-costume-de-l-homme-neuf_6821123_823448.html",
-"summary": "Phénomène sondagier de l’automne, le candidat Nouvelle Energie a derrière lui une longue carrière politique. Personnage plus complexe que son image sur les réseaux sociaux, le maire de Cannes a longtemps douté de lui avant de devenir le nouveau champion d’un libéralisme à la française.",
-"source": "Le Monde",
-"date": "2026-12-12T05:30:06+00:00",
-"added": "2026-12-12T21:03:33+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "fb6f99e7dea96b5e",
-"title": "Présidentielle 2027 : Sur Polymarket, David Lisnard flambe plus vite que dans les sondages… Est-ce crédible ?",
-"link": "https://www.20minutes.fr/politique/4269477-20261212-presidentielle-2027-polymarket-david-lisnard-flambe-plus-vite-sondages-credible?at_medium=display&at_campaign=149",
-"summary": "David Lisnard a brièvement dépassé Marine Le Pen sur la plateforme de paris crypto Polymarket, et affiche toujours un faramineux 32 % de chances de gagner l’élection présidentielle.",
-"source": "20 Minutes",
-"date": "2026-12-12T05:17:36+00:00",
-"added": "2026-12-12T21:03:33+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "2dd6aaca15fdac09",
-"title": "Marine Le Pen à Mayotte, Meeting de David Lisnard à Lyon… Quels sont les grands rendez-vous de la campagne présidentielle de ce week-end ?",
-"link": "https://www.cnews.fr/france/2026-12-12/marine-le-pen-mayotte-meeting-de-david-lisnard-lyon-quels-sont-les-grands-rendez",
-"summary": "À un peu plus de quatre mois du premier tour de la présidentielle de 2027, le week-end s’annonce chargé. Alors que Marine Le Pen est attendue à Mayotte ce samedi, David Lisnard doit tenir son plus grand meeting de campagne dimanche à Lyon.",
-"source": "CNews",
-"date": "2026-12-12T05:00:02+00:00",
-"added": "2026-12-12T21:03:33+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [
-"Discours"
-],
-"speaker": ""
-},
-{
-"id": "f7338772e6e701d9",
-"title": "Meurtre de Valentin à Nîmes : comment l’extrême droite tente de récupérer l’émotion causée par le drame",
-"link": "https://www.lemonde.fr/societe/article/2026/12/12/meurtre-de-valentin-a-nimes-comment-l-extreme-droite-tente-de-recuperer-l-emotion-causee-par-le-drame_6821071_3224.html",
-"summary": "En accord avec le père de Valentin, poignardé dans la nuit du 5 au 6 décembre, le député Rassemblement national de la circonscription, Yoann Gillet, a pris la parole lors de la marche blanche qui s’est tenue vendredi 11 décembre.",
-"source": "Le Monde",
-"date": "2026-12-12T04:15:09+00:00",
-"added": "2026-12-12T21:03:33+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"parlement",
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "6a7cb908147a3198",
-"title": "«Pas à la hauteur» : aux Antilles, Emmanuel Macron fait son mea culpa",
-"link": "https://www.lefigaro.fr/politique/pas-a-la-hauteur-aux-antilles-emmanuel-macron-fait-son-mea-culpa-20261212",
-"summary": "Pour sauvegarder un article vous devez être connecté, vous pourrez ainsi les consulter sur tous vos appareils.",
-"source": "Le Figaro",
-"date": "2026-12-12T03:48:46+00:00",
-"added": "2026-12-12T21:03:33+00:00",
-"official": false,
-"also": [],
-"base": [
-"elysee"
-],
-"filtered": true,
-"topics": [
-"elysee"
-],
-"natures": [
-"Citation"
 ],
 "speaker": "Emmanuel Macron"
 }
