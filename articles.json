@@ -1,5 +1,43 @@
 [
 {
+"id": "38cbce8d223080e8",
+"title": "La loi sur le logement revient à l’Assemblée nationale après un premier échec parlementaire",
+"link": "https://www.lemonde.fr/societe/article/2026/12/16/la-loi-sur-le-logement-revient-a-l-assemblee-nationale-apres-un-premier-echec-parlementaire_6822061_3224.html",
+"summary": "Ce projet de loi, dont une première version avait achoppé en commission paritaire mixte début décembre, vise à accélérer la construction, à remettre des biens immobiliers sur le marché et à élargir les avantages fiscaux pour les particuliers qui louent.",
+"source": "Le Monde",
+"date": "2026-12-16T03:14:56+00:00",
+"added": "2026-12-16T04:00:07+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"parlement"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "1538e9fac7a9f4f9",
+"title": "Sondage présidentielle 2027 : le pouvoir d’achat priorité des Français, la sécurité et l’immigration en recul par rapport à 2022",
+"link": "https://www.leparisien.fr/elections/presidentielle/sondage-presidentielle-2027-le-pouvoir-dachat-priorite-des-francais-la-securite-et-limmigration-en-recul-par-rapport-a-2022-16-12-2026-PFN3BORW4ZESRNZYKXRYSOBXLU.php",
+"summary": "",
+"source": "Le Parisien",
+"date": "2026-12-16T03:00:00+00:00",
+"added": "2026-12-16T04:00:07+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "a06c44fef0502179",
 "title": "Première audience mercredi pour Marine Le Pen devant la Cour de cassation",
 "link": "https://www.france24.com/fr/info-en-continu/20261215-premi%C3%A8re-audience-mercredi-pour-marine-le-pen-devant-la-cour-de-cassation",
@@ -436,6 +474,29 @@
 "speaker": "Jean-Luc Mélenchon"
 },
 {
+"id": "1613d236319dcb98",
+"title": "Présidentielle 2027 : «Je veux interdire les syndicats politisés dans la magistrature», affirme Nicolas Dupont-Aignan",
+"link": "https://www.cnews.fr/videos/france/2026-12-15/presidentielle-2027-je-veux-interdire-les-syndicats-politises-dans-la",
+"summary": "«Je veux interdire les syndicats politisés dans la magistrature», a assuré le candidat Debout la France à la présidentielle Nicolas Dupont-Aignan, ce mardi lors de l'émission Objectif Elysée 2027.",
+"source": "CNews",
+"date": "2026-12-15T20:38:00+00:00",
+"added": "2026-12-16T04:00:07+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"elysee",
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Nicolas Dupont-Aignan"
+},
+{
 "id": "9833286d09e87562",
 "title": "Messages sur les comptes Facebook de Jean-Luc Mélenchon: \"Qui peut imaginer qu'il est très heureux de cette séquence? Personne\", lance Sandrine Rousseau, députée Les Écologistes",
 "link": "https://www.bfmtv.com/politique/elections/presidentielle/video-messages-sur-les-comptes-facebook-de-jean-luc-melenchon-qui-peut-imaginer-qu-il-est-tres-heureux-de-cette-sequence-personne-lance-sandrine-rousseau-deputee-les-ecologistes_VN-202612150877.html",
@@ -825,6 +886,29 @@
 "source": "Europe 1",
 "date": "2026-12-15T19:30:17+00:00",
 "added": "2026-12-16T01:33:29+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"elysee",
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Nicolas Dupont-Aignan"
+},
+{
+"id": "371b4a0a6c856948",
+"title": "En direct « Objectif Élysée 2027 » : Nicolas Dupont-Aignan souhaite supprimer les péages et mettre «une taxe sur les camions étrangers»",
+"link": "https://www.europe1.fr/politique/en-direct-objectif-elysee-2027-nicolas-dupont-aignan-souhaite-supprimer-les-peages-et-mettre-une-taxe-sur-les-camions-etrangers-1258793",
+"summary": "Nicolas Dupont-Aignan veut lancer « un grand emprunt national » afin « d'échapper à la grande dictature des marchés ».",
+"source": "Europe 1",
+"date": "2026-12-15T19:30:17+00:00",
+"added": "2026-12-16T04:00:07+00:00",
 "official": false,
 "also": [],
 "base": [
@@ -2782,6 +2866,26 @@
 "official": false,
 "also": [],
 "base": [],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "00940d5a429aa788",
+"title": "Marine Le Pen bientôt à Vannes, un agriculteur breton sur sept sous le seuil de pauvreté, prime de Noël : le point à la mi-journée",
+"link": "https://www.letelegramme.fr/bretagne/toutes-les-infos/marine-le-pen-bientot-a-vannes-un-agriculteur-breton-sur-sept-sous-le-seuil-de-pauvrete-prime-de-noel-le-point-a-la-mi-journee-7180515.php",
+"summary": "",
+"source": "Le Télégramme",
+"date": "2026-12-15T12:07:34+00:00",
+"added": "2026-12-16T04:00:07+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
 "filtered": true,
 "topics": [
 "partis"
@@ -8865,7 +8969,9 @@
 "date": "2026-12-14T05:27:30+00:00",
 "added": "2026-12-14T23:27:40+00:00",
 "official": false,
-"also": [],
+"also": [
+"France 24"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -13641,28 +13747,6 @@
 "official": false,
 "also": [
 "Euronews"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "4fe843b11fe7e995",
-"title": "Présidentielle 2027 : Lisnard toujours seul à tenir tête à Le Pen au second tour, selon un sondage",
-"link": "https://www.20minutes.fr/politique/4269643-20261213-presidentielle-2027-lisnard-toujours-seul-tenir-tete-pen-second-tour-selon-sondage?at_medium=display&at_campaign=149",
-"summary": "Les sondages continuent de confirmer la dynamique de David Lisnard dans la course vers l’Élysée. Le maire de Cannes est en effet une nouvelle fois donné au coude-à-coude avec Marine Le Pen en cas de duel au second tour de la présidentielle.",
-"source": "20 Minutes",
-"date": "2026-12-13T03:55:05+00:00",
-"added": "2026-12-13T20:22:35+00:00",
-"official": false,
-"also": [
-"RTL",
-"Valeurs actuelles"
 ],
 "base": [],
 "filtered": true,
