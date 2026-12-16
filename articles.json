@@ -48,7 +48,9 @@
 "date": "2026-12-15T23:22:33+00:00",
 "added": "2026-12-16T01:33:29+00:00",
 "official": false,
-"also": [],
+"also": [
+"RTL"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -123,7 +125,9 @@
 "date": "2026-12-15T22:48:36+00:00",
 "added": "2026-12-16T01:33:29+00:00",
 "official": false,
-"also": [],
+"also": [
+"Ouest-France"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -583,7 +587,8 @@
 "added": "2026-12-16T01:33:29+00:00",
 "official": false,
 "also": [
-"Europe 1"
+"Europe 1",
+"Ouest-France"
 ],
 "base": [
 "partis"
@@ -680,7 +685,9 @@
 "date": "2026-12-15T19:47:27+00:00",
 "added": "2026-12-16T01:33:29+00:00",
 "official": false,
-"also": [],
+"also": [
+"franceinfo"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -719,6 +726,31 @@
 "speaker": "Édouard Philippe"
 },
 {
+"id": "933acf9692ebfa62",
+"title": "Présidentielle 2027: \"Je ne suis pas favorable à passer de 18 à 16 ans l'âge du droit de vote\", affirme Édouard Philippe, candidat Horizons",
+"link": "https://www.bfmtv.com/replay-emissions/100-mabrouk/video-presidentielle-2027-je-ne-suis-pas-favorable-a-passer-de-18-a-16-ans-l-age-du-droit-de-vote-affirme-edouard-philippe-candidat-horizons_VN-202612150841.html",
+"summary": "VIDÉO - Interrogé ce mardi 15 décembre 2026 sur l'idée d'abaisser la majorité électorale, l'ancien Premier ministre et candidat Horizons à l'élection présidentielle de 2027, Édouard Philippe, a clairement affiché son opposition au maintien du seuil actuel.",
+"source": "BFMTV",
+"date": "2026-12-15T19:37:52+00:00",
+"added": "2026-12-16T02:40:12+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"elysee",
+"gouvernement",
+"partis",
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Édouard Philippe"
+},
+{
 "id": "8c5de76b7700032c",
 "title": "Hommage à Ginette Kolinka : le RN persiste... Les Informés du mardi 15 décembre 2026",
 "link": "https://www.franceinfo.fr/replay-radio/les-informes-de-france-info/hommage-a-ginette-kolinka-le-rn-persiste-les-informes-du-mardi-15-decembre-2026_8307726.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -729,7 +761,8 @@
 "official": false,
 "also": [
 "La Croix",
-"Le Figaro"
+"Le Figaro",
+"Libération"
 ],
 "base": [],
 "filtered": true,
@@ -1128,7 +1161,9 @@
 "date": "2026-12-15T18:47:05+00:00",
 "added": "2026-12-16T01:33:29+00:00",
 "official": false,
-"also": [],
+"also": [
+"L'Humanité"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -1146,7 +1181,10 @@
 "date": "2026-12-15T18:45:36+00:00",
 "added": "2026-12-16T01:33:29+00:00",
 "official": false,
-"also": [],
+"also": [
+"Libération",
+"La Croix"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -1409,7 +1447,10 @@
 "date": "2026-12-15T17:52:06+00:00",
 "added": "2026-12-16T01:33:29+00:00",
 "official": false,
-"also": [],
+"also": [
+"Le Monde",
+"Le Figaro"
+],
 "base": [
 "partis"
 ],
@@ -1917,7 +1958,9 @@
 "date": "2026-12-15T16:03:04+00:00",
 "added": "2026-12-16T01:33:29+00:00",
 "official": false,
-"also": [],
+"also": [
+"La Nouvelle République"
+],
 "base": [
 "partis"
 ],
@@ -1978,7 +2021,8 @@
 "Le Parisien",
 "Libération",
 "franceinfo",
-"Le Figaro"
+"Le Figaro",
+"Sud Ouest"
 ],
 "base": [],
 "filtered": true,
@@ -2548,7 +2592,10 @@
 "date": "2026-12-15T13:23:59+00:00",
 "added": "2026-12-16T01:33:29+00:00",
 "official": false,
-"also": [],
+"also": [
+"franceinfo",
+"Sud Ouest"
+],
 "base": [
 "presidentielle"
 ],
@@ -2834,7 +2881,9 @@
 "date": "2026-12-15T11:17:24+00:00",
 "added": "2026-12-16T01:33:29+00:00",
 "official": false,
-"also": [],
+"also": [
+"LCP"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -3932,7 +3981,11 @@
 "added": "2026-12-16T01:33:29+00:00",
 "official": false,
 "also": [
-"France 24"
+"France 24",
+"Le Figaro",
+"Le HuffPost",
+"RMC",
+"RFI"
 ],
 "base": [
 "partis"
@@ -11416,6 +11469,24 @@
 "speaker": ""
 },
 {
+"id": "42ae41f601c7028e",
+"title": "Mort de Gérard Filoche, éternel militant et figure tonitruante du Parti socialiste",
+"link": "https://www.liberation.fr/politique/mort-de-gerard-filoche-eternel-militant-et-figure-tonitruante-du-parti-socialiste-20261213_VUAEZKZEVVCKHAVL5UOPA67OXU/",
+"summary": "L’ancien inspecteur du travail, proche de l’aile gauche du PS, est mort samedi à 80 ans d’un arrêt cardiaque.",
+"source": "Libération",
+"date": "2026-12-13T14:37:49+00:00",
+"added": "2026-12-16T02:40:12+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "b8438d7c759e7b01",
 "title": "Présidentielle française 2027 : focus sur le phénomène David Lisnard",
 "link": "https://www.france24.com/fr/vid%C3%A9o/20261213-pr%C3%A9sidentielle-fran%C3%A7aise-2027-focus-sur-le-ph%C3%A9nom%C3%A8ne-david-lisnard",
@@ -12678,6 +12749,28 @@
 "speaker": ""
 },
 {
+"id": "1d4668184de9b073",
+"title": "SONDAGE. Présidentielle 2027 : Marine Le Pen reste en tête, Jean-Luc Mélenchon et David Lisnard au coude-à-coude, Glucksmann en embuscade",
+"link": "https://www.sudouest.fr/elections/presidentielle/sondage-presidentielle-2027-marine-le-pen-reste-en-tete-jean-luc-melenchon-et-david-lisnard-au-coude-a-coude-glucksmann-en-embuscade-31900421.php",
+"summary": "",
+"source": "Sud Ouest",
+"date": "2026-12-13T09:08:04+00:00",
+"added": "2026-12-16T02:40:12+00:00",
+"official": false,
+"also": [
+"Nice-Matin"
+],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "d8f854e43ca24b6b",
 "title": "Avec ce vote, il y a une candidate en moins pour la présidentielle",
 "link": "https://www.huffingtonpost.fr/politique/article/pour-la-presidentielle-2027-marine-tondelier-rejoint-jean-luc-melenchon-et-c-est-desormais-officiel_373595.html",
@@ -12849,6 +12942,26 @@
 "natures": [
 "Citation"
 ],
+"speaker": ""
+},
+{
+"id": "e0d44584fdba1c5c",
+"title": "Sondage : Le Pen toujours devant, bataille Mélenchon-Lisnard pour la deuxième place, Glucksmann en embuscade",
+"link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNWkRnd2JxMVVWNGY2WjVubDQ1SlFsZ3pQQjVGN1U2dksyXy1GWmRacDk0UFJOTHNDOVRiLTNtVm9pWU4ydzJNY1MzblEwZVFWMVJmbDJOUEd0SUVPSS1mYVhOMkNzdFhEdktyQ2JON3lKc2xHNzUzbU1TTHpHVE5Uam1ZY2psUjFuRVZEemFKRnRJRGpCeDMyRl9qSXJDWXU2OTNENDVVUjlNSXllQlpjbXNLM0dtdmY1cndQUHUxN3JCMXMzUmwtR1ZhTUtfcy1fUU91Z0FDOVN6TjE2NTg3M1RqSG9UOGR4WFBBbFhraUNJN3RhZjVWZDBhZGJ4UG5Oc2llOVliSmE2MS00Zk1YTnBUZTBtREZmdnAteEtSc2FKVUdub2pRdExDLTNrZHVIN3pncGRacXdPNTMybzhicF9oc0RaZzlzVkVqOWZKSTgxNk0xb1R0bUdfYlNTRGdscnc?oc=5",
+"summary": "",
+"source": "Le Bien Public",
+"date": "2026-12-13T08:37:30+00:00",
+"added": "2026-12-16T02:40:12+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
 "speaker": ""
 },
 {
@@ -13078,6 +13191,26 @@
 "Citation"
 ],
 "speaker": "David Lisnard"
+},
+{
+"id": "e0f2d6fb883ecf52",
+"title": "Au premier meeting de Natacha Polony, l’inattendue rencontre des déçus de la droite et de la gauche",
+"link": "https://www.lefigaro.fr/politique/au-premier-meeting-de-natacha-polony-l-inattendue-rencontre-des-decus-de-la-droite-et-de-la-gauche-20261212",
+"summary": "REPORTAGE - Créditée de 1% dans les sondages, l’ancienne journaliste a fait salle comble samedi à Paris pour son premier meeting de campagne.",
+"source": "Le Figaro",
+"date": "2026-12-13T06:39:11+00:00",
+"added": "2026-12-16T02:40:12+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [
+"Discours"
+],
+"speaker": ""
 },
 {
 "id": "9582f1b06efeae7e",
@@ -13437,6 +13570,26 @@
 "speaker": ""
 },
 {
+"id": "7d42a5d9f905fa3b",
+"title": "Sondage Elabe/BFMTV. Présidentielle 2027: David Lisnard continue sa progression et rivalise avec Jean-Luc Mélenchon",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-sondage-elabe-bfmtv-presidentielle-2027-david-lisnard-continue-sa-progression-et-rivalise-avec-jean-luc-melenchon_VN-202612130063.html",
+"summary": "VIDÉO - Alors que Marine Le Pen continue de faire la course en tête, le maire de Cannes poursuit sa progression dans les intentions de vote, jusqu'à concurrencer Jean-Luc Mélenchon, d'après le dernier sondage Elabe pour BFMTV et La Tribune dimanche.",
+"source": "BFMTV",
+"date": "2026-12-13T05:04:16+00:00",
+"added": "2026-12-16T02:40:12+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "056b106a657937b1",
 "title": "Du fanion de l’OM au portrait décoloré de François Hollande : nos derniers pas dans l’intimité des Macron au fort de Brégançon",
 "link": "https://www.nicematin.com/societe/politique/du-fanion-de-l-om-au-portrait-decolore-de-francois-hollande-nos-derniers-pas-dans-l-intimite-des-macron-au-fort-de-bregancon-10772897",
@@ -13519,36 +13672,5 @@
 ],
 "natures": [],
 "speaker": ""
-},
-{
-"id": "82204ea5fcd6f7bc",
-"title": "Présidentielle 2027 : Tondelier veut des « mots très forts » de Mélenchon contre l’antisémitisme",
-"link": "https://www.20minutes.fr/politique/4269639-20261213-presidentielle-2027-tondelier-veut-mots-tres-forts-melenchon-contre-antisemitisme?at_medium=display&at_campaign=149",
-"summary": "Alors que le résultat du vote des militants Écologistes sur un ralliement à Jean-Luc Mélenchon pour la présidentielle va être connu ce dimanche (notre Live pour la campagne vers l’Élysée est à suivre par ici), Marine Tondelier a tenu à être claire vis-à-vis du leader de LFI.",
-"source": "20 Minutes",
-"date": "2026-12-13T02:27:22+00:00",
-"added": "2026-12-13T20:22:35+00:00",
-"official": false,
-"also": [
-"BFMTV",
-"La Provence",
-"LCP",
-"franceinfo",
-"Le HuffPost",
-"Franceinfo",
-"La Nouvelle République",
-"Europe 1"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"partis",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Marine Tondelier"
 }
 ]
