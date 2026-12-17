@@ -15,25 +15,25 @@
 "name": "LCP",
 "ok": true,
 "items": 100,
-"new": 2
+"new": 3
 },
 {
 "name": "Public Sénat",
 "ok": true,
 "items": 60,
-"new": 0
+"new": 1
 },
 {
 "name": "Le Monde",
 "ok": true,
 "items": 20,
-"new": 3
+"new": 9
 },
 {
 "name": "franceinfo",
 "ok": true,
 "items": 20,
-"new": 6
+"new": 11
 },
 {
 "name": "Le Figaro",
@@ -45,132 +45,115 @@
 "name": "Libération",
 "ok": true,
 "items": 50,
-"new": 3
+"new": 8
 },
 {
 "name": "La Croix",
 "ok": true,
 "items": 50,
-"new": 0
+"new": 2
 },
 {
 "name": "L'Express",
 "ok": true,
 "items": 100,
-"new": 8
+"new": 3
 },
 {
 "name": "BFMTV",
 "ok": true,
 "items": 30,
-"new": 21
+"new": 7
 },
 {
 "name": "20 Minutes",
 "ok": true,
 "items": 20,
-"new": 1
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 52,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 20,
-"new": 1
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 45,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 42,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 54,
-"new": 1
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 49,
-"new": 1
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 100,
-"new": 17
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 100,
 "new": 3
 },
 {
 "name": "Google Actualités",
-"ok": true,
-"items": 61,
-"new": 0
+"ok": false,
+"error": "HTTP Error 503: Service Unavailable"
 },
 {
 "name": "Google Actualités",
-"ok": true,
-"items": 45,
-"new": 0
+"ok": false,
+"error": "HTTP Error 429: Too Many Requests"
 },
 {
 "name": "Google Actualités",
-"ok": true,
-"items": 43,
-"new": 1
+"ok": false,
+"error": "HTTP Error 503: Service Unavailable"
 },
 {
 "name": "Google Actualités",
-"ok": true,
-"items": 42,
-"new": 1
+"ok": false,
+"error": "HTTP Error 503: Service Unavailable"
 },
 {
 "name": "Google Actualités",
-"ok": true,
-"items": 58,
-"new": 1
+"ok": false,
+"error": "HTTP Error 429: Too Many Requests"
 },
 {
 "name": "Google Actualités",
-"ok": true,
-"items": 100,
-"new": 5
+"ok": false,
+"error": "HTTP Error 503: Service Unavailable"
 },
 {
 "name": "Google Actualités",
-"ok": true,
-"items": 34,
-"new": 1
+"ok": false,
+"error": "HTTP Error 503: Service Unavailable"
 },
 {
 "name": "Google Actualités",
-"ok": true,
-"items": 90,
-"new": 0
+"ok": false,
+"error": "HTTP Error 503: Service Unavailable"
 },
 {
 "name": "Google Actualités",
-"ok": true,
-"items": 100,
-"new": 2
+"ok": false,
+"error": "HTTP Error 503: Service Unavailable"
+},
+{
+"name": "Google Actualités",
+"ok": false,
+"error": "HTTP Error 503: Service Unavailable"
+},
+{
+"name": "Google Actualités",
+"ok": false,
+"error": "HTTP Error 503: Service Unavailable"
+},
+{
+"name": "Google Actualités",
+"ok": false,
+"error": "HTTP Error 503: Service Unavailable"
+},
+{
+"name": "Google Actualités",
+"ok": false,
+"error": "HTTP Error 503: Service Unavailable"
+},
+{
+"name": "Google Actualités",
+"ok": false,
+"error": "HTTP Error 503: Service Unavailable"
+},
+{
+"name": "Google Actualités",
+"ok": false,
+"error": "HTTP Error 503: Service Unavailable"
+},
+{
+"name": "Google Actualités",
+"ok": false,
+"error": "HTTP Error 503: Service Unavailable"
+},
+{
+"name": "Google Actualités",
+"ok": false,
+"error": "HTTP Error 503: Service Unavailable"
 }
 ]
