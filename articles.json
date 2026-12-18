@@ -1,5 +1,110 @@
 [
 {
+"id": "3942b0cf6c7f2e9f",
+"title": "Présidentielle 2027 : \"David Lisnard ouvre la porte à une entente avec l'extrême droite\", considère François Bayrou",
+"link": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-jean-luc-melenchon-se-dit-tres-surpris-par-le-calendrier-judiciaire-de-marine-le-pen-apres-le-rejet-des-qpc-par-la-cour-de-cassation_8332929.html",
+"summary": "Activez les notifications franceinfo et ne manquez rien de l’actualité\nVous pouvez changer d’avis à tout moment dans les réglages de votre navigateur.",
+"source": "franceinfo",
+"date": "2026-12-17T23:10:01+00:00",
+"added": "2026-12-18T00:03:00+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "François Bayrou"
+},
+{
+"id": "c87b7bc00fe8262d",
+"title": "Franche-Comté. Présidentielle 2027 : Bruno Retailleau ou David Lisnard, le dilemme des élus LR franc-comtois",
+"link": "https://www.estrepublicain.fr/elections/2026/12/17/presidentielle-2027-bruno-retailleau-ou-david-lisnard-le-dilemme-des-elus-lr-franc-comtois",
+"summary": "À cinq mois de l’élection présidentielle, Ian Boucard a fait son choix. Nouvelle Énergie (NE), le mouvement politique de David Lisnard, a officialisé sur les réseaux sociaux le soutien du député Les Républicains (LR) du Territoire de Belfort au maire de Cannes.",
+"source": "L'Est Républicain",
+"date": "2026-12-17T21:59:58+00:00",
+"added": "2026-12-18T00:03:00+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"parlement",
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "38b05be31d5abff9",
+"title": "Affaire Epstein : les républicains se rebellent contre Donald Trump, le Congrès renverse son veto",
+"link": "https://www.lepoint.fr/monde/affaire-epstein-les-republicains-se-rebellent-contre-donald-trump-le-congres-renverse-son-veto-RZZWA6X6VRG2HJ76IS56DU3LCU/",
+"summary": "",
+"source": "Le Point",
+"date": "2026-12-17T21:59:38+00:00",
+"added": "2026-12-18T00:03:00+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "025c72c57579dff8",
+"title": "L'échange sur le budget entre Lamia El Aaraje (PS) et Gabriel, professeur agrégé",
+"link": "https://www.bfmtv.com/politique/parti-socialiste/video-l-echange-sur-le-budget-entre-lamia-el-aaraje-ps-et-gabriel-professeur-agrege_VN-202612171037.html",
+"summary": "Ce jeudi 17 décembre 2026, BFMTV diffuse un nouveau numéro du Forum BFM présenté par Maxime Switek, intitulé “Retraites, vie chère: la guerre des générations?” En plateau, la rédaction réunit membres de la société civile, politiques, éditorialistes et chroniqueurs, parmi lesquels Lamia El Aaraje, Julie Rechagneux…",
+"source": "BFMTV",
+"date": "2026-12-17T21:42:22+00:00",
+"added": "2026-12-18T00:03:00+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "754c9ba8f51e0cf1",
+"title": "Natacha Polony défend un \"projet gaulliste\" et \"l'indépendance de la nation par la production\", déclare-t-elle dans une interview sur franceinfo",
+"link": "https://www.franceinfo.fr/politique/natacha-polony/natacha-polony-defend-un-projet-gaulliste-et-l-independance-de-la-nation-par-la-production-declare-t-elle-dans-une-interview-sur-franceinfo_8334180.html#xtor=RSS-3-%5Bpolitique%5D",
+"summary": "La candidate à la présidentielle a affirmé jeudi soir avoir réuni à ce stade \"320 parrainages\" sur les 500 nécessaires pour pouvoir se présenter à l'élection présidentielle.",
+"source": "franceinfo",
+"date": "2026-12-17T21:22:12+00:00",
+"added": "2026-12-18T00:03:00+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [
+"Citation",
+"Interview",
+"Réaction"
+],
+"speaker": "Natacha Polony"
+},
+{
 "id": "781cd199e9cb5e7b",
 "title": "Malgré une décision de justice défavorable, le maire RN de Vierzon maintient sa crèche de Noël",
 "link": "https://www.liberation.fr/politique/malgre-une-decision-de-justice-defavorable-le-maire-rn-de-vierzon-maintient-sa-creche-de-noel-20261217_YLXHG3WZWNDJZO2POJSLINDD34/",
@@ -138,7 +243,9 @@
 "date": "2026-12-17T20:09:42+00:00",
 "added": "2026-12-17T20:52:14+00:00",
 "official": false,
-"also": [],
+"also": [
+"La Croix"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -186,7 +293,9 @@
 "date": "2026-12-17T19:58:26+00:00",
 "added": "2026-12-17T20:52:14+00:00",
 "official": false,
-"also": [],
+"also": [
+"Le Parisien"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -309,7 +418,8 @@
 "official": false,
 "also": [
 "BFMTV",
-"Le Parisien"
+"Le Parisien",
+"Nice-Matin"
 ],
 "base": [],
 "filtered": true,
@@ -353,6 +463,27 @@
 "base": [],
 "filtered": true,
 "topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "f6778030b1c9fa1b",
+"title": "Dans « Valeurs actuelles » et « l’Express », David Lisnard navigue entre extrême droite et droite extrême",
+"link": "https://www.humanite.fr/politique/david-lisnard/dans-valeurs-actuelles-et-lexpress-david-lisnard-navigue-entre-extreme-droite-et-droite-extreme",
+"summary": "Le nouveau chouchou des sondages et de la droite a donné deux longues interviews à Valeurs actuelles et à l’Express ce 16 décembre dans lesquelles il concentre ses outrances contre la France insoumise tout en faisant de grands appels à l’extrême droite.",
+"source": "L'Humanité",
+"date": "2026-12-17T19:33:31+00:00",
+"added": "2026-12-18T00:03:00+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
 "presidentielle"
 ],
 "natures": [],
@@ -710,6 +841,26 @@
 "speaker": "Aleksandar Nikolic"
 },
 {
+"id": "6781d241c440ede2",
+"title": "Ce déplacement très symbolique de Glucksmann à Florange a tout pour déplaire à Hollande",
+"link": "https://www.huffingtonpost.fr/politique/article/ce-deplacement-symbolique-de-raphael-glucksmann-a-florange-a-tout-pour-deplaire-a-francois-hollande_375386.html",
+"summary": "Entre Florange et le Parti socialiste, l’histoire a souvent été jalonnée de tensions et d’incompréhensions. Dans la commune de Moselle, personne n’a oublié que c’est sous la présidence de François Hollande, en 2013, que les hauts-fourneaux d’ArcelorMittal ont cessé de fonctionner.",
+"source": "Le HuffPost",
+"date": "2026-12-17T18:15:15+00:00",
+"added": "2026-12-18T00:03:00+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "778538759fcd3b0a",
 "title": "Mélenchon chez les très jeunes, Le Pen et Lisnard chez les retraités : le spectre d’un choc des générations plane sur l’élection présidentielle",
 "link": "https://www.lefigaro.fr/elections/presidentielles/melenchon-chez-les-tres-jeunes-le-pen-et-lisnard-chez-les-retraites-le-spectre-d-un-choc-des-generations-plane-sur-l-election-presidentielle-20261217",
@@ -1000,7 +1151,9 @@
 "date": "2026-12-17T17:27:32+00:00",
 "added": "2026-12-17T20:52:14+00:00",
 "official": false,
-"also": [],
+"also": [
+"La Croix"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -1124,7 +1277,11 @@
 "date": "2026-12-17T17:14:01+00:00",
 "added": "2026-12-17T20:52:14+00:00",
 "official": false,
-"also": [],
+"also": [
+"Libération",
+"La Provence",
+"La Montagne"
+],
 "base": [
 "partis"
 ],
@@ -1290,7 +1447,9 @@
 "date": "2026-12-17T16:58:00+00:00",
 "added": "2026-12-17T20:52:14+00:00",
 "official": false,
-"also": [],
+"also": [
+"BFMTV"
+],
 "base": [
 "partis"
 ],
@@ -2648,7 +2807,8 @@
 "official": false,
 "also": [
 "Le HuffPost",
-"BFMTV"
+"BFMTV",
+"Sud Ouest"
 ],
 "base": [
 "partis"
@@ -3413,6 +3573,27 @@
 "speaker": ""
 },
 {
+"id": "0b532ba61b4ee1bd",
+"title": "Guerre en Ukraine : \"L'urgence absolue, c'est de donner à l'Ukraine les moyens de défendre son ciel\", souligne la ministre déléguée auprès de la ministre des Armées",
+"link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-l-urgence-absolue-c-est-de-donner-a-l-ukraine-les-moyens-de-defendre-son-ciel-souligne-la-ministre-deleguee-aupres-de-la-ministre-des-armees_8333313.html",
+"summary": "Activez les notifications franceinfo et ne manquez rien de l’actualité\nVous pouvez changer d’avis à tout moment dans les réglages de votre navigateur.",
+"source": "franceinfo",
+"date": "2026-12-17T10:34:17+00:00",
+"added": "2026-12-18T00:03:00+00:00",
+"official": false,
+"also": [],
+"base": [
+"matinales"
+],
+"filtered": true,
+"topics": [
+"matinales",
+"gouvernement"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "7f7f4e96ad064ee5",
 "title": "Raphaël Glucksmann a trouvé une utilité à ses vieux tweets qui refont surface avant la présidentielle",
 "link": "https://www.huffingtonpost.fr/politique/article/raphael-glucksmann-a-trouve-une-utilite-a-ses-vieux-tweets-qui-refont-surface-avant-la-presidentielle_375348.html",
@@ -3535,7 +3716,8 @@
 "added": "2026-12-17T13:49:02+00:00",
 "official": false,
 "also": [
-"Ouest-France"
+"Ouest-France",
+"Sud Ouest"
 ],
 "base": [
 "matinales"
@@ -4295,6 +4477,27 @@
 "base": [],
 "filtered": true,
 "topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "acda442093e60813",
+"title": "Présidentielle : Bruno Retailleau pourrait retirer sa candidature d’ici « début février »",
+"link": "https://www.lavoixdunord.fr/1764574/article/2026-12-17/direct-ginette-kolinka-le-rn-lui-vole-son-hommage-jugent-ses-petits-fils-mathis",
+"summary": "",
+"source": "La Voix du Nord",
+"date": "2026-12-17T07:03:52+00:00",
+"added": "2026-12-18T00:03:00+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
 "presidentielle"
 ],
 "natures": [],
@@ -5251,7 +5454,9 @@
 "date": "2026-12-16T22:43:19+00:00",
 "added": "2026-12-17T01:39:48+00:00",
 "official": false,
-"also": [],
+"also": [
+"franceinfo"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -10571,6 +10776,26 @@
 "speaker": ""
 },
 {
+"id": "b7a288bfba25f625",
+"title": "\"Il n'y a plus le droit à l'erreur\" : Marine Tondelier met en garde LFI sur l'antisémitisme, l'alliance déjà mise à l'épreuve",
+"link": "https://www.tf1info.fr/politique/elections/presidentielle/il-n-y-a-plus-le-droit-a-l-erreur-marine-tondelier-met-en-garde-lfi-sur-l-antisemitisme-l-alliance-deja-mise-a-l-epreuve-2483040.html",
+"summary": "Une rangée de poings levés et un front uni. Les responsables écologiste Marine Tondelier et insoumise Clémence Guetté ont tenu ensemble un meeting à Lille, mardi 15 décembre.",
+"source": "TF1 Info",
+"date": "2026-12-16T06:20:32+00:00",
+"added": "2026-12-18T00:03:00+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "c9e6dc936be56bd0",
 "title": "Présidentielle 2027 : président de région, députés, ancien footballeur… Qui sont les soutiens de David Lisnard ?",
 "link": "https://www.cnews.fr/france/2026-12-16/presidentielle-2027-president-de-region-deputes-ancien-footballeur-qui-sont-les",
@@ -10800,6 +11025,26 @@
 "speaker": ""
 },
 {
+"id": "9e51bfa0ff5669e8",
+"title": "Avant la présidentielle 2027, une nouvelle échéance judiciaire attend Marine Le Pen",
+"link": "https://www.la-croix.com/politique/avant-la-presidentielle-2027-une-nouvelle-echeance-judiciaire-attend-marine-le-pen-20261215",
+"summary": "La Cour de cassation examine, ce mercredi 16 décembre 2026, huit questions prioritaires de constitutionnalité sur la condamnation en appel de Marine Le Pen dans l’affaire des assistants parlementaires du Rassemblement national.",
+"source": "La Croix",
+"date": "2026-12-16T05:30:13+00:00",
+"added": "2026-12-18T00:03:00+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"parlement",
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "10499bb0b09c6ffd",
 "title": "« Ce n'est pas le candidat de l'establishment économique » : derrière le phénomène Lisnard, une ferveur libérale qui divise les PME et le CAC 40",
 "link": "https://www.lesechos.fr/elections/presidentielle/ce-nest-pas-le-candidat-de-lestablishment-economique-derriere-le-phenomene-lisnard-une-ferveur-liberale-qui-divise-les-pme-et-le-cac-40-2268082",
@@ -10880,6 +11125,30 @@
 ],
 "natures": [],
 "speaker": "Marine Le Pen"
+},
+{
+"id": "9587dd1ea59b9d45",
+"title": "ENTRETIEN. « L’écologie n’est pas une sous-tendance de la gauche », affirme Delphine Batho, candidate à la présidentielle de 2027",
+"link": "https://www.ouest-france.fr/elections/presidentielle/entretien-lecologie-nest-pas-une-sous-tendance-de-la-gauche-affirme-delphine-batho-candidate-a-la-presidentielle-de-2027-039215f4-f892-11f1-bc35-f5b0b2963f67",
+"summary": "",
+"source": "Ouest-France",
+"date": "2026-12-16T05:15:04+00:00",
+"added": "2026-12-18T00:03:00+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [
+"Citation",
+"Interview"
+],
+"speaker": "Delphine Batho"
 },
 {
 "id": "142d30aed65dd454",
@@ -16173,441 +16442,5 @@
 "Annonce"
 ],
 "speaker": ""
-},
-{
-"id": "4f7085b241b6880b",
-"title": "\"Il fait le choix de dire que Quentin Deranque a été qualifié à tort de néonazi, donc ça en dit beaucoup sur la ligne de David Lisnard\", estime Dieynaba Diop, porte-parole du PS",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-il-fait-le-choix-de-dire-que-quentin-deranque-a-ete-qualifie-a-tort-de-neonazi-donc-ca-en-dit-beaucoup-sur-la-ligne-de-david-lisnard-estime-dieynaba-diop-porte-parole-du-ps_VN-202612140946.html",
-"summary": "VIDÉO - Dieynaba Diop, porte-parole du PS, était invitée sur le plateau de BFMTV, ce lundi 14 décembre.",
-"source": "BFMTV",
-"date": "2026-12-14T22:53:41+00:00",
-"added": "2026-12-15T02:49:03+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"matinales",
-"partis"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Dieynaba Diop"
-},
-{
-"id": "8c6d750e69e45ecd",
-"title": "Primaire de la droite et du centre: Bruno Retailleau est \"celui qui pose le moins de conditions\", assure Jonas Haddad, vice-président \"Les Républicains\" de la région Normandie et soutien de Bruno Retailleau",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-primaire-de-la-droite-et-du-centre-bruno-retailleau-est-celui-qui-pose-le-moins-de-conditions-assure-jonas-haddad-vice-president-les-republicains-de-la-region-normandie-et-soutien-de-bruno-retailleau_VN-202612140940.html",
-"summary": "Jonas Haddad, vice-président \"Les Républicains\" de la région Normandie et soutien de Bruno Retailleau, était invité sur le plateau de BFMTV, ce lundi 14 décembre.",
-"source": "BFMTV",
-"date": "2026-12-14T22:33:41+00:00",
-"added": "2026-12-15T02:49:03+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"matinales",
-"partis",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Jonas Haddad"
-},
-{
-"id": "276f518b72146a55",
-"title": "Hausse de la CSG, durcissement des ALD, accidents du travail: le détail du budget du gouvernement",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-hausse-de-la-csg-durcissement-des-ald-accidents-du-travail-le-detail-du-budget-du-gouvernement_VN-202612140914.html",
-"summary": "Après avoir réchappé à quatre motions de censure de la gauche, le Premier ministre a aussitôt déclenché un nouveau 49.3 sur le budget de la Sécu, puis sur le budget de l'État.",
-"source": "BFMTV",
-"date": "2026-12-14T21:58:49+00:00",
-"added": "2026-12-15T02:49:03+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"gouvernement",
-"parlement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "7f1ad17a28fbddfa",
-"title": "Hausse de la TVA pour la télévision payante: \"Comment peut-on dire à des entreprises qu'il y a une règle, et moins d'un an après la changer du tout au tout ?\", demande Christine Lavarde, rapporteure générale du Budget",
-"link": "https://www.bfmtv.com/politique/video-hausse-de-la-tva-pour-la-television-payante-comment-peut-on-dire-a-des-entreprises-qu-il-y-a-une-regle-et-moins-d-un-an-apres-la-changer-du-tout-au-tout-demande-christine-lavarde-rapporteure-generale-du-budget_VN-202612140913.html",
-"summary": "Christine Lavarde, sénatrice \"Les Républicains et rapporteure générale du Budget, était présente sur le plateau de BFMTV, ce lundi 14 décembre.",
-"source": "BFMTV",
-"date": "2026-12-14T21:57:16+00:00",
-"added": "2026-12-15T02:49:03+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"matinales",
-"parlement",
-"partis"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Christine Lavarde"
-},
-{
-"id": "49f5b762bef079e5",
-"title": "Budget: \"Ça va nous coûter cher la stabilité du gouvernement\", explique Olga Givernet, députée Renaissance",
-"link": "https://www.bfmtv.com/politique/gouvernement/video-budget-ca-va-nous-couter-cher-la-stabilite-du-gouvernement-explique-olga-givernet-deputee-renaissance_VN-202612140912.html",
-"summary": "Après avoir réchappé à quatre motions de censure de la gauche, le Premier ministre a aussitôt déclenché un nouveau 49.3 sur le budget de la Sécu, puis sur le budget de l'État.",
-"source": "BFMTV",
-"date": "2026-12-14T21:55:34+00:00",
-"added": "2026-12-15T02:49:03+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"gouvernement",
-"parlement",
-"partis"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Olga Givernet"
-},
-{
-"id": "beb3c35c65340a52",
-"title": "« Des gens de toutes les couleurs dans mon équipe » : Yanns, le rappeur de « Clic clic pan pan », répond à ceux qui critiquent sa proximité avec avec Jordan Bardella",
-"link": "https://www.leparisien.fr/culture-loisirs/musique/des-gens-de-toutes-les-couleurs-dans-mon-equipe-yanns-le-rappeur-de-clic-clic-pan-pan-repond-a-ceux-qui-critiquent-sa-proximite-avec-avec-jordan-bardella-14-12-2026-J4DEJFR5VVHUBF4L65HDJJG2OQ.php",
-"summary": "",
-"source": "Le Parisien",
-"date": "2026-12-14T21:38:36+00:00",
-"added": "2026-12-14T23:27:40+00:00",
-"official": false,
-"also": [
-"20 Minutes",
-"Le Figaro"
-],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [
-"Citation",
-"Réaction"
-],
-"speaker": ""
-},
-{
-"id": "49b3089c3ea8ea03",
-"title": "Sénégal: le député du Pastef Cheikh Bara Ndiaye libéré, à la demande de l'Assemblée nationale",
-"link": "https://www.rfi.fr/fr/afrique/20261214-s%C3%A9n%C3%A9gal-le-d%C3%A9put%C3%A9-du-pastef-cheikh-bara-ndiaye-lib%C3%A9r%C3%A9-%C3%A0-la-demande-de-l-assembl%C3%A9e-nationale",
-"summary": "",
-"source": "RFI",
-"date": "2026-12-14T21:38:03+00:00",
-"added": "2026-12-16T17:37:13+00:00",
-"official": false,
-"also": [],
-"base": [
-"parlement"
-],
-"filtered": true,
-"topics": [
-"parlement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "f7202305f7053bc9",
-"title": "« Je l’ai découvert sur les images » : Fabien Roussel réagit à la présence de son fils au comité anti-RN à Mayotte",
-"link": "https://www.leparisien.fr/politique/je-lai-decouvert-sur-les-images-fabien-roussel-reagit-a-la-presence-de-son-fils-au-comite-anti-rn-a-mayotte-14-12-2026-G5AQCOCJKRDTZAZSVNVVQ565EI.php",
-"summary": "",
-"source": "Le Parisien",
-"date": "2026-12-14T21:27:50+00:00",
-"added": "2026-12-14T23:27:40+00:00",
-"official": false,
-"also": [
-"20 Minutes"
-],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [
-"Citation",
-"Réaction"
-],
-"speaker": "Fabien Roussel"
-},
-{
-"id": "d18a82e59431e393",
-"title": "Au coude-à-coude dans les sondages, David Lisnard et Jean-Luc Mélenchon se livrent un duel à distance",
-"link": "https://www.franceinfo.fr/elections/au-coude-a-coude-dans-les-sondages-david-lisnard-et-jean-luc-melenchon-se-livrent-un-duel-a-distance_8329392.html",
-"summary": "Activez les notifications franceinfo et ne manquez rien de l’actualité\nVous pouvez changer d’avis à tout moment dans les réglages de votre navigateur.",
-"source": "Franceinfo",
-"date": "2026-12-14T21:24:06+00:00",
-"added": "2026-12-14T23:27:40+00:00",
-"official": false,
-"also": [
-"BFMTV"
-],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "04f1b39aeff14de8",
-"title": "Comptes Facebook de Mélenchon : LFI exprime des regrets",
-"link": "https://www.mediapart.fr/journal/france/141226/comptes-facebook-de-melenchon-lfi-exprime-des-regrets",
-"summary": "Au lendemain de son accord de coalition avec les insoumis, la cheffe de file des Écologistes a appelé Jean-Luc Mélenchon à avoir des « mots forts, justes et sincères » sur l’antisémitisme.",
-"source": "Mediapart",
-"date": "2026-12-14T21:20:48+00:00",
-"added": "2026-12-14T23:27:40+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "1db810148f56ded8",
-"title": "L'interview en intégralité de Fabien Roussel, candidat PCF à la présidentielle de 2027",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-l-interview-en-integralite-de-fabien-roussel-candidat-pcf-a-la-presidentielle-de-2027_VN-202612140897.html",
-"summary": "Après avoir réchappé à quatre motions de censure de la gauche, le Premier ministre a aussitôt déclenché un nouveau 49.3 sur le budget de la Sécu, puis sur le budget de l'État.",
-"source": "BFMTV",
-"date": "2026-12-14T21:20:22+00:00",
-"added": "2026-12-14T23:27:40+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"gouvernement",
-"parlement",
-"partis",
-"presidentielle"
-],
-"natures": [
-"Interview"
-],
-"speaker": ""
-},
-{
-"id": "d6bd29ec1f2c6990",
-"title": "Présidentielle: le candidat PCF Fabien Roussel \"respecte\" le choix des Écologistes de se rallier à Jean-Luc Mélenchon",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-de-la-secu-sebastien-lecornu-et-son-gouvernement-face-a-deux-nouvelles-motions-de-censure_LN-202612140101.html",
-"summary": "Après avoir réchappé à quatre motions de censure de la gauche, le Premier ministre a aussitôt déclenché un nouveau 49.3 sur le budget de la Sécu, puis sur le budget de l'État.",
-"source": "BFMTV",
-"date": "2026-12-14T21:18:22+00:00",
-"added": "2026-12-14T23:27:40+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"gouvernement",
-"parlement",
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "6a931610ddd71d75",
-"title": "Baisse des cotisations sociales: \"Je sais que ça ne marche pas\", affirme Fabien Roussel, candidat du Parti communiste français à la présidentielle",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-baisse-des-cotisations-sociales-je-sais-que-ca-ne-marche-pas-affirme-fabien-roussel-candidat-du-parti-communiste-francais-a-la-presidentielle_VN-202612140873.html",
-"summary": "Fabien Roussel, candidat du Parti communiste français à la présidentielle, était invité sur le plateau de BFMTV, ce lundi 14 décembre.",
-"source": "BFMTV",
-"date": "2026-12-14T21:14:42+00:00",
-"added": "2026-12-14T23:27:40+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"matinales",
-"partis",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Fabien Roussel"
-},
-{
-"id": "6b4a5f3f9872f15e",
-"title": "Fabien Roussel",
-"link": "https://www.bfmtv.com/politique/fabien-roussel_DN-202105090296.html",
-"summary": "Élu secrétaire national du PCF en 2018, Fabien Roussel a été choisi pour représenter les communistes à l'élection présidentielle 2022 et en 2027.",
-"source": "BFMTV",
-"date": "2026-12-14T21:11:56+00:00",
-"added": "2026-12-14T23:27:40+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "b9f2623c5dea021c",
-"title": "Présidentielle : les électeurs écologistes s'éparpillent après le choix de Tondelier de rejoindre Mélenchon",
-"link": "https://www.laprovence.com/article/politique/3399822692741715/presidentielle-les-electeurs-ecologistes-s-eparpillent-apres-le-choix-de-tondelier",
-"summary": "Les Marseillais sont déroutants. On a beau répéter à Renate, serveuse dans un restaurant de Notre-Dame du Mont, qu’Amine Kessaci n’est pas candidat à la présidentielle, \"c’est pour lui que je voterais.",
-"source": "La Provence",
-"date": "2026-12-14T21:09:20+00:00",
-"added": "2026-12-14T23:27:40+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "75d52a12caf82245",
-"title": "« Le marché a été passé avec précipitation » : le Sénat va auditionner des dirigeants de la LFP sur l’attribution des droits TV de la L1",
-"link": "https://www.leparisien.fr/sports/football/ligue-1/le-marche-a-ete-passe-avec-precipitation-le-senat-va-auditionner-des-dirigeants-de-la-lfp-sur-lattribution-des-droits-tv-de-la-l1-14-12-2026-HT7ZROK7F5FRVNDDKDYTHAPCW4.php",
-"summary": "",
-"source": "Le Parisien",
-"date": "2026-12-14T21:08:23+00:00",
-"added": "2026-12-14T23:27:40+00:00",
-"official": false,
-"also": [],
-"base": [
-"parlement"
-],
-"filtered": true,
-"topics": [
-"parlement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "ef974ac88fd10bfd",
-"title": "Fabien Roussel, candidat PCF à la présidentielle, \"préfère la France du travail\" à \"la France des allocations\"",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-fabien-roussel-candidat-pcf-a-la-presidentielle-prefere-la-france-du-travail-a-la-france-des-allocations_VN-202612140862.html",
-"summary": "VIDÉO - Fabien Roussel, candidat PCF à la présidentielle, était l'invité de BFMTV ce lundi 14 décembre.",
-"source": "BFMTV",
-"date": "2026-12-14T21:05:24+00:00",
-"added": "2026-12-14T23:27:40+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"matinales",
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "41c17786101a7b80",
-"title": "David Lisnard: \"Je crains que cette purge sur les dépenses publiques conduise à une mise en panne de l'économie\", estime Fabien Roussel, candidat du Parti communiste français à la présidentielle",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-david-lisnard-je-crains-que-cette-purge-sur-les-depenses-publiques-conduise-a-une-mise-en-panne-de-l-economie-estime-fabien-roussel-candidat-du-parti-communiste-francais-a-la-presidentielle_VN-202612140861.html",
-"summary": "Fabien Roussel, candidat du Parti communiste français à l'élection présidentielle, était invité sur le plateau de BFMTV, ce lundi 14 décembre.",
-"source": "BFMTV",
-"date": "2026-12-14T21:03:28+00:00",
-"added": "2026-12-14T23:27:40+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"matinales",
-"partis",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "David Lisnard"
-},
-{
-"id": "191e02a8586e547a",
-"title": "Premier tour de l'élection présidentielle: \"Ceux qui veulent voter pour Jean-Luc Mélenchon sont déjà partis\", explique Fabien Roussel, candidat du Parti communiste français à la présidentielle",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-premier-tour-de-l-election-presidentielle-ceux-qui-veulent-voter-pour-jean-luc-melenchon-sont-deja-partis-explique-fabien-roussel-candidat-du-parti-communiste-francais-a-la-presidentielle_VN-202612140853.html",
-"summary": "Fabien Roussel, candidat du Parti communiste français à l'élection présidentielle, était invité sur le plateau de BFMTV, ce lundi 14 décembre.",
-"source": "BFMTV",
-"date": "2026-12-14T20:57:31+00:00",
-"added": "2026-12-14T23:27:40+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"matinales",
-"partis",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Fabien Roussel"
-},
-{
-"id": "da37f693b5b4b7a8",
-"title": "\"Nous condamnons l'antisémitisme, d'où qu'il vienne\", assure Fabien Roussel, candidat du Parti communiste français à la présidentielle",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-nous-condamnons-l-antisemitisme-d-ou-qu-il-vienne-assure-fabien-roussel-candidat-du-parti-communiste-francais-a-la-presidentielle_VN-202612140848.html",
-"summary": "Fabien Roussel, candidat du Parti communiste français à la présidentielle, était invité sur le plateau de BFMTV, ce lundi 14 décembre.",
-"source": "BFMTV",
-"date": "2026-12-14T20:53:07+00:00",
-"added": "2026-12-14T23:27:40+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"matinales",
-"partis",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Fabien Roussel"
 }
 ]
