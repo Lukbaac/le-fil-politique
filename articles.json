@@ -1,5 +1,535 @@
 [
 {
+"id": "2c44eafd8294d2ed",
+"title": "Repas de Noël : Quand les candidats de la présidentielle s’immiscent entre la dinde et la bûche",
+"link": "https://www.publicsenat.fr/actualites/politique/repas-de-noel-quand-les-candidats-de-la-presidentielle-simmiscent-entre-la-dinde-et-la-buche",
+"summary": "Cette année, les repas des fêtes risquent d’être mouvementés. En pleine campagne présidentielle, les candidats ont prévu de pimenter la dinde.",
+"source": "Public Sénat",
+"date": "2026-12-18T13:15:19+00:00",
+"added": "2026-12-18T13:25:43+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "a6fc065bd2420fc1",
+"title": "Présidentielle 2027 : que proposent les différents candidats sur la gestion de l’eau ?",
+"link": "https://www.lanouvellerepublique.fr/a-la-une/presidentielle-2027-que-proposent-les-differents-candidats-sur-la-gestion-de-l-eau-1797599710",
+"summary": "Il en a « marre des bobos qui racontent n’importe quoi » : Bruno Retailleau n’aime pas beaucoup les antibassines, et il l’avait fait savoir le 12 novembre 2026 sur Franceinfo , lui qui défend le stockage de l’eau.",
+"source": "La Nouvelle République",
+"date": "2026-12-18T13:15:01+00:00",
+"added": "2026-12-18T13:25:43+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "7c029aba35767e8d",
+"title": "\"Il y a un sujet de calendrier\", estime Daniel Fasquelle, trésorier de la campagne de Bruno Retailleau, après l'appel de Renaud Muselier au retrait des candidats crédités de moins de 5% dans les sondages",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-il-y-a-un-sujet-de-calendrier-estime-daniel-fasquelle-tresorier-de-la-campagne-de-bruno-retailleau-apres-l-appel-de-renaud-muselier-au-retrait-des-candidats-credites-de-moins-de-5-dans-les-sondages_VN-202612180480.html",
+"summary": "Le sénateur Renaud Muselier, ancien président de la région Provence-Alpes-Côte d'Azur et membre de Renaissance, demande aux prétendants crédités de moins de 5% d'intentions de vote dans les sondages de renoncer à l'Élysée, afin d'éviter un second tour entre Marine Le Pen et Jean-Luc Mélenchon.",
+"source": "BFMTV",
+"date": "2026-12-18T13:09:50+00:00",
+"added": "2026-12-18T13:25:43+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"parlement",
+"partis",
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Daniel Fasquelle"
+},
+{
+"id": "7527101cc8992cda",
+"title": "\"Si tu retires ta candidature, et que l'autre dévisse ensuite...\": qui à droite pourrait finir par abandonner et quand?",
+"link": "https://rmc.bfmtv.com/actualites/politique/si-tu-retires-ta-candidature-et-que-l-autre-devisse-ensuite-qui-a-droite-pourrait-finir-par-abandonner-et-quand_AV-202612180475.html",
+"summary": "L'ancien président de la région Provence-Alpes-Côte d’Azur Renaud Muselier, membre de Renaissance, lâche Gabriel Attal et l'appelle, ainsi que Bruno Retailleau, à se retirer de la course à la présidentielle.",
+"source": "RMC",
+"date": "2026-12-18T13:02:16+00:00",
+"added": "2026-12-18T13:25:43+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "4827f7a84350f501",
+"title": "« Le Rassemblement national a du mal à conserver son assise » : comment évolue l’image du parti à l’approche de la présidentielle ?",
+"link": "https://www.lemonde.fr/videos/video/2026/12/18/le-rassemblement-national-a-du-mal-a-conserver-son-assise-comment-evolue-l-image-du-parti-a-l-approche-de-la-presidentielle_6822827_1669088.html",
+"summary": "Si Marine Le Pen reste en tête des intentions de vote dans de nombreux sondages, le désaccord avec les idées de son parti, le Rassemblement national, progresse selon le baromètre annuel du cabinet d’études et de conseil Verian pour « Le Monde ».",
+"source": "Le Monde",
+"date": "2026-12-18T13:00:07+00:00",
+"added": "2026-12-18T13:25:43+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "568c1d7de68d68ba",
+"title": "Marine Le Pen et Jean-Luc Mélenchon s'y sont pressés: avec 2 millions d'électeurs, pourquoi les Outre-mer pourraient faire basculer la présidentielle",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/marine-le-pen-et-jean-luc-melenchon-s-y-sont-presses-avec-2-millions-d-electeur-pourquoi-les-outre-mers-pourraient-faire-basculer-la-presidentielle_AN-202612180470.html",
+"summary": "La représentante du Rassemblement national et le candidat de La France insoumise ont passé plusieurs jours dans les territoires ultramarins.",
+"source": "BFMTV",
+"date": "2026-12-18T12:57:10+00:00",
+"added": "2026-12-18T13:25:43+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "10e33930e0017625",
+"title": "«Ça le rend presque sympathique» : comment David Lisnard a transformé ses vieux tweets déterrés par le RN en argument de campagne",
+"link": "https://www.lefigaro.fr/elections/presidentielles/ca-le-rend-presque-sympathique-comment-david-lisnard-a-transforme-ses-vieux-tweets-deterres-par-le-rn-en-argument-de-campagne-20261218",
+"summary": "Refusant de supprimer des messages à l’humour jugé douteux ciblant Marine Le Pen, exhumés par les cadres RN, David Lisnard assume de se présenter face aux Français «tel qu’il est».",
+"source": "Le Figaro",
+"date": "2026-12-18T12:52:32+00:00",
+"added": "2026-12-18T13:25:43+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "b006ecc1154631f0",
+"title": "ONU : Raphaël Glucksmann défend l’idée d’un siège européen au conseil de sécurité",
+"link": "https://www.liberation.fr/international/onu-raphael-glucksmann-defend-lidee-dun-siege-europeen-au-conseil-de-securite-20261218_DEEZ4QNVF5A2TO6IZFGWPNW2TA/",
+"summary": "En plein blocage au sommet des Nations unies, qui ne parviennent pas à s’entendre sur le futur secrétaire général, le candidat du PS et de Place publique à la présidentielle réclame une réforme de l’institution.",
+"source": "Libération",
+"date": "2026-12-18T12:50:12+00:00",
+"added": "2026-12-18T13:25:43+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [
+"Réaction"
+],
+"speaker": "Raphaël Glucksmann"
+},
+{
+"id": "ec44ee9d7eaf4f99",
+"title": "Présidentielle 2027 : Vous ne pourrez plus déposer votre demande de procuration au dernier moment",
+"link": "https://www.20minutes.fr/politique/4270940-20261218-presidentielle-2027-pourrez-plus-deposer-demande-procuration-dernier-moment?at_medium=display&at_campaign=149",
+"summary": "Alors que les dates des deux tours de la présidentielle 2027 ne sont pas encore confirmées, un changement majeur a été mis en place concernant les électeurs.",
+"source": "20 Minutes",
+"date": "2026-12-18T12:42:36+00:00",
+"added": "2026-12-18T13:25:43+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "251a17ff2cd196ec",
+"title": "Présidentielle: Yaël Braun-Pivet \"favorable\" à \"voter la proportionnelle\" avant de dissoudre l'Assemblée nationale en 2027",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-2027-le-gouvernement-face-aux-dernieres-motions-de-censure-avant-l-adoption-definitives-des-textes_LN-202612180117.html",
+"summary": "Le budget de la Sécurité sociale et celui de l'État pour l'année 2027 seront définitivement adoptés si les ultimes motions de censure de ce vendredi sont rejetées.",
+"source": "BFMTV",
+"date": "2026-12-18T12:33:23+00:00",
+"added": "2026-12-18T13:25:43+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"parlement",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "107003c67459a3e4",
+"title": "Présidentielle 2027 : On vous explique le système de soins aux Pays-Bas dont veut s’inspirer Lisnard",
+"link": "https://www.20minutes.fr/politique/4270936-20261218-presidentielle-2027-explique-systeme-soins-pays-bas-dont-veut-inspirer-lisnard?at_medium=display&at_campaign=149",
+"summary": "Un panier de soin minimum, une mise en concurrence de la Sécurité sociale, une franchise annuelle obligatoire…",
+"source": "20 Minutes",
+"date": "2026-12-18T12:32:22+00:00",
+"added": "2026-12-18T13:25:43+00:00",
+"official": false,
+"also": [
+"CNews"
+],
+"base": [],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "ac082d4a7c194e77",
+"title": "« L’allergie au goût esthétique des autres se répand comme un virus sans remède chez les politiques et militants de tout poil »",
+"link": "https://www.lemonde.fr/idees/article/2026/12/18/l-allergie-au-gout-esthetique-des-autres-se-repand-comme-un-virus-sans-remede-chez-les-politiques-et-militants-de-tout-poil_6822824_3232.html",
+"summary": "Des artistes, des expositions, des associations sont ciblés par des élus de tous bords, officiellement pour des questions de budget.",
+"source": "Le Monde",
+"date": "2026-12-18T12:30:09+00:00",
+"added": "2026-12-18T13:25:43+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "8a170e8235670ac3",
+"title": "Le regain de diabolisation du RN confirmé dans cette nouvelle étude",
+"link": "https://www.huffingtonpost.fr/politique/article/les-limites-de-la-strategie-du-rassemblement-national-confirmees-dans-cette-nouvelle-etude-sur-sa-normalisation_375551.html",
+"summary": "À quelques mois de la présidentielle, ce n’est pas le cadeau que Marine Le Pen espérait voir sous le sapin.",
+"source": "Le HuffPost",
+"date": "2026-12-18T12:30:07+00:00",
+"added": "2026-12-18T13:25:43+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "2ed02324c1def1d9",
+"title": "Présidentielle à Haimps (Charente-Maritime) : comment votre commune a-t-elle voté en 2022 ?",
+"link": "https://www.sudouest.fr/charente-maritime/haimps/presidentielle-a-haimps-charente-maritime-comment-votre-commune-a-t-elle-vote-en-2022-31963567.php",
+"summary": "",
+"source": "Sud Ouest",
+"date": "2026-12-18T12:30:00+00:00",
+"added": "2026-12-18T13:25:43+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "224eabf33bbc3a01",
+"title": "Hamza la douane en stage à l’Elysée ? «Emmanuel Macron a détruit la fonction présidentielle», juge une auditrice",
+"link": "https://www.europe1.fr/societe/hamza-la-douane-en-stage-a-lelysee-emmanuel-macron-a-detruit-la-fonction-presidentielle-juge-une-auditrice-1261085",
+"summary": "La perspective d'un stage dans les cuisines de l'Élysée pour Hamza, surnommé « la douane », suscite de vives réactions.",
+"source": "Europe 1",
+"date": "2026-12-18T12:27:00+00:00",
+"added": "2026-12-18T13:25:43+00:00",
+"official": false,
+"also": [],
+"base": [
+"elysee"
+],
+"filtered": true,
+"topics": [
+"elysee",
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": ""
+},
+{
+"id": "79a62af650037296",
+"title": "Présidentielle 2027: Bernard Cazeneuve appelle à un \"large rassemblement\" derrière Raphaël Glucksmann qu'il espère \"voir gagner\"",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-bernard-cazeneuve-appelle-a-un-large-rassemblement-derriere-raphael-glucksmann-qu-il-espere-voir-gagner_AV-202612180432.html",
+"summary": "Lors d'une conférence de presse organisée ce vendredi à Paris, l'ancien Premier ministre socialiste Bernard Cazeneuve a annoncé soutenir le candidat social-démocrate Raphaël Glucksmann dans la course à l'Élysée.",
+"source": "BFMTV",
+"date": "2026-12-18T12:22:58+00:00",
+"added": "2026-12-18T13:25:43+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"gouvernement",
+"partis",
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Bernard Cazeneuve"
+},
+{
+"id": "f60b3a96dd813d02",
+"title": "« Moi, je soutiens Bruno Retailleau » : tranche David Lappartient au Département du Morbihan, tout en saluant David Lisnard pour la présidentielle 2027",
+"link": "https://www.letelegramme.fr/morbihan/moi-je-soutiens-bruno-retailleau-tranche-david-lappartient-au-departement-du-morbihan-tout-en-saluant-david-lisnard-pour-la-presidentielle-2027-7182520.php",
+"summary": "",
+"source": "Le Télégramme",
+"date": "2026-12-18T12:21:04+00:00",
+"added": "2026-12-18T13:25:43+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "David Lappartient"
+},
+{
+"id": "8e9d85c80af3c734",
+"title": "Budget 2027 : les experts du Haut Conseil valident la copie de Lecornu mais recensent 27 milliards de hausses d'impôts",
+"link": "https://www.lesechos.fr/economie-france/budget-fiscalite/budget-2027-les-experts-du-haut-conseil-valident-la-copie-de-lecornu-mais-recensent-27-milliards-de-hausses-dimpots-2268682",
+"summary": "",
+"source": "Les Echos",
+"date": "2026-12-18T12:08:12+00:00",
+"added": "2026-12-18T13:25:43+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "43049d8fa014a115",
+"title": "Hamza «la douane» en stage dans les cuisines de l’Élysée : «Ça me scandalise», lâche Frank Delvau",
+"link": "https://www.europe1.fr/societe/hamza-la-douane-en-stage-dans-les-cuisines-de-lelysee-ca-me-scandalise-lache-frank-delvau-1261079",
+"summary": "La perspective de voir Hamza «la douane» effectuer un stage dans les cuisines de l’Élysée suscite des réactions.",
+"source": "Europe 1",
+"date": "2026-12-18T12:08:00+00:00",
+"added": "2026-12-18T13:25:43+00:00",
+"official": false,
+"also": [],
+"base": [
+"elysee"
+],
+"filtered": true,
+"topics": [
+"elysee"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Frank Delvau"
+},
+{
+"id": "4567e213c67f3906",
+"title": "Nord Franche-Comté. Présidentielle 2027 : Bruno Retailleau de passage à Belfort le mardi 22 décembre",
+"link": "https://www.estrepublicain.fr/elections/2026/12/18/presidentielle-2027-bruno-retailleau-de-passage-a-belfort-le-mardi-22-decembre",
+"summary": "Le candidat Les Républicains (dont il est le président) à l’élection présidentielle, Bruno Retailleau, sera à Belfort le mardi 22 décembre pour une réunion publique de campagne.",
+"source": "L'Est Républicain",
+"date": "2026-12-18T12:02:01+00:00",
+"added": "2026-12-18T13:25:43+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "ef615cee4d306aa0",
+"title": "Présidentielle 2027 : Gabriel Attal affirme que Vladimir Poutine souhaite la victoire de Marine Le Pen",
+"link": "https://www.sudouest.fr/politique/gabriel-attal/presidentielle-2027-gabriel-attal-affirme-que-vladimir-poutine-souhaite-la-victoire-de-marine-le-pen-31966660.php",
+"summary": "",
+"source": "Sud Ouest",
+"date": "2026-12-18T11:59:21+00:00",
+"added": "2026-12-18T13:25:43+00:00",
+"official": false,
+"also": [
+"Le Parisien"
+],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": "Gabriel Attal"
+},
+{
+"id": "e4d0ab5b220d6d99",
+"title": "Sondage présidentielle 2027 : Jean-Luc Mélenchon jugé plus dangereux que Éric Zemmour et Marine Le Pen pour la démocratie",
+"link": "https://www.leparisien.fr/elections/presidentielle/sondage-presidentielle-2027-jean-luc-melenchon-juge-plus-dangereux-que-eric-zemmour-et-marine-le-pen-pour-la-democratie-18-12-2026-DH4VRMXSS5CSBM3DJ3CVFM2GB4.php",
+"summary": "",
+"source": "Le Parisien",
+"date": "2026-12-18T11:58:46+00:00",
+"added": "2026-12-18T13:25:43+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "39ccf0ae7018b2e6",
+"title": "Élèves exclus en marge du mouvement lycéen : \"Je n'ai décidé à titre personnel de rien du tout, je ne connais même pas leurs noms\", assure Édouard Geffray",
+"link": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-vendredi-18-decembre-2026_8304051.html#xtor=RSS-3-%5Bpolitique%5D",
+"summary": "Invité du \"7.40\" ce 18 décembre, le ministre de l'Éducation nationale revient notamment sur l'exclusion de 1 000 élèves de leur lycée, qui auraient participé aux violences en marge du mouvement lycéen.",
+"source": "franceinfo",
+"date": "2026-12-18T11:42:51+00:00",
+"added": "2026-12-18T13:25:43+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"gouvernement"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Édouard Geffray"
+},
+{
+"id": "6864090d20f40615",
+"title": "\"Hamza La Douane\" en stage à l’Élysée : \"C'est la récompense du buzz et de la délinquance au mépris du respect de la loi\", s'indigne Yaël Mellul",
+"link": "https://rmc.bfmtv.com/actualites/politique/video-hamza-la-douane-en-stage-a-l-elysee-c-est-la-recompense-du-buzz-et-de-la-delinquance-au-mepris-du-respect-de-la-loi-s-indigne-yael-mellul_VN-202612180433.html",
+"summary": "VIDÉO - « Hamza La Douane » en stage à l’Élysée : sympa ou scandaleux ? \"Ce qu'il se passe là est le symbole de la présidence du couple Macron...",
+"source": "RMC",
+"date": "2026-12-18T11:40:52+00:00",
+"added": "2026-12-18T13:25:43+00:00",
+"official": false,
+"also": [],
+"base": [
+"elysee"
+],
+"filtered": true,
+"topics": [
+"elysee"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "81b0ff837c3e59ae",
+"title": "De la marginalité aux portes du pouvoir, le lepénisme à la conquête du territoire",
+"link": "https://www.lemonde.fr/politique/article/2026/12/18/de-la-marginalite-aux-portes-du-pouvoir-le-lepenisme-a-la-conquete-du-territoire_6822816_823448.html",
+"summary": "Depuis la fondation du Front national en 1972 par Jean-Marie Le Pen, avec notamment l’ancien Waffen-SS Pierre Bousquet et le militant de l’Algérie française Roger Holeindre, le lepénisme s’est graduellement implanté en France.",
+"source": "Le Monde",
+"date": "2026-12-18T11:38:27+00:00",
+"added": "2026-12-18T13:25:43+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "f7bc8b15fef91449",
+"title": "Jeux, Goodies... : comment les candidats s'invitent à la table des fêtes",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-jeux-goodies-comment-les-candidats-s-invitent-a-la-table-des-fetes_VN-202612180427.html",
+"summary": "À l'approche des fêtes de fin d'année, plusieurs candidats à la présidentielle proposent des jeux, des livrets et des produits dérivés pour animer les repas de Noël et faire valoir leur campagne.",
+"source": "BFMTV",
+"date": "2026-12-18T11:30:50+00:00",
+"added": "2026-12-18T13:25:43+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "8edee089b7f98523",
 "title": "« Notre région est la moins endettée de France par habitant » : quand Wauquiez a envie de donner une leçon de gestion à la gauche",
 "link": "https://www.ledauphine.com/politique/2026/12/18/notre-region-est-la-moins-endettee-de-france-par-habitant-quand-wauquiez-a-envie-de-donner-une-lecon-de-gestion-a-la-gauche",
@@ -19,6 +549,29 @@
 ],
 "natures": [],
 "speaker": ""
+},
+{
+"id": "436fa6183123f34b",
+"title": "Présidentielle: \"le souhait\" de Poutine est que Le Pen soit élue, selon Attal",
+"link": "https://www.france24.com/fr/info-en-continu/20261218-pr%C3%A9sidentielle-le-souhait-de-poutine-est-que-le-pen-soit-%C3%A9lue-selon-attal",
+"summary": "",
+"source": "France 24",
+"date": "2026-12-18T11:21:48+00:00",
+"added": "2026-12-18T13:25:43+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Gabriel Attal"
 },
 {
 "id": "2f0eedced9963b5d",
@@ -130,7 +683,11 @@
 "date": "2026-12-18T11:05:18+00:00",
 "added": "2026-12-18T11:37:18+00:00",
 "official": false,
-"also": [],
+"also": [
+"Libération",
+"France 24",
+"TF1 Info"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -186,6 +743,24 @@
 "Citation"
 ],
 "speaker": "David Lisnard"
+},
+{
+"id": "b378538d1d18b719",
+"title": "Élection présidentielle 2027 : David Lisnard, vainqueur de la «campagne Tinder» ?",
+"link": "https://www.lefigaro.fr/elections/presidentielles/election-presidentielle-2027-david-lisnard-vainqueur-de-la-campagne-tinder-20261215",
+"summary": "ANALYSE - Les électeurs qui redoutent un duel Le Pen-Mélenchon au second tour se comportent comme s’ils faisaient défiler les candidatures sur une application de rencontres.",
+"source": "Le Figaro",
+"date": "2026-12-18T11:00:25+00:00",
+"added": "2026-12-18T13:25:43+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
 },
 {
 "id": "c34877ea7561e023",
@@ -337,6 +912,27 @@
 "speaker": "Laurent Nuñez"
 },
 {
+"id": "87b52ac2483f2254",
+"title": "Mobilisation du 19 décembre: Laurent Nuñez promet d'être \"intraitable\" face aux \"appels au désordre\"",
+"link": "https://www.bfmtv.com/politique/gouvernement/mobilisation-du-19-decembre-laurent-nunez-promet-d-etre-intraitable-face-aux-appels-au-desordre_AN-202612180389.html",
+"summary": "Le ministre de l’Intérieur Laurent Nuñez affirme que \"les centres-villes seront protégés\" le samedi 19 décembre, jour de mobilisation pour laquelle est prévu \"un gros dispositif de protection\".",
+"source": "BFMTV",
+"date": "2026-12-18T10:47:40+00:00",
+"added": "2026-12-18T13:25:43+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"gouvernement"
+],
+"natures": [
+"Citation",
+"Annonce"
+],
+"speaker": "Laurent Nuñez"
+},
+{
 "id": "66d1cbc0243df02d",
 "title": "Présidentielle 2027 : La France insoumise veut investir 2,3 milliards d'euros pour résoudre la crise de l'eau en Guadeloupe",
 "link": "https://www.franceinfo.fr/elections/presidentielle-2027-la-france-insoumise-veut-investir-2-3-milliards-d-euros-pour-resoudre-la-crise-de-l-eau-en-guadeloupe_8334723.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -393,7 +989,12 @@
 "BFMTV",
 "Sud Ouest",
 "CNews",
-"Le Télégramme"
+"Le Télégramme",
+"Le Monde",
+"franceinfo",
+"20 Minutes",
+"Le HuffPost",
+"Ouest-France"
 ],
 "base": [],
 "filtered": true,
@@ -479,7 +1080,9 @@
 "date": "2026-12-18T10:21:53+00:00",
 "added": "2026-12-18T11:37:18+00:00",
 "official": false,
-"also": [],
+"also": [
+"Nice-Matin"
+],
 "base": [
 "partis"
 ],
@@ -606,7 +1209,10 @@
 "date": "2026-12-18T09:53:00+00:00",
 "added": "2026-12-18T11:37:18+00:00",
 "official": false,
-"also": [],
+"also": [
+"Sud Ouest",
+"20 Minutes"
+],
 "base": [
 "elysee"
 ],
@@ -740,6 +1346,29 @@
 "speaker": ""
 },
 {
+"id": "612394483d0e793d",
+"title": "Présidentielle 2027 : Cazeneuve veut « aider » Glucksmann ; Attal assure que Poutine « souhaite » Le Pen",
+"link": "https://www.la-croix.com/politique/presidentielle-2027-jour-121-candidats-programmes-propositions-election-aujourdhui-20261218",
+"summary": "Gabriel Attal, en visite en Ukraine, a estimé que Vladimir Poutine souhaitait la victoire de Marine Le Pen à l’élection afin que Paris cesse de soutenir Kiev.",
+"source": "La Croix",
+"date": "2026-12-18T09:10:18+00:00",
+"added": "2026-12-18T13:25:43+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Gabriel Attal"
+},
+{
 "id": "15d720cf8c6dfa2f",
 "title": "présidentielle 2027 | « Les discours des ministres d’Emmanuel Macron, comme les lois proposées, ont fortement contribué au sentiment, dans l’électorat macroniste, que les analyses et propositions de Marine Le Pen étaient fondées » : notre journaliste Clément Guillou répond à vos questions sur l’image du parti",
 "link": "https://www.lemonde.fr/politique/live/2026/12/18/en-direct-presidentielle-2027-si-marine-le-pen-prend-le-pouvoir-elle-sera-celle-qui-distribue-les-postes_6822762_823448.html",
@@ -853,7 +1482,9 @@
 "date": "2026-12-18T08:56:35+00:00",
 "added": "2026-12-18T11:37:18+00:00",
 "official": false,
-"also": [],
+"also": [
+"France 24"
+],
 "base": [
 "presidentielle"
 ],
@@ -1128,7 +1759,9 @@
 "date": "2026-12-18T08:02:46+00:00",
 "added": "2026-12-18T11:37:18+00:00",
 "official": false,
-"also": [],
+"also": [
+"Sud Ouest"
+],
 "base": [
 "partis"
 ],
@@ -1170,7 +1803,9 @@
 "date": "2026-12-18T08:00:23+00:00",
 "added": "2026-12-18T11:37:18+00:00",
 "official": false,
-"also": [],
+"also": [
+"Le Parisien"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -1552,7 +2187,9 @@
 "date": "2026-12-18T06:50:52+00:00",
 "added": "2026-12-18T11:37:18+00:00",
 "official": false,
-"also": [],
+"also": [
+"Le Point"
+],
 "base": [
 "elysee"
 ],
@@ -1611,7 +2248,9 @@
 "date": "2026-12-18T06:34:56+00:00",
 "added": "2026-12-18T11:37:18+00:00",
 "official": false,
-"also": [],
+"also": [
+"Nice-Matin"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -1632,7 +2271,8 @@
 "official": false,
 "also": [
 "L'Opinion",
-"Le Parisien"
+"Le Parisien",
+"Ouest-France"
 ],
 "base": [],
 "filtered": true,
@@ -2235,7 +2875,9 @@
 "date": "2026-12-18T04:45:07+00:00",
 "added": "2026-12-18T11:37:18+00:00",
 "official": false,
-"also": [],
+"also": [
+"La Croix"
+],
 "base": [
 "partis"
 ],
@@ -2394,7 +3036,9 @@
 "date": "2026-12-17T21:39:17+00:00",
 "added": "2026-12-18T11:37:18+00:00",
 "official": false,
-"also": [],
+"also": [
+"Europe 1"
+],
 "base": [
 "parlement"
 ],
@@ -3909,6 +4553,26 @@
 "speaker": "Nouvelle Energie"
 },
 {
+"id": "c28b081fa435c4e1",
+"title": "Manifestations du 19 décembre : le ministère de l'Intérieur annonce un dispositif massif",
+"link": "https://fr.euronews.com/2026/12/17/manifestations-du-19-decembre-le-ministere-de-linterieur-annonce-un-dispositif-massif",
+"summary": "\"Il y a des menaces et elles sont prises très au sérieux\", assure Laurent Nuñez. Le ministère de l'Intérieur a annoncé jeudi 17 décembre que 70 000 policiers et gendarmes seraient mobilisés lors des manifestations contre la vie chère samedi 19 décembre, ainsi que dimanche.",
+"source": "Euronews",
+"date": "2026-12-17T16:41:34+00:00",
+"added": "2026-12-18T13:25:43+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"gouvernement"
+],
+"natures": [
+"Annonce"
+],
+"speaker": ""
+},
+{
 "id": "1614bbc5c3a17b74",
 "title": "Droits TV de la Ligue 1 : « Vous attribuez un marché d’1,5 milliard d’euros sans avoir de garanties de paiement ? », les sénateurs s’interrogent sur l’appel d’offres remporté BeIN Sports",
 "link": "https://www.publicsenat.fr/actualites/parlementaire/droits-tv-de-la-ligue-1-vous-attribuez-un-marche-d15-milliard-deuros-sans-avoir-de-garanties-de-paiement-les-senateurs-sinterrogent-sur-lappel-d",
@@ -4259,7 +4923,9 @@
 "date": "2026-12-17T15:28:54+00:00",
 "added": "2026-12-17T20:52:14+00:00",
 "official": false,
-"also": [],
+"also": [
+"Ouest-France"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -9368,7 +10034,9 @@
 "date": "2026-12-16T18:05:51+00:00",
 "added": "2026-12-18T11:37:18+00:00",
 "official": false,
-"also": [],
+"also": [
+"LCP"
+],
 "base": [
 "parlement"
 ],
@@ -11050,6 +11718,29 @@
 ],
 "natures": [],
 "speaker": ""
+},
+{
+"id": "7b99ad3b5a096bf1",
+"title": "Violences conjugales : la députée MoDem Sandrine Josso veut inscrire le « contrôle coercitif » dans le Code civil",
+"link": "https://www.leparisien.fr/societe/violences-conjugales-la-deputee-modem-sandrine-josso-veut-inscrire-le-controle-coercitif-dans-le-code-civil-16-12-2026-KAQIR3GKHZCG5L6VSCPVP7BKAE.php",
+"summary": "",
+"source": "Le Parisien",
+"date": "2026-12-16T14:51:05+00:00",
+"added": "2026-12-18T13:25:43+00:00",
+"official": false,
+"also": [],
+"base": [
+"parlement"
+],
+"filtered": true,
+"topics": [
+"parlement",
+"partis"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Dem Sandrine Josso"
 },
 {
 "id": "8fa87cff5f1fb1f6",
@@ -12847,6 +13538,26 @@
 "Citation"
 ],
 "speaker": "Laurence Fautra"
+},
+{
+"id": "d53b018567f94a7d",
+"title": "Tous les sondages de la présidentielle 2027",
+"link": "https://www.contexte.com/fr/article/pouvoirs/presidentielle-2027-tous-les-sondages-toutes-les-tendances-dans-le-pollotron_274352",
+"summary": "L’agrégateur de Contexte compile les sondages de tous les instituts, mis à jour en continu : intentions de vote et tendances au 1er tour par candidat et famille politique.",
+"source": "Contexte",
+"date": "2026-12-16T08:00:00+00:00",
+"added": "2026-12-18T13:25:43+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
 },
 {
 "id": "ee081bc72473aa7f",
@@ -16656,6 +17367,29 @@
 "speaker": ""
 },
 {
+"id": "1cdb3c7c563f19b5",
+"title": "Sondage présidentielle 2027 : la cote de popularité de David Lisnard progresse, celles d’Édouard Philippe et de Teddy Riner en chute libre",
+"link": "https://www.leparisien.fr/elections/presidentielle/sondage-presidentielle-2027-la-cote-de-popularite-de-david-lisnard-progresse-celles-dedouard-philippe-et-de-teddy-riner-en-chute-libre-15-12-2026-W6AGUVDHJFC27GI5TUX2PELE3Q.php",
+"summary": "",
+"source": "Le Parisien",
+"date": "2026-12-15T14:25:58+00:00",
+"added": "2026-12-18T13:25:43+00:00",
+"official": false,
+"also": [
+"Sud Ouest",
+"RTL"
+],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "d76982dca2476883",
 "title": "Dates de l’élection présidentielle : une majorité de candidats veut avancer le scrutin, mais pas LFI",
 "link": "https://www.lefigaro.fr/elections/presidentielles/dates-de-l-election-presidentielle-une-majorite-de-candidats-veut-avancer-le-scrutin-mais-pas-lfi-20261215",
@@ -16828,319 +17562,6 @@
 "presidentielle"
 ],
 "natures": [],
-"speaker": ""
-},
-{
-"id": "a3f00651e1630768",
-"title": "La présence du RN à l'hommage à Ginette Kolinka \"est un non-respect de la mémoire et de la dignité\", réagit le petit-fils des résistants Raymond et Lucie Aubrac",
-"link": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/la-presence-du-rn-a-l-hommage-a-ginette-kolinka-est-un-non-respect-a-la-memoire-et-a-la-dignite-reagit-le-petit-fils-des-resistants-raymond-et-lucie-aubrac_8330298.html#xtor=RSS-3-%5Bpolitique%5D",
-"summary": "Le parti d'extrême droite sera représenté lors de l'hommage national à Ginette Kolinka jeudi, malgré l'opposition de la famille.",
-"source": "franceinfo",
-"date": "2026-12-15T13:24:42+00:00",
-"added": "2026-12-16T01:33:29+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [
-"Citation",
-"Réaction"
-],
-"speaker": ""
-},
-{
-"id": "ff34fc1f74a116aa",
-"title": "Présidentielle 2027 : LFI n’a d’« injonction » à recevoir de personne sur l’antisémitisme, assure Clémence Guetté",
-"link": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-lfi-na-d-injonction-a-recevoir-de-personne-sur-lantisemitisme-assure-clemence-guette-15-12-2026-FNQZBPXWFRFBDORNSMU2VR3RLQ.php",
-"summary": "",
-"source": "Le Parisien",
-"date": "2026-12-15T13:23:59+00:00",
-"added": "2026-12-16T01:33:29+00:00",
-"official": false,
-"also": [
-"franceinfo",
-"Sud Ouest",
-"Franceinfo",
-"BFMTV"
-],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Clémence Guetté"
-},
-{
-"id": "d3dd989e2ae61aef",
-"title": "Présidentielle 2027 : « Pays réel » contre « pays légal », quand Lisnard reprend l’image favorite de l’extrême droite",
-"link": "https://www.20minutes.fr/politique/4270027-20261215-presidentielle-2027-pays-reel-contre-pays-legal-quand-lisnard-reprend-image-favorite-extreme-droite?at_medium=display&at_campaign=149",
-"summary": "En meeting à Lyon ce dimanche, David Lisnard a cité une des formules préférées de l’extrême droite en opposant le « pays réel » au « pays légal »",
-"source": "20 Minutes",
-"date": "2026-12-15T13:23:33+00:00",
-"added": "2026-12-16T01:33:29+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "85b3c67a7c756aad",
-"title": "Présidentielle 2027 : en mauvaise posture, Gabriel Attal veut \"tracer sa route\"",
-"link": "https://www.france24.com/fr/france/20261215-france-presidentielle-2027-mauvaise-posture-gabriel-attal-veut-tracer-route",
-"summary": "",
-"source": "France 24",
-"date": "2026-12-15T13:14:41+00:00",
-"added": "2026-12-16T01:33:29+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Gabriel Attal"
-},
-{
-"id": "f518d5e17ca1a184",
-"title": "Guerre en Ukraine : « Le temps presse », la ministre des Affaires étrangères philippine inquiète pour des compatriotes envoyés sur le front",
-"link": "https://www.leparisien.fr/international/ukraine/guerre-en-ukraine-le-temps-presse-la-ministre-des-affaires-etrangeres-philippine-inquiete-pour-des-compatriotes-envoyes-sur-le-front-15-12-2026-7LOKEOSSW5ERPNP4JDRHU6VQRM.php",
-"summary": "",
-"source": "Le Parisien",
-"date": "2026-12-15T12:50:39+00:00",
-"added": "2026-12-16T01:33:29+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"gouvernement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "448bac992ac1a218",
-"title": "Quatre motions de censure déposées contre le gouvernement après les nouveaux 49.3 sur les budgets de l'Etat et de la Sécurité sociale",
-"link": "https://www.franceinfo.fr/economie/budget/quatre-nouvelles-motions-de-censure-deposees-contre-le-gouvernement-sur-les-budgets-de-l-etat-et-de-la-securite-sociale_8330217.html#xtor=RSS-3-%5Bpolitique%5D",
-"summary": "En conséquence, la traditionnelle séance de questions au gouvernement est annulée, a appris franceinfo auprès de sources parlementaires et gouvernementales.",
-"source": "franceinfo",
-"date": "2026-12-15T12:39:28+00:00",
-"added": "2026-12-16T01:33:29+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"gouvernement",
-"parlement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "06453befdfd09811",
-"title": "Comment Le Pen et Mélenchon vont essayer de tuer Lisnard",
-"link": "https://www.lepoint.fr/politique/comment-le-pen-et-melenchon-vont-essayer-de-tuer-lisnard-SPXWPCQDAZFT7CY7WTECCOK2C4/",
-"summary": "",
-"source": "Le Point",
-"date": "2026-12-15T12:30:00+00:00",
-"added": "2026-12-16T01:33:29+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "c38b7534a6213232",
-"title": "Accusations d'antisémitisme contre Jean-Luc Mélenchon: \"Le sujet mérite une vraie clarification\" du leader des insoumis, estime Pierre Hurmic, ancien maire écologiste de Bordeaux",
-"link": "https://www.bfmtv.com/politique/la-france-insoumise/video-accusations-d-antisemitisme-contre-jean-luc-melenchon-le-sujet-merite-une-vraie-clarification-du-leader-des-insoumis-estime-pierre-hurmic-ancien-maire-ecologiste-de-bordeaux_VN-202612150478.html",
-"summary": "VIDÉO - Pierre Hurmic, ancien maire écologiste de Bordeaux, a annoncé dimanche quitter son parti après l'accord passé avec LFI pour la présidentielle et les législatives.",
-"source": "BFMTV",
-"date": "2026-12-15T12:29:59+00:00",
-"added": "2026-12-16T01:33:29+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Jean-Luc Mélenchon"
-},
-{
-"id": "de1f1300d5f30368",
-"title": "Présidentielle 2027 : David Lisnard dénonce une « inversion victimaire » après ses propos sur Quentin Deranque",
-"link": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-denonce-une-inversion-victimaire-apres-ses-propos-sur-quentin-deranque-15-12-2026-N7S6HYON2FBCVHP5PPL7PGD5WY.php",
-"summary": "",
-"source": "Le Parisien",
-"date": "2026-12-15T12:29:23+00:00",
-"added": "2026-12-16T01:33:29+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [
-"Citation",
-"Réaction"
-],
-"speaker": "David Lisnard"
-},
-{
-"id": "107f5f5a73e30381",
-"title": "Logement: le projet de loi destiné à relancer la construction et le marché locatif de retour ce mardi à l'Assemblée",
-"link": "https://lcp.fr/actualites/logement-le-projet-de-loi-destine-a-relancer-la-construction-et-le-marche-locatif-de",
-"summary": "Après l'échec de la procédure de conciliation entre députés et sénateurs début décembre, le projet de loi \"visant la relance et la décentralisation du logement\" est de retour, à partir de ce mardi 15 décembre après-midi, à l'Assemblée nationale.",
-"source": "LCP",
-"date": "2026-12-15T12:23:29+00:00",
-"added": "2026-12-16T01:33:29+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"parlement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "20c9f8dab5343b90",
-"title": "L’invocation incantatoire du «bon sens» est un poison lent pour la démocratie",
-"link": "https://www.liberation.fr/idees-et-debats/tribunes/linvocation-incantatoire-du-bon-sens-est-un-poison-lent-pour-la-democratie-20261215_UR3VA3A6JVAAVGLWCGWVN3JVAY/",
-"summary": "Pour l’écrivain et poète réunionnais Jean-Louis Robert, la rhétorique du «bon sens» chère à David Lisnard ne fait que recycler une matrice populiste éculée, héritée d’une lignée allant de Pierre Poujade à Marine Le Pen.",
-"source": "Libération",
-"date": "2026-12-15T12:18:06+00:00",
-"added": "2026-12-16T01:33:29+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "00940d5a429aa788",
-"title": "Marine Le Pen bientôt à Vannes, un agriculteur breton sur sept sous le seuil de pauvreté, prime de Noël : le point à la mi-journée",
-"link": "https://www.letelegramme.fr/bretagne/toutes-les-infos/marine-le-pen-bientot-a-vannes-un-agriculteur-breton-sur-sept-sous-le-seuil-de-pauvrete-prime-de-noel-le-point-a-la-mi-journee-7180515.php",
-"summary": "",
-"source": "Le Télégramme",
-"date": "2026-12-15T12:07:34+00:00",
-"added": "2026-12-16T04:00:07+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "6617293ea2b1b7f1",
-"title": "\"Il est radical\": en visite à La Réunion, Marine Le Pen s'en prend frontalement à David Lisnard",
-"link": "https://www.bfmtv.com/politique/video-il-est-radical-en-visite-a-la-reunion-marine-le-pen-s-en-prend-frontalement-a-david-lisnard_VN-202612150462.html",
-"summary": "VIDÉO - Marine Le Pen, candidate RN à l'élection présidentielle, est en déplacement ce mardi à La Réunion. Elle s'est exprimée depuis Saint-Denis et a notamment évoqué le projet présidentiel de David Lisnard, qu'elle juge \"radical\", estimant qu'il \"propose la liberté du renard dans le poulailler\".",
-"source": "BFMTV",
-"date": "2026-12-15T12:06:35+00:00",
-"added": "2026-12-16T01:33:29+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "953748550e495de8",
-"title": "Présidentielle 2027 : Bernard Arnault va-t-il soutenir David Lisnard ? Le candidat a été reçu en toute discrétion dans les bureaux de LVMH",
-"link": "https://www.midilibre.fr/2026/12/15/presidentielle-2027-bernard-arnault-va-t-il-soutenir-david-lisnard-le-candidat-a-ete-recu-en-toute-discretion-dans-les-bureaux-de-lvmh-13704501.php",
-"summary": "Le maire de Cannes et candidat à l’élection présidentielle de 2027 s’est secrètement entretenu avec Bernard Arnault le 2 décembre dernier dans les bureaux parisiens de LVMH, apprend-on ce 15 décembre.",
-"source": "Midi Libre",
-"date": "2026-12-15T12:01:00+00:00",
-"added": "2026-12-16T01:33:29+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "f9bdd2e60751c0f1",
-"title": "Budget 2027 : accusé de « matraquage fiscal », Sébastien Lecornu renvoie sèchement les sénateurs à leurs responsabilités",
-"link": "https://www.lesechos.fr/economie-france/budget-fiscalite/budget-2027-accuse-de-matraquage-fiscal-sebastien-lecornu-renvoie-sechement-les-senateurs-a-leurs-responsabilites-2267962",
-"summary": "",
-"source": "Les Echos",
-"date": "2026-12-15T11:48:32+00:00",
-"added": "2026-12-16T01:33:29+00:00",
-"official": false,
-"also": [],
-"base": [
-"parlement"
-],
-"filtered": true,
-"topics": [
-"elysee",
-"parlement"
-],
-"natures": [
-"Réaction"
-],
 "speaker": ""
 }
 ]
