@@ -1,5 +1,101 @@
 [
 {
+"id": "127def3fa40c32c4",
+"title": "Rythmes scolaires à Paris : les conseils d’école appelés à voter au début de 2027 sur la semaine de quatre ou cinq jours",
+"link": "https://www.lemonde.fr/societe/article/2026/12/19/rythmes-scolaires-a-paris-les-conseils-d-ecole-appeles-a-voter-au-debut-de-2027-sur-la-semaine-de-quatre-ou-cinq-jours_6823419_3224.html",
+"summary": "Cette réforme, qui doit avoir lieu à la rentrée de 2027, fait suite aux recommandations de la convention citoyenne sur la protection et les temps de l’enfant, mise en place par Emmanuel Grégoire, maire (Parti socialiste) de Paris.",
+"source": "Le Monde",
+"date": "2026-12-19T12:42:29+00:00",
+"added": "2026-12-19T12:48:12+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "1246f95bac489be8",
+"title": "Présidentielle 2027 : «David Lisnard est le candidat d'une partie de ceux qu'on n'écoute pas», estime Michel Onfray",
+"link": "https://www.cnews.fr/videos/france/2026-12-19/presidentielle-2027-david-lisnard-est-le-candidat-dune-partie-de-ceux-quon",
+"summary": "«David Lisnard est le candidat d'une partie de ceux qu'on n'écoute pas : les commerçants, ceux qui souffrent des impôts, de la bureaucratie, ceux qui vivent du travail», a décrypté le philosophe et essayiste Michel Onfray, ce samedi sur CNEWS.",
+"source": "CNews",
+"date": "2026-12-19T12:18:50+00:00",
+"added": "2026-12-19T12:48:12+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Michel Onfray"
+},
+{
+"id": "8db5427bb15a54e2",
+"title": "Proportionnelle par scrutin régional, saut fédéral européen… Raphaël Glucksmann détaille son projet institutionnel au «Grand Continent»",
+"link": "https://www.liberation.fr/politique/proportionnelle-par-scrutin-regional-saut-federal-europeen-raphael-glucksmann-detaille-son-projet-institutionnel-au-grand-continent-20261219_Q7JUY3H4MNDOHF47PQOECBWFIQ/",
+"summary": "Dans un copieux entretien accordé à la revue européenne de géopolitique vendredi 18 décembre, le candidat qui promet d’être «un président démocrate» déroule ses raisonnements sur les chantiers institutionnels français et européens qu’il ambitionne de mener s’il était élu.",
+"source": "Libération",
+"date": "2026-12-19T12:07:00+00:00",
+"added": "2026-12-19T12:48:12+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "97ed5809258fa271",
+"title": "Budget 2027 : des économies sur les politiques de l’emploi et une taxation plus forte des indemnités",
+"link": "https://www.lemonde.fr/politique/article/2026/12/19/budget-2027-des-economies-sur-les-politiques-de-l-emploi-et-une-taxation-plus-forte-des-indemnites_6823415_823448.html",
+"summary": "Les budgets de l’Etat et de la Sécurité sociale, qui ont été définitivement adoptés vendredi 18 décembre, prévoient une réduction importante des effectifs au ministère du travail mais aussi à France Travail.",
+"source": "Le Monde",
+"date": "2026-12-19T11:30:10+00:00",
+"added": "2026-12-19T12:48:12+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"gouvernement"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "3dd91017e3f1935e",
+"title": "MARINE LE PEN Colmar",
+"link": "https://www.valeursactuelles.com/politique/marine-le-pen-colmar",
+"summary": "Hallelujah de Leonard Cohen retentit sous la voûte de métal et de bois du parc des expositions de Colmar. Et voilà Le Chasseur de Michel Delpech, puis Les Corons de Pierre Bachelet…",
+"source": "Valeurs actuelles",
+"date": "2026-12-19T11:10:00+00:00",
+"added": "2026-12-19T12:48:12+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "edad6d3593dcb44e",
 "title": "\"On en a marre de Noël\": un maire RN dans la Sarthe écrit au ministère de l'Éducation pour signaler une chanson d'Aldebert enseignée en maternelle",
 "link": "https://www.bfmtv.com/politique/front-national/on-en-a-marre-de-noel-un-maire-rn-dans-la-sarthe-ecrit-au-ministere-de-l-education-pour-signaler-une-chanson-d-aldebert-enseignee-en-maternelle_AD-202612190189.html",
@@ -225,7 +321,9 @@
 "date": "2026-12-19T08:07:48+00:00",
 "added": "2026-12-19T10:59:49+00:00",
 "official": false,
-"also": [],
+"also": [
+"Le HuffPost"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -586,7 +684,8 @@
 "franceinfo",
 "BFMTV",
 "20 Minutes",
-"Nice-Matin"
+"Nice-Matin",
+"La Voix du Nord"
 ],
 "base": [],
 "filtered": true,
@@ -1912,7 +2011,8 @@
 "added": "2026-12-18T20:54:09+00:00",
 "official": false,
 "also": [
-"Le Monde"
+"Le Monde",
+"Le Parisien"
 ],
 "base": [
 "partis"
@@ -2612,6 +2712,26 @@
 "filtered": true,
 "topics": [
 "partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "73a177945e6b47d8",
+"title": "Philippines : le Sénat vote en faveur de l'inéligibilité de Sara Duterte, qui accepte sa destitution",
+"link": "https://www.france24.com/fr/vid%C3%A9o/20261218-philippines-le-s%C3%A9nat-vote-en-faveur-de-l-in%C3%A9ligibilit%C3%A9-de-sara-duterte-qui-accepte-sa-destitution",
+"summary": "",
+"source": "France 24",
+"date": "2026-12-18T15:13:49+00:00",
+"added": "2026-12-19T12:48:12+00:00",
+"official": false,
+"also": [],
+"base": [
+"parlement"
+],
+"filtered": true,
+"topics": [
+"parlement"
 ],
 "natures": [],
 "speaker": ""
@@ -6271,6 +6391,29 @@
 "speaker": ""
 },
 {
+"id": "eb2f1dd4143de986",
+"title": "Jean-Luc Mélenchon, \"élu\" Premier ministre en juin ?",
+"link": "https://www.tf1info.fr/actualite/jean-luc-melenchon-troisieme-candidat-insoumis-au-premier-tour-de-l-election-presidentielle-2022-premier-ministre-en-juin-apres-les-legislatives-12940/",
+"summary": "Le chef de file des Insoumis déclare qu'en cas de triangulaire avec le RN, la gauche se désistera dans la circonscription concernée si elle est arrivée à la troisième place au premier tour ce dimanche.",
+"source": "TF1 Info",
+"date": "2026-12-18T01:31:13+00:00",
+"added": "2026-12-19T12:48:12+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"elysee",
+"gouvernement",
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "aec2a7bc165fd69e",
 "title": "Élection présidentielle 2027 : la course aux candidatures bat son plein",
 "link": "https://www.tf1info.fr/actualite/election-presidentielle-2027-candidats-qui-succedera-a-emmanuel-macron-14524/",
@@ -7218,6 +7361,24 @@
 "topics": [
 "partis",
 "presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "94d8e7ad3f714bce",
+"title": "«Il faut être droit dans ses valeurs» : le président PS du Centre-Val de Loire suspend ses liens avec la Saxe-Anhalt, passée à l’extrême droite",
+"link": "https://www.liberation.fr/politique/il-faut-etre-droit-dans-ses-valeurs-le-president-ps-du-centre-val-de-loire-suspend-ses-liens-avec-la-saxe-anhalt-passee-a-lextreme-droite-20261217_HBCZCYZQKZD5LHK3UI35R47P74/",
+"summary": "La prise de pouvoir de l’AfD dans ce Land allemand, le 8 décembre, a poussé vendredi le dirigeant de la région, François Bonneau, à mettre en sommeil l’accord qui lie les deux localités depuis 2004.",
+"source": "Libération",
+"date": "2026-12-17T18:08:21+00:00",
+"added": "2026-12-19T12:48:12+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis"
 ],
 "natures": [],
 "speaker": ""
@@ -8343,6 +8504,26 @@
 "topics": [
 "elysee",
 "partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "01c0bfb8add657e5",
+"title": "Pour la rapporteure du budget au Sénat, le déficit de 5 % prévu en 2027 est «de l'affichage»",
+"link": "https://www.lefigaro.fr/flash-eco/pour-la-rapporteure-du-budget-au-senat-le-deficit-de-5-prevu-en-2027-est-de-l-affichage-20261217",
+"summary": "Pour sauvegarder un article vous devez être connecté, vous pourrez ainsi les consulter sur tous vos appareils.",
+"source": "Le Figaro",
+"date": "2026-12-17T15:12:32+00:00",
+"added": "2026-12-19T12:48:12+00:00",
+"official": false,
+"also": [],
+"base": [
+"parlement"
+],
+"filtered": true,
+"topics": [
+"parlement"
 ],
 "natures": [],
 "speaker": ""
@@ -15724,432 +15905,6 @@
 "official": false,
 "also": [],
 "base": [],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "53c728ea49ca4d6e",
-"title": "Manuel Valls : \"J'aime la clarté de Raphaël Glucksmann vis-à-vis de LFI\" - Mardi politique",
-"link": "https://www.france24.com/fr/%C3%A9missions/mardi-politique/20261216-manuel-valls-j-aime-la-clart%C3%A9-de-rapha%C3%ABl-glucksmann-vis-%C3%A0-vis-de-lfi",
-"summary": "",
-"source": "France 24",
-"date": "2026-12-16T12:45:35+00:00",
-"added": "2026-12-16T16:19:04+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Manuel Valls"
-},
-{
-"id": "4e584a19bdf1c6fb",
-"title": "présidentielle 2027 | « Nous ne participerons pas plus longtemps à cette mascarade budgétaire » : les sénateurs LR quittent la séance de questions au gouvernement",
-"link": "https://www.lemonde.fr/politique/live/2026/12/16/en-direct-presidentielle-2027-le-budget-de-la-secu-definitivement-adopte-par-l-assemblee-apres-le-rejet-de-deux-motions-de-censure_6821351_823448.html",
-"summary": "S’adressant au premier ministre, le sénateur Mathieu Darnaud (Les Républicains) déclare qu’il ne s’« épancher[a] pas plus longtemps sur le contenu de ce 49.3 tant il dit tout sur l’écart qu’il y a entre ce que nous avions proposé et ce que vous avez acté ».",
-"source": "Le Monde",
-"date": "2026-12-16T12:37:00+00:00",
-"added": "2026-12-16T16:19:04+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"gouvernement",
-"parlement",
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "77b8f3f43abd5e00",
-"title": "\"La dynamique [à gauche] est du côté de Raphaël Glucksmann\", martèle Guillaume Garot, député PS de Mayenne",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-la-dynamique-a-gauche-est-du-cote-de-raphael-glucksmann-martele-guillaume-garot-depute-ps-de-mayenne_VN-202612160445.html",
-"summary": "Raphaël Glucksmann est crédité de 12% des intentions de vote au premier tour dans un sondage Opinionway pour CNEWS réalisé du 14 au 15 décembre.",
-"source": "BFMTV",
-"date": "2026-12-16T12:09:57+00:00",
-"added": "2026-12-16T16:19:04+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"parlement",
-"partis",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Guillaume Garot"
-},
-{
-"id": "4c97d78c6fd8ea48",
-"title": "🔴 En direct - Budget 2027 : le texte adopté en nouvelle lecture à l'Assemblée nationale",
-"link": "https://www.europe1.fr/politique/en-direct-budget-2027-le-texte-adopte-en-nouvelle-lecture-a-lassemblee-nationale-1259426",
-"summary": "Une majorité de sénateurs ont quitté l'hémicycle au coeur de la séance hebdomadaire de questions au gouvernement, pour manifester leur hostilité aux arbitrages du Premier ministre Sébastien Lecornu sur le budget, notamment l'effort demandé au collectivités locales, a constaté un journaliste de l'AFP.",
-"source": "Europe 1",
-"date": "2026-12-16T12:02:00+00:00",
-"added": "2026-12-16T16:19:04+00:00",
-"official": false,
-"also": [
-"Ouest-France"
-],
-"base": [
-"parlement"
-],
-"filtered": true,
-"topics": [
-"elysee",
-"gouvernement",
-"parlement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "812b66d7d5f30973",
-"title": "David Lisnard sacré roi de l’humour politique, huit autres primés",
-"link": "https://www.20minutes.fr/politique/4270430-20261216-presidentielle-2027-phrase-vaut-david-lisnard-grand-prix-humour-politique",
-"summary": "«Ne perdez plus de temps à essayer de me convaincre ; je vais voter pour moi. » Cette boutade de David Lisnard, maire de Cannes (Alpes-Maritimes) et candidat de la droite libérale à la présidentielle 2027, lui vaut le Grand Prix 2026 du Press Club « Humour et Politique », décerné mardi.",
-"source": "20 Minutes",
-"date": "2026-12-16T11:47:00+00:00",
-"added": "2026-12-16T16:19:04+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "9ebd8dc4adc2b5fb",
-"title": "Budget 2027 : \"Il y a eu des discussions, mais pas de négociations avec le RN\", affirme Laurent Panifous, ministre des Relations avec le Parlement",
-"link": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-mercredi-16-decembre-2026_8300505.html#xtor=RSS-3-%5Bpolitique%5D",
-"summary": "Alors que le budget pourrait être adopté sans censure, avec l'appui du Rassemblement national, le ministre Laurent Panifous l'assure, dans le \"7.40\" du mercredi 16 décembre : \"Il n'y a pas eu de négociations\" avec le parti de Marine Le Pen.",
-"source": "franceinfo",
-"date": "2026-12-16T11:40:42+00:00",
-"added": "2026-12-16T16:19:04+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"gouvernement",
-"parlement",
-"partis"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Laurent Panifous"
-},
-{
-"id": "58726af4273fdd9b",
-"title": "Bruno Retailleau : “Je veux supprimer 400 000 postes dans la fonction publique, sans aucun licenciement”",
-"link": "https://acteurspublics.fr/articles/bruno-retailleau-je-veux-supprimer-400-000-postes-dans-la-fonction-publique-sans-aucun-licenciement/",
-"summary": "Quel regard général portez-vous sur la fonction publique et sur son évolution ? Je commencerais par dire que la fonction publique, pour moi, n’est pas une idée théorique.",
-"source": "Acteurs Publics",
-"date": "2026-12-16T11:38:35+00:00",
-"added": "2026-12-16T17:37:13+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Bruno Retailleau"
-},
-{
-"id": "a9808900665af7ec",
-"title": "Volodymyr Zelensky accueilli par Emmanuel Macron à l'Élysée pour une réunion sur un projet d'intercepteur de missiles balistiques",
-"link": "https://www.bfmtv.com/international/europe/ukraine/video-volodymyr-zelensky-accueilli-par-emmanuel-macron-a-l-elysee-pour-une-reunion-sur-un-projet-d-intercepteur-de-missiles-balistiques_VN-202612160421.html",
-"summary": "VIDÉO - Le président ukrainien, Volodymyr Zelensky, arrive à l'Élysée pour une réunion sur un projet d'intercepteur de missiles balistiques avec les Européens, en pleine intensification des frappes russes sur son pays.",
-"source": "BFMTV",
-"date": "2026-12-16T11:38:14+00:00",
-"added": "2026-12-16T16:19:04+00:00",
-"official": false,
-"also": [],
-"base": [
-"elysee"
-],
-"filtered": true,
-"topics": [
-"elysee"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "bcde714ab79c30de",
-"title": "Budget 2027: quatre motions de censure rejetées, deux nouveaux 49.3 attendus ce soir à l'Assemblée",
-"link": "https://lcp.fr/actualites/budget-2027-quatre-motions-de-censure-rejetees-deux-nouveaux-493-attendus-ce-soir-a-l",
-"summary": "L'Assemblée nationale a rejeté, ce mercredi 16 décembre, les quatre motions de censure défendues par la gauche, deux contre le budget de la Sécurité sociale, et deux contre le budget de l'Etat.",
-"source": "LCP",
-"date": "2026-12-16T11:32:40+00:00",
-"added": "2026-12-16T16:19:04+00:00",
-"official": false,
-"also": [
-"L'Express"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"parlement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "864eeaff5d0cb8a6",
-"title": "Présidentielle 2027 : Raphaël Glucksmann en hausse dans les sondages après son premier grand meeting de campagne à La Villette",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-raphael-glucksmann-en-hausse-dans-les-sondages-apres-son-premier-grand-meeting-de-campagne-a-la-villette_VN-202612160417.html",
-"summary": "Raphaël Glucksmann est crédité de 12% des intentions de vote au premier tour dans un sondage Opinionway pour CNEWS réalisé du 14 au 15 décembre.",
-"source": "BFMTV",
-"date": "2026-12-16T11:30:32+00:00",
-"added": "2026-12-16T16:19:04+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [
-"Discours"
-],
-"speaker": ""
-},
-{
-"id": "c1b50dbf67bf48ee",
-"title": "\"Se soigner deviendra un luxe\": le député PCF Édouard Bénard défend la nouvelle motion de censure des Insoumis, écologistes et communistes sur le budget",
-"link": "https://www.bfmtv.com/politique/parlement/video-se-soigner-deviendra-un-luxe-le-depute-pcf-edouard-benard-defend-la-nouvelle-motion-de-censure-des-insoumis-ecologistes-et-communistes-sur-le-budget_VN-202612160412.html",
-"summary": "Le député PCF Édouard Bénard présente la première motion de censure de la journée, sur quatre au total, déposée par LFI, les Écologistes et les communistes contre le gouvernement Lecornu, mercredi 16 décembre à l'Assemblée.",
-"source": "BFMTV",
-"date": "2026-12-16T11:25:24+00:00",
-"added": "2026-12-16T16:19:04+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"gouvernement",
-"parlement",
-"partis"
-],
-"natures": [
-"Citation",
-"Réaction"
-],
-"speaker": "Édouard Bénard"
-},
-{
-"id": "2e4aad2b44c468bb",
-"title": "Présidentielle 2027 : vers un avancement des dates du scrutin aux 11 et 25 avril ? Le ministre de l'Intérieur tranchera avant Noël",
-"link": "https://www.europe1.fr/politique/presidentielle-2027-vers-un-avancement-des-dates-du-scrutin-aux-11-et-25-avril-le-ministre-de-linterieur-tranchera-avant-noel-1259396",
-"summary": "Après avoir consulté ce mardi les représentants des principales formations politiques, Laurent Nuñez a promis une décision dans les prochains jours.",
-"source": "Europe 1",
-"date": "2026-12-16T11:25:00+00:00",
-"added": "2026-12-16T19:13:15+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"gouvernement",
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "e981cec3222c76f4",
-"title": "Discret depuis plusieurs semaines, Teddy Riner était à Toulouse ce mercredi pour défendre l'industrie française",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-discret-depuis-plusieurs-semaines-teddy-riner-etait-a-toulouse-ce-mercredi-pour-defendre-l-industrie-francaise_VN-202612160408.html",
-"summary": "Candidat à l'élection présidentielle, Teddy Riner a publié un communiqué ce mardi pour rappeler son engagement dans sa campagne, malgré de nombreuses déconvenues.",
-"source": "BFMTV",
-"date": "2026-12-16T11:23:20+00:00",
-"added": "2026-12-16T16:19:04+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "cc10b1fb6c495ee7",
-"title": "Constitution : Gérard Larcher «voit un chemin» sur la Corse, moins sur la règle d'or",
-"link": "https://www.europe1.fr/politique/constitution-gerard-larcher-voit-un-chemin-sur-la-corse-moins-sur-la-regle-dor-1259399",
-"summary": "Invité de France Inter ce mercredi 16 décembre, le président du Sénat, Gérard Larcher, s'est dit ouvert à une révision de la Constitution d'ici à la fin du quinquennat sur le dossier corse.",
-"source": "Europe 1",
-"date": "2026-12-16T11:22:24+00:00",
-"added": "2026-12-16T16:19:04+00:00",
-"official": false,
-"also": [
-"Le Figaro",
-"La Tribune"
-],
-"base": [
-"parlement"
-],
-"filtered": true,
-"topics": [
-"matinales",
-"parlement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "0026508b93dca06f",
-"title": "Marine Le Pen chahutée lors d'un hommage à l'abolition de l'esclavage à La Réunion",
-"link": "https://www.tf1info.fr/politique/elections/presidentielle/marine-le-pen-bousculee-par-une-quarantaine-d-opposants-lors-d-un-hommage-a-l-abolition-de-l-esclavage-a-la-reunion-2482962.html",
-"summary": "Au dernier jour de son déplacement à La Réunion, mercredi 16 décembre, Marine Le Pen s'est rendue devant le Kalou Pilon, un monument de granit érigé par l'association Ankraké en mémoire de l'abolition de l'esclavage, à La Réunion.",
-"source": "TF1 Info",
-"date": "2026-12-16T11:19:06+00:00",
-"added": "2026-12-16T16:19:04+00:00",
-"official": false,
-"also": [
-"Le Figaro",
-"Sud Ouest",
-"BFMTV"
-],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "616760edf8a82417",
-"title": "Sondage présidentielle 2027 : «Pour la première fois, les plus de 65 ans votent Lisnard et non plus Le Pen», souligne Yoann Usaï",
-"link": "https://www.europe1.fr/politique/sondage-presidentielle-2027-pour-la-premiere-fois-les-plus-de-65-ans-votent-lisnard-et-non-plus-le-pen-souligne-yoann-usai-1259339",
-"summary": "Dans « L'Heure des Pros », ce mercredi 16 décembre, le journaliste politique et éditorialiste Yoann Usaï s'est dit surpris par l'évolution du vote des retraités, « qui semble plutôt basculer dans le camp de David Lisnard », selon un sondage OpinionWay pour CNews.",
-"source": "Europe 1",
-"date": "2026-12-16T11:16:00+00:00",
-"added": "2026-12-16T16:19:04+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "e3fffeef1dea1b71",
-"title": "Explosion d'une usine d'armement en Serbie : le groupe d'amitié France-Balkans occidentaux exprime sa solidarité",
-"link": "https://www.senat.fr//salle-de-presse/communiques-de-presse/presse/16-12-2026/explosion-dune-usine-darmement-en-serbie-le-ga-france-balkans-occidentaux-exprime-sa-solidarite.html",
-"summary": "Le 12 décembre dernier, une explosion survenue dans une usine d’armement à Baric, en Serbie, a fait à ce jour 14 victimes et environ 1 800 blessés.",
-"source": "Sénat – Communiqués",
-"date": "2026-12-16T11:08:38+00:00",
-"added": "2026-12-16T16:19:04+00:00",
-"official": true,
-"also": [],
-"base": [
-"parlement"
-],
-"filtered": false,
-"topics": [
-"parlement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "db24ab5adcc1261c",
-"title": "«Nous ne devons pas être intimidés par sa brutalité» : Raphaël Glucksmann acte encore un peu plus la rupture avec Jean-Luc Mélenchon",
-"link": "https://www.cnews.fr/france/2026-12-16/nous-ne-devons-pas-etre-intimides-par-sa-brutalite-raphael-glucksmann-acte-encore",
-"summary": "Le candidat de Place publique et du Parti socialiste a pris une nouvelle fois ses distances avec le leader insoumis et ses méthodes, qu’il juge empreintes d'agressivité.",
-"source": "CNews",
-"date": "2026-12-16T11:08:15+00:00",
-"added": "2026-12-16T16:19:04+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "0ea6157e5cd40938",
-"title": "«On est une terre de mixité»: Marine Le Pen chahutée pour son dernier jour à La Réunion",
-"link": "https://www.rfi.fr/fr/france/20261216-on-est-une-terre-de-mixit%C3%A9-marine-le-pen-chahut%C3%A9e-pour-son-dernier-jour-%C3%A0-la-r%C3%A9union",
-"summary": "",
-"source": "RFI",
-"date": "2026-12-16T11:04:31+00:00",
-"added": "2026-12-16T16:19:04+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "d4a79d4ef8633bc7",
-"title": "Derrière l’improbable rapprochement Abdelmadjid Tebboune-Marine Le Pen, le recteur de la Grande Mosquée de Paris",
-"link": "https://www.marianne.net/monde/afrique/derriere-l-improbable-rapprochement-abdelmadjid-tebboune-marine-le-pen-le-recteur-de-la-grande-mosquee-de-paris",
-"summary": "Derrière le changement de ton de Marine Le Pen sur l’Algérie, une rencontre discrète avec le recteur de la Grande Mosquée de Paris.",
-"source": "Marianne",
-"date": "2026-12-16T11:00:04+00:00",
-"added": "2026-12-16T16:19:04+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
 "filtered": true,
 "topics": [
 "partis"
