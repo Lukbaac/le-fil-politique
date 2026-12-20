@@ -1,5 +1,712 @@
 [
 {
+"id": "a7f3bb04790d8b0b",
+"title": "Deux jeunes, dont un mineur, mis en examen pour un projet d'attentat déjoué visant \"des personnalités de LFI et de tout autre bord politique\", annonce Laurent Nuñez",
+"link": "https://www.franceinfo.fr/faits-divers/terrorisme/deux-jeunes-hommes-mis-en-examen-pour-un-projet-d-attentat-dejoue-visant-des-personnalites-de-lfi-et-de-tout-autre-bord-politique-annonce-laurent-nunez-dans-franc-jeu_8337534.html#xtor=RSS-3-%5Bpolitique%5D",
+"summary": "\"Pour l'un d’entre eux, il y a des références à l’ultradroite, voire au nazisme\", a précisé le ministre de l'Intérieur.",
+"source": "franceinfo",
+"date": "2026-12-20T12:42:00+00:00",
+"added": "2026-12-20T12:53:51+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"gouvernement",
+"partis"
+],
+"natures": [
+"Citation",
+"Annonce"
+],
+"speaker": "Laurent Nuñez"
+},
+{
+"id": "79ac690b5de01120",
+"title": "Un mineur de 17 ans et un majeur de 18 ans mis en examen après un projet d'attentat terroriste déjoué, le siège de La France insoumise parmi leurs cibles",
+"link": "https://www.bfmtv.com/police-justice/un-mineur-de-17-ans-et-un-majeur-de-18-ans-mis-en-examen-apres-un-projet-d-attentat-terroriste-dejoue-le-siege-de-la-france-insoumise-parmi-leurs-cibles_AN-202612200216.html",
+"summary": "Un mineur de 17 ans et un majeur de 18 ans ont été mis en examen après un projet d'attentat terroriste déjoué visant notamment le siège de La France insoumise, a appris BFMTV auprès d'une source judiciaire, confirmant des informations du Monde.",
+"source": "BFMTV",
+"date": "2026-12-20T12:41:34+00:00",
+"added": "2026-12-20T12:53:51+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "d44fffaca15060a8",
+"title": "Deux jeunes hommes mis en examen pour un projet d’attentat qui visait notamment La France insoumise",
+"link": "https://www.liberation.fr/societe/police-justice/deux-jeunes-hommes-mis-en-examen-pour-un-projet-dattentat-qui-visait-notamment-la-france-insoumise-20261220_EVY7G26E3FA3FJN6VFPDK552SE/",
+"summary": "",
+"source": "Libération",
+"date": "2026-12-20T12:40:47+00:00",
+"added": "2026-12-20T12:53:51+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "f71d9461197e6666",
+"title": "Deux adolescents soupçonnés d’avoir préparé un attentat terroriste contre plusieurs cibles dont des élus de La France insoumise",
+"link": "https://www.leparisien.fr/faits-divers/deux-adolescents-soupconnes-davoir-prepare-un-attentat-terroriste-contre-plusieurs-cibles-dont-des-elus-de-la-france-insoumise-20-12-2026-7EXYQMNRY5FGBJBQ443ZFOYX5I.php",
+"summary": "",
+"source": "Le Parisien",
+"date": "2026-12-20T12:34:25+00:00",
+"added": "2026-12-20T12:53:51+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "4f5843d5209f1828",
+"title": "Présidentielle à Vignonet (Gironde) : comment votre commune a-t-elle voté en 2022 ?",
+"link": "https://www.sudouest.fr/gironde/vignonet/presidentielle-a-vignonet-gironde-comment-votre-commune-a-t-elle-vote-en-2022-31986941.php",
+"summary": "",
+"source": "Sud Ouest",
+"date": "2026-12-20T12:30:00+00:00",
+"added": "2026-12-20T12:53:51+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "0bb7923c8a51c763",
+"title": "Fabien Roussel (PCF) souhaite parler à \"ceux qui ne se retrouvent pas\" dans la candidature LFI ou PS",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-fabien-roussel-pcf-souhaite-parler-a-ceux-qui-ne-se-retrouvent-pas-dans-la-candidature-lfi-ou-ps_VN-202612200215.html",
+"summary": "Fabien Roussel, candidat à l’élection présidentielle et secrétaire national du PCF, était l’invité de BFM Politique ce dimanche 20 décembre.",
+"source": "BFMTV",
+"date": "2026-12-20T12:26:34+00:00",
+"added": "2026-12-20T12:53:51+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"matinales",
+"partis",
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Fabien Roussel"
+},
+{
+"id": "739750071e8d3ad7",
+"title": "Marine Le Pen",
+"link": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"summary": "Marine le Pen est la candidate du Rassemblement national pour l'élection présidentielle de 2027. Il s'agit de sa quatrième tentative depuis 2012, après avoir accédé par deux fois au second tour en 2017 et 2022.",
+"source": "BFMTV",
+"date": "2026-12-20T12:21:16+00:00",
+"added": "2026-12-20T12:53:51+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "161697ed9f651ae7",
+"title": "Présence du RN à l’hommage national à Ginette Kolinka: elle ne voulait pas \"des héritiers du Front national\", un parti \"crée par des Waffen-SS\", affirme Fabien Roussel (PCF)",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-presence-du-rn-a-l-hommage-national-a-ginette-kolinka-elle-ne-voulait-pas-des-heritiers-du-front-national-un-parti-cree-par-des-waffen-ss-affirme-fabien-roussel-pcf_VN-202612200209.html",
+"summary": "Fabien Roussel, candidat à l’élection présidentielle et secrétaire national du PCF, est l’invité de BFM Politique ce dimanche 20 décembre.",
+"source": "BFMTV",
+"date": "2026-12-20T12:18:56+00:00",
+"added": "2026-12-20T12:53:51+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"matinales",
+"partis",
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Fabien Roussel"
+},
+{
+"id": "87423f43368b1c2c",
+"title": "Chanson d'Aldebert dans une école: \"Si Marine Le Pen est présidente, j'aimerais qu'elle nous dise ce qu'elle va interdire\", interroge Fabien Roussel, candidat PCF à la présidentielle",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-chanson-d-aldebert-dans-une-ecole-si-marine-le-pen-est-presidente-j-aimerais-qu-elle-nous-dise-ce-qu-elle-va-interdire-interroge-fabien-roussel-candidat-pcf-a-la-presidentielle_VN-202612200207.html",
+"summary": "Fabien Roussel, candidat à l’élection présidentielle et secrétaire national du PCF, est l’invité de BFM Politique ce dimanche 20 décembre.",
+"source": "BFMTV",
+"date": "2026-12-20T12:15:57+00:00",
+"added": "2026-12-20T12:53:51+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"matinales",
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "057373efc7f1b7b3",
+"title": "Droit de vote à 16 ans: \"Que l'on puisse voter à 16 ans, pourquoi pas, mais que l'on puisse baisser la majorité à 16 ans, ça me gêne\", affirme Fabien Roussel, candidat à l’élection présidentielle et secrétaire national du PCF",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-droit-de-vote-a-16-ans-que-l-on-puisse-voter-a-16-ans-pourquoi-pas-mais-que-l-on-puisse-baisser-la-majorite-a-16-ans-ca-me-gene-affirme-fabien-roussel-candidat-a-l-election-presidentielle-et-secretaire-national-du-pcf_VN-202612200206.html",
+"summary": "Fabien Roussel, candidat à l’élection présidentielle et secrétaire national du PCF, est l’invité de BFM Politique ce dimanche 20 décembre.",
+"source": "BFMTV",
+"date": "2026-12-20T12:14:05+00:00",
+"added": "2026-12-20T12:53:51+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"matinales",
+"partis",
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Fabien Roussel"
+},
+{
+"id": "d027d41b739f1be7",
+"title": "Fabien Roussel, candidat PCF à la présidentielle, appelle à ce que \"les débats politiques en famille à Noël se passent avec bienveillance\"",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-fabien-roussel-candidat-pcf-a-la-presidentielle-appelle-a-ce-que-les-debats-politiques-en-famille-a-noel-se-passent-avec-bienveillance_VN-202612200205.html",
+"summary": "Fabien Roussel, candidat à l’élection présidentielle et secrétaire national du PCF, est l’invité de BFM Politique ce dimanche 20 décembre.",
+"source": "BFMTV",
+"date": "2026-12-20T12:13:26+00:00",
+"added": "2026-12-20T12:53:51+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"matinales",
+"partis",
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Fabien Roussel"
+},
+{
+"id": "278f8e7079d68e07",
+"title": "Fabien Roussel: \"Moi président de la République, je ne mettrai pas fin aux investissements annoncés\" sur le nucléaire",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-fabien-roussel-moi-president-de-la-republique-je-ne-mettrai-pas-fin-aux-investissements-annonces-sur-le-nucleaire_VN-202612200204.html",
+"summary": "Fabien Roussel, candidat à l’élection présidentielle et secrétaire national du PCF, est l’invité de BFM Politique ce dimanche 20 décembre.",
+"source": "BFMTV",
+"date": "2026-12-20T12:12:52+00:00",
+"added": "2026-12-20T12:53:51+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"matinales",
+"elysee",
+"partis",
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Fabien Roussel"
+},
+{
+"id": "75393114a8e23932",
+"title": "Florange: \"Un des symboles du renoncement\" selon Fabien Roussel, candidat PCF à la présidentielle, qui plaide pour \"la reconstruction d’une véritable filière industrielle\"",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-florange-un-des-symboles-du-renoncement-selon-fabien-roussel-candidat-pcf-a-la-presidentielle-qui-plaide-pour-la-reconstruction-d-une-veritable-filiere-industrielle_VN-202612200203.html",
+"summary": "Fabien Roussel, candidat à l’élection présidentielle et secrétaire national du PCF, est l’invité de BFM Politique ce dimanche 20 décembre.",
+"source": "BFMTV",
+"date": "2026-12-20T12:11:36+00:00",
+"added": "2026-12-20T12:53:51+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"matinales",
+"partis",
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Fabien Roussel"
+},
+{
+"id": "88823a109aa96206",
+"title": "\"Ça ne sert à rien d'être là\" : le sénateur Hervé Marseille explique sur RTL pourquoi il a quitté les débats sur le budget et dénonce une \"rupture de confiance\" avec le gouvernement",
+"link": "https://www.rtl.fr/actu/politique/ca-ne-sert-a-rien-d-etre-la-le-senateur-herve-marseille-explique-sur-rtl-pourquoi-il-a-quitte-les-debats-sur-le-budget-et-denonce-une-rupture-de-confiance-avec-le-gouvernement-7900709436",
+"summary": "",
+"source": "RTL",
+"date": "2026-12-20T12:10:27+00:00",
+"added": "2026-12-20T12:53:51+00:00",
+"official": false,
+"also": [],
+"base": [
+"matinales"
+],
+"filtered": true,
+"topics": [
+"matinales",
+"gouvernement",
+"parlement"
+],
+"natures": [
+"Citation",
+"Réaction"
+],
+"speaker": "Hervé Marseille"
+},
+{
+"id": "bfca3b2df5fbec25",
+"title": "Fabien Roussel: Raphaël Glucksmann fait \"un choix de campagne avec des propositions qui s’éloignent de la gauche, et c’est regrettable”, “on ne peut pas faire du en même temps”",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-fabien-roussel-raphael-glucksmann-fait-un-choix-de-campagne-avec-des-propositions-qui-s-eloignent-de-la-gauche-et-c-est-regrettable-on-ne-peut-pas-faire-du-en-meme-temps_VN-202612200202.html",
+"summary": "Fabien Roussel, candidat à l’élection présidentielle et secrétaire national du PCF, est l’invité de BFM Politique ce dimanche 20 décembre.",
+"source": "BFMTV",
+"date": "2026-12-20T12:09:41+00:00",
+"added": "2026-12-20T12:53:51+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"matinales",
+"partis",
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Raphaël Glucksmann"
+},
+{
+"id": "c3790bd895546dc9",
+"title": "Coalition entre Les Écologistes et LFI: \"Je ne veux pas m'en mêler pas\", balaie Fabien Roussel, candidat PCF à la présidentielle",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-coalition-entre-les-ecologistes-et-lfi-je-ne-veux-pas-m-en-meler-pas-balaie-fabien-roussel-candidat-pcf-a-la-presidentielle_VN-202612200201.html",
+"summary": "Fabien Roussel, candidat à l’élection présidentielle et secrétaire national du PCF, est l’invité de BFM Politique ce dimanche 20 décembre.",
+"source": "BFMTV",
+"date": "2026-12-20T12:08:14+00:00",
+"added": "2026-12-20T12:53:51+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"matinales",
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "2568ee2b10b65008",
+"title": "Être le \"David Lisnard de gauche\" pour la présidentielle? : \"Je le souhaite, répond Fabien Roussel, candidat PCF",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-etre-le-david-lisnard-de-gauche-pour-la-presidentielle-je-le-souhaite-repond-fabien-roussel-candidat-pcf_VN-202612200199.html",
+"summary": "Fabien Roussel, candidat à l’élection présidentielle et secrétaire national du PCF, est l’invité de BFM Politique ce dimanche 20 décembre.",
+"source": "BFMTV",
+"date": "2026-12-20T12:07:15+00:00",
+"added": "2026-12-20T12:53:51+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"matinales",
+"partis",
+"presidentielle"
+],
+"natures": [
+"Citation",
+"Réaction"
+],
+"speaker": "Fabien Roussel"
+},
+{
+"id": "4a050a95856200dc",
+"title": "Retailleau reçu en mairie, Nouvelle Énergie valide le budget sétois, une brigade \"cause animale\" à Sète ? : retrouvez les embruns et coups de mer de la semaine",
+"link": "https://www.midilibre.fr/2026/12/20/retailleau-recu-en-mairie-nouvelle-energie-valide-le-budget-setois-une-brigade-cause-animale-a-sete-retrouvez-les-embruns-et-coups-de-mer-de-la-13713016.php",
+"summary": "Petites phrases, infos décalées, brèves et autres échos de la ville… Retrouvez les embruns et coups de mer à Sète et sur le bassin de Thau.",
+"source": "Midi Libre",
+"date": "2026-12-20T12:01:00+00:00",
+"added": "2026-12-20T12:53:51+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "eb917e925b0d463a",
+"title": "La présidentielle au menu de Noël : «En famille, il faut discuter de tout, tout en recadrant Tonton s’il dépasse les bornes»",
+"link": "https://www.liberation.fr/politique/la-presidentielle-au-menu-de-noel-en-famille-il-faut-discuter-de-tout-tout-en-recadrant-tonton-sil-depasse-les-bornes-20261220_O73KKYT5UNFFJI62QZDVFQVTKE/",
+"summary": "Auteurs d’une bande dessinée sur le sujet, l’historien Marc Lazar et le dessinateur Mikko expliquent que les discussions politiques des 24 et 25 décembre sont une tradition française et en quoi elles seront particulières cette année à l’approche de la présidentielle.",
+"source": "Libération",
+"date": "2026-12-20T12:00:22+00:00",
+"added": "2026-12-20T12:53:51+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "6e8e59e19d09aff4",
+"title": "Présidentielle: \"Je suis différent de Jean-Luc Mélenchon\", affirme Fabien Roussel, candidat PCF à la présidentielle",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-je-suis-different-de-jean-luc-melenchon-affirme-fabien-roussel-candidat-pcf-a-la-presidentielle_VN-202612200195.html",
+"summary": "Fabien Roussel, candidat à l’élection présidentielle et secrétaire national du PCF, est l’invité de BFM Politique ce dimanche 20 décembre.",
+"source": "BFMTV",
+"date": "2026-12-20T12:00:20+00:00",
+"added": "2026-12-20T12:53:51+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"matinales",
+"partis",
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Fabien Roussel"
+},
+{
+"id": "86e6cf9b537ac430",
+"title": "Sondages sur les intentions de vote: \"Je continue de me battre, car j'ai des convictions\", assure Fabien Roussel, candidat PCF à la présidentielle",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-sondages-sur-les-intentions-de-vote-je-continue-de-me-battre-car-j-ai-des-convictions-assure-fabien-roussel-candidat-pcf-a-la-presidentielle_VN-202612200193.html",
+"summary": "Fabien Roussel, candidat à l’élection présidentielle et secrétaire national du PCF, est l’invité de BFM Politique ce dimanche 20 décembre.",
+"source": "BFMTV",
+"date": "2026-12-20T11:59:34+00:00",
+"added": "2026-12-20T12:53:51+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"matinales",
+"partis",
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Fabien Roussel"
+},
+{
+"id": "6d56100aa4b4f9ff",
+"title": "Dates de la présidentielle: \"Je souhaite qu'il y ait un consensus\", affirme Fabien Roussel, candidat à l’élection présidentielle et secrétaire national du PCF",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-dates-de-la-presidentielle-je-souhaite-qu-il-y-ait-un-consensus-affirme-fabien-roussel-candidat-a-l-election-presidentielle-et-secretaire-national-du-pcf_VN-202612200192.html",
+"summary": "Fabien Roussel, candidat à l’élection présidentielle et secrétaire national du PCF, est l’invité de BFM Politique ce dimanche 20 décembre.",
+"source": "BFMTV",
+"date": "2026-12-20T11:57:58+00:00",
+"added": "2026-12-20T12:53:51+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"matinales",
+"partis",
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Fabien Roussel"
+},
+{
+"id": "7755703645354bce",
+"title": "Budget: \"C'est toujours aux même qu'on demande de payer\", fustige Fabien Roussel, candidat PCF à la présidentielle",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-budget-c-est-toujours-aux-meme-qu-on-demande-de-payer-fustige-fabien-roussel-candidat-pcf-a-la-presidentielle_VN-202612200191.html",
+"summary": "Fabien Roussel, candidat à l’élection présidentielle et secrétaire national du PCF, est l’invité de BFM Politique ce dimanche 20 décembre.",
+"source": "BFMTV",
+"date": "2026-12-20T11:56:45+00:00",
+"added": "2026-12-20T12:53:51+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"matinales",
+"partis",
+"presidentielle"
+],
+"natures": [
+"Citation",
+"Réaction"
+],
+"speaker": "Fabien Roussel"
+},
+{
+"id": "94ff4901a625e894",
+"title": "En Guadeloupe, Mélenchon devient le choix de raison d’une jeunesse soucieuse de son histoire",
+"link": "https://www.mediapart.fr/journal/politique/201226/en-guadeloupe-melenchon-devient-le-choix-de-raison-d-une-jeunesse-soucieuse-de-son-histoire",
+"summary": "Lors de sa visite de huit jours aux Antilles françaises, le leader insoumis a plusieurs fois fait référence au combat décolonial.",
+"source": "Mediapart",
+"date": "2026-12-20T11:55:31+00:00",
+"added": "2026-12-20T12:53:51+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "41b72e3005937882",
+"title": "Patients en affection longue durée imposés: \"S'en prendre aux malades du cancer, c'est indigne\", déplore Fabien Roussel, candidat PCF à la présidentielle",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-patients-en-affection-longue-duree-imposes-s-en-prendre-aux-malades-du-cancer-c-est-indigne-deplore-fabien-roussel-candidat-pcf-a-la-presidentielle_VN-202612200183.html",
+"summary": "Fabien Roussel, candidat à l’élection présidentielle et secrétaire national du PCF, est l’invité de BFM Politique ce dimanche 20 décembre.",
+"source": "BFMTV",
+"date": "2026-12-20T11:45:36+00:00",
+"added": "2026-12-20T12:53:51+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"matinales",
+"partis",
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Fabien Roussel"
+},
+{
+"id": "318d3fe4a00460e9",
+"title": "Budget : le Rassemblement national \"protège le gouvernement\" en ne votant pas la censure, estime Fabien Roussel, candidat à l’élection présidentielle et secrétaire national du PCF",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-budget-le-rassemblement-national-protege-le-gouvernement-en-ne-votant-pas-la-censure-estime-fabien-roussel-candidat-a-l-election-presidentielle-et-secretaire-national-du-pcf_VN-202612200182.html",
+"summary": "Fabien Roussel, candidat à l’élection présidentielle et secrétaire national du PCF, est l’invité de BFM Politique ce dimanche 20 décembre.",
+"source": "BFMTV",
+"date": "2026-12-20T11:41:22+00:00",
+"added": "2026-12-20T12:53:51+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"matinales",
+"gouvernement",
+"parlement",
+"partis",
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Fabien Roussel"
+},
+{
+"id": "8867da5dd347aa8f",
+"title": "Acronyme \"ACAB\" : \"All communists are beautiful” (Tous les communistes sont beaux), lance Fabien Roussel, candidat PCF à la présidentielle",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-acronyme-acab-all-communists-are-beautiful-tous-les-communistes-sont-beaux-lance-fabien-roussel-candidat-pcf-a-la-presidentielle_VN-202612200181.html",
+"summary": "Fabien Roussel, candidat à l’élection présidentielle et secrétaire national du PCF, est l’invité de BFM Politique ce dimanche 20 décembre.",
+"source": "BFMTV",
+"date": "2026-12-20T11:40:28+00:00",
+"added": "2026-12-20T12:53:51+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"matinales",
+"partis",
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Fabien Roussel"
+},
+{
+"id": "5c6a72207cfdc8e7",
+"title": "Fabien Roussel, candidat à l’élection présidentielle et secrétaire national du PCF: \"Nous soutenons les commerçants\", qui subissent aussi \"la perte de pouvoir d'achat\"",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-fabien-roussel-candidat-a-l-election-presidentielle-et-secretaire-national-du-pcf-nous-soutenons-les-commercants-qui-subissent-aussi-la-perte-de-pouvoir-d-achat_VN-202612200178.html",
+"summary": "Fabien Roussel, candidat à l’élection présidentielle et secrétaire national du PCF, est l’invité de BFM Politique ce dimanche 20 décembre.",
+"source": "BFMTV",
+"date": "2026-12-20T11:30:44+00:00",
+"added": "2026-12-20T12:53:51+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"matinales",
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "237a37a67949a78a",
+"title": "INFO TF1-LCI - Un projet d'acte terroriste visant La France insoumise a été déjoué",
+"link": "https://www.tf1info.fr/justice-faits-divers/info-tf1-lci-un-projet-d-attentat-terroriste-d-ultra-droite-visant-la-france-insoumise-lfi-a-ete-dejoue-2483734.html",
+"summary": "Le siège parisien de La France insoumise visé par une attaque à l'arme à feu ? Voilà ce qui a sans doute été évité.",
+"source": "TF1 Info",
+"date": "2026-12-20T11:30:10+00:00",
+"added": "2026-12-20T12:53:51+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "7ebd546532f34616",
+"title": "Projet de loi \"casseurs-payeurs\": \"Je ne pense pas que les députés communistes vont le voter\", déclare Fabien Roussel qui juge inutile de \"durcir la loi\"",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-projet-de-loi-casseurs-payeurs-je-ne-pense-pas-que-les-deputes-communistes-vont-le-voter-declare-fabien-roussel-qui-juge-inutile-de-durcir-la-loi_VN-202612200177.html",
+"summary": "Fabien Roussel, candidat à l’élection présidentielle et secrétaire national du PCF, est l’invité de BFM Politique ce dimanche 20 décembre.",
+"source": "BFMTV",
+"date": "2026-12-20T11:28:48+00:00",
+"added": "2026-12-20T12:53:51+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"matinales",
+"parlement",
+"partis",
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Fabien Roussel"
+},
+{
+"id": "828cd9648c128f95",
+"title": "Deux adolescents écroués pour avoir élaboré un projet d’attaque terroriste visant notamment le siège de La France insoumise",
+"link": "https://www.lemonde.fr/societe/article/2026/12/20/deux-adolescents-ecroues-pour-avoir-elabore-un-projet-d-attaque-terroriste-visant-notamment-le-siege-de-la-france-insoumise_6823737_3224.html",
+"summary": "Selon les informations du « Monde », les deux suspects ont été mis en examen le 21 novembre pour « association de malfaiteurs terroriste criminelle ».",
+"source": "Le Monde",
+"date": "2026-12-20T11:27:20+00:00",
+"added": "2026-12-20T12:53:51+00:00",
+"official": false,
+"also": [
+"CNews"
+],
+"base": [],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "829fe4eb79ec266e",
+"title": "Manifestations : Fabien Roussel, candidat PCF à l’élection présidentielle, demande l'amnistie des jeunes \"qui n'ont pas été pris en train de piller ou d'agresser des forces de l'ordre\"",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-manifestations-fabien-roussel-candidat-pcf-a-l-election-presidentielle-demande-l-amnistie-des-jeunes-qui-n-ont-pas-ete-pris-en-train-de-piller-ou-d-agresser-des-forces-de-l-ordre_VN-202612200176.html",
+"summary": "Fabien Roussel, candidat à l’élection présidentielle et secrétaire national du PCF, est l’invité de BFM Politique ce dimanche 20 décembre.",
+"source": "BFMTV",
+"date": "2026-12-20T11:26:25+00:00",
+"added": "2026-12-20T12:53:51+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"matinales",
+"partis",
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Fabien Roussel"
+},
+{
+"id": "72a6aeede99f06c2",
+"title": "Colère sociale : \"J'ai entendu beaucoup de personnes ayant eu peur d'aller manifester\", déplore Fabien Roussel, candidat PCF à l’élection présidentielle",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-colere-sociale-j-ai-entendu-beaucoup-de-personnes-ayant-eu-peur-d-aller-manifester-deplore-fabien-roussel-candidat-pcf-a-l-election-presidentielle_VN-202612200174.html",
+"summary": "Fabien Roussel, candidat à l’élection présidentielle et secrétaire national du PCF, est l’invité de BFM Politique ce dimanche 20 décembre.",
+"source": "BFMTV",
+"date": "2026-12-20T11:13:24+00:00",
+"added": "2026-12-20T12:53:51+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"matinales",
+"partis",
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Fabien Roussel"
+},
+{
 "id": "d6784109b262b807",
 "title": "Qui sera au départ ? La grande course à la présidentielle 2027",
 "link": "https://www.liberation.fr/politique/elections/qui-sera-au-depart-la-grande-course-a-la-presidentielle-2027-20261220_YX4RFW5I4VHE5F77P3CHCCH6MQ/",
@@ -107,6 +814,30 @@
 "speaker": ""
 },
 {
+"id": "b9dbc48a407d9d01",
+"title": "«Je serai toujours loyale à Éric Zemmour» : Sarah Knafo dément un rapprochement avec David Lisnard",
+"link": "https://www.cnews.fr/france/2026-12-20/je-serai-toujours-loyale-eric-zemmour-sarah-knafo-dement-un-rapprochement-avec",
+"summary": "Si les spéculations fusent autour d'un potentiel soutien de Sarah Knafo auprès de David Lisnard, la députée européenne a tenu à rappeler sa fidélité à Éric Zemmour, candidat Reconquête! qui peinerait à obtenir ses parrainages.",
+"source": "CNews",
+"date": "2026-12-20T10:34:42+00:00",
+"added": "2026-12-20T12:53:51+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"parlement",
+"partis",
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Sarah Knafo"
+},
+{
 "id": "1d69dc7630221384",
 "title": "TÉMOIGNAGES. \"On se voit trop peu pour se prendre la tête\" : à l'approche de la présidentielle, ces Français ont décidé de ne pas parler politique à Noël",
 "link": "https://www.franceinfo.fr/decouverte/noel/temoignages-on-se-voit-trop-peu-pour-se-prendre-la-tete-a-l-approche-de-la-presidentielle-ces-francais-ont-decide-de-ne-pas-parler-politique-a-noel_8321700.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -161,7 +892,11 @@
 "Le Télégramme",
 "Midi Libre",
 "Ouest-France",
-"Le Dauphiné Libéré"
+"Le Dauphiné Libéré",
+"L'Humanité",
+"Le Figaro",
+"La Voix du Nord",
+"RTL"
 ],
 "base": [],
 "filtered": true,
@@ -279,7 +1014,9 @@
 "official": false,
 "also": [
 "CNews",
-"RTL"
+"RTL",
+"Sud Ouest",
+"Le Télégramme"
 ],
 "base": [],
 "filtered": true,
@@ -402,7 +1139,10 @@
 "date": "2026-12-20T09:03:35+00:00",
 "added": "2026-12-20T11:09:48+00:00",
 "official": false,
-"also": [],
+"also": [
+"Libération",
+"BFMTV"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -424,7 +1164,9 @@
 "date": "2026-12-20T09:00:52+00:00",
 "added": "2026-12-20T11:09:48+00:00",
 "official": false,
-"also": [],
+"also": [
+"BFMTV"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -501,7 +1243,9 @@
 "date": "2026-12-20T08:15:24+00:00",
 "added": "2026-12-20T11:09:48+00:00",
 "official": false,
-"also": [],
+"also": [
+"BFMTV"
+],
 "base": [
 "partis"
 ],
@@ -858,6 +1602,26 @@
 "topics": [
 "partis",
 "presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "275d18e4f49481f0",
+"title": "Stage de Hamza « la Douane » à l’Élysée : face au tollé, la présidence se justifie",
+"link": "https://www.valeursactuelles.com/faits-divers/stage-de-hamza-la-douane-a-lelysee-face-au-tolle-la-presidence-se-justifie",
+"summary": "C’est une polémique dont l’Élysée se serait bien passé. Vendredi 18 décembre, la présidence de la République a assuré qu’aucun stage n’avait, à ce jour, été accordé à Hamza, dit « la Douane ».",
+"source": "Valeurs actuelles",
+"date": "2026-12-20T06:00:00+00:00",
+"added": "2026-12-20T12:53:51+00:00",
+"official": false,
+"also": [],
+"base": [
+"elysee"
+],
+"filtered": true,
+"topics": [
+"elysee"
 ],
 "natures": [],
 "speaker": ""
@@ -1883,7 +2647,8 @@
 "official": false,
 "also": [
 "Valeurs actuelles",
-"Le Dauphiné Libéré"
+"Le Dauphiné Libéré",
+"CNews"
 ],
 "base": [
 "matinales"
@@ -3205,6 +3970,24 @@
 "speaker": ""
 },
 {
+"id": "84265d3c018c7301",
+"title": "Budget 2027 : Lecornu arrache une victoire dans un paysage politique dévasté",
+"link": "https://www.lesechos.fr/politique-societe/gouvernement/budget-2027-lecornu-arrache-une-victoire-dans-un-paysage-politique-devaste-2268787",
+"summary": "",
+"source": "Les Echos",
+"date": "2026-12-18T20:24:43+00:00",
+"added": "2026-12-20T12:53:51+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "7bc856285ec27efc",
 "title": "Budget 2027 : le détail mesure par mesure des textes adoptés définitivement par le Parlement",
 "link": "https://www.lemonde.fr/les-decodeurs/article/2026/12/18/budget-2027-le-detail-mesure-par-mesure-des-textes-adoptes-definitivement-par-le-parlement_6822890_4355770.html",
@@ -4109,7 +4892,8 @@
 "Le Monde",
 "Le Parisien",
 "La Provence",
-"Le Dauphiné Libéré"
+"Le Dauphiné Libéré",
+"Valeurs actuelles"
 ],
 "base": [
 "partis"
@@ -10198,6 +10982,25 @@
 "speaker": ""
 },
 {
+"id": "153bf26131799945",
+"title": "Présidentielle 2027 : François Hollande, le non-candidat en campagne",
+"link": "https://www.la-croix.com/politique/presidentielle-2027-francois-hollande-le-non-candidat-en-campagne-20261217",
+"summary": "Malgré la résistance de Raphaël Glucksmann dans les sondages, l’ancien chef de l’État cultive toujours l’ambiguïté sur ses ambitions pour 2027.",
+"source": "La Croix",
+"date": "2026-12-17T16:56:29+00:00",
+"added": "2026-12-20T12:53:51+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "acb74dfbabd4fb6d",
 "title": "Présidentielle 2027 : il ne sera plus possible de faire une procuration la veille de l’élection",
 "link": "https://www.liberation.fr/politique/elections/presidentielle-2027-il-ne-sera-plus-possible-de-faire-une-demande-de-procuration-la-veille-de-lelection-20261217_N5K3Q55ZMNCAVEO4XFKM5O7HIU/",
@@ -10357,6 +11160,26 @@
 "Réaction"
 ],
 "speaker": "Philippe Latombe"
+},
+{
+"id": "fc27a0a976cca5bf",
+"title": "Présidentielle 2027 : pour les fêtes de fin d’année, un Français sur trois veut éviter de parler politique",
+"link": "https://www.sudouest.fr/france/presidentielle-2027-pour-les-fetes-de-fin-d-annee-un-francais-sur-trois-veut-eviter-de-parler-politique-31957445.php",
+"summary": "",
+"source": "Sud Ouest",
+"date": "2026-12-17T16:32:16+00:00",
+"added": "2026-12-20T12:53:51+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
 },
 {
 "id": "6649b435adae37f6",
@@ -11691,480 +12514,5 @@
 "Réaction"
 ],
 "speaker": "Marine Le Pen"
-},
-{
-"id": "afc99f0312b1b2d2",
-"title": "Manifestation du 19 décembre : après les « gilets jaunes » et Solidaires, la CGT appelle à défiler samedi",
-"link": "https://www.lemonde.fr/politique/article/2026/12/17/manifestation-du-19-decembre-apres-les-gilets-jaunes-et-solidaires-la-cgt-appelle-a-defiler-samedi_6822543_823448.html",
-"summary": "Le ministre de l’intérieur, Laurent Nuñez, a demandé aux préfets et responsables de sécurité d’être « très réactifs » en cette journée considérée comme « à haut risque ».",
-"source": "Le Monde",
-"date": "2026-12-17T12:49:12+00:00",
-"added": "2026-12-17T13:49:02+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"gouvernement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "a33ba850385cad57",
-"title": "Présidentielle 2027 : « Je ne voterai pas », ces électeurs qui s’abstiendront en cas de duel entre Marine Le Pen et Jean-Luc Mélenchon au second tour",
-"link": "https://www.sudouest.fr/politique/marine-le-pen/presidentielle-2027-je-ne-voterai-pas-ces-electeurs-qui-s-abstiendront-en-cas-de-duel-entre-marine-le-pen-et-jean-luc-melenchon-au-second-tour-31954934.php",
-"summary": "",
-"source": "Sud Ouest",
-"date": "2026-12-17T12:43:05+00:00",
-"added": "2026-12-17T13:49:02+00:00",
-"official": false,
-"also": [
-"France 24"
-],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "baada5c148411c55",
-"title": "Refus de la QPC de Marine Le Pen : Gabrielle Cluzel dénonce «l'hubris» de la justice",
-"link": "https://www.europe1.fr/police-justice/refus-de-la-qpc-de-marine-le-pen-gabrielle-cluzel-denonce-lhubris-de-la-justice-1260227",
-"summary": "Après le refus de la Cour de cassation de transmettre les questions prioritaires de constitutionnalité de Marine Le Pen au Conseil constitutionnel, l'incertitude demeure sur les conditions de sa candidature à la présidentielle de 2027.",
-"source": "Europe 1",
-"date": "2026-12-17T12:43:00+00:00",
-"added": "2026-12-17T13:49:02+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [
-"Citation",
-"Réaction"
-],
-"speaker": "Gabrielle Cluzel"
-},
-{
-"id": "85133614bf1acdf3",
-"title": "Moselle. Présidentielle 2027 : Raphaël Glucksmann en terrain miné à Florange",
-"link": "https://www.republicain-lorrain.fr/elections/2026/12/17/presidentielle-2027-raphael-glucksmann-en-terrain-mine-a-florange",
-"summary": "Raphaël Glucksmann, candidat PS/Place publique à la presidentielle, a rencontré ce midi à Florange le syndicat CFDT d'ArcelorMittal.",
-"source": "Le Republicain Lorrain",
-"date": "2026-12-17T12:40:40+00:00",
-"added": "2026-12-17T13:49:02+00:00",
-"official": false,
-"also": [
-"BFMTV"
-],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "dc6abc6b0c9a124d",
-"title": "François Bayrou",
-"link": "https://www.bfmtv.com/politique/francois-bayrou_DN-202108310661.html",
-"summary": "Nommé Premier ministre le vendredi 13 décembre 2024 pour succéder à Michel Barnier, renversé par une motion de censure, François Bayrou devient le sixième locataire de Matignon depuis la première élection d'Emmanuel Macron en 2017.",
-"source": "BFMTV",
-"date": "2026-12-17T12:40:29+00:00",
-"added": "2026-12-17T13:49:02+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"gouvernement",
-"parlement",
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "a40b787234122ba3",
-"title": "Hommage national à Ginette Kolinka.",
-"link": "https://www.elysee.fr/emmanuel-macron/2026/12/17/hommage-national-a-ginette-kolinka",
-"summary": "Le chef de l’État a présidé, le jeudi 17 décembre 2026, dans la cour d’honneur de l’Hôtel national des Invalides, la cérémonie d’hommage de la Nation à Ginette Kolinka.",
-"source": "Élysée",
-"date": "2026-12-17T12:40:00+00:00",
-"added": "2026-12-17T15:30:10+00:00",
-"official": true,
-"also": [
-"franceinfo",
-"Le Figaro",
-"Libération",
-"La Croix",
-"20 Minutes",
-"La Provence",
-"CNews",
-"France 24",
-"L'Humanité",
-"BFMTV",
-"Le Dauphiné Libéré",
-"Mediapart"
-],
-"base": [
-"elysee"
-],
-"filtered": false,
-"topics": [
-"elysee"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "749cd58a34e338c5",
-"title": "VIDEOS. Cinq séquences marquantes de la cérémonie d'hommage national à Ginette Kolinka, l'une des dernières survivantes de la Shoah",
-"link": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/videos-cinq-sequences-marquantes-de-la-ceremonie-d-hommage-national-a-ginette-kolinka-l-une-des-dernieres-survivantes-de-la-shoah_8333208.html#xtor=RSS-3-%5Bpolitique%5D",
-"summary": "Le président Emmanuel Macron a honoré, jeudi, une \"voix contre l'oubli\", qui a \"rompu le silence\" sur les camps de la mort nazis.",
-"source": "franceinfo",
-"date": "2026-12-17T12:34:36+00:00",
-"added": "2026-12-17T13:49:02+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "05a85c53da77ac00",
-"title": "Marine Le Pen l’indécente bonimenteuse",
-"link": "https://www.humanite.fr/politique/marine-le-pen/marine-le-pen-lindecente-bonimenteuse",
-"summary": "« Les communistes ont voté les pleins pouvoirs à Pétain », assure pleine de morgue Marine Le Pen sur BFMTV. On pourrait croire à l’ignorance.",
-"source": "L'Humanité",
-"date": "2026-12-17T12:34:20+00:00",
-"added": "2026-12-17T13:49:02+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "989014ae7c24b409",
-"title": "L’ultime option de Le Pen pour lever le doute sur sa capacité à se présenter en 2027",
-"link": "https://www.huffingtonpost.fr/politique/article/cette-derniere-option-qui-reste-a-marine-le-pen-pour-lever-le-doute-sur-sa-capacite-a-se-presenter-en-2027_375349.html",
-"summary": "Marine Le Pen renoncera-t-elle à son innocence pour briguer l’Élysée ?",
-"source": "Le HuffPost",
-"date": "2026-12-17T12:30:05+00:00",
-"added": "2026-12-17T13:49:02+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"elysee",
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "ec835936b547c876",
-"title": "Hommage à Ginette Kolinka : retrouvez les moments forts de la cérémonie",
-"link": "https://www.la-croix.com/societe/direct-hommage-national-ginette-kolinka-invalides-shoah-macron-aujourdhui-20261217",
-"summary": "Emmanuel Macron préside ce jeudi 17 décembre 2026 à partir de 11 h 30 une cérémonie d’hommage national à Ginette Kolinka, infatigable témoin des horreurs de la Shoah.",
-"source": "La Croix",
-"date": "2026-12-17T12:23:22+00:00",
-"added": "2026-12-17T13:49:02+00:00",
-"official": false,
-"also": [
-"Libération",
-"Ouest-France",
-"Le Parisien"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "713f417abb37e251",
-"title": "Logement: construction et marché locatif, passoires énergétiques, rénovation urbaine... Que prévoit le projet de loi adopté à l'Assemblée?",
-"link": "https://lcp.fr/actualites/logement-construction-et-marche-locatif-passoires-energetiques-renovation-urbaine-que",
-"summary": "Les députés ont adopté en nouvelle lecture, mercredi 16 décembre, le projet de loi \"visant la relance et la décentralisation du logement\".",
-"source": "LCP",
-"date": "2026-12-17T12:07:59+00:00",
-"added": "2026-12-19T21:53:57+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"parlement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "f618d1747371a67d",
-"title": "Hommage national à Ginette Kolinka : des personnalités politiques, dont des élus RN, étaient présentes aux Invalides",
-"link": "https://www.lemonde.fr/politique/video/2026/12/17/hommage-national-a-ginette-kolinka-les-personnalites-presentes-a-la-ceremonie_6822539_823448.html",
-"summary": "Plusieurs personnalités politiques ont assisté à l’hommage national à Ginette Kolinka, survivante de la Shoah.",
-"source": "Le Monde",
-"date": "2026-12-17T12:00:14+00:00",
-"added": "2026-12-17T13:49:02+00:00",
-"official": false,
-"also": [
-"Franceinfo"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "65d542542a355174",
-"title": "Présidentielle 2027 : à Lille, Tondelier en prise de guerre de Mélenchon",
-"link": "https://www.valeursactuelles.com/clubvaleurs/politique/reunion-publique-lfi",
-"summary": "Elle n’était pas la star de la soirée. Plutôt une prise de guerre fièrement exhibée par les Insoumis. Ce 15 décembre, à Lille, la secrétaire nationale des Écologistes, Marine Tondelier, a participé à sa première réunion publique avec La France insoumise.",
-"source": "Valeurs actuelles",
-"date": "2026-12-17T12:00:00+00:00",
-"added": "2026-12-17T20:52:14+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "1fd66cb9614f65fc",
-"title": "Présidentielle 2027 : y aura-t-il de la gêne à Noël ?",
-"link": "https://www.liberation.fr/politique/presidentielle-2027-y-aura-t-il-de-la-gene-a-noel-20261217_FXU2IO3YPBCJXM3VCAUFSNVPYI/",
-"summary": "Avec diverses initiatives, la plupart des candidats préparent leurs armes et leurs arguments pour vos réveillons.",
-"source": "Libération",
-"date": "2026-12-17T11:56:27+00:00",
-"added": "2026-12-17T13:49:02+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "f4bd1ea2e72bf8cc",
-"title": "Présidentielle 2027 : Renaud Muselier exhorte Bruno Retailleau et Gabriel Attal à se retirer de la course",
-"link": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-renaud-muselier-exhorte-bruno-retailleau-et-gabriel-attal-a-se-retirer-de-la-course-20261217",
-"summary": "Pour sauvegarder un article vous devez être connecté, vous pourrez ainsi les consulter sur tous vos appareils.",
-"source": "Le Figaro",
-"date": "2026-12-17T11:51:58+00:00",
-"added": "2026-12-17T13:49:02+00:00",
-"official": false,
-"also": [
-"Le Point",
-"Nice-Matin",
-"BFMTV"
-],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": "Renaud Muselier"
-},
-{
-"id": "98434a9c244cc72f",
-"title": "Présidentielle 2027: Jean-Luc Mélenchon prend la défense de Marine Le Pen face au calendrier judiciaire",
-"link": "https://lcp.fr/actualites/presidentielle-2027-jean-luc-melenchon-prend-la-defense-de-marine-le-pen-face-au",
-"summary": "Jean-Luc Mélenchon s'est dit mercredi \"très surpris\" par la décision de la Cour de cassation de ne pas transmettre au Conseil constitutionnel une question prioritaire de constitutionnalité déposée par Marine Le Pen.",
-"source": "LCP",
-"date": "2026-12-17T11:51:32+00:00",
-"added": "2026-12-17T11:55:11+00:00",
-"official": false,
-"also": [
-"L'Express",
-"L'Opinion",
-"RMC",
-"La Nouvelle République",
-"Europe 1"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "e1d4f72222a1facf",
-"title": "Hommage national à Ginette Kolinka : Emmanuel Macron dénonce l'\"offense insupportable\" de Jean-Marie Le Pen sur \"le point de détail\"",
-"link": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/direct-hommage-national-a-ginette-kolinka-suivez-la-ceremonie-consacree-a-la-survivante-de-la-shoah-a-partir-de-11h30-aux-invalides_8331504.html#xtor=RSS-3-%5Bpolitique%5D",
-"summary": "La famille de Ginette Kolinka a assisté à la cérémonie présidée par Emmanuel Macron, malgré la présence critiquée du Rassemblement national.",
-"source": "franceinfo",
-"date": "2026-12-17T11:46:53+00:00",
-"added": "2026-12-17T11:55:11+00:00",
-"official": false,
-"also": [
-"Libération",
-"Public Sénat"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"partis"
-],
-"natures": [
-"Citation",
-"Réaction"
-],
-"speaker": "Emmanuel Macron"
-},
-{
-"id": "5935b92f1397699a",
-"title": "Mélenchon attaque Lisnard",
-"link": "https://www.leparisien.fr/newsletter-articles/politique/",
-"summary": "",
-"source": "Le Parisien",
-"date": "2026-12-17T11:41:58+00:00",
-"added": "2026-12-17T13:49:02+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": "Jean-Luc Mélenchon"
-},
-{
-"id": "8f4a461e25597e62",
-"title": "Marine Le Pen face à la justice, un imbroglio cousu de fil blanc : la chronique de l'avocate pénaliste Julia Minkowski",
-"link": "https://www.lexpress.fr/france/marine-le-pen-face-a-la-justice-un-imbroglio-cousu-de-fil-blanc-la-chronique-de-lavocate-penaliste-6SQQ42WJB5FBPAIUXNS3OGZDHU/",
-"summary": "Il s'en souviendra, de ce week-end du 14 juillet au Cap Corse. Ce déjeuner sur le port de Centuri, le dîner à Erbalunga.",
-"source": "L'Express",
-"date": "2026-12-17T11:41:26+00:00",
-"added": "2026-12-17T11:55:11+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "3c20f678a115c205",
-"title": "Lisnard veut couper les vivres aux associations qui attaquent l’Etat",
-"link": "https://www.liberation.fr/politique/lisnard-veut-couper-les-vivres-aux-associations-qui-attaquent-letat-20261217_YUQ3QNACTBAN3NFWK5MBHORQRU/",
-"summary": "Indiscrétions piquantes, maladresses vaches ou douces confessions : chaque jour, retrouvez les brèves qui auscultent le monde politique.",
-"source": "Libération",
-"date": "2026-12-17T11:39:32+00:00",
-"added": "2026-12-17T11:55:11+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": "David Lisnard"
-},
-{
-"id": "c8121a787edf8b42",
-"title": "Présidentielle 2027: les anciens Insoumis de l'Après décident de soutenir Jean-Luc Mélenchon \"sans taire leurs critiques\"",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/direct-emmanuel-macron-preside-la-ceremonie-d-hommage-a-ginette-kolinka-en-presence-du-rn-ce-jeudi_LN-202612170122.html",
-"summary": "Le président du Medef juge ce jeudi sur BFMTV-RMC le budget 2027 du gouvernement, adopté hier à l'Assemblée, \"particulièrement mauvais\".",
-"source": "BFMTV",
-"date": "2026-12-17T11:34:53+00:00",
-"added": "2026-12-17T11:55:11+00:00",
-"official": false,
-"also": [
-"Le HuffPost",
-"Sud Ouest",
-"La Voix du Nord"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"gouvernement",
-"parlement",
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "63dcfb1061f6b519",
-"title": "«Un avant-goût de la France en 2027» : dans le Var, un maire RN accusé d’avoir voulu censurer un ciné débat au dernier moment",
-"link": "https://www.liberation.fr/politique/un-avant-gout-de-la-france-en-2027-dans-le-var-un-maire-rn-accuse-davoir-voulu-censurer-un-cine-debat-au-dernier-moment-20261217_6VZOF3GB3NE4VGIOP2WIO3QV2Q/",
-"summary": "Selon le réalisateur franco-grec Yannis Youlountas, l’édile aurait appelé le cinéma où devait être projeté son documentaire lundi 14 décembre pour faire annuler l’événement.",
-"source": "Libération",
-"date": "2026-12-17T11:15:02+00:00",
-"added": "2026-12-17T11:55:11+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [
-"Réaction"
-],
-"speaker": ""
 }
 ]
