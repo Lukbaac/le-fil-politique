@@ -45,13 +45,13 @@
 "name": "Libération",
 "ok": true,
 "items": 50,
-"new": 1
+"new": 0
 },
 {
 "name": "La Croix",
 "ok": true,
 "items": 50,
-"new": 1
+"new": 0
 },
 {
 "name": "L'Express",
@@ -63,114 +63,113 @@
 "name": "BFMTV",
 "ok": true,
 "items": 30,
-"new": 5
+"new": 9
 },
 {
 "name": "20 Minutes",
 "ok": true,
 "items": 20,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 53,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 5,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 49,
-"new": 2
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 49,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 43,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 37,
-"new": 3
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 100,
-"new": 3
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 100,
-"new": 6
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 60,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 52,
 "new": 1
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 29,
+"items": 51,
+"new": 1
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 3,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 20,
-"new": 0
+"items": 49,
+"new": 1
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 45,
-"new": 3
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 100,
-"new": 4
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 7,
+"items": 44,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
 "items": 47,
+"new": 0
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 38,
 "new": 1
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 58,
+"items": 100,
 "new": 0
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 100,
+"new": 1
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 57,
+"new": 1
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 54,
+"new": 0
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 32,
+"new": 0
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 17,
+"new": 0
+},
+{
+"name": "Google Actualités",
+"ok": false,
+"error": "HTTP Error 429: Too Many Requests"
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 100,
+"new": 2
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 8,
+"new": 0
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 46,
+"new": 0
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 59,
+"new": 1
 }
 ]
