@@ -1,5 +1,384 @@
 [
 {
+"id": "24b349caeddfe81e",
+"title": "Les soldes d'hiver seront prolongés d'une semaine pour soutenir les commerçants, annonce le Premier ministre",
+"link": "https://www.franceinfo.fr/economie/soldes/les-soldes-d-hiver-seront-prolonges-d-une-semaine-pour-soutenir-les-commercants-annonce-le-premier-ministre_8339024.html#xtor=RSS-3-%5Bpolitique%5D",
+"summary": "Le gouvernement prendra avant Noël un arrêté pour que la période des promotions d'hiver, qui s'ouvre le 6 janvier, dure cinq semaines au lieu de quatre.",
+"source": "franceinfo",
+"date": "2026-12-21T18:19:08+00:00",
+"added": "2026-12-21T18:25:15+00:00",
+"official": false,
+"also": [
+"BFMTV"
+],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"gouvernement"
+],
+"natures": [
+"Annonce"
+],
+"speaker": ""
+},
+{
+"id": "204c700fcdc60fdc",
+"title": "Soutien aux commerçants : les soldes d'hiver prolongés d'une semaine par le Premier ministre Sébastien Lecornu après \"un automne difficile\"",
+"link": "https://www.rtl.fr/actu/economie-consommation/soutien-aux-commercants-les-soldes-d-hiver-prolonges-d-une-semaine-par-le-premier-ministre-sebastien-lecornu-apres-un-automne-difficile-7900709891",
+"summary": "",
+"source": "RTL",
+"date": "2026-12-21T18:19:03+00:00",
+"added": "2026-12-21T18:25:15+00:00",
+"official": false,
+"also": [],
+"base": [
+"matinales"
+],
+"filtered": true,
+"topics": [
+"matinales",
+"elysee",
+"gouvernement"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "760a9e6431a1401c",
+"title": "Présidentielle 2027 : nouveau départ chez les Écologistes… Amine Kessaci annonce quitter son poste de porte-parole après l’accord avec LFI",
+"link": "https://www.midilibre.fr/2026/12/21/presidentielle-2027-nouveau-depart-chez-les-ecologistes-amine-kessaci-annonce-quitter-son-poste-de-porte-parole-apres-laccord-avec-lfi-13714879.php",
+"summary": "Le militant marseillais Amine Kessaci a annoncé lundi quitter son poste de porte-parole des Ecologistes en raison de l’accord entre Marine Tondelier et LFI pour la présidentielle.",
+"source": "Midi Libre",
+"date": "2026-12-21T18:19:00+00:00",
+"added": "2026-12-21T18:25:15+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [
+"Annonce"
+],
+"speaker": "Amine Kessaci"
+},
+{
+"id": "53b510fe0ae96e1f",
+"title": "Budget 2027 : neuf recours constitutionnels déposés pour vérifier que l’Etat ne renie pas sa parole",
+"link": "https://www.lemonde.fr/politique/article/2026/12/21/budget-2027-neuf-recours-constitutionnels-deposes-pour-verifier-que-l-etat-ne-renie-pas-sa-parole_6824124_823448.html",
+"summary": "Les deux budgets de l’Etat et de la Sécurité sociale font l’objet de neuf saisines, venant de l’opposition, mais aussi des macronistes et même du premier ministre, Sébastien Lecornu.",
+"source": "Le Monde",
+"date": "2026-12-21T18:00:15+00:00",
+"added": "2026-12-21T18:25:15+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"gouvernement"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "d412301973c5bb35",
+"title": "Guillaume Tabard : «Pour Macron, la Corse en guise de conclusion ?»",
+"link": "https://www.lefigaro.fr/politique/guillaume-tabard-pour-macron-la-corse-en-guise-de-conclusion-20261221",
+"summary": "CONTRE-POINT - Mais avant de songer aux cinq années à venir, Emmanuel Macron se soucie des cinq mois qu’il lui reste à accomplir à l’Élysée.",
+"source": "Le Figaro",
+"date": "2026-12-21T18:00:00+00:00",
+"added": "2026-12-21T18:25:15+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Guillaume Tabard"
+},
+{
+"id": "ad69b44fd399b130",
+"title": "Amine Kessaci et Samia Lakehal quittent leurs postes à la direction des Ecologistes",
+"link": "https://www.liberation.fr/politique/elections/amine-kessaci-quitte-son-poste-de-porte-parole-des-ecologistes-20261221_YBYHEF6CMZG3VA76NUYWZXZ3AM/",
+"summary": "Le militant anti-narcotrafic a annoncé dans une lettre envoyée aux adhérents de son parti ce lundi 21 décembre qu’il renonçait à la fonction qu’il occupait depuis deux mois.",
+"source": "Libération",
+"date": "2026-12-21T17:49:20+00:00",
+"added": "2026-12-21T18:25:15+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "782105f450237563",
+"title": "INFO BFMTV. Projet d'attentat déjoué: la France insoumise a déposé une demande de constitution civile pour \"enfin savoir ce qui s'est passé\"",
+"link": "https://www.bfmtv.com/police-justice/info-bfmtv-projet-d-attentat-dejoue-la-france-insoumise-a-depose-une-demande-de-constitution-civile-pour-enfin-savoir-ce-qui-s-est-passe_AV-202612210578.html",
+"summary": "Regrettant de ne pas avoir été prévenue d'un projet d'attentat visant son siège, la France insoumise a déposé une demande de constitution de partie civile afin d'avoir accès au dossier, a annoncé ce lundi sur BFMTV Me Romain Ruiz, l'avocat de La France insoumise.",
+"source": "BFMTV",
+"date": "2026-12-21T17:45:23+00:00",
+"added": "2026-12-21T18:25:15+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [
+"Citation"
+],
+"speaker": ""
+},
+{
+"id": "689535fde731ba88",
+"title": "Santé. Grippe : l'offre de soins en amont des urgences « renforcée » pendant les fêtes, annonce la ministre",
+"link": "https://www.estrepublicain.fr/sante/2026/12/21/grippe-l-offre-de-soins-en-amont-des-urgences-renforcee-pendant-les-fetes-annonce-la-ministre",
+"summary": "Pour atténuer la pression sur les urgences, la ministre de la Santé souhaite notamment « renforcer » les soins en amont, en plaçant les 24 et 31 décembre « intégralement sous le régime de la permanence des soins ambulatoires (PDSA) ».",
+"source": "L'Est Républicain",
+"date": "2026-12-21T17:26:13+00:00",
+"added": "2026-12-21T18:25:15+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"gouvernement"
+],
+"natures": [
+"Annonce"
+],
+"speaker": ""
+},
+{
+"id": "be3de2a05fbf95b1",
+"title": "«On en a marre de Noël» : des élus RN bousculés par une chanson humoristique d’Aldebert",
+"link": "https://www.liberation.fr/societe/police-justice/on-en-a-marre-de-noel-des-elus-rn-bouscules-par-une-chanson-humoristique-daldebert-20261221_LNRYOIDN35AH5MSE2ECBZQ3Z6I/",
+"summary": "Le maire RN d’une commune de la Sarthe a annoncé ce lundi avoir écrit au ministre de l’Education nationale pour dénoncer l’apprentissage de la comptine satirique dans une classe de maternelle.",
+"source": "Libération",
+"date": "2026-12-21T17:26:05+00:00",
+"added": "2026-12-21T18:25:15+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"gouvernement",
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "d3f70effd7a8eef7",
+"title": "Face à Trump, Poutine et Xi Jinping, l’Europe peut-elle encore maîtriser son destin?",
+"link": "https://lcp.fr/actualites/face-a-trump-poutine-et-xi-jinping-l-europe-peut-elle-encore-maitriser-son-destin-447180",
+"summary": "Les Etats-Unis de Donald Trump sont-ils encore des alliés de l’Europe ? Comment résister aux ambitions de Vladimir Poutine et à la puissance industrielle chinoise?",
+"source": "LCP",
+"date": "2026-12-21T17:21:46+00:00",
+"added": "2026-12-21T18:25:15+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"matinales"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "67e7bf52e7921fdf",
+"title": "Emmanuel Macron et les armées, du choc des cultures à l’apaisement",
+"link": "https://www.la-croix.com/politique/emmanuel-macron-et-les-armees-du-choc-des-cultures-a-l-apaisement-20261221",
+"summary": "Le président de la République est en déplacement au Liban, lundi 21 et mardi 22 décembre, pour fêter Noël avec les forces armées françaises déployées au sein de la Finul.",
+"source": "La Croix",
+"date": "2026-12-21T17:16:13+00:00",
+"added": "2026-12-21T18:25:15+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "6b4a5f3f9872f15e",
+"title": "Fabien Roussel",
+"link": "https://www.bfmtv.com/politique/fabien-roussel_DN-202105090296.html",
+"summary": "Élu secrétaire national du PCF en 2018, Fabien Roussel a été choisi pour représenter les communistes à l'élection présidentielle 2022 et en 2027.",
+"source": "BFMTV",
+"date": "2026-12-21T17:01:44+00:00",
+"added": "2026-12-21T18:25:15+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "28a3791a95c04f08",
+"title": "Raphaël Glucksmann",
+"link": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
+"summary": "Raphaël Glucksmann est le cofondateur de Place publique, un mouvement politique proche du Parti socialiste. Il a ainsi mené la tête de liste aux européennes de son parti et du PS en 2019 et 2024.",
+"source": "BFMTV",
+"date": "2026-12-21T17:01:44+00:00",
+"added": "2026-12-21T18:25:15+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "5d8c7e9cda4c164d",
+"title": "David Lisnard",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
+"summary": "David Lisnard est un homme politique français, candidat à l'élection présidentielle de 2027. Il a été élu maire de Cannes une première fois en 2014, avant d'être réélu en 2020 et 2026.",
+"source": "BFMTV",
+"date": "2026-12-21T17:01:44+00:00",
+"added": "2026-12-21T18:25:15+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "db5832e6d5d89335",
+"title": "Voter pour le second tour de l'élection présidentielle le 25 avril au lieu du 2 mai: qui est pour et qui est contre parmi les candidats?",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/voter-pour-le-second-tour-de-l-election-presidentielle-le-18-avril-au-lieu-du-2-mai-qui-est-pour-et-qui-est-contre-parmi-les-candidats_AN-202612210541.html",
+"summary": "Une partie des candidats à la présidentielle s'inquiètent d'un second tour le 2 mai, au lendemain d'éventuels débordements liés au 1er-Mai.",
+"source": "BFMTV",
+"date": "2026-12-21T17:01:42+00:00",
+"added": "2026-12-21T18:25:15+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "7d5d032d6aec449d",
+"title": "Présidentielle 2027 : David Lisnard, une menace pour le RN, un dilemme pour Reconquête",
+"link": "https://www.valeursactuelles.com/politique/presidentielle-2027-david-lisnard-une-menace-pour-le-rn-un-dilemme-pour-reconquete",
+"summary": "Il n’est plus question, au Rassemblement national, de regarder d’un œil distrait l’épopée de David Lisnard. À quelque 9 000 kilomètres de la métropole, ce mardi 15 décembre, Marine Le Pen a trouvé une formule pour résumer la philosophie politique du maire de Cannes : « La liberté du renard dans le poulailler. »",
+"source": "Valeurs actuelles",
+"date": "2026-12-21T16:59:00+00:00",
+"added": "2026-12-21T18:25:15+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "e4d2c027331a86c9",
+"title": "Entre David Lisnard et Marine Le Pen, la course à qui sera le plus xénophobe et libéral est lancée",
+"link": "https://www.humanite.fr/politique/david-lisnard/entre-david-lisnard-et-marine-le-pen-la-course-a-qui-sera-le-plus-xenophobe-et-liberal-est-lancee",
+"summary": "L’émergence du maire de Cannes dans l’espace médiatique, puis dans les sondages pour la présidentielle a poussé les responsables lepénistes à réagir ces derniers jours.",
+"source": "L'Humanité",
+"date": "2026-12-21T16:37:09+00:00",
+"added": "2026-12-21T18:25:15+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "1a463834d2b6931f",
+"title": "Projet d'attentat: LFI dépose une demande de constitution de partie civile, annonce Romain Ruiz, avocat du parti",
+"link": "https://www.bfmtv.com/politique/la-france-insoumise/video-projet-d-attentat-lfi-depose-une-demande-de-constitution-de-partie-civile-annonce-romain-ruiz-avocat-du-parti_VN-202612210527.html",
+"summary": "Après les révélations d'un projet d'attentat déjoué, qui ciblait notamment le siège de La France insoumise, le mouvement de Jean-Luc Mélenchon dénonce l'attitude du ministre de l'Intérieur, Laurent Nuñez.",
+"source": "BFMTV",
+"date": "2026-12-21T16:35:05+00:00",
+"added": "2026-12-21T18:25:15+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"gouvernement",
+"partis"
+],
+"natures": [
+"Annonce"
+],
+"speaker": "Romain Ruiz"
+},
+{
+"id": "43c7bfc369902ed5",
+"title": "Présidentielle 2027 : Amine Kessaci claque la porte des Écologistes après leur rapprochement avec LFI",
+"link": "https://www.europe1.fr/politique/presidentielle-2027-amine-kessaci-claque-la-porte-des-ecologistes-apres-leur-rapprochement-avec-lfi-1262465",
+"summary": "Amine Kessaci a annoncé lundi quitter ses fonctions de porte-parole des Écologistes. Le militant marseillais, engagé dans la lutte contre le narcotrafic, conteste le rapprochement conclu entre Marine Tondelier et La France insoumise en vue de la présidentielle.",
+"source": "Europe 1",
+"date": "2026-12-21T16:34:43+00:00",
+"added": "2026-12-21T18:25:15+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "8fecea74e825cb8c",
 "title": "Politique. Dîners, frais de sondages... La justice ordonne la communication des dépenses de la région Aura sous Laurent Wauquiez",
 "link": "https://www.ledauphine.com/politique/2026/12/21/diners-frais-de-sondages-la-justice-ordonne-la-communication-des-depenses-de-la-region-aura-sous-laurent-wauquiez",
@@ -8,7 +387,11 @@
 "date": "2026-12-21T16:16:58+00:00",
 "added": "2026-12-21T16:17:28+00:00",
 "official": false,
-"also": [],
+"also": [
+"Le Monde",
+"Le Figaro",
+"20 Minutes"
+],
 "base": [
 "partis"
 ],
@@ -54,7 +437,17 @@
 "date": "2026-12-21T16:10:46+00:00",
 "added": "2026-12-21T16:17:28+00:00",
 "official": false,
-"also": [],
+"also": [
+"franceinfo",
+"BFMTV",
+"20 Minutes",
+"La Nouvelle République",
+"France 24",
+"Ouest-France",
+"Sud Ouest",
+"Le Parisien",
+"Le Télégramme"
+],
 "base": [
 "partis"
 ],
@@ -190,7 +583,9 @@
 "added": "2026-12-21T16:17:28+00:00",
 "official": false,
 "also": [
-"La Provence"
+"La Provence",
+"BFMTV",
+"Europe 1"
 ],
 "base": [],
 "filtered": true,
@@ -290,7 +685,9 @@
 "date": "2026-12-21T14:24:46+00:00",
 "added": "2026-12-21T16:17:28+00:00",
 "official": false,
-"also": [],
+"also": [
+"La Croix"
+],
 "base": [
 "presidentielle"
 ],
@@ -449,6 +846,26 @@
 "natures": [
 "Réaction"
 ],
+"speaker": ""
+},
+{
+"id": "cc1582ca5cb3a7ed",
+"title": "Devine qui vient dîner ? Bruno Retailleau ! L'édito de Christophe Barbier",
+"link": "https://www.tf1info.fr/player/09aa2bd0-bdda-4574-9c51-cd137d67af20/",
+"summary": "",
+"source": "TF1 Info",
+"date": "2026-12-21T13:42:02+00:00",
+"added": "2026-12-21T18:25:15+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
 "speaker": ""
 },
 {
@@ -853,6 +1270,29 @@
 "speaker": ""
 },
 {
+"id": "afd51546001c9492",
+"title": "Présidentielle 2027 : Lisnard talonne Mélenchon ; Kessaci dénonce l’accord des Écologistes avec LFI",
+"link": "https://www.la-croix.com/politique/presidentielle-2027-jour-118-candidats-programmes-propositions-election-aujourdhui-20261221",
+"summary": "En désaccord avec la décision du parti, validé par une consultation des militants, de soutenir la candidature de Jean-Luc Mélenchon à la présidentielle, Amine Kessaci a décidé de quitter son poste de porte de porte-parole des Écologistes.",
+"source": "La Croix",
+"date": "2026-12-21T10:54:38+00:00",
+"added": "2026-12-21T18:25:15+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [
+"Réaction"
+],
+"speaker": ""
+},
+{
 "id": "7c62d3a16cc75f6b",
 "title": "Présidentielle 2027 : « Monsieur Lisnard est un Macron bis », tacle le porte-parole du Rassemblement national",
 "link": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-monsieur-lisnard-est-un-macron-bis-tacle-le-porte-parole-du-rassemblement-national-21-12-2026-F5HQXZMMLVD5DEX7S4SY6M3R7Y.php",
@@ -1031,7 +1471,9 @@
 "date": "2026-12-21T09:48:56+00:00",
 "added": "2026-12-21T13:32:34+00:00",
 "official": false,
-"also": [],
+"also": [
+"L'Humanité"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -1590,6 +2032,61 @@
 "speaker": "Raphaël Glucksmann"
 },
 {
+"id": "7d2768e6cb3f3440",
+"title": "Ici l'Europe — Ici l’Europe",
+"link": "https://www.publicsenat.fr/emission/ici-leurope/ici-leurope-e19",
+"summary": "Chaque semaine, Public Sénat, LCP-Assemblée nationale et France 24 vous plongent au coeur des questions qui secouent l'Europe : guerre en Ukraine, pacte migratoire, Green deal, ou encore souveraineté digitale.",
+"source": "Public Sénat",
+"date": "2026-12-21T06:53:33+00:00",
+"added": "2026-12-21T18:25:15+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"parlement"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "d13463038e0811b2",
+"title": "En direct du Sénat — En direct du Sénat",
+"link": "https://www.publicsenat.fr/emission/en-direct-du-senat/en-direct-du-senat-e14",
+"summary": "L'émission qui donne les clés pour comprendre l'actualité du Sénat. Séances publiques, commissions d'enquête, auditions, rapports parlementaires...",
+"source": "Public Sénat",
+"date": "2026-12-21T06:52:52+00:00",
+"added": "2026-12-21T18:25:15+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"parlement"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "affda8b89e07ec8a",
+"title": "Bonjour chez vous ! — Bonjour chez vous !",
+"link": "https://www.publicsenat.fr/emission/bonjour-chez-vous/bonjour-chez-vous-e67",
+"summary": "Bonjour chez vous !, c'est votre rendez-vous quotidien avec l'actualité qui vous concerne. Des débats, des reportages en régions et bien sûr toute l'actualité politique et parlementaire.Nous serons au plus près de vous, avec nos partenaires de la presse quotidienne régionale, des télévisions locales et des Indés…",
+"source": "Public Sénat",
+"date": "2026-12-21T06:52:38+00:00",
+"added": "2026-12-21T18:25:15+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"matinales",
+"parlement"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "879fb06dbcf20c15",
 "title": "L'édito de Yoann Usaï : «Jean Luc Mélenchon, une menace pour la démocratie ?»",
 "link": "https://www.cnews.fr/emission/2026-12-21/ledito-de-yoann-usai-jean-luc-melenchon-une-menace-pour-la-democratie-1976235",
@@ -1612,6 +2109,24 @@
 "speaker": "Yoann Usaï"
 },
 {
+"id": "e1d60ca829f6d314",
+"title": "100% Sénat — 100% Sénat",
+"link": "https://www.publicsenat.fr/emission/100-senat/100-senat-e99",
+"summary": "100% Sénat diffuse et décrypte les moments forts de l'examen des textes dans l'Hémicycle, ainsi que des auditions d'experts et de personnalités politiques entendues par les commissions du Sénat.",
+"source": "Public Sénat",
+"date": "2026-12-21T06:50:30+00:00",
+"added": "2026-12-21T18:25:15+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"parlement"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "6e392f5ea048d715",
 "title": "Repas de Noël : quatre outils des candidats à la présidentielle pour assaisonner le menu",
 "link": "https://www.liberation.fr/politique/elections/repas-de-noel-quatre-outils-des-candidats-a-la-presidentielle-pour-assaisonner-le-menu-20261221_E2ICQEX4SRHLVOPIM7BWMO3U3U/",
@@ -1625,6 +2140,64 @@
 "filtered": true,
 "topics": [
 "presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "5047a1b888b883b8",
+"title": "Le Grand Jury — Le grand jury RTL – Public Sénat",
+"link": "https://www.publicsenat.fr/emission/le-grand-jury-rtl-public-senat-ouest-france-m6/le-grand-jury-rtl-public-senat-e19",
+"summary": "\"Le Grand jury RTL - Public Sénat\" est une émission politique majeure proposée en direct sur Public Sénat, et en simultané sur RTL.",
+"source": "Public Sénat",
+"date": "2026-12-21T06:43:19+00:00",
+"added": "2026-12-21T18:25:15+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"matinales",
+"parlement"
+],
+"natures": [
+"Interview"
+],
+"speaker": ""
+},
+{
+"id": "2ec8a7e30c6aec2b",
+"title": "Questions au Gouvernement — Questions au Gouvernement",
+"link": "https://www.publicsenat.fr/emission/questions-au-gouvernement/questions-au-gouvernement-e11",
+"summary": "Tous les mercredis à 15 h, les sénateurs reçoivent dans l'Hémicycle les membres du gouvernement pour la séance des questions d'actualité, un moment important de la vie démocratique française.",
+"source": "Public Sénat",
+"date": "2026-12-21T06:40:43+00:00",
+"added": "2026-12-21T18:25:15+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"gouvernement",
+"parlement"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "ae72b3e96d66a59f",
+"title": "Parlement hebdo — Parlement hebdo",
+"link": "https://www.publicsenat.fr/emission/parlement-hebdo/parlement-hebdo-e14",
+"summary": "Discussions en commissions, examen en séance plénière, bataille autour des amendements, votes...",
+"source": "Public Sénat",
+"date": "2026-12-21T06:40:19+00:00",
+"added": "2026-12-21T18:25:15+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"parlement"
 ],
 "natures": [],
 "speaker": ""
@@ -2128,6 +2701,26 @@
 "filtered": true,
 "topics": [
 "presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "67af3e2c15f0dc50",
+"title": "Pourquoi Emmanuel Macron se rend-il au Liban ce lundi, à quelques jours de Noël ?",
+"link": "https://www.midilibre.fr/2026/12/20/pourquoi-emmanuel-macron-se-rend-il-au-liban-ce-lundi-a-quelques-jours-de-noel-13713460.php",
+"summary": "Emmanuel Macron doit partager, lundi 21 décembre, un dîner de Noël avec les quelque 700 soldats français déployés au Liban sous mandat de l’ONU.",
+"source": "Midi Libre",
+"date": "2026-12-20T20:46:00+00:00",
+"added": "2026-12-21T18:25:15+00:00",
+"official": false,
+"also": [],
+"base": [
+"elysee"
+],
+"filtered": true,
+"topics": [
+"elysee"
 ],
 "natures": [],
 "speaker": ""
@@ -2962,6 +3555,26 @@
 "Citation"
 ],
 "speaker": "Laurent Nuñez"
+},
+{
+"id": "fa4c054f1377516d",
+"title": "Immobilier, revenus, assurance-vie : ce que contient la déclaration de patrimoine d’Emmanuel Macron",
+"link": "https://www.valeursactuelles.com/politique/immobilier-revenus-assurance-vie-ce-que-contient-la-declaration-de-patrimoine-demmanuel-macron",
+"summary": "À l’heure de dresser le bilan de dix années passées à l’Élysée, Emmanuel Macron doit aussi rendre des comptes sur ses finances personnelles.",
+"source": "Valeurs actuelles",
+"date": "2026-12-20T14:00:00+00:00",
+"added": "2026-12-21T18:25:15+00:00",
+"official": false,
+"also": [],
+"base": [
+"elysee"
+],
+"filtered": true,
+"topics": [
+"elysee"
+],
+"natures": [],
+"speaker": ""
 },
 {
 "id": "306b894fca944560",
@@ -8038,674 +8651,5 @@
 "Citation"
 ],
 "speaker": "Candidature de David Lisnard"
-},
-{
-"id": "7890573e187ca5ff",
-"title": "«On ne peut pas réduire l’autre à un animal» : une plainte pour injures racistes déposée contre une militante pro Le Pen à La Réunion",
-"link": "https://www.liberation.fr/societe/police-justice/on-ne-peut-pas-reduire-lautre-a-un-animal-une-plainte-pour-injures-racistes-deposee-contre-une-militante-pro-le-pen-a-la-reunion-20261218_E4OBU5EUWFBEDDZCNCPFNYNB2Q/",
-"summary": "Laurita Payet Alendroit, présidente de l’association de défense de la culture réunionnaise Ankraké, a témoigné avoir été traitée de «truie noire» par une sympathisante de la candidate RN, lors d’un déplacement de cette dernière dans la région, ce mercredi.",
-"source": "Libération",
-"date": "2026-12-18T18:04:32+00:00",
-"added": "2026-12-18T20:54:09+00:00",
-"official": false,
-"also": [
-"Le Parisien"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "9b46e7701a76f2f8",
-"title": "Les trois piliers de la méthode Mélenchon - Partie 2",
-"link": "https://www.liberation.fr/video/2026/12/18/les-trois-piliers-de-la-methode-melenchon-partie-2_5563d300-266c-44c7-8656-81830699e5b9/",
-"summary": "",
-"source": "Libération",
-"date": "2026-12-18T18:02:55+00:00",
-"added": "2026-12-18T20:54:09+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "5a4e4524355f8497",
-"title": "« Personne n’ose lui parler » : Hamza « la Douane » à l’Élysée, un psychodrame qui divise jusque dans l’entourage d’Emmanuel Macron",
-"link": "https://www.lefigaro.fr/politique/personne-n-ose-lui-parler-hamza-la-douane-a-l-elysee-un-psychodrame-qui-divise-jusque-dans-l-entourage-d-emmanuel-macron-20261218",
-"summary": "DÉCRYPTAGE - Le chef de l’État a validé un rendez-vous entre ses services et le jeune homme qui semait la pagaille sur le canal Saint-Martin, en vue d’un éventuel stage dans les cuisines du palais présidentiel.",
-"source": "Le Figaro",
-"date": "2026-12-18T18:02:17+00:00",
-"added": "2026-12-18T20:54:09+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "0fb102cb63fbb3c5",
-"title": "De \"ta mère, c'est une pute\" aux cuisines de l'Élysée : les frasques de Hamza la Douane récompensées par Macron",
-"link": "https://www.marianne.net/agora/humeurs/de-ta-mere-c-est-une-pute-aux-cuisines-de-l-elysee-les-frasques-de-hamza-la-douane-recompensees-par-macron",
-"summary": "Pistolet à eau, garde à vue, arrestation au McDonald's après le couvre-feu : depuis juin, « Hamza la Douane » fait le spectacle au canal Saint-Martin, à Paris.",
-"source": "Marianne",
-"date": "2026-12-18T18:00:12+00:00",
-"added": "2026-12-18T20:54:09+00:00",
-"official": false,
-"also": [],
-"base": [
-"elysee"
-],
-"filtered": true,
-"topics": [
-"elysee"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "f9ea097ccfa43fdd",
-"title": "Budget 2027: à l'Assemblée, Éric Coquerel (LFI) dénonce \"l'arnaque du macronisme\"",
-"link": "https://www.bfmtv.com/politique/video-budget-2027-a-l-assemblee-eric-coquerel-lfi-denonce-l-arnaque-du-macronisme_VN-202612180735.html",
-"summary": "Éric Coquerel, député LFI de Seine-Saint-Denis, s'exprime dans l'Assemblée nationale ce vendredi 18 décembre lors de l'examen de la dernière motion de censure sur le budget.",
-"source": "BFMTV",
-"date": "2026-12-18T17:57:37+00:00",
-"added": "2026-12-18T20:54:09+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"parlement",
-"partis"
-],
-"natures": [
-"Citation",
-"Réaction"
-],
-"speaker": "Éric Coquerel"
-},
-{
-"id": "8ece62e492471c7d",
-"title": "Présidentielle 2027 : à Nîmes, Bruno Retailleau présente son projet en petit comité, mais veut encore y croire",
-"link": "https://www.lemonde.fr/politique/article/2026/12/18/presidentielle-2027-a-nimes-bruno-retailleau-presente-son-projet-en-petit-comite-mais-veut-encore-y-croire_6822874_823448.html",
-"summary": "Le candidat Les Républicains était accueilli, vendredi midi, par une soixantaine de militants, en majorité retraités, dans la préfecture du Gard, pour exposer son programme et répondre aux questions.",
-"source": "Le Monde",
-"date": "2026-12-18T17:51:04+00:00",
-"added": "2026-12-18T20:54:09+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "aca7046ad2bf08e6",
-"title": "Guillaume Tabard : « Rencontre entre Emmanuel Macron et Hamza “la Douane”, la fonction présidentielle humiliée »",
-"link": "https://www.lefigaro.fr/politique/guillaume-tabard-rencontre-entre-emmanuel-macron-et-hamza-la-douane-la-fonction-presidentielle-humiliee-20261218",
-"summary": "CONTRE-POINT - Le président de la République a facilité l’accès à un éventuel stage dans les cuisines de l’Élysée au jeune homme qui s’est fait connaître en imposant sa loi sur le canal Saint-Martin, alors même que des apprentis bien mieux qualifiés rêveraient d’une telle opportunité.",
-"source": "Le Figaro",
-"date": "2026-12-18T17:45:00+00:00",
-"added": "2026-12-18T20:54:09+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Guillaume Tabard"
-},
-{
-"id": "b694786869d29e06",
-"title": "Tugdual Denis : « Marine Le Pen et David Lisnard, même combat ? »",
-"link": "https://www.lefigaro.fr/vox/politique/tugdual-denis-marine-le-pen-et-david-lisnard-meme-combat-20261218",
-"summary": "Pour sauvegarder un article vous devez être connecté, vous pourrez ainsi les consulter sur tous vos appareils.",
-"source": "Le Figaro",
-"date": "2026-12-18T17:41:37+00:00",
-"added": "2026-12-18T20:54:09+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Tugdual Denis"
-},
-{
-"id": "ff9357f4ae5842c0",
-"title": "Présidentielle 2027 : les réseaux sociaux et les algorithmes, l’autre grande bataille stratégique de la campagne",
-"link": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-les-reseaux-sociaux-et-les-algorithmes-l-autre-grande-bataille-strategique-de-la-campagne-20261218",
-"summary": "Pour sauvegarder un article vous devez être connecté, vous pourrez ainsi les consulter sur tous vos appareils.",
-"source": "Le Figaro",
-"date": "2026-12-18T17:30:00+00:00",
-"added": "2026-12-18T20:54:09+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "48c846eca5c678ee",
-"title": "Hamza F., dit «La Douane» : pressenti pour un stage à l’Élysée, l’adolescent sera jugé le 7 janvier pour des «violences aggravées»",
-"link": "https://www.lefigaro.fr/faits-divers/hamza-f-dit-la-douane-pressenti-pour-un-stage-a-l-elysee-l-adolescent-sera-juge-le-7-janvier-pour-des-violences-aggravees-20261218",
-"summary": "INFO LE FIGARO - Le projet d’immersion aux cuisines de l’Élysée du jeune trublion du canal Saint-Martin prend une tout autre tournure alors que nous révélons qu’il a été déféré en octobre pour des violences aggravées de deux circonstances commises dans son collège.",
-"source": "Le Figaro",
-"date": "2026-12-18T17:27:18+00:00",
-"added": "2026-12-21T16:17:28+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "5198af2f4966ddcc",
-"title": "Marine Le Pen à La Réunion : une militante associative porte plainte après avoir été traitée de « truie noire » lors de la visite de la candidate RN",
-"link": "https://www.sudouest.fr/politique/marine-le-pen/marine-le-pen-a-la-reunion-une-militante-associative-porte-plainte-apres-avoir-ete-traitee-de-truie-noire-lors-de-la-visite-de-la-candidate-rn-31969489.php",
-"summary": "",
-"source": "Sud Ouest",
-"date": "2026-12-18T17:24:13+00:00",
-"added": "2026-12-18T20:54:09+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "2c066323fe573eae",
-"title": "Présidentielle 2027 : avec plus de 37,7 millions de vues sur X, comment ce post sur Jean-Luc Mélenchon est devenu viral",
-"link": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-avec-plus-de-377-millions-de-vues-sur-x-comment-ce-post-sur-jean-luc-melenchon-est-devenu-viral-18-12-2026-JU6KHINUYJEIVKBYSNFKKTCREQ.php",
-"summary": "",
-"source": "Le Parisien",
-"date": "2026-12-18T17:23:39+00:00",
-"added": "2026-12-18T20:54:09+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "14c403b41ba0556e",
-"title": "Présidentielle 2027 : Bruno Retailleau invité surprise d’une famille d’origine algérienne dans l’émission « Devine qui vient dîner »",
-"link": "https://www.sudouest.fr/politique/bruno-retailleau/presidentielle-2027-bruno-retailleau-invite-surprise-d-une-famille-d-origine-algerienne-dans-l-emission-devine-qui-vient-diner-31969773.php",
-"summary": "",
-"source": "Sud Ouest",
-"date": "2026-12-18T17:20:37+00:00",
-"added": "2026-12-18T20:54:09+00:00",
-"official": false,
-"also": [
-"Le Monde",
-"Le Parisien",
-"La Provence",
-"Le Dauphiné Libéré",
-"Valeurs actuelles"
-],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [
-"Interview"
-],
-"speaker": ""
-},
-{
-"id": "cdf5d8ae6d30ba83",
-"title": "Le Premier ministre Sébastien Lecornu annonce qu'il saisira lui-même le Conseil constitutionnel sur son budget pour 2027",
-"link": "https://www.bfmtv.com/politique/video-le-premier-ministre-sebastien-lecornu-annonce-qu-il-saisira-lui-meme-le-conseil-constitutionnel-sur-son-budget-pour-2027_VN-202612180689.html",
-"summary": "Devant les députés, Sébastien Lecornu annonce qu'il saisira lui-même le Conseil constitutionnel sur son budget pour 2027, alors qu'au Sénat comme à l'Assemblée nationale, des parlementaires avaient annoncé qu'ils porteraient le budget du gouvernement devant l'institution chargée de contrôler la conformité des lois à…",
-"source": "BFMTV",
-"date": "2026-12-18T17:20:23+00:00",
-"added": "2026-12-18T20:54:09+00:00",
-"official": false,
-"also": [
-"Europe 1"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"gouvernement",
-"parlement"
-],
-"natures": [
-"Annonce"
-],
-"speaker": "Sébastien Lecornu"
-},
-{
-"id": "abc2596bf34c83a5",
-"title": "« Il est hors de question de brader l’écologie pour un plat de lentilles » : des écolos niçois continuent de réagir à l’alliance entre les Insoumis et leur parti",
-"link": "https://www.nicematin.com/societe/politique/il-est-hors-de-question-de-brader-l-ecologie-pour-un-plat-de-lentilles-des-ecolos-nicois-continuent-de-reagir-a-l-alliance-entre-les-insoumis-et-leur-parti-10776351",
-"summary": "Ils vont devoir tracter ensemble, battre le pavé ensemble, pendant cette (longue) campagne présidentielle. Ils vont devoir s’aimer, ou faire semblant, après s’être tant malmenés pendant les municipales…",
-"source": "Nice-Matin",
-"date": "2026-12-18T17:15:01+00:00",
-"added": "2026-12-18T20:54:09+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "993654b0338d0144",
-"title": "Budget: \"Nous ne sacrifierons pas l'avenir\", assure Sébastien Lecornu",
-"link": "https://www.bfmtv.com/politique/video-budget-nous-ne-sacrifierons-pas-l-avenir-assure-sebastien-lecornu_VN-202612180682.html",
-"summary": "Alors que plusieurs motions de censure ont été déposées en réaction à l'utilisation du 49.3 par le gouvernement pour faire adopter les textes budgétaires, Sébastien Lecornu défend sa décision à l'Assemblée nationale.",
-"source": "BFMTV",
-"date": "2026-12-18T17:13:31+00:00",
-"added": "2026-12-18T20:54:09+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"gouvernement",
-"parlement"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Sébastien Lecornu"
-},
-{
-"id": "902e09fa23852963",
-"title": "Les avocats de Marine Le Pen demandent à la Cour de cassation de se prononcer sur son inéligibilité",
-"link": "https://www.lefigaro.fr/actualite-france/les-avocats-de-marine-le-pen-demandent-a-la-cour-de-cassation-de-se-prononcer-sur-son-ineligibilite-20261218",
-"summary": "Pour sauvegarder un article vous devez être connecté, vous pourrez ainsi les consulter sur tous vos appareils.",
-"source": "Le Figaro",
-"date": "2026-12-18T17:10:46+00:00",
-"added": "2026-12-18T20:54:09+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "4e1a241e800709c3",
-"title": "Le Premier ministre défend le PLFSS et le PLF 2027",
-"link": "https://www.info.gouv.fr/actualite/le-premier-ministre-defend-le-plfss-et-le-plf-2027",
-"summary": "",
-"source": "info.gouv.fr",
-"date": "2026-12-18T17:08:44+00:00",
-"added": "2026-12-18T20:54:09+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"gouvernement"
-],
-"natures": [
-"Réaction"
-],
-"speaker": ""
-},
-{
-"id": "ed5c055ba0ceadcf",
-"title": "Budget: \"Il faut aller chercher de la croissance\", explique Sébastien Lecornu",
-"link": "https://www.bfmtv.com/politique/video-budget-il-faut-aller-chercher-de-la-croissance-explique-sebastien-lecornu_VN-202612180669.html",
-"summary": "Alors que plusieurs motions de censure ont été déposées en réaction à l'utilisation du 49.3 par le gouvernement pour faire adopter les textes budgétaires, Sébastien Lecornu défend sa décision à l'Assemblée nationale.",
-"source": "BFMTV",
-"date": "2026-12-18T17:04:15+00:00",
-"added": "2026-12-18T20:54:09+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"gouvernement",
-"parlement"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Sébastien Lecornu"
-},
-{
-"id": "2f7a6afc687ee351",
-"title": "« Marine Le Pen est une girouette » : marrons de Noël en marge du budget de 3,7 milliards voté à la majorité par le Grand Est",
-"link": "https://www.estrepublicain.fr/politique/2026/12/19/marine-le-pen-est-une-girouette-marrons-de-noel-en-marge-du-budget-de-3-7-milliards-vote-a-la-majorite-par-le-grand-est",
-"summary": "C’est Franck Leroy qui, peu avant d’inviter les élus du Grand Est à célébrer les fêtes du sapin, s’est chargé de délivrer quelques marrons de Noël.",
-"source": "L'Est Républicain",
-"date": "2026-12-18T17:02:55+00:00",
-"added": "2026-12-18T20:54:09+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "d72773ba47d59f93",
-"title": "Attal, Philippe, Glucksmann, Mélenchon: comment ils veulent faire parler d'eux aux repas de Noël",
-"link": "https://lcp.fr/actualites/attal-philippe-glucksmann-melenchon-comment-ils-veulent-faire-parler-d-eux-aux-repas-de",
-"summary": "Les fêtes de fin d'année approchent, et avec elles les retrouvailles familiales et leurs lots de discussions politiques.",
-"source": "LCP",
-"date": "2026-12-18T17:01:31+00:00",
-"added": "2026-12-18T20:54:09+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "c3015f259fbcd194",
-"title": "Budget: \"Même dans la copie initiale du gouvernement, il n'était pas question de toucher aux petites retraites\", affirme Sébastien Lecornu",
-"link": "https://www.bfmtv.com/politique/video-budget-meme-dans-la-copie-initiale-du-gouvernement-il-n-etait-pas-question-de-toucher-aux-petites-retraites-affirme-sebastien-lecornu_VN-202612180657.html",
-"summary": "Alors que plusieurs motions de censure ont été déposées en réaction à l'utilisation du 49.3 par le gouvernement pour faire adopter les textes budgétaires, Sébastien Lecornu défend sa décision à l'Assemblée nationale.",
-"source": "BFMTV",
-"date": "2026-12-18T16:56:50+00:00",
-"added": "2026-12-18T20:54:09+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"gouvernement",
-"parlement"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Sébastien Lecornu"
-},
-{
-"id": "c73105fe7d48f657",
-"title": "Mobilisation du 19 décembre : Marine Le Pen réagit sur LCI",
-"link": "https://www.tf1info.fr/player/958913d4-2048-4e91-a672-3cbc03251a64/",
-"summary": "",
-"source": "TF1 Info",
-"date": "2026-12-18T16:52:28+00:00",
-"added": "2026-12-18T20:54:09+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [
-"Réaction"
-],
-"speaker": "Marine Le Pen"
-},
-{
-"id": "b838bc2d25c0a7af",
-"title": "« Voir si on ne peut pas recadrer un peu le gamin » : le jeune Hamza, de « la douane » à l’Élysée",
-"link": "https://www.leparisien.fr/politique/voir-si-on-ne-peut-pas-recadrer-un-peu-le-gamin-le-jeune-hamza-de-la-douane-a-lelysee-18-12-2026-77FLS54IINFPDDIXJWELYRF2L4.php",
-"summary": "",
-"source": "Le Parisien",
-"date": "2026-12-18T16:51:07+00:00",
-"added": "2026-12-18T20:54:09+00:00",
-"official": false,
-"also": [],
-"base": [
-"elysee"
-],
-"filtered": true,
-"topics": [
-"elysee"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "7ca9e10440948f2f",
-"title": "Hôpitaux publics : le Sénat vote la gratuité des parkings, mais pas pour tous les usagers",
-"link": "https://www.franceinfo.fr/sante/hopitaux-publics-le-senat-vote-la-gratuite-des-parkings-mais-pas-pour-tous-les-usagers_8335149.html#xtor=RSS-3-%5Bpolitique%5D",
-"summary": "Le Sénat a adopté jeudi une proposition de loi visant à rendre gratuits les parkings des hôpitaux publics pour certains patients et leurs accompagnants.",
-"source": "franceinfo",
-"date": "2026-12-18T16:46:59+00:00",
-"added": "2026-12-18T20:54:09+00:00",
-"official": false,
-"also": [
-"L'Est Républicain"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"parlement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "d7975b7fe790da1f",
-"title": "Hamza «la douane» en stage à l'Elysée ? «Il illustre l'effondrement de l'autorité de l'Etat», selon Ivan Rioufol",
-"link": "https://www.cnews.fr/france/2026-12-18/hamza-la-douane-en-stage-lelysee-il-illustre-leffondrement-de-lautorite-de-letat",
-"summary": "Ivan Rioufol, journaliste, était l'invité de 100% Actu sur CNEWS ce vendredi 18 décembre. «\"Hamza La Douane\" illustre l'effondrement de l'autorité de l'Etat», a-t-il affirmé, après que ce dernier a affirmé avoir reçu une offre de stage de l'Elysée par la voix d'Emmanuel Macron en personne.",
-"source": "CNews",
-"date": "2026-12-18T16:46:20+00:00",
-"added": "2026-12-18T20:54:09+00:00",
-"official": false,
-"also": [],
-"base": [
-"elysee"
-],
-"filtered": true,
-"topics": [
-"matinales",
-"elysee"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Ivan Rioufol"
-},
-{
-"id": "bf2fba8781bcc584",
-"title": "[Podcasts] La bataille du jour - Jean-Loup Bonnamy : \"C'est méprisant pour les électeurs. C'est à Lisnard d'être assez bon et convaincant pour amener Attal, Retailleau et Philippe à 0%. C'est ça le but. Pas à appeler au retrait.\" – 18/12",
-"link": "https://rmc.bfmtv.com/replay-emissions/les-grandes-gueules/la-bataille-du-jour-jean-loup-bonnamy-c-est-meprisant-pour-les-electeurs-c-est-a-lisnard-d-etre-assez-bon-et-convaincant-pour-amener-attal-retailleau-et-philippe-a-0-c-est-ca-le-but-pas-a-appeler-au-retrait-18-12_EN-202612180646.html",
-"summary": "Aujourd'hui, Bruno Poncet, cheminot, Emmanuel de Villiers, entrepreneur, et Joëlle Dago-Serry, coach de vie, débattent de l'actualité autour d'Alain Marschall et Olivier Truchot.",
-"source": "RMC",
-"date": "2026-12-18T16:45:40+00:00",
-"added": "2026-12-19T10:59:49+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Jean-Loup Bonnamy"
-},
-{
-"id": "386dc0ea82f23e72",
-"title": "Présidentielle 2027 : Marine Le Pen fixée avant le scrutin, Cazeneuve rejoint Glucksmann, le récap hebdo",
-"link": "https://www.france24.com/fr/france/20261218-france-presidentielle-2027-marine-le-pen-fixee-avant-scrutin-cazeneuve-rejoint-glucksmann-recap-hebdo",
-"summary": "",
-"source": "France 24",
-"date": "2026-12-18T16:45:30+00:00",
-"added": "2026-12-18T20:54:09+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "3c7418198bcc637c",
-"title": "« Il va y avoir une alternative au duel entre Mélenchon et Le Pen » : proche de David Lisnard, la députée des Alpes-Maritimes Alexandra Martin invitée de « L’Interview à la une »",
-"link": "https://www.nicematin.com/videos/emissions/il-va-y-avoir-une-alternative-au-duel-entre-melenchon-et-le-pen-proche-de-david-lisnard-la-deputee-des-alpes-maritimes-alexandra-martin-invitee-de-l-interview-a-la-une-10777850",
-"summary": "15 000 personnes réunies dimanche à Eurexpo à Lyon. C’est le début de la vraie campagne de terrain de David Lisnard ?",
-"source": "Nice-Matin",
-"date": "2026-12-18T16:45:09+00:00",
-"added": "2026-12-18T20:54:09+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"matinales",
-"parlement",
-"partis"
-],
-"natures": [
-"Interview"
-],
-"speaker": ""
-},
-{
-"id": "9f9c81021093c21d",
-"title": "Présidentielle 2027 : « La vie politique française a toujours été rythmée par l’art du mot offensif »",
-"link": "https://www.lemonde.fr/politique/article/2026/12/18/presidentielle-2027-la-vie-politique-francaise-a-toujours-ete-rythmee-par-l-art-du-mot-offensif_6822860_823448.html",
-"summary": "Si la campagne présidentielle est orageuse et que les accusations, notamment entre les équipes de candidats, se multiplient en ligne, notre époque ne crée pas grand-chose de nouveau, explique dans son billet Matthieu Goar, l’un des chefs du service politique du « Monde ».",
-"source": "Le Monde",
-"date": "2026-12-18T16:30:20+00:00",
-"added": "2026-12-18T20:54:09+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "d95edeed11bd416d",
-"title": "VIDÉO Présidentielle 2027 : \"Elle a le voile, j’espère que ça ne vous dérange pas\"… Bruno Retailleau débarque dans une famille franco-algérienne pour le dîner",
-"link": "https://www.midilibre.fr/2026/12/18/video-presidentielle-2027-elle-a-le-voile-jespere-que-ca-ne-vous-derange-pas-bruno-retailleau-debarque-dans-une-famille-franco-algerienne-pour-le-13710680.php",
-"summary": "À quatre mois de l’élection présidentielle, le journaliste David Pujadas a dévoilé un nouveau concept d’émission dans laquelle il invite les candidats à dîner chez des Français d’horizons politiques contraires.",
-"source": "Midi Libre",
-"date": "2026-12-18T16:25:00+00:00",
-"added": "2026-12-18T20:54:09+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "e8e2515dfcef7e6f",
-"title": "Budget 2027 : le seul projet ciblant les ultrariches ne rapportera rien",
-"link": "https://www.lemonde.fr/politique/article/2026/12/18/budget-2027-le-seul-projet-ciblant-les-ultrariches-ne-rapportera-rien_6822858_823448.html",
-"summary": "Dans la version finale du budget, le gouvernement a maintenu sa réforme de l’apport-cession, une niche fiscale prisée des grandes fortunes.",
-"source": "Le Monde",
-"date": "2026-12-18T16:22:41+00:00",
-"added": "2026-12-18T20:54:09+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"gouvernement"
-],
-"natures": [],
-"speaker": ""
 }
 ]
