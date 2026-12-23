@@ -1,5 +1,107 @@
 [
 {
+"id": "627157141ce687db",
+"title": "À Mayotte, le recensement de la population une nouvelle fois attaqué par Marine Le Pen et des élus locaux",
+"link": "https://www.ouest-france.fr/elections/presidentielle/a-mayotte-le-recensement-de-la-population-une-nouvelle-fois-attaque-par-marine-le-pen-et-des-elus-locaux-6d539dc6-fa1f-11f1-bbd0-6bb8f0abefa4",
+"summary": "",
+"source": "Ouest-France",
+"date": "2026-12-23T13:58:00+00:00",
+"added": "2026-12-23T14:24:25+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "82b17dd69439baaa",
+"title": "Éco-contribution : le ministre de la Transition écologique annonce une augmentation des contrôles après notre enquête",
+"link": "https://www.ouest-france.fr/environnement/co-contribution-le-ministre-annonce-une-augmentation-des-controles-apres-notre-enquete-b483ebd4-febf-11f1-83ca-55352d6cd7ec",
+"summary": "",
+"source": "Ouest-France",
+"date": "2026-12-23T13:36:55+00:00",
+"added": "2026-12-23T14:24:25+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"gouvernement"
+],
+"natures": [
+"Annonce"
+],
+"speaker": ""
+},
+{
+"id": "da21fe1e5477e5df",
+"title": "Présidentielle 2027 : la GRS des Bouches-du-Rhône choisit de soutenir Jean-Luc Mélenchon",
+"link": "https://www.laprovence.com/article/politique/29791357542443/presidentielle-2027-la-grs-des-bouches-du-rhone-choisit-de-soutenir-jean-luc-melenchon",
+"summary": "La Gauche Républicaine et Socialiste (GRS) des Bouches-du-Rhône considère que \"Jean-Luc Mélenchon dispose de la capacité de mobilisation pour faire barrage à l’extrême droite\".",
+"source": "La Provence",
+"date": "2026-12-23T13:32:50+00:00",
+"added": "2026-12-23T14:24:25+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "80a8b1cc7a588820",
+"title": "Guerre en Ukraine : « Je n’ai pas dit que nous allions arrêter l’aide », Marine Le Pen assure vouloir continuer à livrer des armes à Kiev",
+"link": "https://www.leparisien.fr/politique/guerre-en-ukraine-je-nai-pas-dit-que-nous-allions-arreter-laide-marine-le-pen-assure-vouloir-continuer-a-livrer-des-armes-a-kiev-23-12-2026-P5HJAY7QOBG47IE7BA4KSEFR3I.php",
+"summary": "",
+"source": "Le Parisien",
+"date": "2026-12-23T13:02:06+00:00",
+"added": "2026-12-23T14:24:25+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Marine Le Pen"
+},
+{
+"id": "135f1d726bf6da34",
+"title": "Budget 2027: le gouvernement renforce le gel des crédits des ministères avant l'élection présidentielle",
+"link": "https://lcp.fr/actualites/budget-2027-le-gouvernement-renforce-le-gel-des-credits-des-ministeres-avant-l-election",
+"summary": "Dans une circulaire publiée par la direction du budget, le gouvernement demande aux ministères de geler une part plus importante que prévue de leurs crédits budgétaires pour 2027, et de reporter leurs principaux engagements financiers après l'élection présidentielle.",
+"source": "LCP",
+"date": "2026-12-23T12:51:45+00:00",
+"added": "2026-12-23T14:24:25+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"gouvernement",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "fe770043d4cbbf53",
 "title": "Noël en famille : les électeurs de Mélenchon six fois plus enclins que ceux de Le Pen à tenter de faire changer l’opinion de leurs proches",
 "link": "https://www.lefigaro.fr/actualite-france/noel-en-famille-les-electeurs-de-melenchon-six-fois-plus-enclins-que-ceux-de-le-pen-a-tenter-de-faire-changer-l-opinion-de-leurs-proches-20261223",
@@ -154,7 +256,9 @@
 "date": "2026-12-23T11:33:05+00:00",
 "added": "2026-12-23T12:41:18+00:00",
 "official": false,
-"also": [],
+"also": [
+"TF1 Info"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -843,6 +947,26 @@
 "speaker": ""
 },
 {
+"id": "9e92afa0cd43d146",
+"title": "Présidentielle. « Si une seule table de Noël parle sans se fâcher, ce site aura servi » : il crée un jeu pour contribuer au débat politique",
+"link": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-si-une-seule-table-de-noel-parle-sans-se-facher-ce-site-aura-servi-il-cree-un-jeu-pour-contribuer-au-debat-politique-f5990820-fe1a-11f1-83ca-55352d6cd7ec",
+"summary": "",
+"source": "Ouest-France",
+"date": "2026-12-23T07:30:11+00:00",
+"added": "2026-12-23T14:24:25+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "0084e57f0b7e8034",
 "title": "\"On s'est un peu tous hurlé dessus\" : quand l'éventualité d'un second tour Mélenchon-Le Pen déchire familles et amis",
 "link": "https://www.lexpress.fr/societe/on-sest-un-peu-tous-hurle-dessus-quand-leventualite-dun-second-tour-melenchon-le-pen-dechire-MGXKIG4EDNGKPMD2ATR4M6QQQ4/",
@@ -911,7 +1035,8 @@
 "added": "2026-12-23T12:41:18+00:00",
 "official": false,
 "also": [
-"Le Figaro"
+"Le Figaro",
+"Midi Libre"
 ],
 "base": [
 "elysee"
@@ -1011,7 +1136,10 @@
 "date": "2026-12-23T05:59:08+00:00",
 "added": "2026-12-23T12:41:18+00:00",
 "official": false,
-"also": [],
+"also": [
+"BFMTV",
+"Le Figaro"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -1083,6 +1211,26 @@
 "speaker": ""
 },
 {
+"id": "7793b6f7b2072605",
+"title": "INFO TF1-LCI - Un projet d'acte terroriste visant La France insoumise a été déjoué",
+"link": "https://www.tf1info.fr/player/1397cb7c-3946-44fa-bf99-6900001ed055/",
+"summary": "",
+"source": "TF1 Info",
+"date": "2026-12-23T00:44:11+00:00",
+"added": "2026-12-23T14:24:25+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "e918eb2dc3db6ac4",
 "title": "Reçu à l’Élysée, Hamza « la douane » repart sans stage au palais, la présidence invoquant un manque d’exemplarité",
 "link": "https://www.lemonde.fr/politique/article/2026/12/23/recu-a-l-elysee-hamza-la-douane-repart-sans-stage-au-palais-la-presidence-invoquant-un-manque-d-exemplarite_6824636_823448.html",
@@ -1091,7 +1239,9 @@
 "date": "2026-12-23T00:02:02+00:00",
 "added": "2026-12-23T12:41:18+00:00",
 "official": false,
-"also": [],
+"also": [
+"Valeurs actuelles"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -1305,7 +1455,8 @@
 "CNews",
 "Le Télégramme",
 "20 Minutes",
-"La Voix du Nord"
+"La Voix du Nord",
+"RTL"
 ],
 "base": [],
 "filtered": true,
@@ -1329,7 +1480,8 @@
 "Le Dauphiné Libéré",
 "20 Minutes",
 "Le Télégramme",
-"Le Progrès"
+"Le Progrès",
+"Le Parisien"
 ],
 "base": [],
 "filtered": true,
@@ -1659,6 +1811,27 @@
 "speaker": ""
 },
 {
+"id": "df76f1936af6e0de",
+"title": "Du Sénat à la présidentielle, le lobby pro-israélien Elnet continue d’influencer la politique française",
+"link": "https://www.mediapart.fr/journal/politique/221226/du-senat-la-presidentielle-le-lobby-pro-israelien-elnet-continue-d-influencer-la-politique-francaise",
+"summary": "Deux ans après l’enquête de « Mediapart » révélant qu’une centaine de députés et de sénateurs français avaient bénéficié de voyages organisés par le lobby pro-israélien, son offensive sur une partie de la classe politique française n’a pas ralenti.",
+"source": "Mediapart",
+"date": "2026-12-22T18:41:01+00:00",
+"added": "2026-12-23T14:24:25+00:00",
+"official": false,
+"also": [],
+"base": [
+"parlement"
+],
+"filtered": true,
+"topics": [
+"parlement",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "f6bd3f554b182f97",
 "title": "Bayrou, Guaino, Bertrand : ces droites réfractaires à la Lisnard-mania",
 "link": "https://www.lopinion.fr/politique/bayrou-guaino-bertrand-ces-droites-refractaires-a-la-lisnard-mania",
@@ -1689,7 +1862,9 @@
 "added": "2026-12-22T21:44:49+00:00",
 "official": false,
 "also": [
-"BFMTV"
+"BFMTV",
+"20 Minutes",
+"Valeurs actuelles"
 ],
 "base": [
 "partis"
@@ -2224,7 +2399,9 @@
 "date": "2026-12-22T14:59:16+00:00",
 "added": "2026-12-22T21:44:49+00:00",
 "official": false,
-"also": [],
+"also": [
+"Libération"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -3052,7 +3229,8 @@
 "added": "2026-12-22T12:58:26+00:00",
 "official": false,
 "also": [
-"BFMTV"
+"BFMTV",
+"Midi Libre"
 ],
 "base": [
 "partis"
@@ -6354,7 +6532,8 @@
 "20 Minutes",
 "Sud Ouest",
 "Le Dauphiné Libéré",
-"France 24"
+"France 24",
+"Le Bien Public"
 ],
 "base": [],
 "filtered": true,
@@ -7353,6 +7532,27 @@
 "base": [],
 "filtered": true,
 "topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "374b36b161c0d0f2",
+"title": "L'ÉDITO POLITIQUE - Le nombre d'électeurs satisfaits en hausse en cas de victoire de David Lisnard ou Raphaël Glucksmann, selon un sondage",
+"link": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-l-edito-politique-le-nombre-d-electeurs-satisfaits-en-hausse-en-cas-de-victoire-de-david-lisnard-ou-raphael-glucksmann-selon-un-sondage_VN-202612210084.html",
+"summary": "VIDÉO - 24% des sondés affirment qu'ils seraient satisfaits de voir le maire de Cannes accéder à l'Élysée, contre 20% le mois dernier, et ils seraient 21% à être satisfaits si l'heureux élu était le candidat social-démocrate, selon le baromètre Ipsos BVA/CESI École d'ingénieurs pour La Tribune Dimanche.",
+"source": "BFMTV",
+"date": "2026-12-21T06:01:26+00:00",
+"added": "2026-12-23T14:24:25+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"elysee",
 "presidentielle"
 ],
 "natures": [],
@@ -8682,6 +8882,26 @@
 "speaker": ""
 },
 {
+"id": "77f53b50d6572aef",
+"title": "SONDAGE Présidentielle 2027 : un point sépare Jean-Luc Mélenchon et David Lisnard dans la course au second tour, selon cette étude",
+"link": "https://www.midilibre.fr/2026/12/20/sondage-presidentielle-2027-un-point-separe-jean-luc-melenchon-et-david-lisnard-dans-la-course-au-second-tour-selon-cette-etude-13713101.php",
+"summary": "Si Marine Le Pen reste largement en tête des intentions de vote pour la présidentielle de 2027, Jean-Luc Mélenchon et David Lisnard se disputent la deuxième place.",
+"source": "Midi Libre",
+"date": "2026-12-20T15:02:00+00:00",
+"added": "2026-12-23T14:24:25+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "64d989fffb6709ae",
 "title": "Lycéen mutilé par un tir de LBD à Tours : les explications embarrassées du ministre de l’Intérieur Laurent Nuñez",
 "link": "https://www.lanouvellerepublique.fr/indre-et-loire/lyceen-mutile-par-un-tir-de-lbd-a-tours-les-explications-embarrassees-du-ministre-de-l-interieur-laurent-nunez-1797777786",
@@ -8723,313 +8943,6 @@
 "topics": [
 "partis",
 "presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "e5a3bebead3c4a3c",
-"title": "«Il y a une certaine forme de rupture qui plaît» : Hervé Marseille, président du parti centriste UDI, n’exclut pas de soutenir David Lisnard",
-"link": "https://www.liberation.fr/politique/il-y-a-une-certaine-forme-de-rupture-qui-plait-herve-marseille-president-du-parti-centriste-udi-nexclut-pas-de-soutenir-david-lisnard-20261220_ADI64VCOKNCJLEGPKO3GMLX2DE/",
-"summary": "Le sénateur des Hauts-de-Seine, invité ce dimanche 20 décembre sur RTL, a dans le même temps invité le maire de Cannes à clarifier son projet émaillé de «propositions un peu décapantes».",
-"source": "Libération",
-"date": "2026-12-20T14:19:18+00:00",
-"added": "2026-12-20T14:58:27+00:00",
-"official": false,
-"also": [
-"BFMTV",
-"Nice-Matin",
-"Le Parisien"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"parlement",
-"partis"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Hervé Marseille"
-},
-{
-"id": "0f39da2ae23034f1",
-"title": "Présidentielle 2027 : la décision sur les dates du scrutin « sera prise dans les jours qui viennent », selon Laurent Nuñez",
-"link": "https://www.lemonde.fr/politique/article/2026/12/20/presidentielle-2027-la-decision-sur-les-dates-du-scrutin-sera-prise-dans-les-jours-qui-viennent-selon-laurent-nunez_6823751_823448.html",
-"summary": "Le ministre de l’intérieur a reçu les formations politiques, mardi, pour discuter du calendrier de l’élection présidentielle de 2027.",
-"source": "Le Monde",
-"date": "2026-12-20T14:07:55+00:00",
-"added": "2026-12-20T14:58:27+00:00",
-"official": false,
-"also": [
-"BFMTV",
-"20 Minutes",
-"Nice-Matin",
-"Europe 1",
-"Midi Libre",
-"Ouest-France",
-"Le Dauphiné Libéré"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"gouvernement",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Laurent Nuñez"
-},
-{
-"id": "fa4c054f1377516d",
-"title": "Immobilier, revenus, assurance-vie : ce que contient la déclaration de patrimoine d’Emmanuel Macron",
-"link": "https://www.valeursactuelles.com/politique/immobilier-revenus-assurance-vie-ce-que-contient-la-declaration-de-patrimoine-demmanuel-macron",
-"summary": "À l’heure de dresser le bilan de dix années passées à l’Élysée, Emmanuel Macron doit aussi rendre des comptes sur ses finances personnelles.",
-"source": "Valeurs actuelles",
-"date": "2026-12-20T14:00:00+00:00",
-"added": "2026-12-21T18:25:15+00:00",
-"official": false,
-"also": [],
-"base": [
-"elysee"
-],
-"filtered": true,
-"topics": [
-"elysee"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "306b894fca944560",
-"title": "Les sondages, seuls directeurs de casting de la campagne, par Guénaëlle Gault",
-"link": "https://www.liberation.fr/idees-et-debats/opinions/les-sondages-seuls-directeurs-de-casting-de-la-campagne-par-guenaelle-gault-20261220_FHWI6KT2KFH3TCIDAJCUKYOFOQ/",
-"summary": "Alors que la liste officielle des candidats ne sera connue qu’en mars, plus de 80 enquêtes d’intentions de vote ont déjà été publiées.",
-"source": "Libération",
-"date": "2026-12-20T13:57:57+00:00",
-"added": "2026-12-20T14:58:27+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "059b20d39dbf78d9",
-"title": "Présidentielle 2027 : la proposition originale du centriste Hervé Marseille pour permettre à tous de voter si les dates sont décalées",
-"link": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-la-proposition-originale-du-centriste-herve-marseille-pour-permettre-a-tous-de-voter-si-les-dates-sont-decalees-06fa956a-fc78-11f1-ac39-07ca3283b1bc",
-"summary": "",
-"source": "Ouest-France",
-"date": "2026-12-20T13:55:25+00:00",
-"added": "2026-12-20T14:58:27+00:00",
-"official": false,
-"also": [],
-"base": [
-"matinales"
-],
-"filtered": true,
-"topics": [
-"matinales",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "a03f5f21fb880125",
-"title": "\"C'est stupéfiant\" : Éric Coquerel réagit sur LCI au projet d'attentat déjoué visant LFI",
-"link": "https://www.tf1info.fr/justice-faits-divers/video-c-est-stupefiant-eric-coquerel-reagit-sur-lci-au-projet-d-attentat-dejoue-visant-lfi-2483746.html",
-"summary": "\"Ce n'est pas une première\", selon Éric Coquerel. Un projet d'attentat terroriste visant La France insoumise a été déjoué, selon les informations exclusives du service police-justice de TF1/LCI.",
-"source": "TF1 Info",
-"date": "2026-12-20T13:33:05+00:00",
-"added": "2026-12-20T14:58:27+00:00",
-"official": false,
-"also": [],
-"base": [
-"matinales"
-],
-"filtered": true,
-"topics": [
-"matinales",
-"partis"
-],
-"natures": [
-"Citation",
-"Réaction"
-],
-"speaker": "Éric Coquerel"
-},
-{
-"id": "b97d49d4febd53c2",
-"title": "François Bayrou refuse d’«abandonner le terrain» à David Lisnard",
-"link": "https://www.liberation.fr/politique/elections/francois-bayrou-refuse-dabandonner-le-terrain-a-david-lisnard-20261220_5EDYQDXMHVHMTO77DTB7BNO2PM/",
-"summary": "Dans une longue lettre publiée samedi 19 décembre sur le site du Modem, le centriste débine les propositions du candidat Nouvelle Energie qui lui avait demandé de «ne plus squatter la République».",
-"source": "Libération",
-"date": "2026-12-20T13:32:06+00:00",
-"added": "2026-12-22T16:20:15+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [
-"Citation"
-],
-"speaker": "François Bayrou"
-},
-{
-"id": "25bc119642ef16c5",
-"title": "Projet d'attaque déjoué: \"Les cibles étaient diverses, plusieurs partis politiques, notamment le siège de La France insoumise\"",
-"link": "https://www.bfmtv.com/police-justice/terrorisme/video-projet-d-attaque-dejoue-les-cibles-etaient-diverses-plusieurs-partis-politiques-notamment-le-siege-de-la-france-insoumise_VN-202612200235.html",
-"summary": "VIDÉO - Deux jeunes hommes ont été mis en examen et placés en détention provisoire après un projet d'attentat déjoué.",
-"source": "BFMTV",
-"date": "2026-12-20T13:31:55+00:00",
-"added": "2026-12-20T19:04:35+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [
-"Citation"
-],
-"speaker": ""
-},
-{
-"id": "f30f1c04cb7c36b4",
-"title": "Manifestations du 19 décembre : l’unité CRS 8, spécialisée dans les violences urbaines, déployée à Paris dimanche",
-"link": "https://www.lemonde.fr/politique/article/2026/12/20/manifestations-du-19-decembre-l-unite-crs-8-specialisee-dans-les-violences-urbaines-deployee-a-paris-dimanche_6823747_823448.html",
-"summary": "La Préfecture de police de Paris et le ministre de l’intérieur, Laurent Nuñez, ont justifié ce dispositif en invoquant les « appels aux pillages et à la violence » relayés sur les réseaux sociaux pour ce week-end de mobilisation contre la vie chère.",
-"source": "Le Monde",
-"date": "2026-12-20T13:19:14+00:00",
-"added": "2026-12-20T14:58:27+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"gouvernement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "e88997ce62ac68a7",
-"title": "Jacques Peyrat, ancien maire de Nice, est mort",
-"link": "https://www.lemonde.fr/disparitions/article/2026/12/20/jacques-peyrat-ancien-maire-de-nice-est-mort_6823746_3382.html",
-"summary": "Ancien avocat, député et sénateur, Jacques Peyrat était un proche de Jean-Marie Le Pen et a été élu notamment sous l’étiquette du FN.",
-"source": "Le Monde",
-"date": "2026-12-20T13:11:49+00:00",
-"added": "2026-12-20T14:58:27+00:00",
-"official": false,
-"also": [
-"franceinfo"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"parlement",
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "b45f2211dc19421f",
-"title": "Avec « Dans le secret des services », Jean-Christophe Notin plonge dans les entrailles de l’architecture du renseignement hexagonal",
-"link": "https://www.lemonde.fr/idees/article/2026/12/20/avec-dans-le-secret-des-services-jean-christophe-notin-plonge-dans-les-entrailles-de-l-architecture-du-renseignement-hexagonal_6823741_3232.html",
-"summary": "L’historien signe un livre d’entretiens avec les chefs de service du renseignement français en même temps qu’une forme de bilan des deux quinquennats d’Emmanuel Macron en la matière.",
-"source": "Le Monde",
-"date": "2026-12-20T13:00:09+00:00",
-"added": "2026-12-20T14:58:27+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "90c4ef63ed0eb87b",
-"title": "Ce que l’on sait des deux adolescents mis en examen pour un projet «terroriste» ciblant des politiques, des médias et le siège de LFI",
-"link": "https://www.lefigaro.fr/actualite-france/deux-jeunes-hommes-de-17-et-18-ans-mis-en-examen-pour-un-projet-terroriste-ciblant-des-personnalites-politiques-des-medias-siege-lfi-20261220",
-"summary": "Pour sauvegarder un article vous devez être connecté, vous pourrez ainsi les consulter sur tous vos appareils.",
-"source": "Le Figaro",
-"date": "2026-12-20T12:56:30+00:00",
-"added": "2026-12-20T19:04:35+00:00",
-"official": false,
-"also": [
-"CNews",
-"Ouest-France",
-"RTL"
-],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "a7f3bb04790d8b0b",
-"title": "Deux jeunes, dont un mineur, mis en examen pour un projet d'attentat déjoué visant \"des personnalités de LFI et de tout autre bord politique\", annonce Laurent Nuñez",
-"link": "https://www.franceinfo.fr/faits-divers/terrorisme/deux-jeunes-hommes-mis-en-examen-pour-un-projet-d-attentat-dejoue-visant-des-personnalites-de-lfi-et-de-tout-autre-bord-politique-annonce-laurent-nunez-dans-franc-jeu_8337534.html#xtor=RSS-3-%5Bpolitique%5D",
-"summary": "\"Pour l'un d’entre eux, il y a des références à l’ultradroite, voire au nazisme\", a précisé le ministre de l'Intérieur.",
-"source": "franceinfo",
-"date": "2026-12-20T12:42:00+00:00",
-"added": "2026-12-20T12:53:51+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"gouvernement",
-"partis"
-],
-"natures": [
-"Citation",
-"Annonce"
-],
-"speaker": "Laurent Nuñez"
-},
-{
-"id": "79ac690b5de01120",
-"title": "Un mineur de 17 ans et un majeur de 18 ans mis en examen après un projet d'attentat terroriste déjoué, le siège de La France insoumise parmi leurs cibles",
-"link": "https://www.bfmtv.com/police-justice/un-mineur-de-17-ans-et-un-majeur-de-18-ans-mis-en-examen-apres-un-projet-d-attentat-terroriste-dejoue-le-siege-de-la-france-insoumise-parmi-leurs-cibles_AN-202612200216.html",
-"summary": "Un mineur de 17 ans et un majeur de 18 ans ont été mis en examen après un projet d'attentat terroriste déjoué visant notamment le siège de La France insoumise, a appris BFMTV auprès d'une source judiciaire, confirmant des informations du Monde.",
-"source": "BFMTV",
-"date": "2026-12-20T12:41:34+00:00",
-"added": "2026-12-20T12:53:51+00:00",
-"official": false,
-"also": [
-"Midi Libre",
-"Ouest-France",
-"Europe 1",
-"La Nouvelle République"
-],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
 ],
 "natures": [],
 "speaker": ""
