@@ -1,5 +1,174 @@
 [
 {
+"id": "143bd134e8ffcfcb",
+"title": "Le PS organise un meeting en soutien à Raphaël Glucksmann",
+"link": "https://www.ledauphine.com/politique/2026/12/24/le-ps-organise-un-meeting-en-soutien-a-raphael-glucksmann",
+"summary": "La campagne présidentielle débarque à Annemasse !",
+"source": "Le Dauphiné Libéré",
+"date": "2026-12-24T15:33:43+00:00",
+"added": "2026-12-24T16:00:18+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [
+"Discours"
+],
+"speaker": ""
+},
+{
+"id": "03a6e7341e1fa22d",
+"title": "Nouvelles dates de l’élection présidentielle : pourquoi Emmanuel Macron peut rester à l’Élysée jusqu’au 13 mai",
+"link": "https://www.lepoint.fr/politique/nouvelles-dates-de-lelection-presidentielle-pourquoi-emmanuel-macron-peut-rester-a-lelysee-jusquau-2KASZC5B7ZC5HDY3DO432EC2HA/",
+"summary": "",
+"source": "Le Point",
+"date": "2026-12-24T15:23:27+00:00",
+"added": "2026-12-24T16:00:18+00:00",
+"official": false,
+"also": [],
+"base": [
+"elysee"
+],
+"filtered": true,
+"topics": [
+"elysee",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "6b8166a257db4acc",
+"title": "Présidentielle 2027 : Avec le changement de dates, près de 16.000 jeunes privés de vote ? On vérifie",
+"link": "https://www.20minutes.fr/politique/4271976-20261224-presidentielle-2027-changement-dates-pres-16-000-jeunes-prives-vote-verifie?at_medium=display&at_campaign=149",
+"summary": "C’est peut-être un détail pour la majorité des Français, mais pour certains, ça veut dire beaucoup. Ce mercredi, l’Élysée a annoncé que l’élection présidentielle aura finalement lieu les 11 et 25 avril prochains, soit une semaine avant les dates initialement prévues au 18 avril et 2 mai.",
+"source": "20 Minutes",
+"date": "2026-12-24T15:10:42+00:00",
+"added": "2026-12-24T16:00:18+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "187cef37656d9852",
+"title": "Des politiciens sur écoute, un logiciel espion, le Premier ministre dans la tourmente… On vous résume le \"Predatorgate\", le scandale qui secoue la Grèce",
+"link": "https://www.franceinfo.fr/monde/grece/des-politiciens-sur-ecoute-un-logiciel-espion-le-premier-ministre-dans-la-tourmente-on-vous-resume-le-predatorgate-le-scandale-qui-secoue-la-grece_8342801.html",
+"summary": "Activez les notifications franceinfo et ne manquez rien de l’actualité\nVous pouvez changer d’avis à tout moment dans les réglages de votre navigateur.",
+"source": "franceinfo",
+"date": "2026-12-24T15:05:23+00:00",
+"added": "2026-12-24T16:00:18+00:00",
+"official": false,
+"also": [],
+"base": [
+"matinales"
+],
+"filtered": true,
+"topics": [
+"matinales",
+"elysee",
+"gouvernement"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "e4c76883ece4f20f",
+"title": "\"Accélérer l'accès au Rasonque en France\" : le gouvernement met la pression sur le laboratoire de ce traitement contre le cancer du pancréas",
+"link": "https://www.rtl.fr/actu/politique/accelerer-l-acces-au-rasonque-en-france-le-gouvernement-met-la-pression-sur-le-laboratoire-de-ce-traitement-contre-le-cancer-du-pancreas-7900710656",
+"summary": "Le Premier ministre Sébastien Lecornu et la ministre de la Santé Stéphanie Rist. Le Gouvernement est pleinement mobilisé pour que les patients atteints d’un cancer du pancréas puissent bénéficier au plus vite de cette avancée thérapeutique majeure.",
+"source": "RTL",
+"date": "2026-12-24T14:55:19+00:00",
+"added": "2026-12-24T16:00:18+00:00",
+"official": false,
+"also": [],
+"base": [
+"matinales"
+],
+"filtered": true,
+"topics": [
+"matinales",
+"elysee",
+"gouvernement"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "ab90d56c2470e63f",
+"title": "Présidentielle 2027 : le RN favorable à « une prise en charge par l’État » des frais liés au changement de dates",
+"link": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-rn-favorable-a-une-prise-en-charge-par-letat-des-frais-lies-au-changement-de-dates-24-12-2026-QKZRKWE7AJEENOI3IJCJRRZJQE.php",
+"summary": "",
+"source": "Le Parisien",
+"date": "2026-12-24T14:43:57+00:00",
+"added": "2026-12-24T16:00:18+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "1c6f8bd066324b9e",
+"title": "Présidentielle 2027 : plusieurs cadres marseillais du parti d’Emmanuel Maurel lâchent Raphaël Glucksmann et rejoignent Jean-Luc Mélenchon",
+"link": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-plusieurs-cadres-marseillais-du-parti-demmanuel-maurel-lachent-raphael-glucksmann-et-rejoignent-jean-luc-melenchon-24-12-2026-FJP52ZR3PNEUTAUMH6MNM423BU.php",
+"summary": "",
+"source": "Le Parisien",
+"date": "2026-12-24T14:43:21+00:00",
+"added": "2026-12-24T16:00:18+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "694a7a215933c957",
+"title": "La question du jour. 11 et 25 avril, les nouvelles dates de l’élection présidentielle 2027 vous paraissent-elles plus adaptées ?",
+"link": "https://www.ouest-france.fr/pays-de-la-loire/angers-49000/la-question-du-jour-11-et-25-avril-les-nouvelles-dates-de-lelection-presidentielle-2027-vous-paraissent-elles-plus-adaptees-9727a9f6-ffa3-11f1-83ca-55352d6cd7ec",
+"summary": "",
+"source": "Ouest-France",
+"date": "2026-12-24T14:37:11+00:00",
+"added": "2026-12-24T16:00:18+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "1aeb354cf63cf394",
 "title": "\"Ça peut créer un désaccord\" : allez-vous parler de politique au réveillon de Noël ?",
 "link": "https://www.franceinfo.fr/politique/ca-peut-creer-un-desaccord-allez-vous-parler-de-politique-au-reveillon-de-noel_8342972.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -48,7 +217,8 @@
 "added": "2026-12-24T14:25:16+00:00",
 "official": false,
 "also": [
-"BFMTV"
+"BFMTV",
+"Le Monde"
 ],
 "base": [],
 "filtered": true,
@@ -81,6 +251,27 @@
 "natures": [
 "Annonce"
 ],
+"speaker": ""
+},
+{
+"id": "a0eb60d1f974db83",
+"title": "« Racines judéo-chrétiennes » dans la Constitution : pourquoi Bruno Retailleau dégaine cette vieille rengaine de la droite à la veille de Noël",
+"link": "https://www.humanite.fr/politique/bruno-retailleau/racines-judeo-chretiennes-dans-la-constitution-pourquoi-bruno-retailleau-degaine-cette-vieille-rengaine-de-la-droite-a-la-veille-de-noel",
+"summary": "À la veille de Noël, le candidat des Républicains à la présidentielle de 2027 s’en prend à la « gauche woke ».",
+"source": "L'Humanité",
+"date": "2026-12-24T13:56:48+00:00",
+"added": "2026-12-24T16:00:18+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
 "speaker": ""
 },
 {
@@ -857,6 +1048,27 @@
 "speaker": ""
 },
 {
+"id": "f5076548109fa407",
+"title": "Déclaration du Président de la République française, du Chancelier fédéral d'Allemagne, de la Présidente du Conseil des ministres de la République italienne, du Premier ministre de Pologne, du Premier ministre du Royaume-Uni, du Président du Conseil européen et de la Présidente de la Commission européenne.",
+"link": "https://www.elysee.fr/emmanuel-macron/2026/12/24/declaration-du-president-de-la-republique-francaise-du-chancelier-federal-dallemagne-de-la-presidente-du-conseil-des-ministres-de-la-republique-italienne-du-premier-ministre-de-pologne-du-premier-ministre-du-royaume-uni-du-president-du-conseil-europeen-et-de-la-presidente-de-la-commission-europeenne",
+"summary": "Nous saluons les cessez-le-feu en Ukraine pour les fêtes, annoncés par le Président Trump du 24 au 26 décembre, du 31 décembre au 2 janvier et du 6 au 8 janvier.",
+"source": "Élysée",
+"date": "2026-12-24T08:00:00+00:00",
+"added": "2026-12-24T16:00:18+00:00",
+"official": true,
+"also": [],
+"base": [
+"elysee"
+],
+"filtered": false,
+"topics": [
+"elysee",
+"gouvernement"
+],
+"natures": [],
+"speaker": "Emmanuel Macron"
+},
+{
 "id": "5c7c589fd49ea67b",
 "title": "Présidentielle 2027. Dates de l'élection avancées : tout ce qui change pour les candidats et les électeurs",
 "link": "https://www.ledauphine.com/elections/2026/12/24/dates-de-l-election-avancees-tout-ce-qui-change-pour-les-candidats-et-les-electeurs",
@@ -1073,7 +1285,9 @@
 "date": "2026-12-24T06:41:14+00:00",
 "added": "2026-12-24T12:47:57+00:00",
 "official": false,
-"also": [],
+"also": [
+"BFMTV"
+],
 "base": [
 "partis"
 ],
@@ -1946,6 +2160,26 @@
 "filtered": true,
 "topics": [
 "partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "2aef49424e9189da",
+"title": "Disparition de Clint Eastwood.",
+"link": "https://www.elysee.fr/emmanuel-macron/2026/12/23/disparition-de-clint-eastwood",
+"summary": "Clint Eastwood, c’était une certaine idée de l’Amérique. Un esprit farouchement libre qui, devant comme derrière la caméra, aura toujours échappé aux étiquettes.",
+"source": "Élysée",
+"date": "2026-12-23T17:30:00+00:00",
+"added": "2026-12-24T16:00:18+00:00",
+"official": true,
+"also": [],
+"base": [
+"elysee"
+],
+"filtered": false,
+"topics": [
+"elysee"
 ],
 "natures": [],
 "speaker": ""
@@ -3211,6 +3445,27 @@
 "speaker": ""
 },
 {
+"id": "8e7d7569c2dc2e82",
+"title": "Pourquoi Emmanuel Macron avance d’une semaine les dates de la présidentielle",
+"link": "https://www.lopinion.fr/elections/presidentielle/pourquoi-emmanuel-macron-avance-dune-semaine-les-dates-de-la-presidentielle",
+"summary": "Le mercredi 23 décembre, l’Elysée a publié un communiqué fixant de nouvelles dates pour la présidentielle : ce sera les 11 et 25 avril.",
+"source": "L'Opinion",
+"date": "2026-12-23T14:56:47+00:00",
+"added": "2026-12-24T16:00:18+00:00",
+"official": false,
+"also": [],
+"base": [
+"elysee"
+],
+"filtered": true,
+"topics": [
+"elysee",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "1dfa240c45ba8cd6",
 "title": "\"Le deuxième tour, ça sera Mélenchon-Le Pen\" : François Hollande lance, lui aussi, son jeu de cartes pour répondre à ses proches à Noël avant la présidentielle 2027",
 "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOaVp3YlpZRWRzM1JjMmxqMnlDSFJPTWVOUzRNNk5KVkVTVTJlb01zd0xvSXE5VV9vQXJIYjFWaHczTmtzaFBhVjRPaHI4M0tCLURucDcyUFhSd3NJOHdob3IzQzBjV0E1OEs4RnJ6cmRFRV9fSXZlWWkxZXRWZ1hhOVJMc2xrVTEtMjU3bHR3QlZ0dmhfeFlxbUhRbUJXb0pBLWRJOEtFZUN0ZWdsR1VkRVhtNC05QXBzRzdra05TSXJMaDQ3b2U2eG9CbHBjWmYwVG5hbV93dzluTVRQQXVpV0s4SGlWNEt1RVdtX2ZTdVZnYktYMlB5Wnp3N2RjemNGREpWODhYTHZOaUtjbzROWU1IczFvcUF3aEtIbHdYRHBtT3VGOTVZTkVtQ2gtTi0ybnB4YnhjbV9wUQ?oc=5",
@@ -4063,6 +4318,26 @@
 "speaker": ""
 },
 {
+"id": "1d1631ea3e6d8d08",
+"title": "Présidentielle 2027 : le changement de dates du scrutin peut-il perturber les élections législatives",
+"link": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-changement-de-dates-du-scrutin-peut-il-perturber-les-elections-legislatives-24-12-2026-7GGF5MX4JJGCNOZ2EXQTS4AJAQ.php",
+"summary": "",
+"source": "Le Parisien",
+"date": "2026-12-23T08:00:00+00:00",
+"added": "2026-12-24T16:00:18+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "b993fe843d82ec81",
 "title": "Menace terroriste: \"Nous devons être prêts, particulièrement près des lieux de culte\", explique Catherine Vautrin, ministre des Armées",
 "link": "https://www.bfmtv.com/politique/video-menace-terroriste-nous-devons-etre-prets-particulierement-pres-des-lieux-de-culte-explique-catherine-vautrin-ministre-des-armees_VN-202612230213.html",
@@ -4490,6 +4765,28 @@
 ],
 "natures": [],
 "speaker": ""
+},
+{
+"id": "b3f8d91bdd2cdc65",
+"title": "Plan A, plan B : que propose Jean-Luc Mélenchon pour l'Europe ?",
+"link": "https://www.tf1info.fr/politique/elections/presidentielle/presidentielle-2017-1er-tour-plan-a-plan-b-que-propose-jean-luc-melenchon-a-rome-pour-l-europe-2028757.html",
+"summary": "Il y a 60 ans était signé le traité de la Communauté économique européenne (CEE). Pour célébrer cet anniversaire à leur manière, les représentants de la gauche radicale européenne se sont donné rendez-vous à Rome pour un \"Sommet du Plan B\".",
+"source": "TF1 Info",
+"date": "2026-12-23T03:32:12+00:00",
+"added": "2026-12-24T16:00:18+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [
+"Annonce"
+],
+"speaker": "Jean-Luc Mélenchon"
 },
 {
 "id": "3a8956d6890dcb15",
@@ -8391,6 +8688,24 @@
 "speaker": ""
 },
 {
+"id": "30bc891cfd8381ff",
+"title": "Menace d’attentat contre le siège de LFI : le mouvement se constitue partie civile",
+"link": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-lfi-remercie-le-fbi-et-le-renseignement-apres-le-projet-dattentat-dejoue-20261221_PA7DS2FCCZBHLAQ2YUFGFNOAQQ/",
+"summary": "Au lendemain des révélations de projet d’attentat visant son siège, l’avocat du mouvement insoumis, a annoncé que le parti faisait les démarches pour avoir accès au dossier.",
+"source": "Libération",
+"date": "2026-12-21T18:45:11+00:00",
+"added": "2026-12-24T16:00:18+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "561e69f8956b209f",
 "title": "Mort de Gérard Filoche : le temps des obsèques, la famille de la gauche réunie",
 "link": "https://www.liberation.fr/politique/mort-de-gerard-filoche-le-temps-des-obseques-la-famille-de-la-gauche-reunie-20261221_POOKLNS545ADZOHP45DVYBFAZY/",
@@ -9166,205 +9481,6 @@
 "topics": [
 "elysee",
 "gouvernement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "18e054ebd3ae1267",
-"title": "Les Casques bleus français se préparent à quitter le sud du Liban",
-"link": "https://www.franceinfo.fr/monde/proche-orient/liban/les-casques-bleus-francais-se-preparent-a-quitter-le-sud-du-liban_8338814.html#xtor=RSS-3-%5Bpolitique%5D",
-"summary": "Emmanuel Macron se rend une dernière fois aux côtés des Casques Bleus au Liban, ce lundi 21 décembre, pour célébrer les fêtes de fin d'année.",
-"source": "franceinfo",
-"date": "2026-12-21T16:00:02+00:00",
-"added": "2026-12-21T16:17:28+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "2f2e98c48d87d131",
-"title": "\"Si Jean-Luc Mélenchon est élu, c'est l'exil direct\": les Français fortunés en quête d'un second passeport avant la présidentielle",
-"link": "https://www.lexpress.fr/societe/si-jean-luc-melenchon-est-elu-cest-lexil-direct-les-francais-fortunes-en-quete-dun-second-passeport-MZ6MDDTUZJDH3BGASUJCXUX53Y/",
-"summary": "Lundi 19 Octobre 2026. A Paris, le téléphone d'un cabinet d'avocats réputé ne cesse de sonner. \"Cette fois, c'est la goutte de trop ; on veut partir\".",
-"source": "L'Express",
-"date": "2026-12-21T16:00:00+00:00",
-"added": "2026-12-21T16:17:28+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "a88e4fea64fdb256",
-"title": "Budget 2027 : Fiscalité, électricité solaire, taxe lapin... Des parlementaires saisissent les Sages",
-"link": "https://www.20minutes.fr/politique/4271468-20261221-budget-2027-pourquoi-droite-gauche-parlementaires-saisissent-conseil-constitutionnel?at_medium=display&at_campaign=149",
-"summary": "Ils se sont unis devant le Conseil constitutionnel contre le budget de l’État. Les députés insoumis, rejoints par des élus écologistes et du groupe communiste et ultramarin GDR, ont déposé leur recours vendredi, jour de l’adoption définitive du budget après une succession de 49.3.",
-"source": "20 Minutes",
-"date": "2026-12-21T15:47:14+00:00",
-"added": "2026-12-21T16:17:28+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"parlement",
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "8e2817c6b6a84677",
-"title": "Présidentielle 2027 : Amine Kessaci se rapproche de Raphaël Glucksmann",
-"link": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/21/presidentielle-2027-amine-kessaci-se-rapproche-de-raphael-glucksmann_6824095_6205049.html",
-"summary": "L’élu écologiste marseillais, connu pour son combat contre les ravages du trafic de drogue, était très critique envers l’accord conclu entre La France insoumise et Les Ecologistes.",
-"source": "Le Monde",
-"date": "2026-12-21T15:30:07+00:00",
-"added": "2026-12-21T16:17:28+00:00",
-"official": false,
-"also": [
-"Sud Ouest",
-"TF1 Info",
-"Le HuffPost",
-"BFMTV",
-"RMC",
-"La Montagne",
-"La Voix du Nord",
-"LCP",
-"CNews",
-"La Provence",
-"Midi Libre",
-"Le Figaro",
-"RTL",
-"La Croix",
-"Le Parisien",
-"France 24"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "26e6297afeca8ff6",
-"title": "Projet d’attentat : LFI accuse Laurent Nuñez de « minimiser » les menaces ; « des personnalités du RN » également visées, selon Marine Le Pen",
-"link": "https://www.lemonde.fr/politique/article/2026/12/21/projet-d-attentat-lfi-accuse-laurent-nunez-de-minimiser-les-menaces-des-personnalites-du-rn-egalement-visees-selon-marine-le-pen_6824066_823449.html",
-"summary": "Des membres de La France insoumise, dont le député Eric Coquerel, regrettent de ne pas avoir été prévenus par les autorités et d’avoir découvert le projet d’attentat dans la presse.",
-"source": "Le Monde",
-"date": "2026-12-21T15:27:03+00:00",
-"added": "2026-12-21T16:17:28+00:00",
-"official": false,
-"also": [
-"La Provence",
-"BFMTV",
-"Europe 1"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"parlement",
-"partis"
-],
-"natures": [
-"Citation",
-"Réaction"
-],
-"speaker": "Laurent Nuñez"
-},
-{
-"id": "09f765a8e82029c3",
-"title": "Soirée pizzas 2027 à Marseille : «On va encore une fois faire un vote barrage, on en est encore là ?»",
-"link": "https://www.liberation.fr/politique/elections/soiree-pizzas-2027-a-marseille-on-va-encore-une-fois-faire-un-vote-barrage-on-en-est-encore-la-20261221_K2PD4WUMPJAULFQOMXULET3CXU/",
-"summary": "Quatrième tour de table pour «Libé» avec des électeurs de gauche, divisés sur le bulletin à glisser le 18 avril.",
-"source": "Libération",
-"date": "2026-12-21T15:18:29+00:00",
-"added": "2026-12-21T16:17:28+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "0b8fea56ce64d025",
-"title": "Ventes de livres : de Sarah Knafo à Olivier Faure, les tops et flops de 2026 (avec les vrais chiffres)",
-"link": "https://www.lexpress.fr/culture/livre/ventes-de-livres-de-sarah-knafo-a-olivier-faure-les-tops-et-flops-de-2026-avec-les-vrais-chiffres-FUGNAC3EYFD5HN2WHGW6B6CSOY/",
-"summary": "2026 restera comme une année de crises. Vincent Bolloré a ouvert le bal en licenciant au printemps Olivier Nora, le patron de Grasset, ce qui a chamboulé cette institution de Saint-Germain-des-Prés.",
-"source": "L'Express",
-"date": "2026-12-21T15:00:00+00:00",
-"added": "2026-12-21T16:17:28+00:00",
-"official": false,
-"also": [
-"Le Point"
-],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "675025825dde964c",
-"title": "Présidentielle 2027 : de Le Pen à Zemmour, où en sont les candidats dans la course aux 500 parrainages ?",
-"link": "https://www.lepoint.fr/politique/de-zemmour-a-polony-bilan-sur-la-collecte-des-500-parrainages-des-candidats-a-la-presidentielle-2027-VNQ4ZLIOPVGHDM6M52X56EO4IE/",
-"summary": "",
-"source": "Le Point",
-"date": "2026-12-21T15:00:00+00:00",
-"added": "2026-12-21T16:17:28+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "d9450d67d7e86858",
-"title": "Guerre dans l’espace : « Les raisons qui ont conduit les grandes puissances à modérer leurs élans belliqueux semblent de plus en plus ignorées »",
-"link": "https://www.lemonde.fr/idees/article/2026/12/21/guerre-dans-l-espace-les-raisons-qui-ont-conduit-les-grandes-puissances-a-moderer-leurs-elans-belliqueux-semblent-de-plus-en-plus-ignorees_6824090_3232.html",
-"summary": "Dans une tribune au « Monde », le chercheur Paul Wohrer exhorte les candidats à la présidentielle à faire de la sécurité spatiale une priorité du prochain quinquennat.",
-"source": "Le Monde",
-"date": "2026-12-21T14:30:02+00:00",
-"added": "2026-12-21T16:17:28+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
 ],
 "natures": [],
 "speaker": ""
