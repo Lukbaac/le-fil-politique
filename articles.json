@@ -1,5 +1,175 @@
 [
 {
+"id": "1aeb354cf63cf394",
+"title": "\"Ça peut créer un désaccord\" : allez-vous parler de politique au réveillon de Noël ?",
+"link": "https://www.franceinfo.fr/politique/ca-peut-creer-un-desaccord-allez-vous-parler-de-politique-au-reveillon-de-noel_8342972.html#xtor=RSS-3-%5Bpolitique%5D",
+"summary": "À quelques heures du réveillon de Noël, la politique est un sujet qui continue de diviser les familles. Pour éviter les tensions, certains ont décidé de ne pas aborder l'élection présidentielle.",
+"source": "franceinfo",
+"date": "2026-12-24T14:20:05+00:00",
+"added": "2026-12-24T14:25:16+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "c5f4c864d9931861",
+"title": "Non, Emmanuel Macron ne quittera pas l’Élysée plus tôt avec l’avancement d’une semaine de l’élection présidentielle",
+"link": "https://www.lavoixdunord.fr/1766607/article/2026-12-24/non-emmanuel-macron-ne-quittera-pas-l-elysee-plus-tot-avec-l-avancement-d-une",
+"summary": "",
+"source": "La Voix du Nord",
+"date": "2026-12-24T14:20:05+00:00",
+"added": "2026-12-24T14:25:16+00:00",
+"official": false,
+"also": [],
+"base": [
+"elysee"
+],
+"filtered": true,
+"topics": [
+"elysee",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "17ddc92f1b6c900e",
+"title": "Emmanuel Macron annonce avoir demandé au président iranien de faire cesser \"impérativement\" les \"actions hostiles\" contre la France",
+"link": "https://www.franceinfo.fr/monde/iran/emmanuel-macron-annonce-avoir-demande-au-president-iranien-de-faire-cesser-imperativement-les-actions-hostiles-contre-la-france_8342969.html#xtor=RSS-3-%5Bpolitique%5D",
+"summary": "Le chef de l'Etat s'est entretenu avec le président iranien, Massoud Pezeshkian, évoquant notamment la situation dans le détroit d'Ormuz.",
+"source": "franceinfo",
+"date": "2026-12-24T13:59:59+00:00",
+"added": "2026-12-24T14:25:16+00:00",
+"official": false,
+"also": [
+"BFMTV"
+],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee"
+],
+"natures": [
+"Citation",
+"Annonce"
+],
+"speaker": "Emmanuel Macron"
+},
+{
+"id": "d8d129b868c8178a",
+"title": "[Podcasts] L'avis tranché du jour - Yaël Mellul, chroniqueuse : \"S'il y a un adepte de LFI qui arrive au repas avec le bouquin de Mélenchon ou un adepte avec le bouquin d'Attal, Glucksmann, je propose de jeter le bouquin\" - 24/12",
+"link": "https://rmc.bfmtv.com/replay-emissions/estelle-midi/l-avis-tranche-du-jour-yael-mellul-chroniqueuse-s-il-y-a-un-adepte-de-lfi-qui-arrive-au-repas-avec-le-bouquin-de-melenchon-ou-un-adepte-avec-le-bouquin-d-attal-glucksmann-je-propose-de-jeter-le-bouquin-24-12_EN-202612240377.html",
+"summary": "Avec : Élise Goldfarb, entrepreneure et influenceuse. Yael Mellul, ancienne avocate. Et Ilan Gabet, étudiant en droit. - Toujours accompagnée de Charles Magnien et sa bande, Estelle Denis s’invite à la table des français pour traiter des sujets qui font leur quotidien.",
+"source": "RMC",
+"date": "2026-12-24T13:59:10+00:00",
+"added": "2026-12-24T14:25:16+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [
+"Annonce"
+],
+"speaker": ""
+},
+{
+"id": "41b923fe7d987f39",
+"title": "\"C'est elle qui me donnera le nom du candidat\" : pourquoi certains parents voteront comme leurs enfants en 2027 pour la présidentielle",
+"link": "https://www.rtl.fr/actu/politique/c-est-elle-qui-me-donnera-le-nom-du-candidat-pourquoi-certains-parents-voteront-comme-leurs-enfants-en-2027-pour-la-presidentielle-7900710645",
+"summary": "",
+"source": "RTL",
+"date": "2026-12-24T13:53:35+00:00",
+"added": "2026-12-24T14:25:16+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "e5785d3d0091d139",
+"title": "Quinze sujets de dispute 100 % politique pour animer vos repas de fêtes : LFI et RN, bilan de Macron, vote à 16 ans, clim partout…",
+"link": "https://www.lemonde.fr/les-decodeurs/article/2026/12/24/quinze-sujets-de-dispute-100-politique-pour-animer-vos-repas-de-fetes-lfi-et-rn-bilan-de-macron-vote-a-16-ans-clim-partout_6825088_4355770.html",
+"summary": "En pleine campagne présidentielle, les débats risquent plus que jamais de s’inviter à votre table de Noël. Autant prendre un peu d’avance : voici quelques controverses brûlantes de l’actualité à glisser entre le fromage et le dessert.",
+"source": "Le Monde",
+"date": "2026-12-24T13:00:17+00:00",
+"added": "2026-12-24T14:25:16+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "9ad26aa7363d5967",
+"title": "Présidentielle à Jazennes (Charente-Maritime) : comment votre commune a-t-elle voté en 2022 ?",
+"link": "https://www.sudouest.fr/charente-maritime/jazennes/presidentielle-a-jazennes-charente-maritime-comment-votre-commune-a-t-elle-vote-en-2022-32021891.php",
+"summary": "",
+"source": "Sud Ouest",
+"date": "2026-12-24T13:00:00+00:00",
+"added": "2026-12-24T14:25:16+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "d42403678d90b3aa",
+"title": "« Poutine contre Poutine » : Chloé Ridel (PS) charge Mélenchon et défend Glucksmann",
+"link": "https://www.humanite.fr/politique/election-presidentielle/poutine-contre-poutine-chloe-ridel-ps-charge-melenchon-et-defend-glucksmann",
+"summary": "Eurodéputée et figure de la nouvelle génération du Parti socialiste, Chloé Ridel est l'invitée de \"ÇA IRA !\" Ralliée à la campagne de Raphaël Glucksmann après avoir soutenu Olivier Faure lors de la primaire social-démocrate, elle revient sans détour sur les fractures de la gauche à l'approche de la présidentielle.",
+"source": "L'Humanité",
+"date": "2026-12-24T13:00:00+00:00",
+"added": "2026-12-24T14:25:16+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"matinales",
+"partis",
+"presidentielle"
+],
+"natures": [
+"Citation",
+"Réaction"
+],
+"speaker": "Chloé Ridel"
+},
+{
 "id": "24345e05dfed6acc",
 "title": "Présidentielle 2027 : dans \"Les Dossiers\" de Gaspard G, Édouard Philippe assure qu'il \"prendra ses responsabilités\" s'il n'a \"pas de chances de gagner\"",
 "link": "https://www.tf1info.fr/politique/elections/presidentielle/presidentielle-2027-dans-les-dossiers-de-gaspard-g-edouard-philippe-assure-qu-il-prendra-ses-responsabilites-s-il-n-a-pas-de-chances-de-gagner-2484600.html",
@@ -130,7 +300,9 @@
 "date": "2026-12-24T11:38:24+00:00",
 "added": "2026-12-24T12:47:57+00:00",
 "official": false,
-"also": [],
+"also": [
+"CNews"
+],
 "base": [
 "partis"
 ],
@@ -236,7 +408,8 @@
 "Nice-Matin",
 "Le Parisien",
 "Le Figaro",
-"Sud Ouest"
+"Sud Ouest",
+"20 Minutes"
 ],
 "base": [],
 "filtered": true,
@@ -783,6 +956,26 @@
 "speaker": ""
 },
 {
+"id": "3a89c45116ead116",
+"title": "Dates de la présidentielle avancées : \"Insupportable\", \"bonne décision\", \"incompétence\"... les réactions",
+"link": "https://www.laprovence.com/article/elections/7888922426687714/dates-de-la-presidentielle-avancees-insupportable-bonne-decision-incompetence-les-reactions",
+"summary": "Exit le second tour le 2 mai : l'élection présidentielle se déroulera les 11 et 25 avril 2027. \"Après nouvelle consultation des forces politiques, la date du dimanche 11 avril 2027 a été retenue pour l'organisation du premier tour de l'élection du président de la République et le 25 avril 2027 pour le second tour\".",
+"source": "La Provence",
+"date": "2026-12-24T07:11:42+00:00",
+"added": "2026-12-24T14:25:16+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "20de6bc31a2ae8d3",
 "title": "Budget 2027 : ce que le RN pourra vraiment défaire en cas d'élection",
 "link": "https://www.lexpress.fr/economie/politique-economique/budget-2027-ce-que-le-rn-pourra-vraiment-defaire-en-cas-delection-LBRPV3NVJBCNZB5NFV7K37UNSQ/",
@@ -1030,6 +1223,26 @@
 "filtered": true,
 "topics": [
 "partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "fd3a43ba5ea7a975",
+"title": "C’est quoi la « théorie de la dinde » sur le vote pour la présidentielle ?",
+"link": "https://www.20minutes.fr/politique/4271496-20261224-presidentielle-2027-quoi-theorie-dinde-annonce-periode-noel-comme-decisive-vote",
+"summary": "Les fêtes vont-elles bousculer la présidentielle ? À l’approche du réveillon, les candidats redoublent d’inventivité pour faire campagne au pied du sapin.",
+"source": "20 Minutes",
+"date": "2026-12-24T05:02:00+00:00",
+"added": "2026-12-24T14:25:16+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
 "presidentielle"
 ],
 "natures": [],
@@ -2150,6 +2363,24 @@
 "speaker": ""
 },
 {
+"id": "6e392f5ea048d715",
+"title": "Jeux de Noël : ce que les candidats à la présidentielle ont prévu pour assaisonner vos menus",
+"link": "https://www.liberation.fr/politique/elections/repas-de-noel-quatre-outils-des-candidats-a-la-presidentielle-pour-assaisonner-le-menu-20261221_E2ICQEX4SRHLVOPIM7BWMO3U3U/",
+"summary": "Jeu de cartes, appli, IA, cahier : Mélenchon, Philippe, Attal et Glucksmann dégainent leur kit de persuasion spécial réveillon.",
+"source": "Libération",
+"date": "2026-12-23T15:58:20+00:00",
+"added": "2026-12-24T14:25:16+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "3c87cc459cf1b665",
 "title": "Présidentielle avancée aux 11 et 25 avril: \"Le gouvernement a fait preuve, une fois de plus, de naïveté\", affirme Yoann Gillet, député RN et directeur adjoint de la campagne de Marine Le Pen",
 "link": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-avancee-aux-11-et-25-avril-le-gouvernement-a-fait-preuve-une-fois-de-plus-de-naivete-affirme-yoann-gillet-depute-rn-et-directeur-adjoint-de-la-campagne-de-marine-le-pen_VN-202612230488.html",
@@ -2265,7 +2496,8 @@
 "added": "2026-12-23T16:08:09+00:00",
 "official": false,
 "also": [
-"RTL"
+"RTL",
+"Nice-Matin"
 ],
 "base": [],
 "filtered": true,
@@ -4392,7 +4624,9 @@
 "date": "2026-12-22T22:44:00+00:00",
 "added": "2026-12-24T12:47:57+00:00",
 "official": false,
-"also": [],
+"also": [
+"CNews"
+],
 "base": [
 "elysee"
 ],
@@ -5388,7 +5622,8 @@
 "official": false,
 "also": [
 "franceinfo",
-"Le HuffPost"
+"Le HuffPost",
+"Le Parisien"
 ],
 "base": [],
 "filtered": true,
@@ -7944,6 +8179,28 @@
 "speaker": ""
 },
 {
+"id": "2a71eefa2206e0b7",
+"title": "Présidentielle 2027 : Kessaci dénonce l’accord avec LFI… Le résumé de ce lundi 21 décembre",
+"link": "https://www.la-croix.com/politique/presidentielle-2027-jour-118-candidats-programmes-propositions-election-aujourdhui-20261221",
+"summary": "Amine Kessaci a décidé de quitter son poste de porte de porte-parole des Écologistes. LFI accuse le ministre de l’intérieur de « minimiser » les menaces à l’encontre du parti.",
+"source": "La Croix",
+"date": "2026-12-21T20:19:11+00:00",
+"added": "2026-12-24T14:25:16+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"gouvernement",
+"partis",
+"presidentielle"
+],
+"natures": [
+"Réaction"
+],
+"speaker": ""
+},
+{
 "id": "db40faf8566cfa7c",
 "title": "Présidentielle 2027. À La Réunion, une enquête pour des injures publiques racistes en marge du déplacement de Marine Le Pen",
 "link": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-a-la-reunion-une-enquete-pour-des-injures-publiques-racistes-en-marge-du-deplacement-de-marine-le-pen-9777bb22-fd5e-11f1-9174-017bc1fb2c8f",
@@ -8065,6 +8322,26 @@
 "filtered": true,
 "topics": [
 "partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "c0cb167746f45547",
+"title": "Lisnard talonne toujours Mélenchon pour une qualification au second tour, selon un sondage",
+"link": "https://www.france24.com/fr/info-en-continu/20261221-lisnard-talonne-toujours-m%C3%A9lenchon-pour-une-qualification-au-second-tour-selon-un-sondage",
+"summary": "",
+"source": "France 24",
+"date": "2026-12-21T19:35:46+00:00",
+"added": "2026-12-24T14:25:16+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
 "presidentielle"
 ],
 "natures": [],
@@ -8213,6 +8490,28 @@
 "Annonce"
 ],
 "speaker": "Amine Kessaci"
+},
+{
+"id": "ef51f7df55dedc18",
+"title": "Natacha Polony dit avoir obtenu \"324 parrainages\" en vue du premier tour de la présidentielle",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/natacha-polony-dit-avoir-obtenu-324-parrainages-en-vue-du-premier-tour-de-la-presidentielle_AV-202612210597.html",
+"summary": "La candidate à la présidentielle Natacha Polony a revendiqué, ce dimanche 20 décembre, avoir déjà recueilli 324 promesses de parrainages d'élus sur les 500 nécessaires d'ici le 12 mars pour se présenter au premier tour.",
+"source": "BFMTV",
+"date": "2026-12-21T18:18:58+00:00",
+"added": "2026-12-24T14:25:16+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Natacha Polony"
 },
 {
 "id": "084fa4e771992117",
@@ -9066,278 +9365,6 @@
 "filtered": true,
 "topics": [
 "presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "3af057795e3a9f31",
-"title": "Présidentielle 2027 : « Votre projet n’aime pas la démocratie », l’échange houleux entre François Bayrou et David Lisnard",
-"link": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-votre-projet-naime-pas-la-democratie-lechange-houleux-entre-francois-bayrou-et-david-lisnard-21-12-2026-YYYOPYJKRFGWVDFFUUM3RGWYXA.php",
-"summary": "",
-"source": "Le Parisien",
-"date": "2026-12-21T14:24:46+00:00",
-"added": "2026-12-21T16:17:28+00:00",
-"official": false,
-"also": [
-"La Croix"
-],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "f32e14373062c4c2",
-"title": "« Je suis profondément choquée » : la tête de liste RN de Saint-Malo doit démissionner pour 40 € non déclarés de comptes de campagne",
-"link": "https://www.ouest-france.fr/politique/rassemblement-national/je-suis-profondement-choquee-la-tete-de-liste-rn-de-saint-malo-doit-demissionner-pour-40-euros-non-declares-de-comptes-de-campagne-952ddc24-fd41-11f1-ac39-07ca3283b1bc",
-"summary": "",
-"source": "Ouest-France",
-"date": "2026-12-21T14:17:22+00:00",
-"added": "2026-12-21T16:17:28+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "3399d7d73d40bffb",
-"title": "Présidentielle 2027 : L’écrivain Pierre Lemaitre appelle les « boomers » à ne pas voter « contre les jeunes »",
-"link": "https://www.20minutes.fr/politique/4271429-20261221-presidentielle-2027-ecrivain-pierre-lemaitre-appelle-boomers-voter-contre-jeunes?at_medium=display&at_campaign=149",
-"summary": "Dans une tribune au « Monde », l’écrivain Pierre Lemaitre demande aux « boomers » de ne pas voter contre les jeunes à la présidentielle 2027.",
-"source": "20 Minutes",
-"date": "2026-12-21T14:16:32+00:00",
-"added": "2026-12-21T16:17:28+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Pierre Lemaitre"
-},
-{
-"id": "4910a034bc7ca8ae",
-"title": "Des discussions \"absolument macabres\" : le Premier ministre du Groenland s'était préparé à un possible enlèvement par les États-Unis",
-"link": "https://www.rtl.fr/actu/international/des-discussions-absolument-macabres-le-premier-ministre-du-groenland-s-etait-prepare-a-un-possible-enlevement-par-les-etats-unis-7900709744",
-"summary": "Le président américain Donald Trump serre la main du Premier ministre du Groenland, Jens-Frederik Nielsen, à New York, le 22 septembre 2026.",
-"source": "RTL",
-"date": "2026-12-21T14:04:41+00:00",
-"added": "2026-12-21T16:17:28+00:00",
-"official": false,
-"also": [
-"franceinfo",
-"BFMTV",
-"Franceinfo"
-],
-"base": [
-"matinales"
-],
-"filtered": true,
-"topics": [
-"matinales",
-"elysee",
-"gouvernement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "6a99df043b597230",
-"title": "Présidentielle 2027 : après un trou de vingt jours dans son agenda, le candidat Teddy Riner de retour dans les écrans radar",
-"link": "https://www.ouest-france.fr/elections/presidentielle/apres-un-trou-de-vingt-jours-dans-son-agenda-le-candidat-a-la-presidentielle-teddy-riner-de-retour-dans-les-ecrans-radar-fc1ba5be-fd29-11f1-a606-fb5dc38b9a4b",
-"summary": "",
-"source": "Ouest-France",
-"date": "2026-12-21T14:00:09+00:00",
-"added": "2026-12-21T16:17:28+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "dc861ba41ae6071f",
-"title": "« J’étais fan du PSG avant qu’il soit champion d’Europe » : Raphaël Glucksmann dévoile sa passion adolescente pour le football",
-"link": "https://www.ouest-france.fr/politique/raphael-glucksmann/jetais-fan-du-psg-avant-quil-soit-champion-deurope-raphael-glucksmann-devoile-sa-passion-adolescente-pour-le-football-0e5a97d4-fd3a-11f1-a606-fb5dc38b9a4b",
-"summary": "",
-"source": "Ouest-France",
-"date": "2026-12-21T13:58:23+00:00",
-"added": "2026-12-21T16:17:28+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [
-"Annonce"
-],
-"speaker": ""
-},
-{
-"id": "04c01f52b6e60fb1",
-"title": "France : Marine Le Pen pourra-t-elle se présenter à la présidentielle ?",
-"link": "https://www.france24.com/fr/vid%C3%A9o/20261221-france-marine-le-pen-pourra-t-elle-se-pr%C3%A9senter-%C3%A0-la-pr%C3%A9sidentielle",
-"summary": "",
-"source": "France 24",
-"date": "2026-12-21T13:53:03+00:00",
-"added": "2026-12-21T16:17:28+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "85ee55ce39d5f6ba",
-"title": "Espagne : avant de quitter le pouvoir, le gouvernement de Pedro Sanchez gracie l'ex-procureur général, la droite dénonce un « profond mépris » pour la justice",
-"link": "https://www.nicematin.com/societe/politique/espagne-avant-de-quitter-le-pouvoir-le-gouvernement-de-pedro-sanchez-gracie-l-ex-procureur-general-la-droite-denonce-un-profond-mepris-pour-la-justice-10778736",
-"summary": "Le gouvernement sortant de Pedro Sanchez a accordé ce lundi 21 décembre 2026 la grâce à l'ancien procureur général Alvaro Garcia Ortiz, condamné pour violation du secret judiciaire, une décision vivement critiquée par la droite qui s'apprête à prendre le pouvoir en Espagne.",
-"source": "Nice-Matin",
-"date": "2026-12-21T13:48:04+00:00",
-"added": "2026-12-21T16:17:28+00:00",
-"official": false,
-"also": [],
-"base": [
-"gouvernement"
-],
-"filtered": true,
-"topics": [
-"gouvernement"
-],
-"natures": [
-"Réaction"
-],
-"speaker": ""
-},
-{
-"id": "cc1582ca5cb3a7ed",
-"title": "Devine qui vient dîner ? Bruno Retailleau ! L'édito de Christophe Barbier",
-"link": "https://www.tf1info.fr/player/09aa2bd0-bdda-4574-9c51-cd137d67af20/",
-"summary": "",
-"source": "TF1 Info",
-"date": "2026-12-21T13:42:02+00:00",
-"added": "2026-12-21T18:25:15+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "99c81fa29786adc2",
-"title": "\"Fossé identitaire\" : Bruno Retailleau invité à partager un repas avec une famille pour une émission, l'édito de Christophe Barbier",
-"link": "https://www.tf1info.fr/politique/elections/presidentielle/video-election-presidentielle-2027-fosse-identitaire-bruno-retailleau-invite-a-partager-un-repas-avec-une-famille-pour-une-emission-l-edito-de-christophe-barbier-2483934.html",
-"summary": "Le président des Républicains Bruno Retailleau a partagé un repas filmé avec une famille musulmane à Marseille.",
-"source": "TF1 Info",
-"date": "2026-12-21T13:36:18+00:00",
-"added": "2026-12-21T16:17:28+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [
-"Interview"
-],
-"speaker": ""
-},
-{
-"id": "30bc891cfd8381ff",
-"title": "– Budget 2027 : des sénateurs de droite et les députés de gauche saisissent le Conseil constitutionnel",
-"link": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-lfi-remercie-le-fbi-et-le-renseignement-apres-le-projet-dattentat-dejoue-20261221_PA7DS2FCCZBHLAQ2YUFGFNOAQQ/",
-"summary": "Trois jours après l’adoption des budgets par 49.3, les parlementaires opposés à certains points de la copie du gouvernement, ont annoncé déposer plusieurs recours auprès des juges constitutionnels.",
-"source": "Libération",
-"date": "2026-12-21T13:15:54+00:00",
-"added": "2026-12-21T16:17:28+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"gouvernement",
-"parlement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "9c01b91f03cc92ea",
-"title": "Budget 2027 : Allez-vous devoir payer des impôts supplémentaires sur une rupture conventionnelle signée en 2025 ?",
-"link": "https://www.20minutes.fr/economie/4271415-20261221-budget-2027-allez-devoir-payer-impots-supplementaires-rupture-conventionnelle-signee-2025?at_medium=display&at_campaign=149",
-"summary": "Le budget 2027, définitivement adopté vendredi 18 décembre après le recours au 49.3, limite l’exonération d’impôt sur le revenu des indemnités de rupture à 48.060 euros en 2026, le plafond annuel de la Sécurité sociale.",
-"source": "20 Minutes",
-"date": "2026-12-21T13:04:25+00:00",
-"added": "2026-12-21T13:32:34+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"parlement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "53afef1ea1bee54e",
-"title": "Projet d’attentat contre LFI : le symptôme d’une nouvelle menace hybride ?",
-"link": "https://www.sudouest.fr/politique/projet-d-attentat-contre-lfi-le-symptome-d-une-nouvelle-menace-hybride-32000180.php",
-"summary": "",
-"source": "Sud Ouest",
-"date": "2026-12-21T13:03:54+00:00",
-"added": "2026-12-21T16:17:28+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
 ],
 "natures": [],
 "speaker": ""
