@@ -1,5 +1,66 @@
 [
 {
+"id": "bb0412135cddf7cc",
+"title": "Teddy Riner : à Saint-Ouen, le candidat à la Présidentielle joue les arbitres entre deux hommes en pleine rue",
+"link": "https://www.cnews.fr/france/2026-12-25/teddy-riner-saint-ouen-le-candidat-la-presidentielle-joue-les-arbitres-entre-deux",
+"summary": "Teddy Riner a séparé deux hommes qui en étaient venus aux mains à Saint-Ouen, comme en témoigne une vidéo relayée ce vendredi 25 décembre sur X.",
+"source": "CNews",
+"date": "2026-12-25T14:59:45+00:00",
+"added": "2026-12-25T16:07:24+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "2d60b008b9ba544f",
+"title": "Présidentielle 2027 : après une ascension spectaculaire, David Lisnard voit son influence en ligne reculer",
+"link": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-apres-une-ascension-spectaculaire-david-lisnard-voit-son-influence-en-ligne-reculer-25-12-2026-S37YNIYJCNBX7D4RHFSB4K6HNM.php",
+"summary": "",
+"source": "Le Parisien",
+"date": "2026-12-25T14:30:00+00:00",
+"added": "2026-12-25T16:07:24+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "a9f8e5b85772c75c",
+"title": "Présidentielle 2027 : l'élection avancée d'une semaine, projet d'attentat contre LFI, le récap hebdo",
+"link": "https://www.france24.com/fr/france/20261225-pr%C3%A9sidentielle-2027-l-%C3%A9lection-avanc%C3%A9e-d-une-semaine-projet-d-attentat-contre-lfi-le-r%C3%A9cap-hebdo",
+"summary": "",
+"source": "France 24",
+"date": "2026-12-25T14:24:54+00:00",
+"added": "2026-12-25T16:07:24+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "51707657fd794e36",
 "title": "\"Je viens de 2026 et la situation est critique\" : François Hollande partage une vidéo de vœux aux allures de clip de campagne pour la présidentielle",
 "link": "https://www.franceinfo.fr/elections/je-viens-de-2026-et-la-situation-est-critique-francois-hollande-partage-une-video-de-v-ux-aux-allures-de-clip-de-campagne-pour-la-presidentielle_8344331.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -10,7 +71,10 @@
 "official": false,
 "also": [
 "Libération",
-"Nice-Matin"
+"Nice-Matin",
+"20 Minutes",
+"La Nouvelle République",
+"Sud Ouest"
 ],
 "base": [],
 "filtered": true,
@@ -78,6 +142,26 @@
 "filtered": true,
 "topics": [
 "presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "5afa90014aa1ab09",
+"title": "« On ne s’ennuie jamais » : ce pâtissier de 21 ans va partager la galette de l’Épiphanie à l’Élysée",
+"link": "https://www.leprogres.fr/magazine-cuisine-et-vins/2026/12/25/on-ne-s-ennuie-jamais-le-patissier-enzo-chantre-va-partager-la-galette-de-l-epiphanie-a-l-elysee",
+"summary": "",
+"source": "Le Progrès",
+"date": "2026-12-25T11:00:34+00:00",
+"added": "2026-12-25T16:07:24+00:00",
+"official": false,
+"also": [],
+"base": [
+"elysee"
+],
+"filtered": true,
+"topics": [
+"elysee"
 ],
 "natures": [],
 "speaker": ""
@@ -153,7 +237,8 @@
 "also": [
 "Le Parisien",
 "Le Monde",
-"20 Minutes"
+"20 Minutes",
+"Le Figaro"
 ],
 "base": [],
 "filtered": true,
@@ -690,7 +775,8 @@
 "official": false,
 "also": [
 "BFMTV",
-"Libération"
+"Libération",
+"Ouest-France"
 ],
 "base": [],
 "filtered": true,
@@ -2749,6 +2835,27 @@
 "speaker": ""
 },
 {
+"id": "093a31dd7606d73f",
+"title": "Présidentielle : Macron cède sur le calendrier",
+"link": "https://www.lopinion.fr/elections/presidentielle/presidentielle-macron-cede-sur-le-calendrier",
+"summary": "Le mercredi 23 décembre, l’Elysée a publié un communiqué fixant de nouvelles dates pour la présidentielle : ce sera les 11 et 25 avril.",
+"source": "L'Opinion",
+"date": "2026-12-23T18:45:00+00:00",
+"added": "2026-12-25T16:07:24+00:00",
+"official": false,
+"also": [],
+"base": [
+"elysee"
+],
+"filtered": true,
+"topics": [
+"elysee",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "27072212d6e8abe4",
 "title": "Présidentielle 2027 : en pleine improvisation, Emmanuel Macron change les dates de l'élection à quatre mois du scrutin",
 "link": "https://www.humanite.fr/politique/emmanuel-macron/presidentielle-2027-en-pleine-improvisation-emmanuel-macron-change-les-dates-de-lelection-a-quatre-mois-du-scrutin",
@@ -3016,6 +3123,28 @@
 "topics": [
 "partis",
 "presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "c764eaa0a150215a",
+"title": "Serbie: le mouvement étudiant désigne l'économiste Dejan Soskic comme Premier ministre",
+"link": "https://www.rfi.fr/fr/europe/20261223-serbie-le-mouvement-%C3%A9tudiant-d%C3%A9signe-l-%C3%A9conomiste-dejan-soskic-comme-premier-ministre",
+"summary": "",
+"source": "RFI",
+"date": "2026-12-23T17:44:12+00:00",
+"added": "2026-12-25T16:07:24+00:00",
+"official": false,
+"also": [],
+"base": [
+"parlement"
+],
+"filtered": true,
+"topics": [
+"elysee",
+"gouvernement",
+"parlement"
 ],
 "natures": [],
 "speaker": ""
@@ -4499,7 +4628,8 @@
 "RMC",
 "LCP",
 "20 Minutes",
-"Le Point"
+"Le Point",
+"Le Parisien"
 ],
 "base": [
 "partis"
@@ -6948,429 +7078,5 @@
 "Citation"
 ],
 "speaker": "Laurent Nuñez"
-},
-{
-"id": "5e8ef487323663a1",
-"title": "Pour Eric Zemmour, une campagne entre l’ombre de Knafo et la menace de Lisnard",
-"link": "https://www.lopinion.fr/politique/pour-eric-zemmour-une-campagne-entre-lombre-de-knafo-et-la-menace-de-lisnard",
-"summary": "Le dernier sondage Toluna Harris Interactive pour L’Express, RTL et M6, montre une stagnation du candidat entre 3 et 4 % des intentions de vote.",
-"source": "L'Opinion",
-"date": "2026-12-22T16:04:25+00:00",
-"added": "2026-12-24T21:44:46+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": "David Lisnard"
-},
-{
-"id": "26395785ee79296c",
-"title": "Jean-Luc Mélenchon renouvelle son offensive contre l’indépendance de la Banque de France",
-"link": "https://www.lopinion.fr/economie/jean-luc-melenchon-renouvelle-son-offensive-contre-lindependance-de-la-banque-de-france",
-"summary": "Pas de trêve de Noël entre les deux hommes. Dans un entretien à la revue Le Grand Continent, Jean-Luc Mélenchon a de nouveau réclamé le départ d’Emmanuel Moulin, gouverneur de la Banque de France, dont il juge les récentes déclarations partiales et incompatibles avec sa fonction.",
-"source": "L'Opinion",
-"date": "2026-12-22T15:49:27+00:00",
-"added": "2026-12-22T16:20:15+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "79ccbb20bb4a5d6a",
-"title": "Ils \"partent se former\" et \"trop peu reviennent\": le gouvernement met en place une aide jusqu'à 3.700 euros pour les ultramarins qui rentrent pour une embauche ou une création d'entreprise",
-"link": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxNNlJXQXhiYUxpYTB5azVCbktsM1Foc1lWS1RXQTRTdkhLQTkzOEoycVVQZmJaTWlpMWphSVpVY2pjZ2dZdklNTHZfUW5FZDROclQzTXdvaDM2a2MxWWxXQTVrX2EtOXQ0eFhLYlM4OTRlcUQtaGhzS2xJWEppU21vVnBfVEpjMm10TC1pYTcxQlZLaXdna1ZUc2dnaDNxN1hUVHVzeldMX1VHY2ZKVnMwSFc2SGF4VFhyUmlRbzR5MEctRGc5c2VKNTRmQ1Y3QzgweEI4dlF3YkpzZ3dIQlpndTY1LTF5UEU4SFAtdmRqWmRMWmZPTlZWWW85VXE4ZkpCTmlyU2VRakd1M0FaYU9FY2licVpxX0lmdzVNOU41SzFYd2lJVk1lQi1ORWR1OWswclNFYjdjRjdIWmQxcU83cFF3aFRQYWJKVkpPckJRUWxjaFkzV1FzUmtqS1RrUXF5dGs5TlJjeU91cHc?oc=5",
-"summary": "",
-"source": "BFMTV",
-"date": "2026-12-22T15:43:08+00:00",
-"added": "2026-12-23T16:08:09+00:00",
-"official": false,
-"also": [],
-"base": [
-"matinales"
-],
-"filtered": true,
-"topics": [
-"matinales",
-"gouvernement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "c3586eede9acdc9f",
-"title": "«Ramassis de gauchistes» : après l’attaque de Marine Le Pen, la Ligue des droits de l’homme reçoit une vague d’adhésions",
-"link": "https://www.liberation.fr/politique/elections/ramassis-de-gauchistes-apres-lattaque-de-marine-le-pen-la-ligue-des-droits-de-lhomme-recoit-une-vague-dadhesions-20261222_H4TIFKXZKRCCDK4F4B7RTK3LCM/",
-"summary": "Visée par la candidate RN lors d’un débat sur LCI le 16 novembre dernier, l’association a vu adhérer 1 400 nouveaux bénévoles ces dernières semaines, contre 135 habituellement.",
-"source": "Libération",
-"date": "2026-12-22T15:26:37+00:00",
-"added": "2026-12-22T16:20:15+00:00",
-"official": false,
-"also": [
-"franceinfo",
-"Le HuffPost",
-"Le Parisien"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Marine Le Pen"
-},
-{
-"id": "5f698a91e1f634bd",
-"title": "Thibaut Bruttin : « Jean-Luc Mélenchon, critique des médias en chef »",
-"link": "https://www.lefigaro.fr/vox/societe/thibaut-bruttin-jean-luc-melenchon-critique-des-medias-en-chef-20261222",
-"summary": "Pour sauvegarder un article vous devez être connecté, vous pourrez ainsi les consulter sur tous vos appareils.",
-"source": "Le Figaro",
-"date": "2026-12-22T15:22:16+00:00",
-"added": "2026-12-22T16:20:15+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [
-"Citation",
-"Réaction"
-],
-"speaker": "Thibaut Bruttin"
-},
-{
-"id": "46d3736ed0a7d28b",
-"title": "L’improbable ascension de Stéphane Séjourné, de «Mister nobody» à baron noir de la macronie",
-"link": "https://www.liberation.fr/politique/limprobable-ascension-de-stephane-sejourne-de-mister-nobody-a-baron-noir-de-la-macronie-20261222_WITIYQZY5NE6LCRWKVW7YYHQZU/",
-"summary": "Longtemps fidèle absolu d’Emmanuel Macron, chargé du «plan secret» sur la dissolution, il a pris son envol avec Gabriel Attal, son compagnon, lui laissant les clés du parti présidentiel.",
-"source": "Libération",
-"date": "2026-12-22T15:19:23+00:00",
-"added": "2026-12-22T16:20:15+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "35c9a60d0e6ae387",
-"title": "«Je n’ai pas dit que nous allions arrêter l’intégralité de l’aide» : que veut vraiment Marine Le Pen sur le dossier ukrainien ?",
-"link": "https://www.lefigaro.fr/international/je-n-ai-pas-dit-que-nous-allions-arreter-l-integralite-de-l-aide-que-veut-vraiment-marine-le-pen-sur-le-dossier-ukrainien-20261222",
-"summary": "Pour sauvegarder un article vous devez être connecté, vous pourrez ainsi les consulter sur tous vos appareils.",
-"source": "Le Figaro",
-"date": "2026-12-22T15:12:46+00:00",
-"added": "2026-12-22T16:20:15+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [
-"Citation"
-],
-"speaker": ""
-},
-{
-"id": "bcd0519e39fa875a",
-"title": "Le jour où David Lisnard a sollicité le RN, les calculs de Gérard Larcher sur Jean-Luc Mélenchon",
-"link": "https://www.lexpress.fr/politique/le-jour-ou-david-lisnard-a-sollicite-le-rn-les-calculs-de-gerard-larcher-sur-jean-luc-melenchon-ZGQH4QVYGZHA7BYURPWT7FEEGY/",
-"summary": "L'élection présidentielle est prévue le 18 avril et le 2 mai 2027, mais la campagne a commencé , et ce ne sont pas les candidats qui manquent.",
-"source": "L'Express",
-"date": "2026-12-22T15:00:00+00:00",
-"added": "2026-12-22T16:20:15+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"parlement",
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "6c1f6528cbd7501a",
-"title": "Présidentielle 2027 : suivre Tondelier ou Jadot, le grand dilemme du maire de Lyon, Grégory Doucet",
-"link": "https://www.valeursactuelles.com/clubvaleurs/regions/auvergne-rhone-alpes/rhone/lyon/politique/presidentielle-2027-suivre-tondelier-ou-jadot-le-grand-dilemme-du-maire-de-lyon-gregory-doucet",
-"summary": "Donné largement perdant une grande partie de la campagne, Grégory Doucet créé la surprise au soir du 15 mars 2026.",
-"source": "Valeurs actuelles",
-"date": "2026-12-22T15:00:00+00:00",
-"added": "2026-12-22T16:20:15+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "0f5bef2f86aaf840",
-"title": "Jean-Noël Barrot a-t-il vraiment été à Gaza ? Voici ce que l’on sait de sa vraie (fausse) incursion du ministre",
-"link": "https://www.huffingtonpost.fr/politique/article/jean-noel-barrot-a-t-il-vraiment-ete-a-gaza-voici-ce-que-l-on-sait-de-sa-vraie-fausse-incursion-du-ministre_377240.html",
-"summary": "L’opération de com’ a tourné au vinaigre pour Jean-Noël Barrot. Le ministre français des Affaires étrangères s’est targué lundi 21 décembre d’avoir fait une incursion dans la bande de Gaza, appelant le nouveau gouvernement israélien à y cesser les entraves à l’aide humanitaire.",
-"source": "Le HuffPost",
-"date": "2026-12-22T14:59:16+00:00",
-"added": "2026-12-22T21:44:49+00:00",
-"official": false,
-"also": [
-"Libération",
-"franceinfo"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"gouvernement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "d980135da51890c5",
-"title": "Mélenchon sera-t-il aussi méchant (en photo) qu'en 2022 ?",
-"link": "https://www.arretsurimages.net/articles/melenchon-sera-t-il-aussi-mechant-en-photo-quen-2022",
-"summary": "Professionnels et collectivités, retrouvez vos offres dédiées ici\nEn vous abonnant, vous contribuez à une information sur les médias indépendante et sans pub.",
-"source": "Arrêt sur images",
-"date": "2026-12-22T14:56:40+00:00",
-"added": "2026-12-22T16:20:15+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "3fa32c76f7cb616e",
-"title": "Stocks de carburant : le gouvernement demande aux distributeurs de prolonger la baisse des prix « jusqu’à fin février",
-"link": "https://www.leparisien.fr/economie/consommation/stocks-de-carburant-le-gouvernement-demande-aux-distributeurs-de-prolonger-la-baisse-des-prix-jusqua-fin-fevrier-22-12-2026-62P3FRZOZZFHLDCFZBXQC66MSE.php",
-"summary": "",
-"source": "Le Parisien",
-"date": "2026-12-22T14:51:04+00:00",
-"added": "2026-12-22T16:20:15+00:00",
-"official": false,
-"also": [
-"Le Télégramme",
-"Ouest-France",
-"BFMTV"
-],
-"base": [
-"gouvernement"
-],
-"filtered": true,
-"topics": [
-"gouvernement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "0a1fc4d31080dbc0",
-"title": "Raphaël Glucksmann estime que la qualification de Jean-Luc Mélenchon au second tour de la présidentielle “serait en fait un marchepied pour l’extrême droite”",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-raphael-glucksmann-estime-que-la-qualification-de-jean-luc-melenchon-au-second-tour-de-la-presidentielle-serait-en-fait-un-marchepied-pour-l-extreme-droite_VN-202612220450.html",
-"summary": "L'adjoint au maire de Marseille, Amine Kessaci, annonce soutenir, ce mardi 22 décembre, le candidat PS-Place publique, Raphaël Glucksmann, après avoir quitté Les Écologistes suite à l’accord d’alliance entre le parti et La France insoumise.",
-"source": "BFMTV",
-"date": "2026-12-22T14:45:40+00:00",
-"added": "2026-12-22T16:20:15+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Raphaël Glucksmann"
-},
-{
-"id": "b431e265d4cbe389",
-"title": "Présidentielle 2027 : qui est Gabriel Attal ? Parcours politique, prises de position, dates clés... tout ce qu’il faut savoir sur le candidat Renaissance",
-"link": "https://www.midilibre.fr/2026/12/22/presidentielle-2027-qui-est-gabriel-attal-parcours-politique-prises-de-position-dates-cles-tout-ce-quil-faut-savoir-sur-le-candidat-renaissance-13662932.php",
-"summary": "Gabriel Attal, candidat du parti Renaissance, ambitionne de succéder à Emmanuel Macron à l’Élysée. Ancien Premier ministre, ancien ministre de l’Éducation nationale et secrétaire général de Renaissance, il est l'une des principales figures de la majorité présidentielle sortante.",
-"source": "Midi Libre",
-"date": "2026-12-22T14:43:00+00:00",
-"added": "2026-12-22T16:20:15+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"elysee",
-"gouvernement",
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "484496494ab48f13",
-"title": "Vers Sarah Knafo ou Bruno Le Maire ? David Lisnard contraint à un grand écart scabreux",
-"link": "https://www.liberation.fr/politique/vers-sarah-knafo-ou-bruno-le-maire-david-lisnard-contraint-a-un-grand-ecart-scabreux-20261222_66KDZM7EYVDFVE6K4ENKD3YLMY/",
-"summary": "L’ex-ministre de l’Economie d’Emmanuel Macron affirme partager «la philosophie globale» du maire de Cannes, tout en l’invitant à «recentrer» son projet.",
-"source": "Libération",
-"date": "2026-12-22T14:38:09+00:00",
-"added": "2026-12-22T16:20:15+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"gouvernement",
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "04eaa0e8ae6fea01",
-"title": "\"On ira traquer les narcotrafiquants où qu'ils soient\", promet Raphaël Glucksmann depuis Marseille",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-on-ira-traquer-les-narcotrafiquants-ou-qu-ils-soient-promet-raphael-glucksmann-depuis-marseille_VN-202612220447.html",
-"summary": "L'adjoint au maire de Marseille, Amine Kessaci, annonce soutenir, ce mardi 22 décembre, le candidat PS-Place publique, Raphaël Glucksmann, après avoir quitté Les Écologistes suite à l’accord d’alliance entre le parti et La France insoumise.",
-"source": "BFMTV",
-"date": "2026-12-22T14:33:19+00:00",
-"added": "2026-12-22T14:39:20+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [
-"Citation",
-"Annonce"
-],
-"speaker": "Raphaël Glucksmann"
-},
-{
-"id": "380d038cba404fc2",
-"title": "Invité politique - Présidentielle 2027: «Lisnard est la bouée de sauvetage du macronisme», dénonce Edwige Diaz, présidente du groupe RN au Sénat",
-"link": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-politique/20261222-pr%C3%A9sidentielle-2027-lisnard-est-la-bou%C3%A9e-de-sauvetage-du-macronisme-d%C3%A9nonce-edwige-diaz-pr%C3%A9sidente-du-groupe-rn-au-s%C3%A9nat",
-"summary": "La sénatrice Edwige Diaz, patronne du groupe RN au Sénat, minimise la portée de la percée de David Lisnard dans les sondages.",
-"source": "RFI",
-"date": "2026-12-22T14:31:13+00:00",
-"added": "2026-12-22T14:39:20+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"matinales",
-"parlement",
-"partis",
-"presidentielle"
-],
-"natures": [
-"Citation",
-"Interview",
-"Réaction"
-],
-"speaker": "Edwige Diaz"
-},
-{
-"id": "6fc716c2f0143561",
-"title": "«Celui qui incarne le projet républicain, le projet de la gauche» : Amine Kessaci annonce soutenir Raphaël Glucksmann pour 2027",
-"link": "https://www.cnews.fr/france/2026-12-22/celui-qui-incarne-le-projet-republicain-le-projet-de-la-gauche-amine-kessaci",
-"summary": "Amine Kessaci a annoncé apporter son soutien à Raphaël Glucksmann pour la présidentielle 2027. Cette décision intervient après la volonté du militant anti-narcotrafic marseillais de quitter Les Écologistes en raison d'un désaccord avec le choix du parti de former une alliance avec Jean-Luc Mélenchon.",
-"source": "CNews",
-"date": "2026-12-22T14:20:33+00:00",
-"added": "2026-12-22T14:39:20+00:00",
-"official": false,
-"also": [
-"Le Monde",
-"BFMTV",
-"Le Nouvel Obs",
-"Sud Ouest",
-"Ouest-France",
-"Midi Libre",
-"Le Figaro",
-"Europe 1",
-"Le Dauphiné Libéré",
-"franceinfo",
-"France 24",
-"Franceinfo"
-],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [
-"Citation",
-"Annonce"
-],
-"speaker": "Amine Kessaci"
-},
-{
-"id": "3f36dae6709035f2",
-"title": "\"On n'a pas encore déterminé qui sera sur le bulletin\" : cinq candidats à la présidentielle unissent leurs forces pour décrocher les 500 parrainages",
-"link": "https://www.rtl.fr/actu/politique/on-n-a-pas-encore-determine-qui-sera-sur-le-bulletin-cinq-candidats-a-la-presidentielle-unissent-leurs-forces-pour-decrocher-les-500-parrainages-7900710086",
-"summary": "",
-"source": "RTL",
-"date": "2026-12-22T14:20:16+00:00",
-"added": "2026-12-22T16:20:15+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
 }
 ]
