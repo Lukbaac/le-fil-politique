@@ -1,5 +1,88 @@
 [
 {
+"id": "51707657fd794e36",
+"title": "\"Je viens de 2026 et la situation est critique\" : François Hollande partage une vidéo de vœux aux allures de clip de campagne pour la présidentielle",
+"link": "https://www.franceinfo.fr/elections/je-viens-de-2026-et-la-situation-est-critique-francois-hollande-partage-une-video-de-v-ux-aux-allures-de-clip-de-campagne-pour-la-presidentielle_8344331.html#xtor=RSS-3-%5Bpolitique%5D",
+"summary": "Alors qu'il ne s'est pas encore prononcé sur une possible candidature à l'élection présidentielle, l'ancien chef de l'Etat a republié une vidéo de lui reprenant les codes de la saga \"Retour vers le futur\".",
+"source": "franceinfo",
+"date": "2026-12-25T13:52:36+00:00",
+"added": "2026-12-25T14:19:36+00:00",
+"official": false,
+"also": [
+"Libération",
+"Nice-Matin"
+],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"presidentielle"
+],
+"natures": [
+"Discours",
+"Réaction"
+],
+"speaker": ""
+},
+{
+"id": "edb98af75a399f7e",
+"title": "Hamza «La Douane» : 12ème arrestation pour l'adolescent de 14 ans qui avait été reçu à l'Élysée pour un stage",
+"link": "https://www.cnews.fr/france/2026-12-25/hamza-la-douane-12eme-arrestation-pour-ladolescent-de-14-ans-qui-avait-ete-recu",
+"summary": "Hamza «La Douane» a de nouveau été interpellé par les forces de l'ordre dans la nuit de mercredi à jeudi, un jour après avoir passé un entretien à l'Élysée, qui lui a finalement refusé le stage qu'il réclamait.",
+"source": "CNews",
+"date": "2026-12-25T13:21:00+00:00",
+"added": "2026-12-25T14:19:36+00:00",
+"official": false,
+"also": [],
+"base": [
+"elysee"
+],
+"filtered": true,
+"topics": [
+"elysee"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "c06b8efeba595221",
+"title": "A Colombey-les-Deux-Eglises, la maison du général de Gaulle au cœur d’une querelle d’héritage : «Le but, c’est d’éviter qu’elle tombe entre de mauvaises mains»",
+"link": "https://www.liberation.fr/politique/a-colombey-les-deux-eglises-la-maison-du-general-de-gaulle-au-coeur-dune-querelle-dheritage-le-but-cest-deviter-quelle-tombe-entre-de-mauvaises-mains-20261225_VCZ2CTHQDZEUZA6JCE2MOHBH24/",
+"summary": "Deux des petits-fils de l’ancien Président veulent se séparer de la Boisserie, fief familial en Haute-Marne, tandis qu’un troisième entend la conserver.",
+"source": "Libération",
+"date": "2026-12-25T13:15:00+00:00",
+"added": "2026-12-25T14:19:36+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "96e35ebf542bb3ff",
+"title": "Ce cadeau de Noël à François Hollande est autant rempli d’IA que de messages politiques",
+"link": "https://www.huffingtonpost.fr/politique/article/ce-cadeau-de-noel-a-francois-hollande-est-autant-rempli-d-ia-que-de-messages-politiques_378281.html",
+"summary": "Les sous-entendus, de moins en moins subtils, en sont-ils encore ? Entretenant le suspense quant à une potentielle candidature à l’élection présidentielle de 2027, François Hollande a republié, ce vendredi 25 décembre, une vidéo qui joue pleinement avec l’ambiguïté.",
+"source": "Le HuffPost",
+"date": "2026-12-25T12:49:19+00:00",
+"added": "2026-12-25T14:19:36+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "ea3e7c5d5fa2c8fe",
 "title": "«Je n’ai pas à vous obéir comme ça» : à Saint-Denis, de vifs échanges entre Bally Bagayoko et des élues lors d’un conseil municipal",
 "link": "https://www.liberation.fr/politique/je-nai-pas-a-vous-obeir-comme-ca-a-saint-denis-de-vifs-echanges-entre-bally-bagayoko-et-des-elues-lors-dun-conseil-municipal-20261225_IQLIEIOEYNGFNMKESXN4LEH47A/",
@@ -68,7 +151,9 @@
 "added": "2026-12-25T12:37:44+00:00",
 "official": false,
 "also": [
-"Le Parisien"
+"Le Parisien",
+"Le Monde",
+"20 Minutes"
 ],
 "base": [],
 "filtered": true,
@@ -684,6 +769,27 @@
 "speaker": "Romain Ruiz"
 },
 {
+"id": "4fbb1d167d9f5f48",
+"title": "Cancer du pancréas : Emmanuel Macron annonce que le Rasonque, traitement contre la maladie, devrait être disponible « dès janvier » en France",
+"link": "https://www.leparisien.fr/societe/sante/cancer-du-pancreas-emmanuel-macron-annonce-que-le-rasonque-traitement-contre-la-maladie-devrait-etre-disponible-des-janvier-en-france-24-12-2026-TWBUCF5MBNFOTM6TQV4B4FUG5I.php",
+"summary": "",
+"source": "Le Parisien",
+"date": "2026-12-24T16:12:11+00:00",
+"added": "2026-12-25T14:19:36+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee"
+],
+"natures": [
+"Citation",
+"Annonce"
+],
+"speaker": "Emmanuel Macron"
+},
+{
 "id": "52af8ba24ecdb0a4",
 "title": "Pour Noël, les candidats à la présidentielle comptent bien s’inviter chez vous, voici comment",
 "link": "https://www.huffingtonpost.fr/politique/article/pour-noel-les-candidats-a-la-presidentielle-comptent-bien-s-inviter-chez-vous-voici-comment-clx1_375378.html",
@@ -1049,6 +1155,26 @@
 "filtered": true,
 "topics": [
 "presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "5fd2c70451bbf360",
+"title": "Emmanuel Macron",
+"link": "https://www.bfmtv.com/politique/emmanuel-macron_DN-201609010121.html",
+"summary": "Emmanuel Macron a été élu président de la République en 2017 et 2022 après avoir participé au gouvernement sous François Hollande en tant que ministre de l'Économie.",
+"source": "BFMTV",
+"date": "2026-12-24T13:49:28+00:00",
+"added": "2026-12-25T14:19:36+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"gouvernement",
+"partis"
 ],
 "natures": [],
 "speaker": ""
@@ -2096,6 +2222,27 @@
 "also": [],
 "base": [
 "partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "8b5c98495a31fe26",
+"title": "Présidentielle 2017 : 10 candidats atypiques, du \"Christ cosmique\" à \"Super châtaigne\" en passant par Hugues Aufray",
+"link": "https://www.tf1info.fr/politique/elections/presidentielle/video-presidentielle-2017-10-candidats-atypiques-du-christ-cosmique-a-super-chataigne-en-passant-par-hugues-aufray-2024669.html",
+"summary": "Fin décembre, la rumeur enflait : l'interprète de \"Santiano\", candidat à la présidentielle ? Des militants avaient commencé à démarcher des élus locaux pour recueillir les parrainages nécessaires à sa candidature.",
+"source": "TF1 Info",
+"date": "2026-12-24T06:06:46+00:00",
+"added": "2026-12-25T14:19:36+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
 ],
 "filtered": true,
 "topics": [
@@ -4694,6 +4841,24 @@
 "speaker": ""
 },
 {
+"id": "395a99ec21c29106",
+"title": "Présidentielle 2027 : « Le Pen et Mélenchon sont les deux favoris de Poutine », Garry Kasparov en est « convaincu »",
+"link": "https://www.20minutes.fr/politique/4271826-20261223-presidentielle-2027-pen-melenchon-deux-favoris-poutine-garry-kasparov-convaincu?at_medium=display&at_campaign=149",
+"summary": "L’ancien champion du monde d’échecs et opposant russe en exil, Garry Kasparov, s’est confié sur ses inquiétudes quant à la présidentielle française.",
+"source": "20 Minutes",
+"date": "2026-12-23T10:58:47+00:00",
+"added": "2026-12-25T14:19:36+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "a5bd5b8edafc1469",
 "title": "L’opposant russe Garry Kasparov craint un duel Mélenchon-Le Pen",
 "link": "https://www.20minutes.fr/politique/4271826-20261223-presidentielle-2027-pen-melenchon-deux-favoris-poutine-garry-kasparov-convaincu",
@@ -6000,7 +6165,8 @@
 "Le Télégramme",
 "Le Progrès",
 "Le Parisien",
-"La Montagne"
+"La Montagne",
+"Libération"
 ],
 "base": [],
 "filtered": true,
@@ -6392,6 +6558,24 @@
 "topics": [
 "partis",
 "presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "d7fc97e33030b009",
+"title": "Projet d’attentat déjoué visant notamment LFI : Jean-Luc Mélenchon met Laurent Nuñez sous pression",
+"link": "https://www.liberation.fr/politique/elections/projet-dattentat-dejoue-visant-notamment-lfi-jean-luc-melenchon-met-laurent-nunez-sous-pression-20261222_AUOTJ6KWYZFV3BSDCZTZMPCFYY/",
+"summary": "Après avoir appris dimanche 20 décembre dans «le Monde» que leur siège figurait parmi les cibles envisagées par deux suspects, les insoumis reprochent à Beauvau de ne pas les avoir alertés.",
+"source": "Libération",
+"date": "2026-12-22T18:18:19+00:00",
+"added": "2026-12-25T14:19:36+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis"
 ],
 "natures": [],
 "speaker": ""
@@ -7184,378 +7368,6 @@
 ],
 "filtered": true,
 "topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "4092b528f67fd496",
-"title": "Présidentielle 2027 : Avec Lecornu et Darmanin… Un faux gouvernement grossier de Glucksmann circule sur X",
-"link": "https://www.20minutes.fr/politique/4271642-20261222-presidentielle-2027-lecornu-darmanin-faux-gouvernement-grossier-glucksmann-circule-x?at_medium=display&at_campaign=149",
-"summary": "Une vidéo faite par intelligence artificielle prête au candidat Place publique-PS des intentions sur son futur gouvernement en cas de victoire à la présidentielle.",
-"source": "20 Minutes",
-"date": "2026-12-22T14:12:45+00:00",
-"added": "2026-12-22T14:39:20+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"gouvernement",
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "c6d5400664a2d59a",
-"title": "« Tant mieux qu'il y ait une figure qui émerge » : Bruno Le Maire renonce à l'Elysée et se montre bienveillant à l'égard de Lisnard",
-"link": "https://www.lesechos.fr/elections/presidentielle/tant-mieux-quil-y-ait-une-figure-qui-emerge-bruno-le-maire-renonce-a-lelysee-et-se-montre-bienveillant-a-legard-de-lisnard-2269152",
-"summary": "",
-"source": "Les Echos",
-"date": "2026-12-22T14:11:24+00:00",
-"added": "2026-12-22T14:39:20+00:00",
-"official": false,
-"also": [
-"RTL"
-],
-"base": [
-"elysee"
-],
-"filtered": true,
-"topics": [
-"elysee",
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "24b22bf80377e7f1",
-"title": "Figure de la lutte contre le narcotrafic, Amine Kessaci quitte les Ecologistes et annonce son soutien à Raphaël Glucksmann",
-"link": "https://www.lesechos.fr/politique-societe/politique/figure-de-la-lutte-contre-le-narcotrafic-amine-kessaci-quitte-les-ecologistes-et-annonce-son-soutien-a-raphael-glucksmann-2269150",
-"summary": "",
-"source": "Les Echos",
-"date": "2026-12-22T14:08:55+00:00",
-"added": "2026-12-22T16:20:15+00:00",
-"official": false,
-"also": [
-"franceinfo",
-"BFMTV",
-"20 Minutes",
-"Ouest-France",
-"Le Télégramme",
-"La Nouvelle République",
-"Le HuffPost",
-"TF1 Info",
-"Sud Ouest",
-"RMC",
-"Le Parisien",
-"La Montagne",
-"CNews",
-"RTL",
-"Franceinfo"
-],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [
-"Annonce"
-],
-"speaker": ""
-},
-{
-"id": "e8898bc138ca78f2",
-"title": "\"Tu es le visage du courage français\", déclare Raphaël Glucksmann au militant anti-narcotrafic Amine Kessaci après son ralliement à sa campagne",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-tu-es-le-visage-du-courage-francais-declare-raphael-glucksmann-au-militant-anti-narcotrafic-amine-kessaci-apres-son-ralliement-a-sa-campagne_VN-202612220434.html",
-"summary": "L'adjoint au maire de Marseille, Amine Kessaci, annonce soutenir, ce mardi 22 décembre, le candidat PS-Place publique, Raphaël Glucksmann, après avoir quitté Les Écologistes suite à l’accord d’alliance entre le parti et La France insoumise.",
-"source": "BFMTV",
-"date": "2026-12-22T14:04:07+00:00",
-"added": "2026-12-22T14:39:20+00:00",
-"official": false,
-"also": [
-"franceinfo",
-"TF1 Info",
-"France 24",
-"RTL",
-"Le Monde"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Raphaël Glucksmann"
-},
-{
-"id": "df50b5b4174fcace",
-"title": "« On fait caca sur Bardella » : la diffusion d’un chant dans une école d’Orléans fait polémique, le maire dénonce des « faits choquants »",
-"link": "https://www.leparisien.fr/loiret-45/on-fait-caca-sur-bardella-la-diffusion-dun-chant-dans-une-ecole-dorleans-fait-polemique-le-maire-denonce-des-faits-choquants-22-12-2026-SNZT7ITNVJHKPFDWO6VXJCONTU.php",
-"summary": "",
-"source": "Le Parisien",
-"date": "2026-12-22T13:58:05+00:00",
-"added": "2026-12-22T14:39:20+00:00",
-"official": false,
-"also": [
-"Le HuffPost"
-],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [
-"Citation",
-"Réaction"
-],
-"speaker": ""
-},
-{
-"id": "6386b77524b9a89d",
-"title": "« C’est la vie… » : comment Marine Tondelier a perdu sa recrue star Amine Kessaci",
-"link": "https://www.lepoint.fr/politique/cest-la-vie-comment-marine-tondelier-a-perdu-sa-recrue-star-amine-kessaci-KRS4Q7JGRJGHTAYZO7JKZAMB7I/",
-"summary": "",
-"source": "Le Point",
-"date": "2026-12-22T13:45:32+00:00",
-"added": "2026-12-22T14:39:20+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "230f9affa4bfd729",
-"title": "Une chanson humoristique sur Bardella diffusée lors d'une fête d'école: \"C'est ridicule, la gauche en est là\", dénonce Antoine Diers",
-"link": "https://rmc.bfmtv.com/actualites/politique/une-chanson-humoristique-sur-bardella-diffusee-lors-d-une-fete-d-ecole-c-est-ridicule-la-gauche-en-est-la-denonce-antoine-diers_AV-202612220401.html",
-"summary": "Rien ne va plus entre les chansons à l'école et le RN.",
-"source": "RMC",
-"date": "2026-12-22T13:23:59+00:00",
-"added": "2026-12-22T14:39:20+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [
-"Citation",
-"Réaction"
-],
-"speaker": "Antoine Diers"
-},
-{
-"id": "ee3dae25b796a15b",
-"title": "Présidentielle 2027 : « On sera heureux et on fera la chenille »… Patrick Sébastien s’incruste dans un live de Lisnard",
-"link": "https://www.20minutes.fr/politique/4271643-20261222-presidentielle-2027-heureux-fera-chenille-patrick-sebastien-incruste-live-lisnard?at_medium=display&at_campaign=149",
-"summary": "Pour la présidentielle 2027, David Lisnard a reçu une visite inattendue en plein live : Patrick Sébastien, soutien déjà déclaré, lui a lancé « tu es d’extrême France ».",
-"source": "20 Minutes",
-"date": "2026-12-22T13:16:36+00:00",
-"added": "2026-12-22T14:39:20+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "199d3cdea8002b2e",
-"title": "INFOGRAPHIES. Trump, Mbappé, Le Pen, Mélenchon… quelles sont les personnalités les plus médiatisées en 2026 ?",
-"link": "https://www.laprovence.com/article/societe/5938880906586114/infographies-trump-mbappe-le-pen-melenchon-quelles-sont-les-personnalites-les-plus-mediatisees-en-2026",
-"summary": "Jean-Luc Mélenchon et Marine Le Pen, deux visages de la future présidentielle. Kylian Mbappé, sportif le mieux classé.",
-"source": "La Provence",
-"date": "2026-12-22T13:07:38+00:00",
-"added": "2026-12-22T14:39:20+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "e538812f81c56f19",
-"title": "Présidentielle 2027 : « Le tour de passe-passe de Marine Le Pen sur l’usage du référendum n’admet aucun échec : ni le non du peuple ni celui du juge »",
-"link": "https://www.lemonde.fr/idees/article/2026/12/22/presidentielle-2027-le-tour-de-passe-passe-de-marine-le-pen-sur-l-usage-du-referendum-n-admet-aucun-echec-ni-le-non-du-peuple-ni-celui-du-juge_6824507_3232.html",
-"summary": "La candidate du RN se réclame du général de Gaulle, mais elle omet la moitié de son héritage en oubliant que quand celui-ci sollicitait le peuple, il engageait sa responsabilité, estime le juriste Pierre Brunet, dans une tribune au « Monde ».",
-"source": "Le Monde",
-"date": "2026-12-22T13:00:07+00:00",
-"added": "2026-12-22T14:39:20+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "c85c2aecd9162a8a",
-"title": "Le ministre des Affaires étrangères, Jean-Noël Barrot, affirme avoir posé un pied à Gaza, de l'autre côté du poste-frontière de Kerem Shalom, lundi 21 décembre",
-"link": "https://rmc.bfmtv.com/actualites/international/video-le-ministre-des-affaires-etrangeres-jean-noel-barrot-affirme-avoir-pose-un-pied-a-gaza-de-l-autre-cote-du-poste-frontiere-de-kerem-shalom-lundi-21-decembre_VN-202612220394.html",
-"summary": "VIDÉO - \"Entré symboliquement mais entré néanmoins\" : le ministre des Affaires étrangères, Jean-Noël Barrot, affirme avoir posé un pied à Gaza, de l'autre côté du poste-frontière de Kerem Shalom, lundi 21 décembre.",
-"source": "RMC",
-"date": "2026-12-22T13:00:04+00:00",
-"added": "2026-12-22T14:39:20+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"gouvernement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "eb05fb6b58e5ec3f",
-"title": "« Ni extrêmes ni ultra » : anti-Lisnard assumé, François Bayrou à la recherche de « candidats nouveaux »",
-"link": "https://www.lefigaro.fr/elections/presidentielles/ni-extremes-ni-ultra-anti-lisnard-assume-francois-bayrou-a-la-recherche-de-candidats-nouveaux-20261222",
-"summary": "DÉCRYPTAGE - Près de dix ans après son alliance victorieuse avec Emmanuel Macron, le président du MoDem se voit toujours en « faiseur de roi » de la présidentielle malgré sa perte d’influence.",
-"source": "Le Figaro",
-"date": "2026-12-22T13:00:00+00:00",
-"added": "2026-12-22T14:39:20+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "cf62249529473b09",
-"title": "Quel débat international pour l’élection présidentielle ?",
-"link": "https://www.lopinion.fr/international/quel-debat-international-pour-lelection-presidentielle",
-"summary": "« L’heure tourne et notre débat touche à sa fin, mais quelques mots tout de même sur l’international… » La formule est devenue rituelle dans une campagne électorale française, le plus souvent vers 23 h 45, lors des échanges télévisés entre candidats.",
-"source": "L'Opinion",
-"date": "2026-12-22T13:00:00+00:00",
-"added": "2026-12-22T21:44:49+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "2e704f8b326e0dc2",
-"title": "« Il a commis une faute » : s’il est élu, Mélenchon demandera au gouverneur de la Banque de France « de s’en aller »",
-"link": "https://www.huffingtonpost.fr/politique/article/s-il-est-elu-jean-luc-melenchon-demandera-au-gouverneur-de-la-banque-de-france-de-s-en-aller_377235.html",
-"summary": "Le bras de fer entre Jean-Luc Mélenchon et Emmanuel Moulin se poursuit. Dans un long entretien au Grand continent mis en ligne lundi 21 décembre, le candidat de La France insoumise à l’élection présidentielle explique qu’il démettra le gouverneur de la Banque de France de ses fonctions s’il accède à l’Élysée.",
-"source": "Le HuffPost",
-"date": "2026-12-22T12:54:08+00:00",
-"added": "2026-12-22T14:39:20+00:00",
-"official": false,
-"also": [
-"BFMTV"
-],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "789d27942b924ebc",
-"title": "En Nouvelle-Calédonie, le président du gouvernement Milakulo Tukumuli réussit son premier pari en faisant adopter les réformes sociales",
-"link": "https://www.lemonde.fr/politique/article/2026/12/22/en-nouvelle-caledonie-le-president-du-gouvernement-milakulo-tukumuli-reussit-son-premier-pari-en-faisant-adopter-les-reformes-sociales_6824505_823448.html",
-"summary": "Moins de cinq mois après son élection à la tête du gouvernement calédonien, le président de l’Eveil océanien est parvenu à faire adopter plusieurs réformes longtemps repoussées.",
-"source": "Le Monde",
-"date": "2026-12-22T12:45:08+00:00",
-"added": "2026-12-22T12:58:26+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"gouvernement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "c82545d6c971c9d1",
-"title": "Emmanuel Macron au Liban : le chef de l'Etat rend hommage aux soldats français tués dans le pays, avant une rencontre avec le président Joseph Aoun",
-"link": "https://www.franceinfo.fr/monde/proche-orient/liban/direct-au-deuxieme-jour-de-sa-visite-au-liban-emmanuel-macron-attendu-a-beyrouth-pour-soutenir-le-president-joseph-aoun_8339540.html#xtor=RSS-3-%5Bpolitique%5D",
-"summary": "Lundi, Emmanuel Macron a rencontré les Casques bleus français de la Force intérimaire des Nations unies au Liban (Finul), qui doivent entamer un retrait progressif à partir du 31 décembre.",
-"source": "franceinfo",
-"date": "2026-12-22T12:45:07+00:00",
-"added": "2026-12-22T12:58:26+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "b56f95fcc1ea0f4e",
-"title": "Présidentielle à Castelnaud-de-Gratecambe (Lot-et-Garonne) : comment votre commune a-t-elle voté en 2022 ?",
-"link": "https://www.sudouest.fr/lot-et-garonne/castelnaud-de-gratecambe/presidentielle-a-castelnaud-de-gratecambe-lot-et-garonne-comment-votre-commune-a-t-elle-vote-en-2022-32005408.php",
-"summary": "",
-"source": "Sud Ouest",
-"date": "2026-12-22T12:40:00+00:00",
-"added": "2026-12-22T12:58:26+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
 "presidentielle"
 ],
 "natures": [],
