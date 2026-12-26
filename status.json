@@ -27,7 +27,7 @@
 "name": "Le Monde",
 "ok": true,
 "items": 20,
-"new": 1
+"new": 3
 },
 {
 "name": "franceinfo",
@@ -39,13 +39,13 @@
 "name": "Le Figaro",
 "ok": true,
 "items": 20,
-"new": 0
+"new": 1
 },
 {
 "name": "Libération",
 "ok": true,
 "items": 50,
-"new": 1
+"new": 2
 },
 {
 "name": "La Croix",
@@ -63,7 +63,7 @@
 "name": "BFMTV",
 "ok": true,
 "items": 30,
-"new": 5
+"new": 1
 },
 {
 "name": "20 Minutes",
@@ -74,31 +74,61 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 63,
+"items": 62,
 "new": 2
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 9,
+"items": 7,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 54,
+"items": 58,
+"new": 1
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 50,
+"new": 0
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 49,
+"new": 1
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 12,
+"new": 1
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 53,
+"new": 1
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 63,
+"new": 3
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 60,
 "new": 1
 },
 {
 "name": "Google Actualités",
 "ok": true,
 "items": 54,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 47,
 "new": 0
 },
 {
@@ -110,43 +140,13 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 80,
+"items": 14,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 72,
-"new": 2
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 56,
-"new": 1
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 54,
-"new": 3
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 17,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 18,
-"new": 0
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 29,
+"items": 21,
 "new": 1
 },
 {
@@ -164,13 +164,13 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 50,
+"items": 53,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 61,
-"new": 0
+"items": 67,
+"new": 1
 }
 ]
