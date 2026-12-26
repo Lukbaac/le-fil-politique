@@ -1,5 +1,130 @@
 [
 {
+"id": "09d9933cabdb0f39",
+"title": "Campagne présidentielle: Teddy Riner est arrivé en Guadeloupe, où il doit tenir son premier meeting",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-campagne-presidentielle-teddy-riner-est-arrive-en-guadeloupe-ou-il-doit-tenir-son-premier-meeting_VN-202612260222.html",
+"summary": "Le candidat à la présidentielle Teddy Riner est arrivé en Guadeloupe ce samedi soir. Il prévoit un grand meeting puis des rencontres avec des habitants.",
+"source": "BFMTV",
+"date": "2026-12-26T19:05:52+00:00",
+"added": "2026-12-26T20:34:37+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [
+"Discours"
+],
+"speaker": ""
+},
+{
+"id": "e237dc65e11ff5f4",
+"title": "Selon un sondage Ifop pour Leboncoin, plus d'un français sur 10 a déjà revendu un cadeau de Noël",
+"link": "https://www.bfmtv.com/societe/video-selon-un-sondage-ifop-pour-leboncoin-plus-d-un-francais-sur-10-a-deja-revendu-un-cadeau-de-noel_VN-202612260215.html",
+"summary": "Un français sur trois chez les 25-34 ans.",
+"source": "BFMTV",
+"date": "2026-12-26T18:37:24+00:00",
+"added": "2026-12-26T20:34:37+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "d73de788933a76eb",
+"title": "Élection présidentielle: en baisse dans les sondages, Teddy Riner à la recherche d'un second souffle",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-election-presidentielle-en-baisse-dans-les-sondages-teddy-riner-a-la-recherche-d-un-second-souffle_VN-202612260205.html",
+"summary": "Le candidat à l'élection présidentielle Teddy Riner a annoncé qu'il tiendra ce samedi 26 décembre son premier meeting de campagne en Guadeloupe, son archipel d'origine.",
+"source": "BFMTV",
+"date": "2026-12-26T17:42:24+00:00",
+"added": "2026-12-26T20:34:37+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "4e791218fbb303ad",
+"title": "Dans une tribune parue dans « Libération », 140 militants socialistes dénoncent « la faute morale » de Raphaël Glucksmann",
+"link": "https://www.huffingtonpost.fr/politique/article/dans-une-tribune-parue-dans-liberation-140-militants-socialistes-denoncent-la-faute-morale-de-raphael-glucksmann_378844.html",
+"summary": "Après avoir fait s’insurger les Insoumis, Raphaël Glucksmann doit faire face à une salve de critiques, émanant cette fois de son propre camp.",
+"source": "Le HuffPost",
+"date": "2026-12-26T17:32:28+00:00",
+"added": "2026-12-26T20:34:37+00:00",
+"official": false,
+"also": [
+"La Provence",
+"Le Parisien"
+],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [
+"Citation",
+"Tribune"
+],
+"speaker": "Raphaël Glucksmann"
+},
+{
+"id": "5637f955aa5b9f65",
+"title": "Vidéo IA contre vidéo IA, les soutiens de Raphaël Glucksmann répondent à ceux de François Hollande",
+"link": "https://www.lefigaro.fr/flash-actu/video-ia-contre-video-ia-les-soutiens-de-raphael-glucksmann-repondent-a-ceux-de-francois-hollande-20261226",
+"summary": "Pour sauvegarder un article vous devez être connecté, vous pourrez ainsi les consulter sur tous vos appareils.",
+"source": "Le Figaro",
+"date": "2026-12-26T16:53:39+00:00",
+"added": "2026-12-26T20:34:37+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "e3fd0d3f8c232c6a",
+"title": "Elle appelle à voter LFI en recevant son prix littéraire : le maire de Pessac retire le soutien de la ville au concours",
+"link": "https://www.midilibre.fr/2026/12/26/elle-appelle-a-voter-lfi-en-recevant-son-prix-litteraire-le-maire-retire-le-soutien-de-la-ville-au-concours-13720741.php",
+"summary": "À Pessac, en Gironde, le maire Franck Raynal retire le soutien municipal au concours Premiers Feux après l’appel d’une lauréate à voter La France insoumise à la présidentielle de 2027.",
+"source": "Midi Libre",
+"date": "2026-12-26T15:36:00+00:00",
+"added": "2026-12-26T20:34:37+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "67a1cc84fa49f922",
 "title": "Présidentielle 2027 : vers un rapprochement Knafo-Lisnard ? « L’hypothèse est crédible »",
 "link": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-vers-un-rapprochement-knafo-lisnard-lhypothese-est-credible-26-12-2026-UQKLQSQ5PNEVRCMZ46GRC3LHFU.php",
@@ -974,6 +1099,27 @@
 "speaker": ""
 },
 {
+"id": "a4f9847b10b576a9",
+"title": "Présidentielle 2027 : qui est Amine Kessaci, figure de la lutte contre le narcotrafic, qui soutient Raphaël Glucksmann",
+"link": "https://www.leparisien.fr/politique/presidentielle-2027-qui-est-amine-kessaci-lecologiste-qui-soutient-raphael-glucksmann-25-12-2026-VC6EBZRUEZFEBO4CMXCKOZGMTQ.php",
+"summary": "",
+"source": "Le Parisien",
+"date": "2026-12-25T14:19:29+00:00",
+"added": "2026-12-26T20:34:37+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "51707657fd794e36",
 "title": "\"Je viens de 2026 et la situation est critique\" : François Hollande partage une vidéo de vœux aux allures de clip de campagne pour la présidentielle",
 "link": "https://www.franceinfo.fr/elections/je-viens-de-2026-et-la-situation-est-critique-francois-hollande-partage-une-video-de-v-ux-aux-allures-de-clip-de-campagne-pour-la-presidentielle_8344331.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -1091,6 +1237,26 @@
 "official": false,
 "also": [],
 "base": [],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "36dd2b99c09f4ea3",
+"title": "« Il reste encore un frère » : Amine Kessaci de nouveau menacé de mort après son ralliement à Raphaël Glucksmann",
+"link": "https://www.lepoint.fr/politique/il-reste-encore-un-frere-amine-kessaci-de-nouveau-menace-de-mort-apres-son-ralliement-a-raphael-BBWFENMNURGBRAGDLJVMAI5MWE/",
+"summary": "",
+"source": "Le Point",
+"date": "2026-12-25T10:19:53+00:00",
+"added": "2026-12-26T20:34:37+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
 "filtered": true,
 "topics": [
 "partis"
@@ -1363,6 +1529,26 @@
 "topics": [
 "partis",
 "presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "61a71d16d0c120ae",
+"title": "Procès des perquisitions de la France insoumise",
+"link": "https://www.tf1info.fr/actualite/jean-luc-melenchon-denonce-les-perquisitions-a-la-france-insoumise-12240/",
+"summary": "Le verdict est tombé. Le leader insoumis a été condamné à trois mois de prison avec sursis dans l'affaire de la perquisition mouvementée au siège de son parti.",
+"source": "TF1 Info",
+"date": "2026-12-25T01:37:34+00:00",
+"added": "2026-12-26T20:34:37+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
 ],
 "natures": [],
 "speaker": ""
@@ -3753,1357 +3939,5 @@
 "Réaction"
 ],
 "speaker": "Emmanuel Macron"
-},
-{
-"id": "bcd4525494a8b29e",
-"title": "Frappe russe sur la Croix-Rouge à Kiev (ministre) - 23/12",
-"link": "https://www.bfmtv.com/replay-emissions/100-mabrouk/video-frappe-russe-sur-la-croix-rouge-a-kiev-ministre-23-12_VN-202612230631.html",
-"summary": "VIDÉO - Retrouvez le replay de 100% BFM sur BFMTV.",
-"source": "BFMTV",
-"date": "2026-12-23T20:20:32+00:00",
-"added": "2026-12-23T21:43:12+00:00",
-"official": false,
-"also": [
-"CNews"
-],
-"base": [
-"matinales"
-],
-"filtered": true,
-"topics": [
-"matinales",
-"gouvernement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "0575a6df20d303cf",
-"title": "Les dates de l’élection présidentielle avancées aux 11 et 25 avril",
-"link": "https://www.franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-aux-11-et-25-avril_8342012.html#xtor=RSS-3-%5Bpolitique%5D",
-"summary": "Activez les notifications franceinfo et ne manquez rien de l’actualité\nVous pouvez changer d’avis à tout moment dans les réglages de votre navigateur.",
-"source": "franceinfo",
-"date": "2026-12-23T20:03:18+00:00",
-"added": "2026-12-23T21:43:12+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "47722f2cf6048bcf",
-"title": "Les dates de l'élection présidentielle avancées : du RN à la gauche, les oppositions réagissent à la décision d'Emmanuel Macron",
-"link": "https://www.franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-du-rn-a-la-gauche-les-oppositions-reagissent-a-la-decision-d-emmanuel-macron_8341976.html#xtor=RSS-3-%5Bpolitique%5D",
-"summary": "Les dates de l'élection présidentielle 2027 viennent d'être avancées d'une semaine par Emmanuel Macron, ce mercredi 23 décembre.",
-"source": "franceinfo",
-"date": "2026-12-23T19:31:33+00:00",
-"added": "2026-12-23T21:43:12+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "40348a639f217c9d",
-"title": "« Insupportable », « pertinent », « plaisanterie »… Le changement des dates de l’élection présidentielle de 2027 agite la classe politique",
-"link": "https://www.leparisien.fr/elections/presidentielle/insupportable-pertinent-plaisanterie-le-changement-des-dates-de-lelection-presidentielle-de-2027-agite-la-classe-politique-23-12-2026-RIPB4I4TQVCARB534BA6SKY57I.php",
-"summary": "",
-"source": "Le Parisien",
-"date": "2026-12-23T19:19:40+00:00",
-"added": "2026-12-23T21:43:12+00:00",
-"official": false,
-"also": [
-"Le Point"
-],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "3cf8a1a3ffa25a0f",
-"title": "Les dates de la présidentielle avancées aux 11 et 25 avril, colère de Jean-Luc Mélenchon",
-"link": "https://rmc.bfmtv.com/actualites/politique/les-dates-de-la-presidentielle-avancees-aux-11-et-25-avril-colere-de-jean-luc-melenchon_AN-202612230611.html",
-"summary": "Le dépouillement des bulletins de vote commence dès la clôture du scrutin - @AFP\nL'Elysée a annoncé mercredi que l'élection présidentielle aura finalement lieu les 11 et 25 avril prochains, une semaine avant les dates initialement prévues, pour éviter un second tour au lendemain des défilés très politiques du 1er-Mai.",
-"source": "RMC",
-"date": "2026-12-23T19:18:03+00:00",
-"added": "2026-12-23T21:43:12+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"elysee",
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "1b381091f139447a",
-"title": "Bangladesh: l'ex-Première ministre Sheikh Hasina annonce prévoir son retour dans le pays samedi",
-"link": "https://www.rfi.fr/fr/asie-pacifique/20261223-bangladesh-l-ex-premi%C3%A8re-ministre-sheikh-hasina-annonce-pr%C3%A9voir-son-retour-dans-le-pays-samedi",
-"summary": "",
-"source": "RFI",
-"date": "2026-12-23T19:02:21+00:00",
-"added": "2026-12-23T21:43:12+00:00",
-"official": false,
-"also": [
-"France 24"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"gouvernement"
-],
-"natures": [
-"Annonce"
-],
-"speaker": "Sheikh Hasina"
-},
-{
-"id": "d3db117624bb477b",
-"title": "Présidentielle 2027 : quelles zones seront en vacances lors des scrutins des 11 et 25 avril ?",
-"link": "https://www.rtl.fr/actu/politique/presidentielle-2027-quelles-zones-seront-en-vacances-lors-des-scrutins-des-11-et-25-avril-7900710448",
-"summary": "",
-"source": "RTL",
-"date": "2026-12-23T18:59:13+00:00",
-"added": "2026-12-23T21:43:12+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "03e7cfe99518029e",
-"title": "Présidentielle: que change l'avancée des dates de l'élection aux 11 et 25 avril 2027?",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-que-change-l-avancee-des-dates-de-l-election-aux-11-et-25-avril-2027_VN-202612230599.html",
-"summary": "Après plusieurs semaines de tractations, les dates de l'élection présidentielle sont officiellement modifiées, annonce le gouvernement.",
-"source": "BFMTV",
-"date": "2026-12-23T18:56:00+00:00",
-"added": "2026-12-23T21:43:12+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"gouvernement",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "093a31dd7606d73f",
-"title": "Présidentielle : Macron cède sur le calendrier",
-"link": "https://www.lopinion.fr/elections/presidentielle/presidentielle-macron-cede-sur-le-calendrier",
-"summary": "Le mercredi 23 décembre, l’Elysée a publié un communiqué fixant de nouvelles dates pour la présidentielle : ce sera les 11 et 25 avril.",
-"source": "L'Opinion",
-"date": "2026-12-23T18:45:00+00:00",
-"added": "2026-12-25T16:07:24+00:00",
-"official": false,
-"also": [],
-"base": [
-"elysee"
-],
-"filtered": true,
-"topics": [
-"elysee",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "27072212d6e8abe4",
-"title": "Présidentielle 2027 : en pleine improvisation, Emmanuel Macron change les dates de l'élection à quatre mois du scrutin",
-"link": "https://www.humanite.fr/politique/emmanuel-macron/presidentielle-2027-en-pleine-improvisation-emmanuel-macron-change-les-dates-de-lelection-a-quatre-mois-du-scrutin",
-"summary": "À moins de quatre mois du scrutin, le gouvernement a décidé d’avancer les deux tours aux 11 et 25 avril. Une décision prise sans consensus avec l’ensemble des forces politiques du pays, et qui bouleverse l’organisation de la campagne.",
-"source": "L'Humanité",
-"date": "2026-12-23T18:39:18+00:00",
-"added": "2026-12-23T21:43:12+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"elysee",
-"gouvernement",
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "05a6563ff7ddaa8c",
-"title": "Procès RN : Marine Le Pen pourrait jeter l'éponge ? - 23/12",
-"link": "https://www.bfmtv.com/replay-emissions/100-mabrouk/video-proces-rn-marine-le-pen-pourrait-jeter-l-eponge-23-12_VN-202612230591.html",
-"summary": "VIDÉO - Retrouvez le replay de 100% BFM sur BFMTV.",
-"source": "BFMTV",
-"date": "2026-12-23T18:34:32+00:00",
-"added": "2026-12-23T21:43:12+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "bece11e0d2f1c675",
-"title": "« Ce n’est plus aussi rédhibitoire et disqualifiant qu’avant » : du RN à LFI, un socle électoral qui résiste aux accusations d’antisémitisme",
-"link": "https://www.lefigaro.fr/elections/presidentielles/ce-n-est-plus-aussi-redhibitoire-et-disqualifiant-qu-avant-du-rn-a-lfi-un-socle-electoral-qui-resiste-aux-accusations-d-antisemitisme-20261223",
-"summary": "Pour sauvegarder un article vous devez être connecté, vous pourrez ainsi les consulter sur tous vos appareils.",
-"source": "Le Figaro",
-"date": "2026-12-23T18:30:00+00:00",
-"added": "2026-12-23T21:43:12+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "bf0b64f6535dc48d",
-"title": "Présidentielle avancée aux 11 et 25 avril: Marine Le Pen pourra-t-elle se présenter après cette modification de dates?",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-avancee-aux-11-et-25-avril-marine-le-pen-pourra-t-elle-se-presenter-apres-cette-modification-de-dates_VN-202612230583.html",
-"summary": "L'Elysée a annoncé mercredi que l'élection présidentielle aura finalement lieu les 11 et 25 avril prochains, une semaine avant les dates initialement prévues, pour éviter un second tour au lendemain des défilés très politiques du 1er-Mai.",
-"source": "BFMTV",
-"date": "2026-12-23T18:25:31+00:00",
-"added": "2026-12-23T21:43:12+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "11b609d7b6d0eea0",
-"title": "Les trois piliers de la méthode Mélenchon - Partie 5",
-"link": "https://www.liberation.fr/video/2026/12/23/les-trois-piliers-de-la-methode-melenchon-partie-5_04653e42-7f55-4ded-8b99-d098499f6873/",
-"summary": "",
-"source": "Libération",
-"date": "2026-12-23T18:24:05+00:00",
-"added": "2026-12-23T21:43:12+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "1caca0e5bc656e02",
-"title": "Présidentielle 2027 : Vous serez en vacances ? Tout ce qu’il faut savoir pour voter par procuration aux nouvelles dates",
-"link": "https://www.20minutes.fr/politique/4271907-20261223-presidentielle-2027-vacances-tout-faut-savoir-voter-procuration-nouvelles-dates?at_medium=display&at_campaign=149",
-"summary": "Les deux tours de la présidentielle 2027 tomberont pendant les vacances scolaires de printemps. Dates limites, démarches en ligne et choix du mandataire…",
-"source": "20 Minutes",
-"date": "2026-12-23T18:21:16+00:00",
-"added": "2026-12-23T21:43:12+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "fbb4674774aa5657",
-"title": "Présidentielle avancée aux 11 et 25 avril: \"Il semble qu'une large majorité de candidats considèrent que ce sont de meilleures dates\", dit Jean-Didier Berger, ministre délégué auprès du ministre de l’Intérieur",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-avancee-aux-11-et-25-avril-il-semble-qu-une-large-majorite-de-candidats-considerent-que-ce-sont-de-meilleures-dates-dit-jean-didier-berger-ministre-delegue-aupres-du-ministre-de-l-interieur_VN-202612230578.html",
-"summary": "L'Elysée a annoncé mercredi que l'élection présidentielle aura finalement lieu les 11 et 25 avril prochains, une semaine avant les dates initialement prévues, pour éviter un second tour au lendemain des défilés très politiques du 1er-Mai.",
-"source": "BFMTV",
-"date": "2026-12-23T18:15:29+00:00",
-"added": "2026-12-23T21:43:12+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"gouvernement",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Jean-Didier Berger"
-},
-{
-"id": "6f10880411b351fd",
-"title": "L'EFFET GRABLY - Présidentielle avancée aux 11 et 25 avril: à qui profite ce changement de dates?",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-l-effet-grably-presidentielle-avancee-aux-11-et-25-avril-a-qui-profite-ce-changement-de-dates_VN-202612230576.html",
-"summary": "Après plusieurs semaines de tractations, les dates de l'élection présidentielle sont officiellement modifiées, annonce le gouvernement.",
-"source": "BFMTV",
-"date": "2026-12-23T18:12:38+00:00",
-"added": "2026-12-23T21:43:12+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"gouvernement",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "81e8a3eefe933205",
-"title": "Présidentielle 2027 : des militants de la Gauche républicaine et socialiste de Marseille lâchent Glucksmann pour Mélenchon",
-"link": "https://www.humanite.fr/politique/emmanuel-maurel/presidentielle-2027-des-militants-de-la-gauche-republicaine-et-socialiste-de-marseille-lachent-glucksmann-pour-melenchon",
-"summary": "Alors que le dirigeant de la Gauche républicaine et socialiste (GRS), Emmanuel Maurel, est l’un des porte-parole de Raphaël Glucksmann, des militants du département ont annoncé leur ralliement à Jean-Luc Mélenchon.",
-"source": "L'Humanité",
-"date": "2026-12-23T18:06:39+00:00",
-"added": "2026-12-23T21:43:12+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "139ac5c1732df0a7",
-"title": "Marseille : pourquoi Amine Kessaci quitte les Verts pour Glucksmann et dit \"jamais\" à LFI",
-"link": "https://www.marianne.net/societe/police-et-justice/marseille-pourquoi-amine-kessaci-quitte-les-verts-pour-glucksmann-et-dit-jamais-a-lfi",
-"summary": "Refusant le pacte des Verts avec La France insoumise, l’élu marseillais claque la porte pour rejoindre Raphaël Glucksmann.",
-"source": "Marianne",
-"date": "2026-12-23T18:00:13+00:00",
-"added": "2026-12-23T21:43:12+00:00",
-"official": false,
-"also": [
-"La Croix",
-"20 Minutes",
-"BFMTV",
-"Sud Ouest"
-],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "6c9afb56154e7982",
-"title": "\"Une certaine idée de l'Amérique\": Emmanuel Macron rend hommage à Clint Eastwood, \"cinéaste de légende\"",
-"link": "https://www.bfmtv.com/politique/elysee/une-certaine-idee-de-l-amerique-emmanuel-macron-rend-hommage-a-clint-eastwood-cineaste-de-legende_AN-202612230571.html",
-"summary": "Clint Eastwood à Cannes en mai 2017 (illustration). - Anne-Christine Poujoulat - AFP\n\"Cinéaste de légende, il aura façonné l’imaginaire de générations.\" Dans un communiqué, le président de la République Emmanuel Macron a salué la mémoire de Clint Eastwood, mort ce mardi 22 décembre à l'âge de 96 ans.",
-"source": "BFMTV",
-"date": "2026-12-23T17:58:48+00:00",
-"added": "2026-12-23T21:43:12+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "aedf44f09a8dbd96",
-"title": "Modification des dates de la présidentielle: la plupart des candidats saluent le changement, Jean-Luc Mélenchon dénonce une situation \"insupportable\"",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/modification-des-dates-de-la-presidentielle-la-plupart-des-candidats-saluent-le-changement-jean-luc-melenchon-denonce-une-situation-insupportable_AV-202612230567.html",
-"summary": "L'élection présidentielle 2027 aura finalement lieu les 11 et 25 avril prochains, une semaine avant les dates initialement prévues.",
-"source": "BFMTV",
-"date": "2026-12-23T17:53:53+00:00",
-"added": "2026-12-23T21:43:12+00:00",
-"official": false,
-"also": [
-"Sud Ouest",
-"Midi Libre",
-"CNews"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [
-"Citation",
-"Réaction"
-],
-"speaker": "Jean-Luc Mélenchon"
-},
-{
-"id": "2dc205b82219bf7b",
-"title": "Les dates de la présidentielle avancées, la perspective d’un bracelet électronique s’éloigne encore pour Marine Le Pen",
-"link": "https://www.lopinion.fr/politique/la-perspective-dun-bracelet-electronique-seloigne-encore-pour-marine-le-pen",
-"summary": "L’avancée d’une semaine du premier tour de l’élection présidentielle (du 18 au 11 avril 2027) est un élément supplémentaire dans le grand imbroglio juridico-politique autour de Marine Le Pen.",
-"source": "L'Opinion",
-"date": "2026-12-23T17:45:00+00:00",
-"added": "2026-12-23T21:43:12+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "c764eaa0a150215a",
-"title": "Serbie: le mouvement étudiant désigne l'économiste Dejan Soskic comme Premier ministre",
-"link": "https://www.rfi.fr/fr/europe/20261223-serbie-le-mouvement-%C3%A9tudiant-d%C3%A9signe-l-%C3%A9conomiste-dejan-soskic-comme-premier-ministre",
-"summary": "",
-"source": "RFI",
-"date": "2026-12-23T17:44:12+00:00",
-"added": "2026-12-25T16:07:24+00:00",
-"official": false,
-"also": [],
-"base": [
-"parlement"
-],
-"filtered": true,
-"topics": [
-"elysee",
-"gouvernement",
-"parlement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "5c5ea573cc19e4a0",
-"title": "«Propos stupide et sexiste» : un soutien de David Lisnard embarrasse l’équipe du candidat",
-"link": "https://www.liberation.fr/politique/elections/propos-stupide-et-sexiste-un-soutien-de-david-lisnard-embarrasse-lequipe-du-candidat-20261223_2PSHXUAUHJEEVKDLGU5PH4VXJQ/",
-"summary": "Lors d’un débat sur la Sécurité sociale sur BFM TV, mardi 22 décembre, le conseiller en patrimoine Florian Dussoulier a fait polémique jugeant qu’il «n’est pas normal» d’être prêt à payer «un lissage brésilien» mais pas des soins médicaux.",
-"source": "Libération",
-"date": "2026-12-23T17:35:55+00:00",
-"added": "2026-12-23T21:43:12+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "24fde17ed1f2bbb9",
-"title": "Présidentielle 2027 : Comment les candidats réagissent-ils au changement de date ?",
-"link": "https://www.20minutes.fr/politique/4271904-20261223-presidentielle-2027-comment-candidats-reagissent-changement-date?at_medium=display&at_campaign=149",
-"summary": "«Insupportable » ou « bonne décision » ? Les réactions des principaux candidats sont mitigées après l’annonce du changement, par l’Élysée mercredi, des dates de l’élection présidentielle 2027.",
-"source": "20 Minutes",
-"date": "2026-12-23T17:35:07+00:00",
-"added": "2026-12-23T21:43:12+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "37adc45cac9f2f5d",
-"title": "Présidentielle 2027 : « Un lissage brésilien à 200 euros »… Le camp de Lisnard dénonce des propos d’un sympathisant",
-"link": "https://www.20minutes.fr/politique/4271906-20261223-presidentielle-2027-lissage-bresilien-200-euros-camp-lisnard-denonce-propos-sympathisant?at_medium=display&at_campaign=149",
-"summary": "La participation de Florian Dussoulier au programme économique de David Lisnard a été formellement démentie par son équipe de campagne mercredi.",
-"source": "20 Minutes",
-"date": "2026-12-23T17:33:51+00:00",
-"added": "2026-12-23T21:43:12+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [
-"Citation",
-"Réaction"
-],
-"speaker": "David Lisnard"
-},
-{
-"id": "051c4506cca30bb6",
-"title": "« Les locaux du PS sont à disposition » : en Maine-et-Loire, les soutiens de Raphaël Glucksmann créent un comité départemental de campagne",
-"link": "https://www.ouest-france.fr/elections/presidentielle/les-locaux-du-ps-sont-a-disposition-en-maine-et-loire-les-soutiens-de-raphael-glucksmann-creent-un-comite-departemental-de-campagne-fb38db18-fee0-11f1-83ca-55352d6cd7ec",
-"summary": "",
-"source": "Ouest-France",
-"date": "2026-12-23T17:31:02+00:00",
-"added": "2026-12-23T21:43:12+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "2aef49424e9189da",
-"title": "Disparition de Clint Eastwood.",
-"link": "https://www.elysee.fr/emmanuel-macron/2026/12/23/disparition-de-clint-eastwood",
-"summary": "Clint Eastwood, c’était une certaine idée de l’Amérique. Un esprit farouchement libre qui, devant comme derrière la caméra, aura toujours échappé aux étiquettes.",
-"source": "Élysée",
-"date": "2026-12-23T17:30:00+00:00",
-"added": "2026-12-24T16:00:18+00:00",
-"official": true,
-"also": [],
-"base": [
-"elysee"
-],
-"filtered": false,
-"topics": [
-"elysee"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "86b2bf98fe15ca43",
-"title": "Indignée par le changement de dates de la présidentielle, LFI réclame des contreparties",
-"link": "https://www.huffingtonpost.fr/politique/article/apres-le-changement-de-dates-de-la-presidentielle-2027-lfi-reclame-des-contreparties_377533.html",
-"summary": "À la veille de Noël, ce n’était pas le cadeau espéré par la France insoumise. Le changement des dates de la présidentielle 2027, officialisé ce mercredi 23 décembre, a indigné Jean-Luc Mélenchon et l’ex-représentante des Écologistes Marine Tondelier qui s’est ralliée à lui.",
-"source": "Le HuffPost",
-"date": "2026-12-23T17:14:40+00:00",
-"added": "2026-12-23T21:43:12+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "5c9612bac2a0cc71",
-"title": "Sud Liban : pourquoi le retrait de la Finul inquiète-t-il autant ?",
-"link": "https://www.lemonde.fr/videos/video/2026/12/23/sud-liban-pourquoi-le-retrait-de-la-finul-inquiete-t-il-autant_6824908_1669088.html",
-"summary": "Emmanuel Macron a choisi le sud du Liban pour son dernier repas de Noël aux côtés des soldats français déployés à l’étranger.",
-"source": "Le Monde",
-"date": "2026-12-23T17:05:23+00:00",
-"added": "2026-12-25T12:37:44+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "8cdea5b245840792",
-"title": "\"La France est devenue un enfer néolibéral\" : comment répondre à vos petits-enfants mélenchonistes à Noël",
-"link": "https://www.lexpress.fr/idees-et-debats/la-france-est-devenue-un-enfer-neoliberal-comment-repondre-a-vos-petits-enfants-melenchonistes-a-F6F2QQZ6N5E4RBVL7OZGPKZ4UA/",
-"summary": "En encourageant les jeunes à boycotter leurs grands-parents à Noël s'ils ne votaient pas Jean-Luc Mélenchon , la députée LFI Mathilde Panot a encore un peu plus politisé les fêtes de fin d'année, alors même que la campagne présidentielle sème déjà la zizanie au sein des familles.",
-"source": "L'Express",
-"date": "2026-12-23T17:00:00+00:00",
-"added": "2026-12-23T21:43:12+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"parlement",
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "66c148c3f109fba8",
-"title": "L'après Mélenchon, Bayrou relève le gant, David Lisnard et les délicates noces de la droite... Les coulisses politiques de la semaine",
-"link": "https://www.valeursactuelles.com/clubvaleurs/politique/lapres-melenchon-bayrou-releve-le-gant-david-lisnard-et-les-delicates-noces-de-la-droite-les-coulisses-politiques-de-la-semaine",
-"summary": "Il était de ceux qui avaient fait la guerre avant de faire de la politique. Jacques Peyrat, disparu à 95 ans, aura promené sa haute silhouette des rizières d’Indochine, où il servit comme parachutiste, aux travées du Sénat.",
-"source": "Valeurs actuelles",
-"date": "2026-12-23T17:00:00+00:00",
-"added": "2026-12-23T21:43:12+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"parlement",
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "6662df4cf745c415",
-"title": "Bruno Retailleau au Figaro : « La nouvelle année ouvrira une nouvelle séquence »",
-"link": "https://www.lefigaro.fr/elections/presidentielles/bruno-retailleau-au-figaro-la-nouvelle-annee-ouvrira-une-nouvelle-sequence-20261223",
-"summary": "Pour sauvegarder un article vous devez être connecté, vous pourrez ainsi les consulter sur tous vos appareils.",
-"source": "Le Figaro",
-"date": "2026-12-23T17:00:00+00:00",
-"added": "2026-12-23T21:43:12+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "9f76da90db1dc123",
-"title": "Dates de la présidentielle 2027 : comment les candidats réagissent au changement du calendrier",
-"link": "https://www.la-croix.com/politique/dates-de-la-presidentielle-2027-comment-les-candidats-reagissent-au-changement-du-calendrier-20261223",
-"summary": "L’Élysée a annoncé mercredi 23 décembre le décalage d’une semaine du calendrier présidentiel pour éviter un second tour au lendemain du 1er-Mai.",
-"source": "La Croix",
-"date": "2026-12-23T16:58:51+00:00",
-"added": "2026-12-23T21:43:12+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "46f87aee0ccddee3",
-"title": "Présidentielle 2027 : voici le nouveau calendrier du scrutin",
-"link": "https://www.cnews.fr/france/2026-12-23/presidentielle-2027-voici-le-nouveau-calendrier-du-scrutin-1916899",
-"summary": "L’élection présidentielle est encore dans un peu plus de quatre mois mais les formations politiques se mettent en ordre de marche.",
-"source": "CNews",
-"date": "2026-12-23T16:49:40+00:00",
-"added": "2026-12-23T21:43:12+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "7e405fd237fa7b56",
-"title": "Budget : \"peut-être aurait-on pu résister au RN sur les retraites\", déclare Agnès Pannier-Runacher",
-"link": "https://www.franceinfo.fr/politique/budget-peut-etre-aurait-on-pu-resister-au-rn-sur-les-retraites-declare-agnes-pannier-runacher_8341826.html#xtor=RSS-3-%5Bpolitique%5D",
-"summary": "Agnès Pannier-Runacher, députée du Pas-de-Calais, ancienne ministre de la Transition écologique, liste trois mesures du budget 2027, qu’elle qualifie de \"très mauvais\" : indemnités de licenciement taxées, contrats photovoltaïques stoppés, retraites indexées.",
-"source": "franceinfo",
-"date": "2026-12-23T16:47:46+00:00",
-"added": "2026-12-23T21:43:12+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"gouvernement",
-"parlement",
-"partis"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Agnès Pannier-Runacher"
-},
-{
-"id": "743b5384d70f3f53",
-"title": "\"Faites le plein d'essence et gardez de l'argent liquide\": un ministre polonais recommande à la population de redoubler de vigilance après la cyberattaque qui a visé des stations-service",
-"link": "https://www.bfmtv.com/economie/international/faites-le-plein-d-essence-et-gardez-de-l-argent-liquide-un-ministre-polonais-recommande-a-la-population-de-redoubler-de-vigilance-apres-la-cyberattaque-qui-a-vise-des-stations-service_AV-202612230508.html",
-"summary": "Face aux nombreuses cyberattaques qui la touchent, la Pologne conseille de revenir aux classiques. Dans une interview à la radio RMF, le ministre de l'Énergie Piotr Maslowski a assumé que le gouvernement craignait une recrudescence des tentatives de hacking pendant les fêtes de fin d'année.",
-"source": "BFMTV",
-"date": "2026-12-23T16:46:54+00:00",
-"added": "2026-12-23T21:43:12+00:00",
-"official": false,
-"also": [],
-"base": [
-"matinales"
-],
-"filtered": true,
-"topics": [
-"matinales",
-"gouvernement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "b16910881e4f0766",
-"title": "“Une situation insupportable” : Mélenchon fustige l’avancement du scrutin présidentiel, Glucksmann et Retailleau le valident",
-"link": "https://www.lamontagne.fr/france-monde/actualites/une-situation-insupportable-melenchon-fustige-lavancement-du-scrutin-presidentiel-glucksmann-et-retailleau-le-valident_15116686/",
-"summary": "",
-"source": "La Montagne",
-"date": "2026-12-23T16:39:00+00:00",
-"added": "2026-12-24T21:44:46+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [
-"Citation",
-"Réaction"
-],
-"speaker": "Jean-Luc Mélenchon"
-},
-{
-"id": "1688899747bb837d",
-"title": "« Avec le chèque éducation, le risque est de passer du libre choix de l’établissement par les parents au libre choix des élèves par l’établissement »",
-"link": "https://www.lemonde.fr/idees/article/2026/12/23/avec-le-cheque-education-le-risque-est-de-passer-du-libre-choix-de-l-etablissement-par-les-parents-au-libre-choix-des-eleves-par-l-etablissement_6824899_3232.html",
-"summary": "L’historien de l’éducation Sylvain Charat analyse, dans une tribune au « Monde », la proposition du candidat à l’élection présidentielle David Lisnard d’instaurer un chèque éducation.",
-"source": "Le Monde",
-"date": "2026-12-23T16:30:08+00:00",
-"added": "2026-12-23T21:43:12+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "d8f29ecfce90bfb2",
-"title": "Alexandre Devecchio : « Ce que révèle vraiment la guerre de Jean-Luc Mélenchon contre Noël »",
-"link": "https://www.lefigaro.fr/vox/politique/alexandre-devecchio-ce-que-revele-vraiment-la-guerre-de-jean-luc-melenchon-contre-noel-20261223",
-"summary": "Pour sauvegarder un article vous devez être connecté, vous pourrez ainsi les consulter sur tous vos appareils.",
-"source": "Le Figaro",
-"date": "2026-12-23T16:30:00+00:00",
-"added": "2026-12-23T21:43:12+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Alexandre Devecchio"
-},
-{
-"id": "485ec312d4acdca7",
-"title": "Présidentielle 2027 : nouveau calendrier, parrainages, vote… le guide de l'élection",
-"link": "https://www.lesechos.fr/elections/presidentielle/presidentielle-2027-calendrier-parrainages-vote-le-guide-de-lelection-2256645",
-"summary": "",
-"source": "Les Echos",
-"date": "2026-12-23T16:26:50+00:00",
-"added": "2026-12-25T12:37:44+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "0fa68e075b741eaa",
-"title": "Les dates importantes de l’élection présidentielle 2027",
-"link": "https://www.liberation.fr/politique/les-dates-importantes-de-lelection-presidentielle-2027-20260720_OPOG36RJAREFRNMYZIKJJ2E6JM/",
-"summary": "L’Elysée a finalement décidé d’avancer d’une semaine les jours de l’élection présidentielle au 11 et 25 avril.",
-"source": "Libération",
-"date": "2026-12-23T16:25:26+00:00",
-"added": "2026-12-23T21:43:12+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "5a1526865d4c84d9",
-"title": "Présidentielle en 2027 : les dates avancées par l'Élysée",
-"link": "https://www.france24.com/fr/vid%C3%A9o/20261223-pr%C3%A9sidentielle-en-2027-les-dates-avanc%C3%A9es-par-l-elys%C3%A9e",
-"summary": "",
-"source": "France 24",
-"date": "2026-12-23T16:21:57+00:00",
-"added": "2026-12-23T21:43:12+00:00",
-"official": false,
-"also": [],
-"base": [
-"matinales"
-],
-"filtered": true,
-"topics": [
-"matinales",
-"elysee",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "7cf8da5a2e4f9e68",
-"title": "Invité politique - Amine Kessaci rallie Raphaël Glucksmann: «Une leçon de courage et de détermination», se réjouit Guillaume Garot, député PS",
-"link": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-politique/20261223-amine-kessaci-rallie-rapha%C3%ABl-glucksmann-une-le%C3%A7on-de-courage-et-de-d%C3%A9termination-se-r%C3%A9jouit-guillaume-garot-d%C3%A9put%C3%A9-ps",
-"summary": "Le camp du candidat social-démocrate Raphaël Glucksman salue le ralliement du militant anti-narcotrafic Amine Kessaci, qui a quitté Les Écologistes après que ces derniers ont signé pour la campagne LFI.",
-"source": "RFI",
-"date": "2026-12-23T16:19:12+00:00",
-"added": "2026-12-23T21:43:12+00:00",
-"official": false,
-"also": [
-"BFMTV"
-],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"matinales",
-"parlement",
-"partis"
-],
-"natures": [
-"Citation",
-"Interview"
-],
-"speaker": "Raphaël Glucksmann"
-},
-{
-"id": "c9b3ffeeb721c673",
-"title": "Présidentielle 2027 : les deux tours auront finalement lieu les 11 et 25 avril",
-"link": "https://www.lexpress.fr/politique/elections/presidentielle-2027-les-deux-tours-auront-finalement-lieu-les-11-et-25-avril-W4QLLCCXG5BUFHWNDB2UKKSIQ4/",
-"summary": "Après plusieurs semaines de tractations, les dates de l’élection présidentielle ont été annoncées ce mercredi après-midi par l’Elysée dans un communiqué.",
-"source": "L'Express",
-"date": "2026-12-23T16:16:06+00:00",
-"added": "2026-12-23T21:43:12+00:00",
-"official": false,
-"also": [
-"20 Minutes"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "2058ea39125a5246",
-"title": "Présidentielle avancée aux 11 et 25 avril: \"C'est ni respectueux par rapport à la démocratie, ni respectueux par rapport aux mouvements sociaux\", déclare Anne Souyris, sénatrice Les Écologistes",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-avancee-aux-11-et-25-avril-c-est-ni-respectueux-par-rapport-a-la-democratie-ni-respectueux-par-rapport-aux-mouvements-sociaux-declare-anne-souyris-senatrice-les-ecologistes_VN-202612230496.html",
-"summary": "Après plusieurs semaines de tractations, les dates de l'élection présidentielle sont officiellement modifiées, annonce le gouvernement.",
-"source": "BFMTV",
-"date": "2026-12-23T16:12:49+00:00",
-"added": "2026-12-23T21:43:12+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"gouvernement",
-"parlement",
-"partis",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Anne Souyris"
-},
-{
-"id": "5c3ba706a7d2aeca",
-"title": "– Présidentielle 2027 : l’élection avancée d’une semaine, Raphaël Glucksmann «prend acte», Jean-Luc Mélenchon furieux",
-"link": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-agnes-pannier-runacher-se-mefie-de-david-lisnard-et-de-ses-ambiguites-avec-lextreme-droite-20261223_UXMURVOTVZGBFHLTT2ALNXH5ZE/",
-"summary": "L’élection aura finalement lieu les 11 et 25 avril prochains, une semaine avant les dates initialement prévues (18 avril et 2 mai), a annoncé ce mercredi 23 décembre l’Elysée.",
-"source": "Libération",
-"date": "2026-12-23T16:06:40+00:00",
-"added": "2026-12-23T16:08:09+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "b03498f192acf101",
-"title": "Cette école d’Orléans a diffusé « On fait caca sur Bardella » à sa fête de Noël et cela n’a pas plu à tout le monde",
-"link": "https://www.20minutes.fr/societe/4271893-20261223-ecole-orleans-diffuse-fait-caca-bardella-fete-noel-plu-tout-monde?at_medium=display&at_campaign=149",
-"summary": "La chanson On fait caca sur Bardella a été diffusée à la fin de la fête de Noël d’une école élémentaire d’Orléans (Loiret) ce jeudi.",
-"source": "20 Minutes",
-"date": "2026-12-23T16:05:04+00:00",
-"added": "2026-12-23T16:08:09+00:00",
-"official": false,
-"also": [
-"Sud Ouest"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "0b2ead8aead7639b",
-"title": "Clermont-Ferrand : le maire Julien Bony porte plainte pour menaces de mort après la diffusion d’une affiche le grimant en Mussolini",
-"link": "https://www.liberation.fr/politique/clermont-ferrand-le-maire-julien-bony-porte-plainte-pour-menaces-de-mort-apres-la-diffusion-dune-affiche-le-grimant-en-mussolini-20261223_AU55LDQNW5BZ5LAC7UPXZSMFY4/",
-"summary": "L’édile étiqueté LR a annoncé ce mercredi 23 décembre avoir saisi la justice pour la troisième fois depuis son élection en mars.",
-"source": "Libération",
-"date": "2026-12-23T16:04:49+00:00",
-"added": "2026-12-23T16:08:09+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "91837e780876051a",
-"title": "Salles de meeting déjà réservées, plus de deux semaines avant la passation de pouvoir... Le casse-tête du changement de dates de la présidentielle",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/salles-de-meeting-deja-reservees-plus-de-deux-semaines-avant-la-passation-de-pouvoir-le-casse-tete-du-changement-de-dates-de-la-presidentielle_AN-202612230491.html",
-"summary": "Les dates de l'élection présidentielles, prévues initialement le 18 avril et le 2 mai, sont finalement fixées au 11 et 25 avril.",
-"source": "BFMTV",
-"date": "2026-12-23T16:02:31+00:00",
-"added": "2026-12-23T16:08:09+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [
-"Discours"
-],
-"speaker": ""
-},
-{
-"id": "a000c156b8597c53",
-"title": "SONDAGE EXCLUSIF - En 2026, la chute libre de Macron dans l'opinion",
-"link": "https://www.lesechos.fr/politique-societe/emmanuel-macron-president/sondage-exclusif-en-2026-la-chute-libre-de-macron-dans-lopinion-2269328",
-"summary": "",
-"source": "Les Echos",
-"date": "2026-12-23T15:59:22+00:00",
-"added": "2026-12-23T21:43:12+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"elysee",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "6e392f5ea048d715",
-"title": "Jeux de Noël : ce que les candidats à la présidentielle ont prévu pour assaisonner vos menus",
-"link": "https://www.liberation.fr/politique/elections/repas-de-noel-quatre-outils-des-candidats-a-la-presidentielle-pour-assaisonner-le-menu-20261221_E2ICQEX4SRHLVOPIM7BWMO3U3U/",
-"summary": "Jeu de cartes, appli, IA, cahier : Mélenchon, Philippe, Attal et Glucksmann dégainent leur kit de persuasion spécial réveillon.",
-"source": "Libération",
-"date": "2026-12-23T15:58:20+00:00",
-"added": "2026-12-24T14:25:16+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "3c87cc459cf1b665",
-"title": "Présidentielle avancée aux 11 et 25 avril: \"Le gouvernement a fait preuve, une fois de plus, de naïveté\", affirme Yoann Gillet, député RN et directeur adjoint de la campagne de Marine Le Pen",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-avancee-aux-11-et-25-avril-le-gouvernement-a-fait-preuve-une-fois-de-plus-de-naivete-affirme-yoann-gillet-depute-rn-et-directeur-adjoint-de-la-campagne-de-marine-le-pen_VN-202612230488.html",
-"summary": "Cette fois, c'est officiel. Les dates de l'élection présidentielle sont modifiées. Après des semaines de tractations, le gouvernement a officialisé la décision ce 23 décembre 2026.",
-"source": "BFMTV",
-"date": "2026-12-23T15:55:08+00:00",
-"added": "2026-12-23T16:08:09+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"gouvernement",
-"parlement",
-"partis",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Yoann Gillet"
-},
-{
-"id": "87f58295f330caf4",
-"title": "Parrainages, inscriptions sur les listes électorales, meetings... Tout ce qui change avec les nouvelles dates de la présidentielle 2027",
-"link": "https://www.rtl.fr/actu/politique/parrainages-inscriptions-sur-les-listes-electorales-meetings-tout-ce-qui-change-avec-les-nouvelles-dates-de-la-presidentielle-2027-7900710402",
-"summary": "",
-"source": "RTL",
-"date": "2026-12-23T15:54:00+00:00",
-"added": "2026-12-23T21:43:12+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "400e57aec6f2a2b2",
-"title": "Présidentielle 2027 : l’élection finalement avancée d’une semaine, aux 11 et 25 avril prochain",
-"link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOY0tzV2ZudlhYNV9QQ1FGWjgzejh2ZmhDTFZ1a3FtMmFhUVEzTDRUTV92Z3AzdmJlclFOdzFpcTJUanNldmF4NnloeXNSekY1N0xQMFBSazlBSTBMU1FEejJodERETGhjUVBZRjRUaElMUDd3YjlhUGZaOHI1TEtPUGx3NU4tUnR0SG9idzRBQ1ltVDEwSmFhZnFaZzRiZmZzeWNsY3JWX2RIUU1DTWI0em9WM0M0a0xIRUpsT0FDZld1T2RhM2JRdnRwcFM2LVF1dUc2Rk9qNzhpcnFP?oc=5",
-"summary": "",
-"source": "Nice-Matin",
-"date": "2026-12-23T15:49:55+00:00",
-"added": "2026-12-23T16:08:09+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "075294db186cf66a",
-"title": "Présidentielle en France: chez les Écologistes, le ralliement à Jean-Luc Mélenchon laisse des traces",
-"link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOeU5WZHhZTm9obmhOMG9kVUpGeGJGTzBDVVNtVG1WRDBLc1VreFg5bzlxaDV3TDBZZzY3YmVQUENoWUlSdTRTTVVoNDhrSUdZdHA2TEprZkJFUHd4dDB3akNRTzZrLTM1Y2VYckxySHpGUmkwM1k0S1NadXdkRDhOMjJrVE0tQzBlb3YzUXZwV3NzeU1QQUhwX0VqTHJ4aF9xZHI0U2t6VDFydzh1YzdlOG84eGtZTW5mQnJmOW80d0kxQlYzUHFOdW5hbi1XR2E0aE5RckNqWUx5MmQ3WTFzcERGaXJ2eEEzUHJEWg?oc=5",
-"summary": "",
-"source": "RFI",
-"date": "2026-12-23T15:49:37+00:00",
-"added": "2026-12-23T16:08:09+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "49b27c8f7efdc976",
-"title": "Présidentielle avancée aux 11 et 25 avril: Jean-Luc Mélenchon parle d'\"une situation insupportable\"",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-avancee-aux-11-et-25-avril-jean-luc-melenchon-parle-d-une-situation-insupportable_VN-202612230486.html",
-"summary": "L'Elysée a annoncé mercredi que l'élection présidentielle aura finalement lieu les 11 et 25 avril prochains, une semaine avant les dates initialement prévues, pour éviter un second tour au lendemain des défilés très politiques du 1er-Mai.",
-"source": "BFMTV",
-"date": "2026-12-23T15:48:50+00:00",
-"added": "2026-12-23T16:08:09+00:00",
-"official": false,
-"also": [
-"CNews",
-"Midi Libre"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "dca2696bbbc21787",
-"title": "\"Mieux vaut tard que jamais\": Bruno Retailleau, candidat LR, salue le changement des dates de la présidentielle 2027",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-mieux-vaut-tard-que-jamais-bruno-retailleau-candidat-lr-salue-le-changement-des-dates-de-la-presidentielle-2027_VN-202612230485.html",
-"summary": "Après plusieurs semaines de tractations, les dates de l'élection présidentielle sont officiellement modifiées, annonce le gouvernement.",
-"source": "BFMTV",
-"date": "2026-12-23T15:47:51+00:00",
-"added": "2026-12-23T16:08:09+00:00",
-"official": false,
-"also": [
-"RTL",
-"Nice-Matin",
-"franceinfo"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"gouvernement",
-"partis",
-"presidentielle"
-],
-"natures": [
-"Citation",
-"Réaction"
-],
-"speaker": "Bruno Retailleau"
-},
-{
-"id": "5d8335fd081a0df9",
-"title": "Présidentielle 2027 : les dates de l’élection avancées d’une semaine, les 11 et 25 avril",
-"link": "https://www.liberation.fr/politique/elections/presidentielle-2027-les-dates-de-lelection-avancees-dune-semaine-les-11-et-25-avril-20261223_KSCHZGF7MRFFDBFLM2L7FQF2AQ/",
-"summary": "Une majorité des partis politiques et des candidats avaient contesté le choix initial de convocation du scrutin le 18 avril et le 2 mai.",
-"source": "Libération",
-"date": "2026-12-23T15:44:49+00:00",
-"added": "2026-12-23T16:08:09+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "6a722e438ad81aa8",
-"title": "Élection présidentielle de 2027 avancée: \"Ça donne l'impression d'avoir cédé à certains partis et pas à d'autres\", observe John-Christopher Rolland, constitutionnaliste",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-election-presidentielle-de-2027-avancee-ca-donne-l-impression-d-avoir-cede-a-certains-partis-et-pas-a-d-autres-observe-john-christopher-rolland-constitutionnaliste_VN-202612230479.html",
-"summary": "L'Elysée a annoncé mercredi que l'élection présidentielle aura finalement lieu les 11 et 25 avril prochains, une semaine avant les dates initialement prévues, pour éviter un second tour au lendemain des défilés très politiques du 1er-Mai.",
-"source": "BFMTV",
-"date": "2026-12-23T15:42:11+00:00",
-"added": "2026-12-23T16:08:09+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "78c371c20881a407",
-"title": "Présidentielle avancée aux 11 et 25 avril: \"La responsabilité de l'État, c'est de communiquer massivement sur ces dates\", affirme Arthur Delaporte (député PS)",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-avancee-aux-11-et-25-avril-la-responsabilite-de-l-etat-c-est-de-communiquer-massivement-sur-ces-dates-affirme-arthur-delaporte-depute-ps_VN-202612230478.html",
-"summary": "Après plusieurs semaines de tractations, les dates de l'élection présidentielle sont officiellement modifiées, annonce le gouvernement.",
-"source": "BFMTV",
-"date": "2026-12-23T15:40:11+00:00",
-"added": "2026-12-23T16:08:09+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"gouvernement",
-"parlement",
-"partis",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Arthur Delaporte"
-},
-{
-"id": "191bca4e94139e2b",
-"title": "Dates de la présidentielle: \"Un tel changement de dernière minute est la marque d’un mépris pour nos règles démocratiques\", réagit Manuel Bompard, coordinateur national de LFI",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-dates-de-la-presidentielle-un-tel-changement-de-derniere-minute-est-la-marque-d-un-mepris-pour-nos-regles-democratiques-reagit-manuel-bompard-coordinateur-national-de-lfi_VN-202612230474.html",
-"summary": "Cette fois, c'est officiel. Les dates de l'élection présidentielle sont modifiées. Après des semaines de tractations, le gouvernement a officialisé la décision ce 23 décembre 2026.",
-"source": "BFMTV",
-"date": "2026-12-23T15:37:15+00:00",
-"added": "2026-12-23T16:08:09+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"gouvernement",
-"partis",
-"presidentielle"
-],
-"natures": [
-"Citation",
-"Réaction"
-],
-"speaker": "Manuel Bompard"
-},
-{
-"id": "08ef02cf56076f69",
-"title": "Présidentielle 2027: les dates de l'élection avancées aux 11 et 25 avril, annonce l'Élysée",
-"link": "https://lcp.fr/actualites/presidentielle-2027-les-dates-de-l-election-avancees-aux-11-et-25-avril-annonce-l-elysee",
-"summary": "Après plusieurs semaines d’hésitation et de consultations des principales forces politiques du pays, les dates de l'élection présidentielle ont officiellement été avancées.",
-"source": "LCP",
-"date": "2026-12-23T15:34:41+00:00",
-"added": "2026-12-23T16:08:09+00:00",
-"official": false,
-"also": [
-"franceinfo",
-"Ouest-France"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"presidentielle"
-],
-"natures": [
-"Annonce"
-],
-"speaker": ""
-},
-{
-"id": "697fd97ae00598fb",
-"title": "Présidentielle 2027 : parrainages, inscription sur les listes électorales… Quelles sont les conséquences du changement des dates sur le calendrier",
-"link": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-parrainages-inscription-sur-les-listes-electorales-quelles-sont-les-consequences-du-changement-des-dates-sur-le-calendrier-23-12-2026-RWENVPPVNVC75AIB7NRLIV3HYY.php",
-"summary": "",
-"source": "Le Parisien",
-"date": "2026-12-23T15:30:00+00:00",
-"added": "2026-12-24T12:47:57+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "c2e329851a6ccbac",
-"title": "Tweet contre la Marche des fiertés : la justice relance l’enquête visant Nadine Morano",
-"link": "https://www.liberation.fr/politique/tweet-contre-la-marche-des-fiertes-la-justice-relance-lenquete-visant-nadine-morano-20261223_2YD3ELN5AFH6JFV5WG57YDQ3GI/",
-"summary": "Dans un arrêt rendu le 16 décembre, la cour d’appel de Paris a infirmé le non-lieu prononcé en faveur de l’ancienne ministre LR qui avait écrit en juillet 2018 «Pauvre France décadente».",
-"source": "Libération",
-"date": "2026-12-23T15:26:08+00:00",
-"added": "2026-12-26T13:45:41+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"gouvernement",
-"partis"
-],
-"natures": [],
-"speaker": ""
 }
 ]
