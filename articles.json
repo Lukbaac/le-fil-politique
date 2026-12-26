@@ -1,5 +1,42 @@
 [
 {
+"id": "78dc04f9b6ee35f8",
+"title": "Insultée sur CNews après une émission où elle dinait avec Bruno Retailleau, une militante porte plainte pour cyberharcèlement",
+"link": "https://www.liberation.fr/societe/police-justice/il-aurait-du-leur-chier-a-la-gueule-insultee-sur-cnews-apres-une-emission-ou-elle-dinait-avec-bruno-retailleau-une-militante-porte-plainte-pour-cyberharcelement-20261226_5JQ4LT533RAQRL2CJSEEAH3MN4/",
+"summary": "Fadella Ouidef, 41 ans, est la cible de propos injurieux et racistes depuis son passage dans un programme de David Pujadas.",
+"source": "Libération",
+"date": "2026-12-26T13:24:13+00:00",
+"added": "2026-12-26T13:45:41+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "ec88153c706709ff",
+"title": "Présidentielle 2027 : Équinoxe, le pari d’une démocratie renouvelée",
+"link": "https://www.la-croix.com/politique/presidentielle-2027-equinoxe-le-pari-d-une-democratie-renouvelee-20261225",
+"summary": "Avec 7 500 adhérents et 60 élus locaux revendiqués, Équinoxe entend se faire une place dans la course à l’Élysée.",
+"source": "La Croix",
+"date": "2026-12-26T12:23:23+00:00",
+"added": "2026-12-26T13:45:41+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "277bd471ae6baed7",
 "title": "Dans la série Harry Potter, ces fans ont cru voir Jordan Bardella au casting des deux premiers épisodes",
 "link": "https://www.huffingtonpost.fr/culture/video/dans-la-serie-harry-potter-ces-fans-ont-cru-voir-jordan-bardella-au-casting-des-deux-premiers-episodes_378677.html",
@@ -1868,6 +1905,26 @@
 "speaker": ""
 },
 {
+"id": "1252a4e41eb99905",
+"title": "« Féminisme victimaire », noblesse, « identitaire »… Qui est Cayetana Alvarez de Toledo, 52 ans, nouvelle présidente du Congrès des députés espagnole",
+"link": "https://www.leparisien.fr/international/espagne/feminisme-victimaire-noblesse-identitaire-qui-est-cayetana-alvarez-de-toledo-52-ans-nouvelle-presidente-du-congres-des-deputes-espagnole-24-12-2026-HSQX7GQWJBBBVBUE2IHDMG3RHE.php",
+"summary": "",
+"source": "Le Parisien",
+"date": "2026-12-24T15:00:00+00:00",
+"added": "2026-12-26T13:45:41+00:00",
+"official": false,
+"also": [],
+"base": [
+"parlement"
+],
+"filtered": true,
+"topics": [
+"parlement"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "e4c76883ece4f20f",
 "title": "\"Accélérer l'accès au Rasonque en France\" : le gouvernement met la pression sur le laboratoire de ce traitement contre le cancer du pancréas",
 "link": "https://www.rtl.fr/actu/politique/accelerer-l-acces-au-rasonque-en-france-le-gouvernement-met-la-pression-sur-le-laboratoire-de-ce-traitement-contre-le-cancer-du-pancreas-7900710656",
@@ -3374,6 +3431,26 @@
 "source": "20 Minutes",
 "date": "2026-12-24T05:02:00+00:00",
 "added": "2026-12-24T14:25:16+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "64945a50406a7bb7",
+"title": "Pourquoi David Lisnard est déjà rattrapé par ses soutiens gênants",
+"link": "https://www.huffingtonpost.fr/politique/article/elections-presidentielles-david-lisnard-deja-rattrape-par-ses-soutiens-genants_377498.html",
+"summary": "La rançon de la gloire, premier (s) épisode (s). Alors qu’il est devenu l’homme fort des sondages au fil de l’automne, dépassant largement son principal concurrent Edouard Philippe dans la course aux intentions de vote, David Lisnard ne cesse d’engranger des soutiens politiques.",
+"source": "Le HuffPost",
+"date": "2026-12-24T05:01:05+00:00",
+"added": "2026-12-26T13:45:41+00:00",
 "official": false,
 "also": [],
 "base": [
@@ -4928,6 +5005,25 @@
 "speaker": ""
 },
 {
+"id": "c2e329851a6ccbac",
+"title": "Tweet contre la Marche des fiertés : la justice relance l’enquête visant Nadine Morano",
+"link": "https://www.liberation.fr/politique/tweet-contre-la-marche-des-fiertes-la-justice-relance-lenquete-visant-nadine-morano-20261223_2YD3ELN5AFH6JFV5WG57YDQ3GI/",
+"summary": "Dans un arrêt rendu le 16 décembre, la cour d’appel de Paris a infirmé le non-lieu prononcé en faveur de l’ancienne ministre LR qui avait écrit en juillet 2018 «Pauvre France décadente».",
+"source": "Libération",
+"date": "2026-12-23T15:26:08+00:00",
+"added": "2026-12-26T13:45:41+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"gouvernement",
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "9e23ca14aa0387e0",
 "title": "Nouvelles dates de l'élection présidentielle: \"Je pense qu'il n'y avait pas d'enjeux à les décaler\", déclare Roubaud Quashie, porte-parole du PCF",
 "link": "https://www.bfmtv.com/politique/elections/presidentielle/video-nouvelles-dates-de-l-election-presidentielle-je-pense-qu-il-n-y-avait-pas-d-enjeux-a-les-decaler-declare-roubaud-quashie-porte-parole-du-pcf_VN-202612230465.html",
@@ -5588,234 +5684,5 @@
 ],
 "natures": [],
 "speaker": ""
-},
-{
-"id": "82b17dd69439baaa",
-"title": "Éco-contribution : le ministre de la Transition écologique annonce une augmentation des contrôles après notre enquête",
-"link": "https://www.ouest-france.fr/environnement/co-contribution-le-ministre-annonce-une-augmentation-des-controles-apres-notre-enquete-b483ebd4-febf-11f1-83ca-55352d6cd7ec",
-"summary": "",
-"source": "Ouest-France",
-"date": "2026-12-23T13:36:55+00:00",
-"added": "2026-12-23T14:24:25+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"gouvernement"
-],
-"natures": [
-"Annonce"
-],
-"speaker": ""
-},
-{
-"id": "da21fe1e5477e5df",
-"title": "Présidentielle 2027 : la GRS des Bouches-du-Rhône choisit de soutenir Jean-Luc Mélenchon",
-"link": "https://www.laprovence.com/article/politique/29791357542443/presidentielle-2027-la-grs-des-bouches-du-rhone-choisit-de-soutenir-jean-luc-melenchon",
-"summary": "La Gauche Républicaine et Socialiste (GRS) des Bouches-du-Rhône considère que \"Jean-Luc Mélenchon dispose de la capacité de mobilisation pour faire barrage à l’extrême droite\".",
-"source": "La Provence",
-"date": "2026-12-23T13:32:50+00:00",
-"added": "2026-12-23T14:24:25+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "b72c48e71af3a0ef",
-"title": "Vraie-fausse entrée dans la bande de Gaza : Jean-Noël Barrot maintient sa version et se dit victime d’un «torrent de haine»",
-"link": "https://www.liberation.fr/international/moyen-orient/vraie-fausse-entree-dans-la-bande-de-gaza-jean-noel-barrot-maintient-sa-version-et-se-dit-victime-dun-torrent-de-haine-20261223_FTSXTPH23VC7VLI6LOD6L4BZUA/",
-"summary": "Alors que la presse israélienne conteste qu’il soit réellement entré dans le territoire palestinien, comme il l’a affirmé lundi, le ministre des Affaires étrangères a dénoncé ce mercredi une polémique alimentée par «l’extrême droite raciste israélienne» et «l’extrême gauche pro-Hamas».",
-"source": "Libération",
-"date": "2026-12-23T13:25:37+00:00",
-"added": "2026-12-25T21:45:42+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"gouvernement"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Jean-Noël Barrot"
-},
-{
-"id": "80a8b1cc7a588820",
-"title": "Guerre en Ukraine : « Je n’ai pas dit que nous allions arrêter l’aide », Marine Le Pen assure vouloir continuer à livrer des armes à Kiev",
-"link": "https://www.leparisien.fr/politique/guerre-en-ukraine-je-nai-pas-dit-que-nous-allions-arreter-laide-marine-le-pen-assure-vouloir-continuer-a-livrer-des-armes-a-kiev-23-12-2026-P5HJAY7QOBG47IE7BA4KSEFR3I.php",
-"summary": "",
-"source": "Le Parisien",
-"date": "2026-12-23T13:02:06+00:00",
-"added": "2026-12-23T14:24:25+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Marine Le Pen"
-},
-{
-"id": "ac92f46e8d20e2fe",
-"title": "L’équipe de Lisnard se désolidarise des propos sexistes d’un entrepreneur présenté à tort comme un soutien",
-"link": "https://www.huffingtonpost.fr/politique/article/l-equipe-de-lisnard-se-desolidarise-des-propos-sexistes-d-un-entrepreneur-presente-a-tort-comme-un-soutien_377497.html",
-"summary": "Pas en leur nom. Ce mercredi 23 décembre, l’équipe de David Lisnard a réfuté toute proximité avec Florian Dussoulier, un entrepreneur présenté à tort comme participant à la campagne du candidat à la présidentielle.",
-"source": "Le HuffPost",
-"date": "2026-12-23T13:01:07+00:00",
-"added": "2026-12-24T21:44:46+00:00",
-"official": false,
-"also": [],
-"base": [
-"matinales"
-],
-"filtered": true,
-"topics": [
-"matinales",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "135f1d726bf6da34",
-"title": "Budget 2027: le gouvernement renforce le gel des crédits des ministères avant l'élection présidentielle",
-"link": "https://lcp.fr/actualites/budget-2027-le-gouvernement-renforce-le-gel-des-credits-des-ministeres-avant-l-election",
-"summary": "Dans une circulaire publiée par la direction du budget, le gouvernement demande aux ministères de geler une part plus importante que prévue de leurs crédits budgétaires pour 2027, et de reporter leurs principaux engagements financiers après l'élection présidentielle.",
-"source": "LCP",
-"date": "2026-12-23T12:51:45+00:00",
-"added": "2026-12-23T14:24:25+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"gouvernement",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "fe770043d4cbbf53",
-"title": "Noël en famille : les électeurs de Mélenchon six fois plus enclins que ceux de Le Pen à tenter de faire changer l’opinion de leurs proches",
-"link": "https://www.lefigaro.fr/actualite-france/noel-en-famille-les-electeurs-de-melenchon-six-fois-plus-enclins-que-ceux-de-le-pen-a-tenter-de-faire-changer-l-opinion-de-leurs-proches-20261223",
-"summary": "Pour sauvegarder un article vous devez être connecté, vous pourrez ainsi les consulter sur tous vos appareils.",
-"source": "Le Figaro",
-"date": "2026-12-23T12:38:28+00:00",
-"added": "2026-12-23T12:41:18+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "19e5419e5e3c8d97",
-"title": "Présidentielle 2027 : David Lisnard critique « ceux dont il combat la politique et qui désormais regardent vers moi",
-"link": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-critique-ceux-dont-il-combat-la-politique-et-qui-desormais-regardent-vers-moi-23-12-2026-34CQOH6PRVFXTJIK6PUKNU3TCM.php",
-"summary": "",
-"source": "Le Parisien",
-"date": "2026-12-23T12:37:29+00:00",
-"added": "2026-12-23T12:41:18+00:00",
-"official": false,
-"also": [
-"Le Figaro"
-],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [
-"Réaction"
-],
-"speaker": "David Lisnard"
-},
-{
-"id": "012e924011632216",
-"title": "Budgets 2027 : le RN saisit le Conseil constitutionnel",
-"link": "https://www.20minutes.fr/politique/4271835-20261223-budgets-2027-rn-saisit-conseil-constitutionnel?at_medium=display&at_campaign=149",
-"summary": "Après la gauche, la droite et Matignon, le Rassemblement national saisit à son tour le Conseil constitutionnel sur le budget 2027, adopté via le 49.3.",
-"source": "20 Minutes",
-"date": "2026-12-23T12:25:38+00:00",
-"added": "2026-12-23T12:41:18+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"parlement",
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "2a81ff5f679dd26e",
-"title": "Présidentielle 2027: calendrier et mode d’emploi",
-"link": "https://www.rfi.fr/fr/france/20261223-pr%C3%A9sidentielle-2027-calendrier-et-mode-d-emploi",
-"summary": "",
-"source": "RFI",
-"date": "2026-12-23T12:21:31+00:00",
-"added": "2026-12-23T12:41:18+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "9a493688cc477a3e",
-"title": "Chanson insultant Jordan Bardella diffusée dans une école : «On arrive au niveau zéro de la réflexion», lâche Olivier Vial",
-"link": "https://www.europe1.fr/societe/chanson-insultant-jordan-bardella-diffusee-dans-une-ecole-on-arrive-au-niveau-zero-de-la-reflexion-lache-olivier-vial-1263173",
-"summary": "Dans une école à Orléans jeudi dernier, une chanson insultant Jordan Bardella a été diffusée lors d'une fête de Noël.",
-"source": "Europe 1",
-"date": "2026-12-23T12:20:35+00:00",
-"added": "2026-12-23T12:41:18+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Olivier Vial"
 }
 ]
