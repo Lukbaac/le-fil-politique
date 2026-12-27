@@ -1,5 +1,406 @@
 [
 {
+"id": "28a3791a95c04f08",
+"title": "Raphaël Glucksmann",
+"link": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
+"summary": "Raphaël Glucksmann est le cofondateur de Place publique, un mouvement politique proche du Parti socialiste. Il a ainsi mené la tête de liste aux européennes de son parti et du PS en 2019 et 2024.",
+"source": "BFMTV",
+"date": "2026-12-27T20:30:34+00:00",
+"added": "2026-12-27T21:12:21+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "0988ea582e4ca3f7",
+"title": "Présidentielle 2027 : «Le Rassemblement national est un danger moindre, contrairement à La France insoumise», juge Éric Naulleau",
+"link": "https://www.cnews.fr/videos/france/2026-12-27/presidentielle-2027-le-rassemblement-national-est-un-danger-moindre",
+"summary": "Éric Naulleau a livré son analyse du paysage politique en vue de la présidentielle de 2027. L’essayiste estime que le Rassemblement national représente un danger moindre que La France insoumise, dont il critique la ligne politique.",
+"source": "CNews",
+"date": "2026-12-27T19:33:38+00:00",
+"added": "2026-12-27T21:12:21+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Éric Naulleau"
+},
+{
+"id": "ff0ea487b09afa1f",
+"title": "Présidentielle 2027 : Mélenchon contre Trump, Riner tente de relancer sa campagne",
+"link": "https://www.20minutes.fr/politique/4272217-20261227-presidentielle-2027-melenchon-contre-trump-riner-tente-relancer-campagne?at_medium=display&at_campaign=149",
+"summary": "D’ici au premier tour de l’élection présidentielle, « 20 Minutes » vous livre le dimanche soir les dernières infos de la campagne.",
+"source": "20 Minutes",
+"date": "2026-12-27T19:18:54+00:00",
+"added": "2026-12-27T21:12:21+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "1b2bdc8383234968",
+"title": "Quoi qu’en dise le RN et Marine Le Pen, l’Europe reste un rêve pertinent",
+"link": "https://www.liberation.fr/idees-et-debats/editorial/quoi-quen-dise-le-rn-et-marine-le-pen-leurope-reste-un-reve-pertinent-20261227_CAPD25BYFRDMVPGBM4CESCRJ7E/",
+"summary": "Malgré les garde-fous et les discours rassuristes, la France enclencherait une dynamique catastrophique pour le projet et les idéaux européens en basculant à l’extrême droite.",
+"source": "Libération",
+"date": "2026-12-27T18:58:10+00:00",
+"added": "2026-12-27T21:12:21+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "eac37a50d54da01f",
+"title": "Les trois piliers de la méthode Mélenchon - Partie 9",
+"link": "https://www.liberation.fr/video/2026/12/27/les-trois-piliers-de-la-methode-melenchon-partie-9_ce57c60c-7092-4bff-8da8-3f24855075d2/",
+"summary": "",
+"source": "Libération",
+"date": "2026-12-27T18:46:23+00:00",
+"added": "2026-12-27T21:12:21+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "94c8498398eeeaaf",
+"title": "Présidentielle : Ces sondages qui ont marqué 2026",
+"link": "https://www.lopinion.fr/elections/presidentielle/presidentielle-ces-sondages-qui-ont-marque-2026",
+"summary": "Emmanuel Macron est en vacances au fort de Brégançon. Le 31 décembre, il présentera ses vœux aux Français. Le 27 décembre, La Tribune dimanche a publié un texte de soutien à la candidature de Dominique de Villepin.",
+"source": "L'Opinion",
+"date": "2026-12-27T18:30:00+00:00",
+"added": "2026-12-27T21:12:21+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"elysee",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "76fe21396d4ea1eb",
+"title": "François Bayrou, Hervé Morin, Bruno Le Maire… David Lisnard provoque la zizanie au centre",
+"link": "https://www.lefigaro.fr/elections/presidentielles/francois-bayrou-herve-morin-bruno-le-maire-david-lisnard-provoque-la-zizanie-au-centre-20261227",
+"summary": "Pour sauvegarder un article vous devez être connecté, vous pourrez ainsi les consulter sur tous vos appareils.",
+"source": "Le Figaro",
+"date": "2026-12-27T18:28:49+00:00",
+"added": "2026-12-27T21:12:21+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "014a09d0a9cec8a1",
+"title": "Emmanuel Macron et la promesse perdue de lutter contre le déterminisme social",
+"link": "https://www.lemonde.fr/politique/article/2026/12/27/emmanuel-macron-et-la-promesse-perdue-de-lutter-contre-le-determinisme-social_6825900_823448.html",
+"summary": "« Macron, histoire d’une révolution manquée » (6/6). Parvenu au pouvoir en 2017 en promettant de mettre fin à « l’assignation à résidence », le chef de l’Etat, qui a souvent opposé la « réussite » et la « rente », s’est retrouvé à gérer les urgences sociales et n’a pas enrayé le creusement des inégalités.",
+"source": "Le Monde",
+"date": "2026-12-27T18:00:05+00:00",
+"added": "2026-12-27T21:12:21+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "0f34330e0cf3a300",
+"title": "Législatives : l’heure du doute pour les députés du « bloc central » et le risque de « la fin d’un cycle »",
+"link": "https://www.lefigaro.fr/elections/presidentielles/legislatives-l-heure-du-doute-pour-les-deputes-du-bloc-central-et-le-risque-de-la-fin-d-un-cycle-20261227",
+"summary": "Pour sauvegarder un article vous devez être connecté, vous pourrez ainsi les consulter sur tous vos appareils.",
+"source": "Le Figaro",
+"date": "2026-12-27T18:00:02+00:00",
+"added": "2026-12-27T21:12:21+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"parlement",
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "3286d94e4f3e0b72",
+"title": "« La menace qui pèse sur l’Europe »… Glucksmann et les Écologistes mettent en garde contre la Russie",
+"link": "https://www.20minutes.fr/politique/4272213-20261227-menace-pese-europe-glucksmann-ecologistes-mettent-garde-contre-russie?at_medium=display&at_campaign=149",
+"summary": "Raphaël Glucksmann a mis en garde contre les candidats qui souhaitent « soumettre » la France à Vladimir Poutine.",
+"source": "20 Minutes",
+"date": "2026-12-27T17:45:55+00:00",
+"added": "2026-12-27T21:12:21+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "739015aae2fb9dba",
+"title": "Bangladesh : un policier tué à la veille du retour annoncé de l'ex-Première ministre condamnée à mort",
+"link": "https://www.courrierinternational.com/depeche/bangladesh-un-policier-tue-a-la-veille-du-retour-annonce-de-l-ex-premiere-ministre-condamnee-a-mort.afp.com.20261227.doc.e3fr9zq.xml",
+"summary": "Un policier a été tué dans des violences dimanche au Bangladesh, à la veille du retour annoncé de l'ex-Première ministre en exil Sheikh Hasina, condamnée à mort pour crime contre l'humanité et qui sera \"immédiatement arrêtée\" à son arrivée, si elle se présente à la frontière, selon le procureur.",
+"source": "Courrier international",
+"date": "2026-12-27T17:22:00+00:00",
+"added": "2026-12-27T21:12:21+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"gouvernement"
+],
+"natures": [
+"Annonce"
+],
+"speaker": ""
+},
+{
+"id": "39f2cded84a5ba32",
+"title": "Présidentielle 2027. « Ils veulent tous être calife à la place du calife, c’est assez désespérant », soupire Régis, enseignant retraité",
+"link": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-ils-veulent-tous-etre-calife-a-la-place-du-calife-cest-assez-desesperant-soupire-regis-enseignant-retraite-082d669a-feb9-11f1-941a-fad2d65d6924",
+"summary": "",
+"source": "Ouest-France",
+"date": "2026-12-27T17:12:20+00:00",
+"added": "2026-12-27T21:12:21+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "939facb4da3786b1",
+"title": "«Une opposition franche et idéologique» : comment l’Europe se prépare à l’éventuel «choc» de Marine Le Pen à l’Elysée",
+"link": "https://www.liberation.fr/politique/elections/une-opposition-franche-et-ideologique-comment-leurope-se-prepare-a-leventuel-choc-de-marine-le-pen-a-lelysee-20261227_M333EU5ST5DWZPYU372E4GL5DY/",
+"summary": "La candidate d’extrême droite a promis d’engager un «bras de fer» avec l’UE si elle était élue, notamment sur les questions budgétaires.",
+"source": "Libération",
+"date": "2026-12-27T16:16:45+00:00",
+"added": "2026-12-27T21:12:21+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"partis"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Marine Le Pen"
+},
+{
+"id": "8dbeb291b71ddaa0",
+"title": "La question du jour. Présidentielle 2027 : Teddy Riner aurait-il mieux fait de ne pas se présenter ?",
+"link": "https://www.ouest-france.fr/elections/presidentielle/la-question-du-jour-presidentielle-2027-teddy-riner-aurait-il-mieux-fait-de-ne-pas-se-presenter-2096203c-0201-11f2-8655-5e6c9321deed",
+"summary": "",
+"source": "Ouest-France",
+"date": "2026-12-27T16:04:34+00:00",
+"added": "2026-12-27T21:12:21+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "e67cd9ff7d26a4e6",
+"title": "« L’avenir en commun », le programme de Mélenchon a lancé des débats politiques en famille, et c’était le but",
+"link": "https://www.huffingtonpost.fr/politique/video/l-avenir-en-commun-le-programme-de-melenchon-a-lance-des-debats-politiques-en-famille-et-c-etait-le-but_379337.html",
+"summary": "La lecture de ce contenu est susceptible d’entraîner un dépôt de cookies de la part de l’opérateur tiers qui l’héberge.",
+"source": "Le HuffPost",
+"date": "2026-12-27T16:02:01+00:00",
+"added": "2026-12-27T21:12:21+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "a4c8278000bddb29",
+"title": "\"La reconnaissance de l'Etat palestinien, c’est une faute lourde\" : David Lisnard et Israël, un pari à rebours de l'opinion",
+"link": "https://www.lexpress.fr/monde/proche-moyen-orient/la-reconnaissance-de-letat-palestinien-cest-une-faute-lourde-david-lisnard-et-israel-un-pari-a-BPIN5ZRXCFCY5HCL75NXM3GWL4/",
+"summary": "C’est peu dire que, depuis le 7 octobre 2023 et les guerres sans fin de Benyamin Netanyahou au Moyen-Orient, les relations entre la France et Israël étaient exécrables.",
+"source": "L'Express",
+"date": "2026-12-27T16:00:00+00:00",
+"added": "2026-12-27T21:12:21+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "9adf41fac054fc61",
+"title": "Présidentielle 2027 : pourquoi les outre-mer attirent-ils autant les candidats ?",
+"link": "https://www.cnews.fr/videos/france/2026-12-27/presidentielle-2027-pourquoi-les-outre-mer-attirent-ils-autant-les",
+"summary": "A quelques mois de l'élection présidentielle, les départements d'outre-mer deviennent des destinations incontournables pour les candidats.",
+"source": "CNews",
+"date": "2026-12-27T15:48:02+00:00",
+"added": "2026-12-27T21:12:21+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "14a02aaed1de0310",
+"title": "L’ex-première ministre \"immédiatement arrêtée\" si elle revient lundi : que se passe-t-il au Bangladesh ?",
+"link": "https://www.lanouvellerepublique.fr/a-la-une/l-ex-premiere-ministre-immediatement-arretee-si-elle-revient-lundi-que-se-passe-t-il-au-bangladesh-1798386369",
+"summary": "Des manifestants défilent contre le retour de l’ex-première ministre bangladaise, Sheikh Hasina, lors d’une manifestation à Dacca le 27 décembre 2026. © (Photo AFP)\nLe procureur général du Bangladesh a averti dimanche 27 décembre 2026 que l’ex-première ministre en fuite Sheikh Hasina, condamnée à mort par contumace…",
+"source": "La Nouvelle République",
+"date": "2026-12-27T15:45:58+00:00",
+"added": "2026-12-27T21:12:21+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"gouvernement"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "e2ee94c0bb83d4ac",
+"title": "Le père Noël était l’invité d’honneur du marché de Brandérion",
+"link": "https://www.letelegramme.fr/morbihan/branderion-56700/le-pere-noel-etait-linvite-dhonneur-du-marche-de-branderion-7186368.php",
+"summary": "",
+"source": "Le Télégramme",
+"date": "2026-12-27T15:37:02+00:00",
+"added": "2026-12-27T21:12:21+00:00",
+"official": false,
+"also": [],
+"base": [
+"matinales"
+],
+"filtered": true,
+"topics": [
+"matinales"
+],
+"natures": [
+"Interview"
+],
+"speaker": ""
+},
+{
+"id": "0179504e16b07410",
+"title": "Présidentielle 2027 : en Guadeloupe, Teddy Riner a tenu son premier meeting et défendu sa candidature malgré les critiques",
+"link": "https://www.ouest-france.fr/elections/presidentielle/leau-est-un-bien-public-letat-doit-prendre-ses-responsabilites-teddy-riner-a-tenu-son-premier-meeting-de-campagne-en-guadeloupe-81a1cc86-01df-11f2-a58a-82dd8596aa49",
+"summary": "",
+"source": "Ouest-France",
+"date": "2026-12-27T15:07:55+00:00",
+"added": "2026-12-27T21:12:21+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [
+"Discours"
+],
+"speaker": ""
+},
+{
 "id": "100710e0940a4241",
 "title": "Jean-Luc Mélenchon",
 "link": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
@@ -29,7 +430,10 @@
 "official": false,
 "also": [
 "Midi Libre",
-"La Provence"
+"La Provence",
+"franceinfo",
+"La Nouvelle République",
+"Le Figaro"
 ],
 "base": [
 "partis"
@@ -56,7 +460,8 @@
 "official": false,
 "also": [
 "franceinfo",
-"Sud Ouest"
+"Sud Ouest",
+"BFMTV"
 ],
 "base": [
 "partis"
@@ -112,6 +517,26 @@
 "natures": [
 "Discours"
 ],
+"speaker": ""
+},
+{
+"id": "08777d0584d7e54a",
+"title": "Menaces russes en Finlande : les Écologistes appellent l’UE à « renforcer » son « réarmement »",
+"link": "https://www.sudouest.fr/international/russie/menaces-russes-en-finlande-les-ecologistes-appellent-l-ue-a-renforcer-son-rearmement-32040808.php",
+"summary": "",
+"source": "Sud Ouest",
+"date": "2026-12-27T13:39:28+00:00",
+"added": "2026-12-27T21:12:21+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
 "speaker": ""
 },
 {
@@ -191,7 +616,9 @@
 "20 Minutes",
 "Ouest-France",
 "France 24",
-"TF1 Info"
+"TF1 Info",
+"BFMTV",
+"Europe 1"
 ],
 "base": [],
 "filtered": true,
@@ -1990,7 +2417,8 @@
 "official": false,
 "also": [
 "Le Dauphiné Libéré",
-"Sud Ouest"
+"Sud Ouest",
+"Le Bien Public"
 ],
 "base": [
 "presidentielle"
@@ -2581,533 +3009,6 @@
 "filtered": true,
 "topics": [
 "gouvernement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "caa275787a7af933",
-"title": "Changement des dates de la présidentielle: LFI évalue le surcoût pour sa campagne entre 1,4 million et 2 millions d'euross",
-"link": "https://www.bfmtv.com/politique/la-france-insoumise/changement-des-dates-de-la-presidentielle-lfi-evalue-le-surcout-pour-sa-campagne-entre-1-4-million-et-2-millions-d-euross_AV-202612240528.html",
-"summary": "Après le changement des dates de l'élection présidentielle, La France insoumise évalue le surcoût pour sa campagne entre 1,4 million et 2 millions d'euros, indique une source du parti à BFMTV, confirmant une information de FranceInfo.",
-"source": "BFMTV",
-"date": "2026-12-24T20:32:55+00:00",
-"added": "2026-12-24T21:44:46+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "f64d076bfae3a1bb",
-"title": "\"Très joli Noël à tous\": fidèles à la tradition annuelle, les candidats partagent leurs messages vidéo pour les fêtes",
-"link": "https://www.bfmtv.com/politique/video-tres-joli-noel-a-tous-fideles-a-la-tradition-annuelle-les-candidats-partagent-leurs-messages-video-pour-les-fetes_VN-202612240511.html",
-"summary": "VIDÉO - Marine Le Pen, Gabriel Attal, Fabien Roussel ...",
-"source": "BFMTV",
-"date": "2026-12-24T19:59:00+00:00",
-"added": "2026-12-24T21:44:46+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "ab86e6dee66b7787",
-"title": "Allemagne: le nouveau gouvernement d'extrême droite de la région Saxe-Anhalt compte des ministres liés à des organisations néonazies",
-"link": "https://www.bfmtv.com/international/europe/allemagne/allemagne-le-nouveau-gouvernement-d-extreme-droite-de-la-region-saxe-anhalt-compte-des-ministres-lies-a-des-organisations-neonazies_AN-202612240509.html",
-"summary": "Ulrich Siegmund pose aux côtés des membres de son futur gouvernement à la Chancellerie d'État de Saxe-Anhalt, à Magdebourg, dans l'est de l'Allemagne, le 8 décembre 2026. - RONNY HARTMANN / POOL / AFP\nLe parti d'extrême droite allemand, l'Alternative pour l'Allemagne (AfD), qui a été élu à la tête d'une région pour la…",
-"source": "BFMTV",
-"date": "2026-12-24T19:48:30+00:00",
-"added": "2026-12-25T12:37:44+00:00",
-"official": false,
-"also": [],
-"base": [
-"matinales"
-],
-"filtered": true,
-"topics": [
-"matinales",
-"gouvernement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "b75a906d65c3f74a",
-"title": "Sept paires de chaussettes, cigares cubains, parka du PSG… Les cadeaux les plus improbables reçus par nos parlementaires en 2026",
-"link": "https://www.lepoint.fr/politique/sept-paires-de-chaussettes-cigares-cubains-parka-du-psg-les-cadeaux-les-plus-improbables-recus-par-RKP45LTZCJFLVFCJYFEUTSYOPE/",
-"summary": "",
-"source": "Le Point",
-"date": "2026-12-24T19:37:43+00:00",
-"added": "2026-12-24T21:44:46+00:00",
-"official": false,
-"also": [],
-"base": [
-"parlement"
-],
-"filtered": true,
-"topics": [
-"parlement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "67a7a52844544360",
-"title": "«Hamza la douane» : au lendemain de son entretien à l'Élysée, le jeune homme de nouveau interpellé",
-"link": "https://www.europe1.fr/police-justice/hamza-la-douane-au-lendemain-de-son-entretien-a-lelysee-le-jeune-homme-de-nouveau-interpelle-1263563",
-"summary": "Au lendemain de son entretien à l'Élysée pour décrocher un stage dans les cuisines du palais présidentiel, « Hamza la douane » a de nouveau été interpellé dans la nuit de mercredi à jeudi.",
-"source": "Europe 1",
-"date": "2026-12-24T19:34:00+00:00",
-"added": "2026-12-25T12:37:44+00:00",
-"official": false,
-"also": [],
-"base": [
-"elysee"
-],
-"filtered": true,
-"topics": [
-"elysee"
-],
-"natures": [
-"Interview"
-],
-"speaker": ""
-},
-{
-"id": "fb45188e0e39cc18",
-"title": "Dates de l'élection présidentielle modifiées: \"Je pense que les politiques peuvent aussi s'organiser, ce n'est pas un meeting de moins qui va changer l'élection\", lance Laurence Sailliet, ancienne eurodéputée LR",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-dates-de-l-election-presidentielle-modifiees-je-pense-que-les-politiques-peuvent-aussi-s-organiser-ce-n-est-pas-un-meeting-de-moins-qui-va-changer-l-election-lance-laurence-sailliet-ancienne-eurodeputee-lr_VN-202612240477.html",
-"summary": "Après plusieurs semaines de tractations, les dates de l'élection présidentielle sont officiellement modifiées, annonce le gouvernement.",
-"source": "BFMTV",
-"date": "2026-12-24T18:35:32+00:00",
-"added": "2026-12-24T21:44:46+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"gouvernement",
-"partis",
-"presidentielle"
-],
-"natures": [
-"Citation",
-"Discours"
-],
-"speaker": "Laurence Sailliet"
-},
-{
-"id": "17ddc92f1b6c900e",
-"title": "Emmanuel Macron annonce avoir demandé au président iranien de faire cesser \"impérativement\" les \"actions hostiles\" contre la France",
-"link": "https://www.franceinfo.fr/monde/iran/emmanuel-macron-annonce-avoir-demande-au-president-iranien-de-faire-cesser-imperativement-les-actions-hostiles-contre-la-france_8342969.html#xtor=RSS-3-%5Bpolitique%5D",
-"summary": "Le chef de l'Etat s'est entretenu avec le président iranien, Massoud Pezeshkian, évoquant notamment la situation dans le détroit d'Ormuz.",
-"source": "franceinfo",
-"date": "2026-12-24T18:29:28+00:00",
-"added": "2026-12-27T15:47:40+00:00",
-"official": false,
-"also": [
-"BFMTV"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee"
-],
-"natures": [
-"Citation",
-"Annonce"
-],
-"speaker": "Emmanuel Macron"
-},
-{
-"id": "11bec28fdcbb78e6",
-"title": "\"Je voulais voir des Français qui travaillent à Noël\" : pourquoi Gabriel Attal s’est-il rendu dans un Ehpad de Touraine, ce 24 décembre 2026 ?",
-"link": "https://www.lanouvellerepublique.fr/indre-et-loire/commune/blere/je-voulais-voir-des-francais-qui-travaillent-a-noel-pourquoi-gabriel-attal-s-est-il-rendu-dans-un-ehpad-de-touraine-ce-24-decembre-2026-1798136186",
-"summary": "Le candidat à la présidentielle, Gabriel Attal, est venu échanger avec le personnel de l’Ehpad de Bléré, le 24 décembre 2026. © Photo NR, Jeanne-Esther Eichenlaub\nOfficiellement, il n’était pas là pour parler politique mais il aurait tout de même été dommage que la presse ne puisse pas assister à sa visite.",
-"source": "La Nouvelle République",
-"date": "2026-12-24T18:16:11+00:00",
-"added": "2026-12-24T21:44:46+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "b1a977872ebc0655",
-"title": "Présidentielle 2027: pour s'inviter dans les repas des fêtes, les candidat lancent leurs jeux de société",
-"link": "https://www.rfi.fr/fr/europe/20261224-pr%C3%A9sidentielle-2027-pour-s-inviter-dans-les-repas-des-f%C3%AAtes-les-candidat-lancent-leurs-jeux-de-soci%C3%A9t%C3%A9",
-"summary": "",
-"source": "RFI",
-"date": "2026-12-24T18:03:52+00:00",
-"added": "2026-12-24T21:44:46+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "27482fbdebd85c5a",
-"title": "SONDAGE Présidentielle 2027 : Le Pen, Mélenchon et Lisnard font la course en tête… mais qui était annoncé favori à Noël lors des précédents scrutins",
-"link": "https://www.midilibre.fr/2026/12/24/sondage-presidentielle-2027-le-pen-melenchon-et-lisnard-font-la-course-en-tete-mais-qui-etait-annonce-favori-a-noel-lors-des-precedents-scrutins-13718846.php",
-"summary": "Marine Le Pen dépasse 30 % des intentions de vote pour la présidentielle de 2027, devant Jean-Luc Mélenchon et David Lisnard, autour de 20 %.",
-"source": "Midi Libre",
-"date": "2026-12-24T18:01:00+00:00",
-"added": "2026-12-24T21:44:46+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [
-"Annonce"
-],
-"speaker": ""
-},
-{
-"id": "c43b67c360ddfef2",
-"title": "La France insoumise estime que la modification des dates de la présidentielle engendrera un surcoût de \"1,4 à 2 millions d'euros\" pour la campagne de Jean-Luc Mélenchon",
-"link": "https://www.franceinfo.fr/elections/presidentielle/la-france-insoumise-estime-que-la-modification-des-dates-de-la-presidentielle-engendra-un-surcout-de-1-4-a-2-millions-d-euros-pour-la-campagne-de-jean-luc-melenchon_8343149.html#xtor=RSS-3-%5Bpolitique%5D",
-"summary": "Le candidat insoumis avait dénoncé une situation \"insupportable\" mercredi après la décision de l'Elysée d'avancer les dates du scrutin aux 11 et 25 avril 2027.",
-"source": "franceinfo",
-"date": "2026-12-24T17:21:45+00:00",
-"added": "2026-12-24T21:44:46+00:00",
-"official": false,
-"also": [
-"BFMTV"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"partis",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": ""
-},
-{
-"id": "76047c179beb50cc",
-"title": "« Pour notre avenir, s’il te plaît » : ces jeunes qui veulent rallier leur famille à Mélenchon",
-"link": "https://www.mediapart.fr/journal/politique/241226/pour-notre-avenir-s-il-te-plait-ces-jeunes-qui-veulent-rallier-leur-famille-melenchon",
-"summary": "« Boomers » et « gen Z » se retrouvent pour les fêtes de fin d’année, à moins de quatre mois d’une présidentielle où le vote générationnel pourrait peser lourd.",
-"source": "Mediapart",
-"date": "2026-12-24T17:12:52+00:00",
-"added": "2026-12-24T21:44:46+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "56473df44b7a2a9f",
-"title": "Présidentielle 2027 : parrainages, candidatures… Le nouveau calendrier de l’élection",
-"link": "https://www.la-croix.com/politique/presidentielle-2027-parrainages-candidatures-le-nouveau-calendrier-de-l-election-20261224",
-"summary": "Le changement des dates de l’élection présidentielle, annoncées mercredi 23 décembre, entraîne une modification du calendrier électoral.",
-"source": "La Croix",
-"date": "2026-12-24T17:10:21+00:00",
-"added": "2026-12-24T21:44:46+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "06ae77fdf3cd030b",
-"title": "“Je vous en avais fait la promesse” : Emmanuel Macron annonce l’arrivée en France du traitement contre le cancer du pancréas",
-"link": "https://www.lamontagne.fr/france-monde/actualites/je-vous-en-avais-fait-la-promesse-emmanuel-macron-annonce-larrivee-en-france-du-traitement-contre-le-cancer-du-pancreas_15117524/",
-"summary": "",
-"source": "La Montagne",
-"date": "2026-12-24T17:05:00+00:00",
-"added": "2026-12-26T11:56:14+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee"
-],
-"natures": [
-"Citation",
-"Annonce"
-],
-"speaker": "Emmanuel Macron"
-},
-{
-"id": "5842a257c2e1e36f",
-"title": "Inscrire les racines judéo-chrétiennes de la France dans la Constitution, la proposition de Bruno Retailleau décryptée",
-"link": "https://www.la-croix.com/politique/inscrire-les-racines-judeo-chretiennes-de-la-france-dans-la-constitution-la-proposition-de-bruno-retailleau-decryptee-20261224",
-"summary": "Le candidat Les Républicains à l’élection présidentielle 2027 veut inscrire les « racines judéo-chrétiennes » de la France dans la Constitution pour permettre dans l’espace public des « initiatives culturelles, artistiques ou festives » qui présentent un « caractère traditionnel », telles que les crèches de Noël.",
-"source": "La Croix",
-"date": "2026-12-24T17:00:32+00:00",
-"added": "2026-12-27T15:47:40+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "af75ddd8fc7ebb38",
-"title": "Dates de l'élection présidentielle modifiées: \"Tant que le décret de convocation des électeurs n'est pas publié, la date n'est jamais bien officielle\", explique Cécile Cukierman, sénatrice",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-dates-de-l-election-presidentielle-modifiees-tant-que-le-decret-de-convocation-des-electeurs-n-est-pas-publie-la-date-n-est-jamais-bien-officielle-explique-cecile-cukierman-senatrice_VN-202612240442.html",
-"summary": "Après plusieurs semaines de tractations, les dates de l'élection présidentielle sont officiellement modifiées, annonce le gouvernement.",
-"source": "BFMTV",
-"date": "2026-12-24T16:57:50+00:00",
-"added": "2026-12-24T21:44:46+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"gouvernement",
-"parlement",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Cécile Cukierman"
-},
-{
-"id": "8313f0337ff630eb",
-"title": "Changement des dates de la présidentielle: peut-on voter depuis son lieu de vacances?",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/changement-des-dates-de-la-presidentielle-peut-on-voter-depuis-son-lieu-de-vacances_AV-202612240438.html",
-"summary": "Les nouvelles dates de l'élection présidentielle, les 11 et 25 avril, chevauchent les vacances scolaires des trois zones, qui s'étalent du 3 avril au 2 mai.",
-"source": "BFMTV",
-"date": "2026-12-24T16:49:55+00:00",
-"added": "2026-12-24T21:44:46+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "5c50cb306dcc4d40",
-"title": "Amine Kessaci, visé par des menaces sur X, reçoit le soutien de Glucksmann",
-"link": "https://www.huffingtonpost.fr/politique/article/amine-kessaci-vise-par-des-menaces-sur-x-recoit-le-soutien-de-glucksmann_377885.html",
-"summary": "« Il est temps que ces appels au meurtre soient punis ». Le candidat à la présidentielle Raphaël Glucksmann et plusieurs élus se sont indignés ce jeudi 24 décembre, des nouvelles attaques visant Amine Kessaci, figure de la lutte contre le narcotrafic qui a annoncé son ralliement au candidat PS/Place Publique.",
-"source": "Le HuffPost",
-"date": "2026-12-24T16:48:05+00:00",
-"added": "2026-12-24T21:44:46+00:00",
-"official": false,
-"also": [
-"Le Parisien"
-],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "e1afa81cb9fb24b3",
-"title": "Cancer du pancréas : Emmanuel Macron annonce un accord pour « un accès accéléré » au médicament Rasonque en France",
-"link": "https://www.lemonde.fr/sante/article/2026/12/24/cancer-du-pancreas-emmanuel-macron-annonce-un-accord-pour-un-acces-accelere-au-medicament-rasonque-en-france_6825113_1651302.html",
-"summary": "Le traitement à base de daraxonrasib était autorisé depuis la mi-novembre dans l’Union européenne, mais pas encore en France.",
-"source": "Le Monde",
-"date": "2026-12-24T16:40:19+00:00",
-"added": "2026-12-24T21:44:46+00:00",
-"official": false,
-"also": [
-"BFMTV",
-"Libération",
-"Ouest-France",
-"RTL"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee"
-],
-"natures": [
-"Citation",
-"Annonce"
-],
-"speaker": "Emmanuel Macron"
-},
-{
-"id": "45432e718501efbc",
-"title": "Présidentielle 2027 : les favoris des sondages à Noël finissent-ils vraiment à l’Élysée ?",
-"link": "https://www.lepoint.fr/politique/presidentielle-2027-les-favoris-des-sondages-a-noel-finissent-ils-vraiment-a-lelysee-GACU4AW4Q5HHJKBT6JA4HQHVVM/",
-"summary": "",
-"source": "Le Point",
-"date": "2026-12-24T16:30:00+00:00",
-"added": "2026-12-24T21:44:46+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"elysee",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "03da2a302e0c0f44",
-"title": "«Macron, viens m’aider s’il te plaît» : recalé par l’Élysée, Hamza F., dit «la Douane», à nouveau arrêté par la police",
-"link": "https://www.lefigaro.fr/faits-divers/macron-viens-m-aider-s-il-te-plait-recale-par-l-elysee-hamza-f-dit-la-douane-a-nouveau-arrete-par-la-police-20261224",
-"summary": "Pour sauvegarder un article vous devez être connecté, vous pourrez ainsi les consulter sur tous vos appareils.",
-"source": "Le Figaro",
-"date": "2026-12-24T16:26:36+00:00",
-"added": "2026-12-24T21:44:46+00:00",
-"official": false,
-"also": [],
-"base": [
-"elysee"
-],
-"filtered": true,
-"topics": [
-"elysee"
-],
-"natures": [
-"Citation"
-],
-"speaker": ""
-},
-{
-"id": "50d573825b782ea9",
-"title": "Dates de l'élection présidentielle modifiées: \"Pour l'instant, cette annonce n'a pas d'effet juridique\", explique Romain Ruiz, avocat pénaliste",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-dates-de-l-election-presidentielle-modifiees-pour-l-instant-cette-annonce-n-a-pas-d-effet-juridique-explique-romain-ruiz-avocat-penaliste_VN-202612240423.html",
-"summary": "Après plusieurs semaines de tractations, les dates de l'élection présidentielle sont officiellement modifiées, annonce le gouvernement.",
-"source": "BFMTV",
-"date": "2026-12-24T16:18:19+00:00",
-"added": "2026-12-24T21:44:46+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"gouvernement",
-"presidentielle"
-],
-"natures": [
-"Citation",
-"Annonce"
-],
-"speaker": "Romain Ruiz"
-},
-{
-"id": "4fbb1d167d9f5f48",
-"title": "Cancer du pancréas : Emmanuel Macron annonce que le Rasonque, traitement contre la maladie, devrait être disponible « dès janvier » en France",
-"link": "https://www.leparisien.fr/societe/sante/cancer-du-pancreas-emmanuel-macron-annonce-que-le-rasonque-traitement-contre-la-maladie-devrait-etre-disponible-des-janvier-en-france-24-12-2026-TWBUCF5MBNFOTM6TQV4B4FUG5I.php",
-"summary": "",
-"source": "Le Parisien",
-"date": "2026-12-24T16:12:11+00:00",
-"added": "2026-12-25T14:19:36+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee"
-],
-"natures": [
-"Citation",
-"Annonce"
-],
-"speaker": "Emmanuel Macron"
-},
-{
-"id": "9acb70282465bec1",
-"title": "Présidentielle 2027 : après l’attaque raciste de Lisieux, la gauche pointe les dangers de l’extrême droite",
-"link": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-le-gouvernement-pronostique-un-taux-record-de-participation-malgre-les-vacances-20261224_LMQC5HBRDVCI7JRH5PT7KEATPA/",
-"summary": "Face à l’agression de trois enfants en raison de leur couleur de peau dans le Calvados, plusieurs responsables politiques s’inquiètent de la «recrudescence des violences racistes».",
-"source": "Libération",
-"date": "2026-12-24T16:07:31+00:00",
-"added": "2026-12-27T14:00:24+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "52af8ba24ecdb0a4",
-"title": "Pour Noël, les candidats à la présidentielle comptent bien s’inviter chez vous, voici comment",
-"link": "https://www.huffingtonpost.fr/politique/article/pour-noel-les-candidats-a-la-presidentielle-comptent-bien-s-inviter-chez-vous-voici-comment-clx1_375378.html",
-"summary": "Vous reprendrez bien quelques arguments de campagne entre les petits fours et la bûche… Alors qu’approchent les fêtes de fin d’année, les différents candidats à la présidentielle sont bien déterminés à s’inviter à la table des électeurs.",
-"source": "Le HuffPost",
-"date": "2026-12-24T15:49:05+00:00",
-"added": "2026-12-24T21:44:46+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
 ],
 "natures": [],
 "speaker": ""
