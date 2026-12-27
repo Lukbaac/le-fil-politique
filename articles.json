@@ -1,5 +1,69 @@
 [
 {
+"id": "12b00f1428ea7c1b",
+"title": "Retailleau et « nos racines judéo-chrétiennes » : et la Grèce, Rome, les Celtes et les influences arabes ?",
+"link": "https://www.humanite.fr/politique/bruno-retailleau/retailleau-et-nos-racines-judeo-chretiennes-et-la-grece-rome-les-celtes-et-les-influences-arabes",
+"summary": "C’est la période. Le candidat LR à la présidentielle, Bruno Retailleau, veut inscrire « nos » racines judéo-chrétiennes dans la Constitution.",
+"source": "L'Humanité",
+"date": "2026-12-27T13:21:29+00:00",
+"added": "2026-12-27T14:00:24+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "d598db3e5e469973",
+"title": "Présidentielle 2027 : 120 personnalités, dont 29 maires, publient une tribune en soutien à Dominique de Villepin",
+"link": "https://www.20minutes.fr/politique/4272206-20261227-presidentielle-2027-120-personnalites-dont-29-maires-publient-tribune-soutien-dominique-villepin?at_medium=display&at_campaign=149",
+"summary": "À quelques mois de l’élection présidentielle, 63 élus et 57 membres de la société civile appellent à soutenir l’ancien Premier ministre et invitent les maires à le parrainer dans « La Tribune »",
+"source": "20 Minutes",
+"date": "2026-12-27T13:06:52+00:00",
+"added": "2026-12-27T14:00:24+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"gouvernement",
+"presidentielle"
+],
+"natures": [
+"Tribune"
+],
+"speaker": ""
+},
+{
+"id": "ecf272791e077a7b",
+"title": "Présidentielle 2027 : « On ne l’a jamais essayée… » Pourquoi 56 % des artisans et commerçants choisiraient Marine Le Pen",
+"link": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-on-ne-la-jamais-essayee-pourquoi-56-des-artisans-et-commercants-choisiraient-marine-le-pen-27-12-2026-NK7ZHWCUTNBTVI6JZESXHTNBNQ.php",
+"summary": "",
+"source": "Le Parisien",
+"date": "2026-12-27T13:04:06+00:00",
+"added": "2026-12-27T14:00:24+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "0c997f9870373998",
 "title": "Sébastien Lecornu se rendra en Guyane le 31 décembre, auprès des militaires qui luttent contre l’orpaillage illégal",
 "link": "https://www.lemonde.fr/politique/article/2026/12/27/sebastien-lecornu-se-rendra-en-guyane-le-31-decembre-aupres-des-militaires-qui-luttent-contre-l-orpaillage-illegal_6825875_823448.html",
@@ -10,7 +74,9 @@
 "official": false,
 "also": [
 "20 Minutes",
-"Ouest-France"
+"Ouest-France",
+"France 24",
+"TF1 Info"
 ],
 "base": [],
 "filtered": true,
@@ -174,7 +240,11 @@
 "date": "2026-12-27T10:37:12+00:00",
 "added": "2026-12-27T12:06:21+00:00",
 "official": false,
-"also": [],
+"also": [
+"Le Monde",
+"BFMTV",
+"RFI"
+],
 "base": [
 "presidentielle"
 ],
@@ -237,6 +307,26 @@
 "source": "Midi Libre",
 "date": "2026-12-27T09:40:00+00:00",
 "added": "2026-12-27T12:06:21+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "62b6e789cfcb9ea9",
+"title": "En Serbie, une élection présidentielle percutée par les accusations de sabotage russe",
+"link": "https://www.leparisien.fr/international/en-serbie-une-election-presidentielle-percutee-par-les-accusations-de-sabotage-russe-27-12-2026-523HH6WUKJFJBAWRLVAKWQ27EI.php",
+"summary": "",
+"source": "Le Parisien",
+"date": "2026-12-27T09:15:00+00:00",
+"added": "2026-12-27T14:00:24+00:00",
 "official": false,
 "also": [],
 "base": [
@@ -359,7 +449,8 @@
 "added": "2026-12-27T12:06:21+00:00",
 "official": false,
 "also": [
-"BFMTV"
+"BFMTV",
+"franceinfo"
 ],
 "base": [],
 "filtered": true,
@@ -1945,6 +2036,26 @@
 "speaker": ""
 },
 {
+"id": "385aee080532585d",
+"title": "Sondage : Jean-Luc Mélenchon, candidat le plus populaire à gauche",
+"link": "https://www.valeursactuelles.com/politique/sondage-jean-luc-melenchon-candidat-le-plus-populaire-a-gauche",
+"summary": "Le champion de la gauche, mais le repoussoir du pays. Selon le bilan annuel 2026 de l’Observatoire politique Elabe pour Les Échos, publié ce 24 décembre, Jean-Luc Mélenchon s’impose nettement en tête des personnalités politiques auprès des électeurs de gauche.",
+"source": "Valeurs actuelles",
+"date": "2026-12-25T11:00:00+00:00",
+"added": "2026-12-27T14:00:24+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "f8866c3e5ca6c55b",
 "title": "Affrontements au Bangladesh avant le retour annoncé de l'ex-Première ministre Hasina",
 "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-affrontements-au-bangladesh-avant-le-retour-annonc%C3%A9-de-l-ex-premi%C3%A8re-ministre-hasina",
@@ -2785,6 +2896,24 @@
 "speaker": "Emmanuel Macron"
 },
 {
+"id": "9acb70282465bec1",
+"title": "Présidentielle 2027 : après l’attaque raciste de Lisieux, la gauche pointe les dangers de l’extrême droite",
+"link": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-le-gouvernement-pronostique-un-taux-record-de-participation-malgre-les-vacances-20261224_LMQC5HBRDVCI7JRH5PT7KEATPA/",
+"summary": "Face à l’agression de trois enfants en raison de leur couleur de peau dans le Calvados, plusieurs responsables politiques s’inquiètent de la «recrudescence des violences racistes».",
+"source": "Libération",
+"date": "2026-12-24T16:07:31+00:00",
+"added": "2026-12-27T14:00:24+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "52af8ba24ecdb0a4",
 "title": "Pour Noël, les candidats à la présidentielle comptent bien s’inviter chez vous, voici comment",
 "link": "https://www.huffingtonpost.fr/politique/article/pour-noel-les-candidats-a-la-presidentielle-comptent-bien-s-inviter-chez-vous-voici-comment-clx1_375378.html",
@@ -3124,283 +3253,6 @@
 "topics": [
 "elysee",
 "presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "17ddc92f1b6c900e",
-"title": "Emmanuel Macron annonce avoir demandé au président iranien de faire cesser \"impérativement\" les \"actions hostiles\" contre la France",
-"link": "https://www.franceinfo.fr/monde/iran/emmanuel-macron-annonce-avoir-demande-au-president-iranien-de-faire-cesser-imperativement-les-actions-hostiles-contre-la-france_8342969.html#xtor=RSS-3-%5Bpolitique%5D",
-"summary": "Le chef de l'Etat s'est entretenu avec le président iranien, Massoud Pezeshkian, évoquant notamment la situation dans le détroit d'Ormuz.",
-"source": "franceinfo",
-"date": "2026-12-24T13:59:59+00:00",
-"added": "2026-12-24T14:25:16+00:00",
-"official": false,
-"also": [
-"BFMTV",
-"Le Monde"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee"
-],
-"natures": [
-"Citation",
-"Annonce"
-],
-"speaker": "Emmanuel Macron"
-},
-{
-"id": "d8d129b868c8178a",
-"title": "[Podcasts] L'avis tranché du jour - Yaël Mellul, chroniqueuse : \"S'il y a un adepte de LFI qui arrive au repas avec le bouquin de Mélenchon ou un adepte avec le bouquin d'Attal, Glucksmann, je propose de jeter le bouquin\" - 24/12",
-"link": "https://rmc.bfmtv.com/replay-emissions/estelle-midi/l-avis-tranche-du-jour-yael-mellul-chroniqueuse-s-il-y-a-un-adepte-de-lfi-qui-arrive-au-repas-avec-le-bouquin-de-melenchon-ou-un-adepte-avec-le-bouquin-d-attal-glucksmann-je-propose-de-jeter-le-bouquin-24-12_EN-202612240377.html",
-"summary": "Avec : Élise Goldfarb, entrepreneure et influenceuse. Yael Mellul, ancienne avocate. Et Ilan Gabet, étudiant en droit. - Toujours accompagnée de Charles Magnien et sa bande, Estelle Denis s’invite à la table des français pour traiter des sujets qui font leur quotidien.",
-"source": "RMC",
-"date": "2026-12-24T13:59:10+00:00",
-"added": "2026-12-24T14:25:16+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [
-"Annonce"
-],
-"speaker": ""
-},
-{
-"id": "a0eb60d1f974db83",
-"title": "« Racines judéo-chrétiennes » dans la Constitution : pourquoi Bruno Retailleau dégaine cette vieille rengaine de la droite à la veille de Noël",
-"link": "https://www.humanite.fr/politique/bruno-retailleau/racines-judeo-chretiennes-dans-la-constitution-pourquoi-bruno-retailleau-degaine-cette-vieille-rengaine-de-la-droite-a-la-veille-de-noel",
-"summary": "À la veille de Noël, le candidat des Républicains à la présidentielle de 2027 s’en prend à la « gauche woke ».",
-"source": "L'Humanité",
-"date": "2026-12-24T13:56:48+00:00",
-"added": "2026-12-24T16:00:18+00:00",
-"official": false,
-"also": [
-"La Croix"
-],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "41b923fe7d987f39",
-"title": "\"C'est elle qui me donnera le nom du candidat\" : pourquoi certains parents voteront comme leurs enfants en 2027 pour la présidentielle",
-"link": "https://www.rtl.fr/actu/politique/c-est-elle-qui-me-donnera-le-nom-du-candidat-pourquoi-certains-parents-voteront-comme-leurs-enfants-en-2027-pour-la-presidentielle-7900710645",
-"summary": "",
-"source": "RTL",
-"date": "2026-12-24T13:53:35+00:00",
-"added": "2026-12-24T14:25:16+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "5fd2c70451bbf360",
-"title": "Emmanuel Macron",
-"link": "https://www.bfmtv.com/politique/emmanuel-macron_DN-201609010121.html",
-"summary": "Emmanuel Macron a été élu président de la République en 2017 et 2022 après avoir participé au gouvernement sous François Hollande en tant que ministre de l'Économie.",
-"source": "BFMTV",
-"date": "2026-12-24T13:49:28+00:00",
-"added": "2026-12-25T14:19:36+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"gouvernement",
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "e5785d3d0091d139",
-"title": "Quinze sujets de dispute 100 % politique pour animer vos repas de fêtes : LFI et RN, bilan de Macron, vote à 16 ans, clim partout…",
-"link": "https://www.lemonde.fr/les-decodeurs/article/2026/12/24/quinze-sujets-de-dispute-100-politique-pour-animer-vos-repas-de-fetes-lfi-et-rn-bilan-de-macron-vote-a-16-ans-clim-partout_6825088_4355770.html",
-"summary": "En pleine campagne présidentielle, les débats risquent plus que jamais de s’inviter à votre table de Noël. Autant prendre un peu d’avance : voici quelques controverses brûlantes de l’actualité à glisser entre le fromage et le dessert.",
-"source": "Le Monde",
-"date": "2026-12-24T13:00:17+00:00",
-"added": "2026-12-24T14:25:16+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "9ad26aa7363d5967",
-"title": "Présidentielle à Jazennes (Charente-Maritime) : comment votre commune a-t-elle voté en 2022 ?",
-"link": "https://www.sudouest.fr/charente-maritime/jazennes/presidentielle-a-jazennes-charente-maritime-comment-votre-commune-a-t-elle-vote-en-2022-32021891.php",
-"summary": "",
-"source": "Sud Ouest",
-"date": "2026-12-24T13:00:00+00:00",
-"added": "2026-12-24T14:25:16+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "d42403678d90b3aa",
-"title": "« Poutine contre Poutine » : Chloé Ridel (PS) charge Mélenchon et défend Glucksmann",
-"link": "https://www.humanite.fr/politique/election-presidentielle/poutine-contre-poutine-chloe-ridel-ps-charge-melenchon-et-defend-glucksmann",
-"summary": "Eurodéputée et figure de la nouvelle génération du Parti socialiste, Chloé Ridel est l'invitée de \"ÇA IRA !\" Ralliée à la campagne de Raphaël Glucksmann après avoir soutenu Olivier Faure lors de la primaire social-démocrate, elle revient sans détour sur les fractures de la gauche à l'approche de la présidentielle.",
-"source": "L'Humanité",
-"date": "2026-12-24T13:00:00+00:00",
-"added": "2026-12-24T14:25:16+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"matinales",
-"partis",
-"presidentielle"
-],
-"natures": [
-"Citation",
-"Réaction"
-],
-"speaker": "Chloé Ridel"
-},
-{
-"id": "24345e05dfed6acc",
-"title": "Présidentielle 2027 : dans \"Les Dossiers\" de Gaspard G, Édouard Philippe assure qu'il \"prendra ses responsabilités\" s'il n'a \"pas de chances de gagner\"",
-"link": "https://www.tf1info.fr/politique/elections/presidentielle/presidentielle-2027-dans-les-dossiers-de-gaspard-g-edouard-philippe-assure-qu-il-prendra-ses-responsabilites-s-il-n-a-pas-de-chances-de-gagner-2484600.html",
-"summary": "Il promet de \"prendre ses responsabilités\" et espère que ses concurrents en feront de même. Invité des \"Dossiers\" de Gaspard G, en partenariat avec TF1info, Édouard Philippe réaffirme son engagement à se retirer de la course à l'élection présidentielle 2027 s'il constate qu'il n'a aucune chance de l'emporter.",
-"source": "TF1 Info",
-"date": "2026-12-24T12:35:48+00:00",
-"added": "2026-12-24T12:47:57+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Édouard Philippe"
-},
-{
-"id": "bae0cdf883e23b8c",
-"title": "L'Iran ne cédera pas aux sanctions américaines, affirme le ministre Araghchi",
-"link": "https://fr.euronews.com/2026/12/24/liran-ne-cedera-pas-aux-sanctions-americaines-affirme-le-ministre-araghchi",
-"summary": "Le ministre iranien des Affaires étrangères, Abbas Araghchi, a déclaré à Euronews qu'aucune pression économique ni aucune sanction ne contraindrait Téhéran à se rendre, accusant les États-Unis de revenir à une stratégie qui, selon lui, avait échoué pendant près de cinq décennies.",
-"source": "Euronews",
-"date": "2026-12-24T12:35:28+00:00",
-"added": "2026-12-24T12:47:57+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"gouvernement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "e73897181c0d5f7d",
-"title": "SONDAGE Présidentielle 2027 : Mélenchon a amélioré son image en 2026, Lisnard progresse encore… les enseignements de ce dernier baromètre",
-"link": "https://www.midilibre.fr/2026/12/24/sondage-presidentielle-2027-melenchon-a-ameliore-son-image-en-2026-lisnard-progresse-encore-les-enseignements-de-ce-dernier-barometre-13718754.php",
-"summary": "Selon le bilan de l’Observatoire politique Elabe pour Les Echos, daté du 24 décembre 2026, toutes les personnalités évaluées suscitent davantage d’opinions négatives que positives.",
-"source": "Midi Libre",
-"date": "2026-12-24T12:31:00+00:00",
-"added": "2026-12-24T12:47:57+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "a49d4fca05b120cb",
-"title": "Présidentielle 2027 : « La polémique nous a été utile », pour le réveillon de Noël, les Insoumis espèrent réussir leur coup",
-"link": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-la-polemique-nous-a-ete-utile-pour-le-reveillon-de-noel-les-insoumis-esperent-reussir-leur-coup-24-12-2026-IVNNM6QSZNGPBLBEMZAKV3OSPI.php",
-"summary": "",
-"source": "Le Parisien",
-"date": "2026-12-24T12:25:00+00:00",
-"added": "2026-12-24T12:47:57+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "1d7cb0f7e9b0df21",
-"title": "Votre enfant vote Mélenchon ? 9 astuces pour sauver votre réveillon de Noël",
-"link": "https://www.lepoint.fr/societe/votre-enfant-vote-melenchon-9-astuces-pour-sauver-votre-reveillon-de-noel-FKQNS6IY6NA5ZM2EI3NWWNTJUI/",
-"summary": "",
-"source": "Le Point",
-"date": "2026-12-24T12:06:32+00:00",
-"added": "2026-12-24T12:47:57+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
 ],
 "natures": [],
 "speaker": ""
