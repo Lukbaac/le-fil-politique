@@ -1,5 +1,120 @@
 [
 {
+"id": "100710e0940a4241",
+"title": "Jean-Luc Mélenchon",
+"link": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"summary": "Jean-Luc Mélenchon est candidat à l'élection présidentielle pour La France insoumise en 2027. Il s'agira, comme Marine Le Pen, de sa quatrième tentative depuis 2012.",
+"source": "BFMTV",
+"date": "2026-12-27T14:59:14+00:00",
+"added": "2026-12-27T15:47:40+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "8b8af0e87a35621b",
+"title": "Jean-Luc Mélenchon dénonce la préparation d’une “invasion violente et destructrice” et d’un “massacre” à Cuba et fustige “l’Empire criminel de Trump”",
+"link": "https://www.bfmtv.com/international/amerique-latine/jean-luc-melenchon-denonce-la-preparation-d-une-invasion-violente-et-destructrice-et-d-un-massacre-a-cuba-et-fustige-l-empire-criminel-de-trump_AD-202612270154.html",
+"summary": "Le candidat LFI à la présidentielle Jean-Luc Mélenchon fait un discours lors de Assises économiques de la mer à Montpellier, le 25 novembre 2026 - Sylvain THOMAS © 2019 AFP\nJean-Luc Mélenchon a accusé les États-Unis de préparer une \"invasion violente et destructive\" de Cuba, alors que le président Donald Trump menace…",
+"source": "BFMTV",
+"date": "2026-12-27T14:59:14+00:00",
+"added": "2026-12-27T15:47:40+00:00",
+"official": false,
+"also": [
+"Midi Libre",
+"La Provence"
+],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [
+"Citation",
+"Réaction"
+],
+"speaker": "Jean-Luc Mélenchon"
+},
+{
+"id": "531bcfb127eddd35",
+"title": "Présidentielle 2027 : Raphaël Glucksmann affirme que des candidats veulent « soumettre » la France à Vladimir Poutine",
+"link": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-raphael-glucksmann-affirme-que-des-candidats-veulent-soumettre-la-france-a-vladimir-poutine-27-12-2026-S5W6SR24ZJEPVHDIAUDPHVWB3E.php",
+"summary": "",
+"source": "Le Parisien",
+"date": "2026-12-27T14:48:56+00:00",
+"added": "2026-12-27T15:47:40+00:00",
+"official": false,
+"also": [
+"franceinfo",
+"Sud Ouest"
+],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Raphaël Glucksmann"
+},
+{
+"id": "d47a2376327adbcb",
+"title": "Au Royaume-Uni, la dédiabolisation de Marine Le Pen peine à traverser la Manche",
+"link": "https://www.liberation.fr/international/europe/au-royaume-uni-la-dediabolisation-de-marine-le-pen-peine-a-traverser-la-manche-20261227_WCW5PZZBZZG6RN5NXRQANPFWXE/",
+"summary": "",
+"source": "Libération",
+"date": "2026-12-27T14:47:56+00:00",
+"added": "2026-12-27T15:47:40+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "d0c294d48fdea54d",
+"title": "Vœux présidentiels : duel RN-LFI, bilan de ses mandats, avenir politique… Que pourrait dire Emmanuel Macron pour sa dernière allocution de Nouvel An ?",
+"link": "https://www.cnews.fr/france/2026-12-27/voeux-presidentiels-duel-rn-lfi-bilan-de-ses-mandats-avenir-politique-que",
+"summary": "À quelques jours de la nouvelle année, Emmanuel Macron s'apprête à prononcer ses derniers vœux aux Français avant la fin de son second quinquennat.",
+"source": "CNews",
+"date": "2026-12-27T14:42:14+00:00",
+"added": "2026-12-27T15:47:40+00:00",
+"official": false,
+"also": [],
+"base": [
+"elysee"
+],
+"filtered": true,
+"topics": [
+"elysee",
+"partis"
+],
+"natures": [
+"Discours"
+],
+"speaker": ""
+},
+{
 "id": "12b00f1428ea7c1b",
 "title": "Retailleau et « nos racines judéo-chrétiennes » : et la Grèce, Rome, les Celtes et les influences arabes ?",
 "link": "https://www.humanite.fr/politique/bruno-retailleau/retailleau-et-nos-racines-judeo-chretiennes-et-la-grece-rome-les-celtes-et-les-influences-arabes",
@@ -148,6 +263,26 @@
 "presidentielle"
 ],
 "natures": [],
+"speaker": ""
+},
+{
+"id": "1c892fb52d8508b9",
+"title": "«Il faut trouver une façon d'avoir des relations apaisées avec l'Algérie», explique la ministre déléguée aux Affaires Étrangères",
+"link": "https://www.cnews.fr/france/2026-12-27/il-faut-trouver-une-facon-davoir-des-relations-apaisees-avec-lalgerie-explique-la",
+"summary": "«Il faut trouver une façon d'avoir des relations apaisées avec l'Algérie», a expliqué la ministre déléguée des Affaires Étrangères, Eléonore Caroit, ce dimanche sur CNEWS.",
+"source": "CNews",
+"date": "2026-12-27T11:04:23+00:00",
+"added": "2026-12-27T15:47:40+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"gouvernement"
+],
+"natures": [
+"Citation"
+],
 "speaker": ""
 },
 {
@@ -815,7 +950,8 @@
 "added": "2026-12-26T20:34:37+00:00",
 "official": false,
 "also": [
-"Le Monde"
+"Le Monde",
+"Europe 1"
 ],
 "base": [],
 "filtered": true,
@@ -2573,6 +2709,29 @@
 "speaker": "Laurence Sailliet"
 },
 {
+"id": "17ddc92f1b6c900e",
+"title": "Emmanuel Macron annonce avoir demandé au président iranien de faire cesser \"impérativement\" les \"actions hostiles\" contre la France",
+"link": "https://www.franceinfo.fr/monde/iran/emmanuel-macron-annonce-avoir-demande-au-president-iranien-de-faire-cesser-imperativement-les-actions-hostiles-contre-la-france_8342969.html#xtor=RSS-3-%5Bpolitique%5D",
+"summary": "Le chef de l'Etat s'est entretenu avec le président iranien, Massoud Pezeshkian, évoquant notamment la situation dans le détroit d'Ormuz.",
+"source": "franceinfo",
+"date": "2026-12-24T18:29:28+00:00",
+"added": "2026-12-27T15:47:40+00:00",
+"official": false,
+"also": [
+"BFMTV"
+],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee"
+],
+"natures": [
+"Citation",
+"Annonce"
+],
+"speaker": "Emmanuel Macron"
+},
+{
 "id": "11bec28fdcbb78e6",
 "title": "\"Je voulais voir des Français qui travaillent à Noël\" : pourquoi Gabriel Attal s’est-il rendu dans un Ehpad de Touraine, ce 24 décembre 2026 ?",
 "link": "https://www.lanouvellerepublique.fr/indre-et-loire/commune/blere/je-voulais-voir-des-francais-qui-travaillent-a-noel-pourquoi-gabriel-attal-s-est-il-rendu-dans-un-ehpad-de-touraine-ce-24-decembre-2026-1798136186",
@@ -2719,6 +2878,25 @@
 "Annonce"
 ],
 "speaker": "Emmanuel Macron"
+},
+{
+"id": "5842a257c2e1e36f",
+"title": "Inscrire les racines judéo-chrétiennes de la France dans la Constitution, la proposition de Bruno Retailleau décryptée",
+"link": "https://www.la-croix.com/politique/inscrire-les-racines-judeo-chretiennes-de-la-france-dans-la-constitution-la-proposition-de-bruno-retailleau-decryptee-20261224",
+"summary": "Le candidat Les Républicains à l’élection présidentielle 2027 veut inscrire les « racines judéo-chrétiennes » de la France dans la Constitution pour permettre dans l’espace public des « initiatives culturelles, artistiques ou festives » qui présentent un « caractère traditionnel », telles que les crèches de Noël.",
+"source": "La Croix",
+"date": "2026-12-24T17:00:32+00:00",
+"added": "2026-12-27T15:47:40+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
 },
 {
 "id": "af75ddd8fc7ebb38",
@@ -2929,329 +3107,6 @@
 "filtered": true,
 "topics": [
 "partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "143bd134e8ffcfcb",
-"title": "Le PS organise un meeting en soutien à Raphaël Glucksmann",
-"link": "https://www.ledauphine.com/politique/2026/12/24/le-ps-organise-un-meeting-en-soutien-a-raphael-glucksmann",
-"summary": "La campagne présidentielle débarque à Annemasse !",
-"source": "Le Dauphiné Libéré",
-"date": "2026-12-24T15:33:43+00:00",
-"added": "2026-12-24T16:00:18+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [
-"Discours"
-],
-"speaker": ""
-},
-{
-"id": "406672d56de1d736",
-"title": "Invité politique - Dates de la présidentielle: «Le président a cédé à la pression de la droite et de l’extrême droite », dénonce Gabrielle Cathala, députée LFI",
-"link": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-politique/20261224-dates-de-la-pr%C3%A9sidentielle-le-pr%C3%A9sident-a-c%C3%A9d%C3%A9-%C3%A0-la-pression-de-la-droite-et-de-l-extr%C3%AAme-droite-d%C3%A9nonce-gabrielle-cathala-d%C3%A9put%C3%A9e-lfi",
-"summary": "LFI et Les Écologistes sont vent debout après le changement des dates de scrutins de l'élection présidentielle, qui se tiendront donc les 11 et 25 avril prochain, afin d’éviter un second tour au lendemain des manifestations du 1er mai, avec la crainte de possibles débordements en marge des cortèges.",
-"source": "RFI",
-"date": "2026-12-24T15:30:56+00:00",
-"added": "2026-12-24T21:44:46+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"matinales",
-"parlement",
-"partis",
-"presidentielle"
-],
-"natures": [
-"Citation",
-"Interview",
-"Réaction"
-],
-"speaker": "Gabrielle Cathala"
-},
-{
-"id": "03a6e7341e1fa22d",
-"title": "Nouvelles dates de l’élection présidentielle : pourquoi Emmanuel Macron peut rester à l’Élysée jusqu’au 13 mai",
-"link": "https://www.lepoint.fr/politique/nouvelles-dates-de-lelection-presidentielle-pourquoi-emmanuel-macron-peut-rester-a-lelysee-jusquau-2KASZC5B7ZC5HDY3DO432EC2HA/",
-"summary": "",
-"source": "Le Point",
-"date": "2026-12-24T15:23:27+00:00",
-"added": "2026-12-24T16:00:18+00:00",
-"official": false,
-"also": [],
-"base": [
-"elysee"
-],
-"filtered": true,
-"topics": [
-"elysee",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "6b8166a257db4acc",
-"title": "Présidentielle 2027 : Avec le changement de dates, près de 16.000 jeunes privés de vote ? On vérifie",
-"link": "https://www.20minutes.fr/politique/4271976-20261224-presidentielle-2027-changement-dates-pres-16-000-jeunes-prives-vote-verifie?at_medium=display&at_campaign=149",
-"summary": "C’est peut-être un détail pour la majorité des Français, mais pour certains, ça veut dire beaucoup. Ce mercredi, l’Élysée a annoncé que l’élection présidentielle aura finalement lieu les 11 et 25 avril prochains, soit une semaine avant les dates initialement prévues au 18 avril et 2 mai.",
-"source": "20 Minutes",
-"date": "2026-12-24T15:10:42+00:00",
-"added": "2026-12-24T16:00:18+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "187cef37656d9852",
-"title": "Des politiciens sur écoute, un logiciel espion, le Premier ministre dans la tourmente… On vous résume le \"Predatorgate\", le scandale qui secoue la Grèce",
-"link": "https://www.franceinfo.fr/monde/grece/des-politiciens-sur-ecoute-un-logiciel-espion-le-premier-ministre-dans-la-tourmente-on-vous-resume-le-predatorgate-le-scandale-qui-secoue-la-grece_8342801.html",
-"summary": "Activez les notifications franceinfo et ne manquez rien de l’actualité\nVous pouvez changer d’avis à tout moment dans les réglages de votre navigateur.",
-"source": "franceinfo",
-"date": "2026-12-24T15:05:23+00:00",
-"added": "2026-12-24T16:00:18+00:00",
-"official": false,
-"also": [],
-"base": [
-"matinales"
-],
-"filtered": true,
-"topics": [
-"matinales",
-"elysee",
-"gouvernement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "1252a4e41eb99905",
-"title": "« Féminisme victimaire », noblesse, « identitaire »… Qui est Cayetana Alvarez de Toledo, 52 ans, nouvelle présidente du Congrès des députés espagnole",
-"link": "https://www.leparisien.fr/international/espagne/feminisme-victimaire-noblesse-identitaire-qui-est-cayetana-alvarez-de-toledo-52-ans-nouvelle-presidente-du-congres-des-deputes-espagnole-24-12-2026-HSQX7GQWJBBBVBUE2IHDMG3RHE.php",
-"summary": "",
-"source": "Le Parisien",
-"date": "2026-12-24T15:00:00+00:00",
-"added": "2026-12-26T13:45:41+00:00",
-"official": false,
-"also": [],
-"base": [
-"parlement"
-],
-"filtered": true,
-"topics": [
-"parlement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "e4c76883ece4f20f",
-"title": "\"Accélérer l'accès au Rasonque en France\" : le gouvernement met la pression sur le laboratoire de ce traitement contre le cancer du pancréas",
-"link": "https://www.rtl.fr/actu/politique/accelerer-l-acces-au-rasonque-en-france-le-gouvernement-met-la-pression-sur-le-laboratoire-de-ce-traitement-contre-le-cancer-du-pancreas-7900710656",
-"summary": "Le Premier ministre Sébastien Lecornu et la ministre de la Santé Stéphanie Rist. Le Gouvernement est pleinement mobilisé pour que les patients atteints d’un cancer du pancréas puissent bénéficier au plus vite de cette avancée thérapeutique majeure.",
-"source": "RTL",
-"date": "2026-12-24T14:55:19+00:00",
-"added": "2026-12-24T16:00:18+00:00",
-"official": false,
-"also": [
-"franceinfo",
-"Franceinfo"
-],
-"base": [
-"matinales"
-],
-"filtered": true,
-"topics": [
-"matinales",
-"elysee",
-"gouvernement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "ab90d56c2470e63f",
-"title": "Présidentielle 2027 : le RN favorable à « une prise en charge par l’État » des frais liés au changement de dates",
-"link": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-rn-favorable-a-une-prise-en-charge-par-letat-des-frais-lies-au-changement-de-dates-24-12-2026-QKZRKWE7AJEENOI3IJCJRRZJQE.php",
-"summary": "",
-"source": "Le Parisien",
-"date": "2026-12-24T14:43:57+00:00",
-"added": "2026-12-24T16:00:18+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "1c6f8bd066324b9e",
-"title": "Présidentielle 2027 : plusieurs cadres marseillais du parti d’Emmanuel Maurel lâchent Raphaël Glucksmann et rejoignent Jean-Luc Mélenchon",
-"link": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-plusieurs-cadres-marseillais-du-parti-demmanuel-maurel-lachent-raphael-glucksmann-et-rejoignent-jean-luc-melenchon-24-12-2026-FJP52ZR3PNEUTAUMH6MNM423BU.php",
-"summary": "",
-"source": "Le Parisien",
-"date": "2026-12-24T14:43:21+00:00",
-"added": "2026-12-24T16:00:18+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "2eaf0254676efb1c",
-"title": "“Qui propose quoi ?” : le grand quiz de Christophe Barbier pour connaître le programme des candidats à l’élection présidentielle",
-"link": "https://www.tf1info.fr/politique/elections/presidentielle/video-qui-propose-quoi-le-grand-quiz-de-christophe-barbier-pour-connaitre-le-programme-des-candidats-a-l-election-presidentielle-2484606.html",
-"summary": "Quelles sont les propositions des candidats à l'élection présidentielle ? Dans un quiz baptisé \"Qui propose quoi ?\", Christophe Barbier vous propose de plonger au cœur des programmes des prétendants à l'Élysée, à un peu moins de quatre mois du scrutin.",
-"source": "TF1 Info",
-"date": "2026-12-24T14:39:37+00:00",
-"added": "2026-12-24T21:44:46+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"elysee",
-"presidentielle"
-],
-"natures": [
-"Annonce"
-],
-"speaker": ""
-},
-{
-"id": "694a7a215933c957",
-"title": "La question du jour. 11 et 25 avril, les nouvelles dates de l’élection présidentielle 2027 vous paraissent-elles plus adaptées ?",
-"link": "https://www.ouest-france.fr/pays-de-la-loire/angers-49000/la-question-du-jour-11-et-25-avril-les-nouvelles-dates-de-lelection-presidentielle-2027-vous-paraissent-elles-plus-adaptees-9727a9f6-ffa3-11f1-83ca-55352d6cd7ec",
-"summary": "",
-"source": "Ouest-France",
-"date": "2026-12-24T14:37:11+00:00",
-"added": "2026-12-24T16:00:18+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "d122175d10d6d990",
-"title": "SONDAGE EXCLUSIF - Tous les résultats de l'Observatoire politique Elabe « Les Echos »",
-"link": "https://www.lesechos.fr/politique-societe/politique/lobservatoire-politique-elabe-les-echos-1017387",
-"summary": "",
-"source": "Les Echos",
-"date": "2026-12-24T14:31:15+00:00",
-"added": "2026-12-25T21:45:42+00:00",
-"official": false,
-"also": [],
-"base": [
-"elysee"
-],
-"filtered": true,
-"topics": [
-"elysee",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "1aeb354cf63cf394",
-"title": "\"Ça peut créer un désaccord\" : allez-vous parler de politique au réveillon de Noël ?",
-"link": "https://www.franceinfo.fr/politique/ca-peut-creer-un-desaccord-allez-vous-parler-de-politique-au-reveillon-de-noel_8342972.html#xtor=RSS-3-%5Bpolitique%5D",
-"summary": "À quelques heures du réveillon de Noël, la politique est un sujet qui continue de diviser les familles. Pour éviter les tensions, certains ont décidé de ne pas aborder l'élection présidentielle.",
-"source": "franceinfo",
-"date": "2026-12-24T14:20:05+00:00",
-"added": "2026-12-24T14:25:16+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "c5f4c864d9931861",
-"title": "Non, Emmanuel Macron ne quittera pas l’Élysée plus tôt avec l’avancement d’une semaine de l’élection présidentielle",
-"link": "https://www.lavoixdunord.fr/1766607/article/2026-12-24/non-emmanuel-macron-ne-quittera-pas-l-elysee-plus-tot-avec-l-avancement-d-une",
-"summary": "",
-"source": "La Voix du Nord",
-"date": "2026-12-24T14:20:05+00:00",
-"added": "2026-12-24T14:25:16+00:00",
-"official": false,
-"also": [],
-"base": [
-"elysee"
-],
-"filtered": true,
-"topics": [
-"elysee",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "8fb301e73967e859",
-"title": "Présidentielle française avancée d'une semaine, des réactions mitigées",
-"link": "https://www.france24.com/fr/vid%C3%A9o/20261224-pr%C3%A9sidentielle-fran%C3%A7aise-avanc%C3%A9e-d-une-semaine-des-r%C3%A9actions-mitig%C3%A9es",
-"summary": "",
-"source": "France 24",
-"date": "2026-12-24T14:01:43+00:00",
-"added": "2026-12-25T21:45:42+00:00",
-"official": false,
-"also": [],
-"base": [
-"elysee"
-],
-"filtered": true,
-"topics": [
-"elysee",
 "presidentielle"
 ],
 "natures": [],
