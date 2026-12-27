@@ -1,5 +1,49 @@
 [
 {
+"id": "b4b6cd565ce03661",
+"title": "\"Un drone probablement russe a violé l'espace aérien polonais\", annonce sur X le Premier ministre de la Pologne Donald Tusk",
+"link": "https://www.bfmtv.com/international/asie/russie/video-un-drone-probablement-russe-a-viole-l-espace-aerien-polonais-annonce-sur-x-le-premier-ministre-de-la-pologne-donald-tusk_VN-202612260259.html",
+"summary": "VIDÉO - Un drone a violé l'espace aérien de la Pologne ce samedi soir, poussant les autorités à déclencher des alertes dans plusieurs localités de l'est du pays.",
+"source": "BFMTV",
+"date": "2026-12-26T22:50:12+00:00",
+"added": "2026-12-27T00:14:57+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"gouvernement"
+],
+"natures": [
+"Citation",
+"Annonce"
+],
+"speaker": ""
+},
+{
+"id": "709f07aee862d837",
+"title": "Raphaël Stainville : «Marine Le Pen résiste à tout, que ce soient les polémiques ou les condamnations»",
+"link": "https://www.cnews.fr/videos/france/2026-12-26/raphael-stainville-marine-le-pen-resiste-tout-que-ce-soient-les-polemiques",
+"summary": "D'après Raphaël Stainville, il faut tirer des enseignements du classement des personnalités préférées des Français, notamment en tenant compte de la forte présence de personnalités de droite, comme Marine Le Pen, cinquième, ou Jordan Bardella, dixième.",
+"source": "CNews",
+"date": "2026-12-26T20:55:29+00:00",
+"added": "2026-12-27T00:14:57+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Raphaël Stainville"
+},
+{
 "id": "09d9933cabdb0f39",
 "title": "Campagne présidentielle: Teddy Riner est arrivé en Guadeloupe, où il doit tenir son premier meeting",
 "link": "https://www.bfmtv.com/politique/elections/presidentielle/video-campagne-presidentielle-teddy-riner-est-arrive-en-guadeloupe-ou-il-doit-tenir-son-premier-meeting_VN-202612260222.html",
@@ -1227,6 +1271,29 @@
 "speaker": ""
 },
 {
+"id": "f8866c3e5ca6c55b",
+"title": "Affrontements au Bangladesh avant le retour annoncé de l'ex-Première ministre Hasina",
+"link": "https://www.france24.com/fr/vid%C3%A9o/20261225-affrontements-au-bangladesh-avant-le-retour-annonc%C3%A9-de-l-ex-premi%C3%A8re-ministre-hasina",
+"summary": "",
+"source": "France 24",
+"date": "2026-12-25T10:48:44+00:00",
+"added": "2026-12-27T00:14:57+00:00",
+"official": false,
+"also": [
+"RFI"
+],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"gouvernement"
+],
+"natures": [
+"Annonce"
+],
+"speaker": ""
+},
+{
 "id": "ea3e7c5d5fa2c8fe",
 "title": "«Je n’ai pas à vous obéir comme ça» : à Saint-Denis, de vifs échanges entre Bally Bagayoko et des élues lors d’un conseil municipal",
 "link": "https://www.liberation.fr/politique/je-nai-pas-a-vous-obeir-comme-ca-a-saint-denis-de-vifs-echanges-entre-bally-bagayoko-et-des-elues-lors-dun-conseil-municipal-20261225_IQLIEIOEYNGFNMKESXN4LEH47A/",
@@ -1253,7 +1320,9 @@
 "date": "2026-12-25T10:19:53+00:00",
 "added": "2026-12-26T20:34:37+00:00",
 "official": false,
-"also": [],
+"also": [
+"Le Parisien"
+],
 "base": [
 "partis"
 ],
@@ -1320,7 +1389,8 @@
 "20 Minutes",
 "Le Figaro",
 "TF1 Info",
-"Midi Libre"
+"Midi Libre",
+"Le Nouvel Obs"
 ],
 "base": [],
 "filtered": true,
@@ -3851,93 +3921,5 @@
 ],
 "natures": [],
 "speaker": ""
-},
-{
-"id": "445715ad3d05353f",
-"title": "\"Les Français ont de la mémoire\": Gaëtan Dussausaye, député RN des Vosges et porte-parole de campagne de Marine Le Pen, répond aux critiques formulées par Édouard Philippe et Gabriel Attal à l’égard d’Emmanuel Macron",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-les-francais-ont-de-la-memoire-gaetan-dussausaye-depute-rn-des-vosges-et-porte-parole-de-campagne-de-marine-le-pen-repond-aux-critiques-formulees-par-edouard-philippe-et-gabriel-attal-a-l-egard-d-emmanuel-macron_VN-202612230674.html",
-"summary": "L'Elysée a annoncé mercredi que l'élection présidentielle aura finalement lieu les 11 et 25 avril prochains, une semaine avant les dates initialement prévues, pour éviter un second tour au lendemain des défilés très politiques du 1er-Mai.",
-"source": "BFMTV",
-"date": "2026-12-23T22:55:52+00:00",
-"added": "2026-12-24T12:47:57+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"parlement",
-"partis",
-"presidentielle"
-],
-"natures": [
-"Citation",
-"Réaction"
-],
-"speaker": "Gaëtan Dussausaye"
-},
-{
-"id": "89def9556d19060c",
-"title": "Présidentielle avancée aux 11 et 25 avril: \"Ce qui est inquiétant dans une grande démocratie comme la France, c'est qu'on se pose la question le 23 décembre de changer les dates\", lance Guillaume Lacroix, président du Parti radical de gauche",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-avancee-aux-11-et-25-avril-ce-qui-est-inquietant-dans-une-grande-democratie-comme-la-france-c-est-qu-on-se-pose-la-question-le-23-decembre-de-changer-les-dates-lance-guillaume-lacroix-president-du-parti-radical-de-gauche_VN-202612230669.html",
-"summary": "L'Elysée a annoncé mercredi que l'élection présidentielle aura finalement lieu les 11 et 25 avril prochains, une semaine avant les dates initialement prévues, pour éviter un second tour au lendemain des défilés très politiques du 1er-Mai.",
-"source": "BFMTV",
-"date": "2026-12-23T22:47:15+00:00",
-"added": "2026-12-24T12:47:57+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Guillaume Lacroix"
-},
-{
-"id": "3f3ce9896cbb107b",
-"title": "Présidentielle avancée aux 11 et 25 avril: \"Je pense que c'est une bonne décision\", déclare Marc Ferracci, député EPR",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-avancee-aux-11-et-25-avril-je-pense-que-c-est-une-bonne-decision-declare-marc-ferracci-depute-epr_VN-202612230664.html",
-"summary": "L'Elysée a annoncé mercredi que l'élection présidentielle aura finalement lieu les 11 et 25 avril prochains, une semaine avant les dates initialement prévues, pour éviter un second tour au lendemain des défilés très politiques du 1er-Mai.",
-"source": "BFMTV",
-"date": "2026-12-23T22:40:12+00:00",
-"added": "2026-12-24T12:47:57+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"parlement",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Marc Ferracci"
-},
-{
-"id": "fc2ca6286c8a6da6",
-"title": "Mort de Clint Eastwood : Emmanuel Macron salue \"un cinéaste de légende\" à l'esprit \"farouchement libre\"",
-"link": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/direct-mort-de-clint-eastwood-l-homme-a-l-ecran-est-devenu-mon-ami-mon-professeur-reagit-arnold-schwarzenegger_8340941.html#xtor=RSS-3-%5Bpolitique%5D",
-"summary": "Pour le président de la République française, l'acteur disparu à l'âge de 96 ans a incarné \"une certaine idée de l'Amérique\".",
-"source": "franceinfo",
-"date": "2026-12-23T21:40:46+00:00",
-"added": "2026-12-23T21:43:12+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee"
-],
-"natures": [
-"Citation",
-"Réaction"
-],
-"speaker": "Emmanuel Macron"
 }
 ]
