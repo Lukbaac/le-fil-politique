@@ -1,5 +1,676 @@
 [
 {
+"id": "0c997f9870373998",
+"title": "Sébastien Lecornu se rendra en Guyane le 31 décembre, auprès des militaires qui luttent contre l’orpaillage illégal",
+"link": "https://www.lemonde.fr/politique/article/2026/12/27/sebastien-lecornu-se-rendra-en-guyane-le-31-decembre-aupres-des-militaires-qui-luttent-contre-l-orpaillage-illegal_6825875_823448.html",
+"summary": "Le cabinet du premier ministre a précisé les différentes rencontres prévues avec des régiments mobilisés dans le cadre de l’opération « Harpie », ainsi qu’un déplacement à Cayenne auprès des pompiers et soignants le soir du réveillon.",
+"source": "Le Monde",
+"date": "2026-12-27T12:04:40+00:00",
+"added": "2026-12-27T12:06:21+00:00",
+"official": false,
+"also": [
+"20 Minutes",
+"Ouest-France"
+],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"gouvernement"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "2a14223881660e69",
+"title": "En Italie, le rapprochement entre Giorgia Meloni et Marine Le Pen divise l’extrême droite au pouvoir",
+"link": "https://www.liberation.fr/international/europe/en-italie-le-rapprochement-entre-giorgia-meloni-et-marine-le-pen-divise-lextreme-droite-au-pouvoir-20261227_B3EP6BDHMVHLVD5FFSROUCOGJM/",
+"summary": "",
+"source": "Libération",
+"date": "2026-12-27T12:01:00+00:00",
+"added": "2026-12-27T12:06:21+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "c011007aa94cc8c1",
+"title": "Présidentielle 2027 : un petit-neveu de De Gaulle, un médaillé olympique, un historien… 120 personnalités appellent à voter Dominique de Villepin",
+"link": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-un-petit-neveu-de-de-gaulle-un-medaille-olympique-un-historien-120-personnalites-appellent-a-voter-dominique-de-villepin-27-12-2026-HBPHHWJ3IJET7BR6YGBZDG5X3Y.php",
+"summary": "",
+"source": "Le Parisien",
+"date": "2026-12-27T11:50:00+00:00",
+"added": "2026-12-27T12:06:21+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "a3f88e7fc72906e0",
+"title": "Jean-Jacques Goldman toujours numéro 1, Marine Le Pen en tête des politiques : qui sont les personnalités préférées des Français en 2026 ?",
+"link": "https://www.laprovence.com/article/societe/1063784005751315/personnalites-preferees-des-francais-en-2026-jean-jacques-goldman-indetronable-marine-le-pen-en-tete-des-politiques",
+"summary": "Le sondage, révélé par le JDD, a été réalisé par l'institut CSA du 10 au 15 décembre 2026 auprès de 1 016 Français âgés de 15 ans et plus.",
+"source": "La Provence",
+"date": "2026-12-27T11:26:41+00:00",
+"added": "2026-12-27T12:06:21+00:00",
+"official": false,
+"also": [
+"CNews"
+],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "59611a5326b372ac",
+"title": "Hamza la Douane à l'Élysée : «Il ne méritait pas de stage et ne l'a pas eu», tempère Éléonore Caroit",
+"link": "https://www.europe1.fr/societe/hamza-la-douane-a-lelysee-il-ne-meritait-pas-de-stage-et-ne-la-pas-eu-tempere-eleonore-caroit-1264231",
+"summary": "Invitée du Grand Rendez-vous Europe 1-CNews-Les Échos, Éléonore Caroit relativise la polémique autour de la réception à l'Élysée d'Hamza la Douane.",
+"source": "Europe 1",
+"date": "2026-12-27T10:59:47+00:00",
+"added": "2026-12-27T12:06:21+00:00",
+"official": false,
+"also": [],
+"base": [
+"elysee"
+],
+"filtered": true,
+"topics": [
+"elysee"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "caeaabef3f2b9645",
+"title": "Réseaux sociaux, Constitution, Europe : les derniers chantiers d’Emmanuel Macron",
+"link": "https://www.lanouvellerepublique.fr/a-la-une/reseaux-sociaux-constitution-europe-les-derniers-chantiers-d-emmanuel-macron-1798368601",
+"summary": "Le président de la République a plusieurs chantiers sur le feu avant la fin de son décennat. © (Photo AFP)\nL’action « jusqu’à la dernière seconde » : Emmanuel Macron a promis une fin de mandat sans trêve.",
+"source": "La Nouvelle République",
+"date": "2026-12-27T10:49:50+00:00",
+"added": "2026-12-27T12:06:21+00:00",
+"official": false,
+"also": [],
+"base": [
+"elysee"
+],
+"filtered": true,
+"topics": [
+"elysee"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "9dc185d14631e939",
+"title": "Donald Trump s'attaque aux fromages français : «La réponse doit être européenne», déclare la ministre des Affaires Étrangères",
+"link": "https://www.cnews.fr/videos/france/2026-12-27/donald-trump-sattaque-aux-fromages-francais-la-reponse-doit-etre",
+"summary": "Éléonore Caroit, ministre déléguée aux Affaires étrangères, a réagi à la loi \"Farm bill\" promulguée par Donald Trump, qui met en colère la filière laitière en France : «La réponse doit être européenne».",
+"source": "CNews",
+"date": "2026-12-27T10:46:59+00:00",
+"added": "2026-12-27T12:06:21+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"gouvernement"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Donald Trump"
+},
+{
+"id": "3b4c94eb36b7c0ed",
+"title": "Après cet incident en Pologne, Glucksmann veut capitaliser sur la menace russe en Europe",
+"link": "https://www.huffingtonpost.fr/politique/article/raphael-glucksmann-veut-capitaliser-sur-la-menace-russe-en-europe-apres-ce-nouvel-incident-en-pologne_379073.html",
+"summary": "La menace russe peut-elle chambouler la présidentielle ? C’est en tout cas ce que veut croire Raphaël Glucksmann, si on se fie au message qu’il a partagé le samedi 26 décembre sur le réseau social X.",
+"source": "Le HuffPost",
+"date": "2026-12-27T10:41:31+00:00",
+"added": "2026-12-27T12:06:21+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": "Raphaël Glucksmann"
+},
+{
+"id": "a8cbd81839deb46e",
+"title": "Présidentielle 2027 : Teddy Riner en Guadeloupe, son archipel d'origine, pour tenter de relancer sa campagne",
+"link": "https://www.tf1info.fr/politique/elections/presidentielle/election-presidentielle-2027-teddy-riner-en-guadeloupe-son-archipel-d-origine-pour-tenter-de-relancer-sa-campagne-2485023.html",
+"summary": "\"Je veux une France qui n'oublie aucun de ses territoires.\" Accueilli en enfant du pays samedi 26 décembre en Guadeloupe pour son premier meeting, Teddy Riner a répliqué aux critiques sur ses débuts de campagne difficiles, tentant ainsi de redonner un nouveau souffle à sa candidature.",
+"source": "TF1 Info",
+"date": "2026-12-27T10:37:12+00:00",
+"added": "2026-12-27T12:06:21+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "303a5de64f5c92e6",
+"title": "Présidentielle 2027 : «Il manque un certain nombre de compétences à Marine Le Pen», estime Eléonore Caroit",
+"link": "https://www.cnews.fr/france/2026-12-27/presidentielle-2027-il-manque-un-certain-nombre-de-competences-marine-le-pen",
+"summary": "«Il manque un certain nombre de compétences à Marine Le Pen», a estimé la ministre des Affaires Étrangères, Eléonore Caroit, ce dimanche sur CNEWS.",
+"source": "CNews",
+"date": "2026-12-27T10:36:54+00:00",
+"added": "2026-12-27T12:06:21+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"gouvernement",
+"partis",
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Eléonore Caroit"
+},
+{
+"id": "22f5a253a79e023b",
+"title": "Comment La France insoumise a dompté les algorithmes des réseaux sociaux",
+"link": "https://www.lopinion.fr/politique/comment-la-france-insoumise-a-dompte-les-algorithmes-des-reseaux-sociaux",
+"summary": "Un post du compte X d’actualité AlertesInfos résumant le programme de Jean-Luc Mélenchon dépasse les 142 millions de vues sur X, quand d’autres de ses publications multiplient les millions.",
+"source": "L'Opinion",
+"date": "2026-12-27T10:00:00+00:00",
+"added": "2026-12-27T12:06:21+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "4226ab88e2cf4ec3",
+"title": "Présidentielle 2027 : Teddy Riner de retour dans la course depuis sa terre natale en Guadeloupe",
+"link": "https://www.midilibre.fr/2026/12/27/presidentielle-2027-teddy-riner-de-retour-dans-la-course-depuis-sa-terre-natale-en-guadeloupe-13721363.php",
+"summary": "Teddy Riner a défendu sa candidature à la présidentielle samedi, lors de son premier meeting en Guadeloupe. Devant plus de 400 personnes aux Abymes, le champion olympique de judo a répondu aux critiques et promis de ne négliger aucun territoire français.",
+"source": "Midi Libre",
+"date": "2026-12-27T09:40:00+00:00",
+"added": "2026-12-27T12:06:21+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "d8fdf3c5c74c521d",
+"title": "Des milliers de manifestants à Tel-Aviv contre le gouvernement, violents heurts avec la police",
+"link": "https://www.20minutes.fr/monde/israel/4272193-20261227-milliers-manifestants-tel-aviv-contre-gouvernement-violents-heurts-police?at_medium=display&at_campaign=149",
+"summary": "Des milliers de partisans de Benyamin Netanyahou ont à nouveau manifesté contre le gouvernement de Gadi Eisenkot.",
+"source": "20 Minutes",
+"date": "2026-12-27T09:14:04+00:00",
+"added": "2026-12-27T12:06:21+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"gouvernement"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "b5dc0d61f61a17be",
+"title": "\"Le seul à pouvoir incarner une alternative\": 120 personnalités de la politique et de la société civile signent une tribune demandant \"la victoire de Dominique de Villepin\" en 2027",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/le-seul-a-pouvoir-incarner-une-alternative-120-personnalites-de-la-politique-et-de-la-societe-civile-signent-une-tribune-demandant-la-victoire-de-dominique-de-villepin-en-2027_AN-202612270086.html",
+"summary": "Dans les colonnes de La Tribune dimanche ce 27 décembre, 120 personnalités politiques et membres de la société civile ont signé un texte de soutien à Dominique de Villepin pour l'élection présidentielle.",
+"source": "BFMTV",
+"date": "2026-12-27T09:05:31+00:00",
+"added": "2026-12-27T12:06:21+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [
+"Tribune"
+],
+"speaker": ""
+},
+{
+"id": "da6e817b686ac78e",
+"title": "Présidentielle 2027 : « Dois-je m’excuser d’être noir, sportif et d’avoir réussi ? », interroge Riner en Guadeloupe",
+"link": "https://www.20minutes.fr/politique/4272189-20261227-presidentielle-2027-dois-excuser-etre-noir-sportif-avoir-reussi-interroge-riner-guadeloupe?at_medium=display&at_campaign=149",
+"summary": "Accueilli en enfant du pays, Teddy Riner a tenu son premier meeting en Guadeloupe devant plus de 400 personnes.",
+"source": "20 Minutes",
+"date": "2026-12-27T08:48:45+00:00",
+"added": "2026-12-27T12:06:21+00:00",
+"official": false,
+"also": [
+"Le Parisien"
+],
+"base": [],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "0b8f58b0ad143603",
+"title": "L'édito d'Eliot Deval : «Camp du bien s'abstenir, habitués du petit théâtre antifasciste également : Marine Le Pen est la personnalité féminine préférée des Français en 2026»",
+"link": "https://www.cnews.fr/france/2026-12-27/ledito-deliot-deval-camp-du-bien-sabstenir-habitues-du-petit-theatre-antifasciste",
+"summary": "",
+"source": "CNews",
+"date": "2026-12-27T08:25:04+00:00",
+"added": "2026-12-27T12:06:21+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Eliot Deval"
+},
+{
+"id": "7845934bfee3d6ee",
+"title": "Présidentielle 2027. Nouvelle énergie, le mouvement créé par David Lisnard, revendique 1 000 adhérents dans le département de la Sarthe",
+"link": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-nouvelle-energie-le-mouvement-cree-par-david-lisnard-revendique-1-000-adherents-dans-le-departement-de-la-sarthe-1df53f04-010f-11f2-8655-5e6c9321deed",
+"summary": "",
+"source": "Ouest-France",
+"date": "2026-12-27T07:57:02+00:00",
+"added": "2026-12-27T12:06:21+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "aff8b879f6f29470",
+"title": "«Je veux une France qui n’oublie aucun de ses territoires» : en Guadeloupe, Teddy Riner tient son premier meeting",
+"link": "https://www.liberation.fr/politique/je-veux-une-france-qui-noublie-aucun-de-ses-territoires-en-guadeloupe-teddy-riner-tient-son-premier-meeting-20261227_MIC2RZ6V7FCOVPWBE7TW2IQGDY/",
+"summary": "Le champion de judo, à la peine dans les sondages, a cherché à balayer les critiques sur sa candidature depuis son archipel d’origine.",
+"source": "Libération",
+"date": "2026-12-27T07:40:11+00:00",
+"added": "2026-12-27T12:06:21+00:00",
+"official": false,
+"also": [
+"BFMTV"
+],
+"base": [],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [
+"Discours"
+],
+"speaker": ""
+},
+{
+"id": "b900cd9d5eabe9a1",
+"title": "Présidentielle 2027 : Quel candidat pourrait jeter l’éponge en premier ?",
+"link": "https://www.20minutes.fr/politique/4271848-20261227-presidentielle-2027-candidat-pourrait-jeter-eponge-premier?at_medium=display&at_campaign=149",
+"summary": "Après plusieurs semaines intenses, place à la trêve des confiseurs. Les candidats vont délaisser pour quelques jours leur campagne durant les fêtes de fin d’année.",
+"source": "20 Minutes",
+"date": "2026-12-27T07:32:38+00:00",
+"added": "2026-12-27T12:06:21+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "f3661dc84fb5c117",
+"title": "Il n’y a que deux candidats à l’Élysée dans le top 50 des personnalités préférées des Français",
+"link": "https://www.huffingtonpost.fr/divertissement/article/le-classement-des-personnalites-preferees-des-francais-domine-par-goldman-avec-peu-de-candidats-a-l-elysee_379007.html",
+"summary": "Indétrônable. Année après année, Jean-Jacques Goldman continue de figurer tout en haut du palmarès des personnalités préférées des Français.",
+"source": "Le HuffPost",
+"date": "2026-12-27T07:30:26+00:00",
+"added": "2026-12-27T12:06:21+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"elysee",
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "e10170274f8255e0",
+"title": "Présidentielle 2027. Quelles sont les conséquences du changement de dates de l’élection pour les candidats et les électeurs ?",
+"link": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-quelles-sont-les-consequences-du-changement-de-dates-de-lelection-pour-les-candidats-et-les-electeurs-a4975d68-0131-11f2-8655-5e6c9321deed",
+"summary": "",
+"source": "Ouest-France",
+"date": "2026-12-27T07:03:11+00:00",
+"added": "2026-12-27T12:06:21+00:00",
+"official": false,
+"also": [],
+"base": [
+"elysee"
+],
+"filtered": true,
+"topics": [
+"elysee",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "6600640c11685fcb",
+"title": "Présidentielle 2027 : voici le nouveau calendrier du scrutin",
+"link": "https://www.cnews.fr/france/2026-12-27/presidentielle-2027-voici-le-nouveau-calendrier-du-scrutin-1916899",
+"summary": "L’élection présidentielle est encore dans un peu plus de quatre mois mais les formations politiques se mettent en ordre de marche.",
+"source": "CNews",
+"date": "2026-12-27T06:51:24+00:00",
+"added": "2026-12-27T12:06:21+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "52cadf5de7518525",
+"title": "Favorite des sondages, plus expérimentée... Comment Marine Le Pen aborde la seconde partie de la campagne présidentielle ?",
+"link": "https://www.europe1.fr/politique/favorite-des-sondages-plus-experimentee-comment-marine-le-pen-aborde-la-seconde-partie-de-la-campagne-presidentielle-1264129",
+"summary": "Marine Le Pen passe les fêtes avec le statut de favorite de la présidentielle. La candidate du RN est donnée vainqueur au second tour dans quasi toutes les hypothèses, même si l'émergence de David Lisnard bouscule les équilibres.",
+"source": "Europe 1",
+"date": "2026-12-27T06:46:32+00:00",
+"added": "2026-12-27T12:06:21+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "2ba70d56bdf6edb2",
+"title": "Présidentielle 2027 : Jordan Bardella, dans l'ombre de la campagne Le Pen",
+"link": "https://www.lexpress.fr/politique/presidentielle-2027-jordan-bardella-dans-lombre-de-la-campagne-le-pen-Z2UNAARHHFATRGZOUDD7S6S6E4/",
+"summary": "Des néons blancs, un plafond bleu et une flopée de jeunes gens qui prennent la pose autour de lui. Pour la troisième fois en trois ans, Jordan Bardella poursuit sa tournée sur les routes de France pour faire la promotion de son nouveau livre, publié chez Fayard.",
+"source": "L'Express",
+"date": "2026-12-27T06:45:00+00:00",
+"added": "2026-12-27T12:06:21+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "02874a28dad06bdd",
+"title": "Présidentielle 2027: de l'effet de surprise à l'épreuve des 5%, le défi des candidats hors sérail comme Teddy Riner",
+"link": "https://www.bfmtv.com/politique/video-presidentielle-2027-de-l-effet-de-surprise-a-l-epreuve-des-5-le-defi-des-candidats-hors-serail-comme-teddy-riner_VN-202612270041.html",
+"summary": "De 1965 à la course de 2027, l'histoire de la présidentielle montre que les outsiders peuvent bousculer le jeu sans toujours franchir la ligne.",
+"source": "BFMTV",
+"date": "2026-12-27T06:32:22+00:00",
+"added": "2026-12-27T12:06:21+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "564a3390cd841a18",
+"title": "Dans l’œil du dessinateur Frap. Marine Le Pen repart en campagne avec de bien encombrants boulets au pied",
+"link": "https://www.ouest-france.fr/insolite/dans-lil-du-dessinateur-frap-marine-le-pen-repart-en-campagne-avec-de-bien-encombrants-boulets-au-pied-5ee77f6a-0144-11f2-a58a-82dd8596aa49",
+"summary": "",
+"source": "Ouest-France",
+"date": "2026-12-27T06:09:02+00:00",
+"added": "2026-12-27T12:06:21+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "74313b81c1fd5cbc",
+"title": "“Populiste” et “autoritaire” : ce qui se cache derrière le “bon sens”, formule préférée de David Lisnard et Marine Le Pen",
+"link": "https://www.lamontagne.fr/clermont-ferrand-63000/actualites/populiste-et-autoritaire-ce-qui-se-cache-derriere-le-bon-sens-formule-preferee-de-david-lisnard-et-marine-le-pen_15116742/",
+"summary": "",
+"source": "La Montagne",
+"date": "2026-12-27T06:00:00+00:00",
+"added": "2026-12-27T12:06:21+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "d4b95e52ac55ce74",
+"title": "Présidentielle : voici les cinq candidats les plus jeunes sous la Ve République",
+"link": "https://www.cnews.fr/france/2026-12-27/presidentielle-voici-les-cinq-candidats-les-plus-jeunes-sous-la-ve-republique",
+"summary": "Depuis 1965, seuls deux candidats ont brigué l’Élysée avant leur trentième anniversaire. À l’approche de la présidentielle de 2027, voici les cinq candidatures les plus précoces de la Ve République, classées selon l’âge des prétendants au premier tour.",
+"source": "CNews",
+"date": "2026-12-27T05:53:35+00:00",
+"added": "2026-12-27T12:06:21+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"elysee",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "526042772dc726f8",
+"title": "Présidentielle 2027 : qu'est-ce que le «syndrome Juppé», qui a précipité la chute du mentor d'Edouard Philippe ?",
+"link": "https://www.cnews.fr/france/2026-12-27/presidentielle-2027-quest-ce-que-le-syndrome-juppe-qui-precipite-la-chute-du",
+"summary": "A quelques mois de l’élection présidentielle, l’ombre du «syndrome Juppé» plane sur les campagnes de certains candidats.",
+"source": "CNews",
+"date": "2026-12-27T05:09:00+00:00",
+"added": "2026-12-27T12:06:21+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "1c5d07d3676e98c1",
+"title": "Présidentielle 2027 : Dominique de Villepin, un Grand d’Espagne nostalgique et inclassable à l’épreuve des urnes et des plateaux",
+"link": "https://www.letelegramme.fr/france/presidentielle-2027-dominique-de-villepin-un-grand-despagne-nostalgique-et-inclassable-a-lepreuve-des-urnes-et-des-plateaux-7186248.php",
+"summary": "",
+"source": "Le Télégramme",
+"date": "2026-12-27T05:00:02+00:00",
+"added": "2026-12-27T12:06:21+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "6cf3d3ad754848b2",
+"title": "« On ne remplacera jamais les mains d’une sténotypiste » : à l’Assemblée de Corse, la dernière transcriptrice des débats bientôt remplacée par une IA",
+"link": "https://www.lemonde.fr/politique/article/2026/12/27/on-ne-remplacera-jamais-les-mains-d-une-stenotypiste-a-l-assemblee-de-corse-la-derniere-transcriptrice-des-debats-bientot-remplacee-par-une-ia_6825625_823448.html",
+"summary": "Depuis la fin des années 1980, une équipe de sténotypistes prend en note l’intégralité des débats de l’institution installée à Ajaccio.",
+"source": "Le Monde",
+"date": "2026-12-27T04:45:08+00:00",
+"added": "2026-12-27T12:06:21+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"parlement"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "de7ba3d47c5bb7af",
+"title": "Sondage présidentielle 2027 : Marine Le Pen, Jordan Bardella, Jean-Luc Mélenchon… ces politiques parmi les personnalités préférées des Français",
+"link": "https://www.leparisien.fr/elections/presidentielle/sondage-presidentielle-2027-marine-le-pen-jordan-bardella-jean-luc-melenchon-ces-politiques-parmi-les-personnalites-preferees-des-francais-27-12-2026-XXFNJJGEUVCC5JRAFUDOEEOSGQ.php",
+"summary": "",
+"source": "Le Parisien",
+"date": "2026-12-27T04:30:00+00:00",
+"added": "2026-12-27T12:06:21+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "92bb612167697050",
+"title": "Présidentielle 2027 : pourquoi Bruno Retailleau n’a pas rejoint David Lisnard",
+"link": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-pourquoi-bruno-retailleau-na-pas-rejoint-david-lisnard-27-12-2026-PYKEHXFJ65CQNCLOATLSSFDDIY.php",
+"summary": "",
+"source": "Le Parisien",
+"date": "2026-12-27T04:30:00+00:00",
+"added": "2026-12-27T12:06:21+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "b4b6cd565ce03661",
 "title": "\"Un drone probablement russe a violé l'espace aérien polonais\", annonce sur X le Premier ministre de la Pologne Donald Tusk",
 "link": "https://www.bfmtv.com/international/asie/russie/video-un-drone-probablement-russe-a-viole-l-espace-aerien-polonais-annonce-sur-x-le-premier-ministre-de-la-pologne-donald-tusk_VN-202612260259.html",
@@ -52,7 +723,9 @@
 "date": "2026-12-26T19:05:52+00:00",
 "added": "2026-12-26T20:34:37+00:00",
 "official": false,
-"also": [],
+"also": [
+"Le Monde"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -112,7 +785,8 @@
 "official": false,
 "also": [
 "La Provence",
-"Le Parisien"
+"Le Parisien",
+"Sud Ouest"
 ],
 "base": [
 "partis"
@@ -2727,1197 +3401,6 @@
 "filtered": true,
 "topics": [
 "partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "f4e5e902776a1884",
-"title": "Présidentielle 2027 : David Lisnard confirme qu’il veut expulser des HLM les familles de « délinquants »",
-"link": "https://www.20minutes.fr/politique/4271991-20261224-presidentielle-2027-david-lisnard-confirme-veut-expulser-hlm-familles-delinquants?at_medium=display&at_campaign=149",
-"summary": "C’est dans un décor de Noël chaleureux que David Lisnard a annoncé une mesure qui l’est beaucoup moins. Lors d’un live diffusé ce mardi sur sa chaîne Youtube, le maire de Cannes a confirmé qu’il comptait bien supprimer leurs logements sociaux aux familles qui hébergent chez elles un délinquant.",
-"source": "20 Minutes",
-"date": "2026-12-24T12:03:34+00:00",
-"added": "2026-12-24T12:47:57+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "David Lisnard"
-},
-{
-"id": "8a0e5ada6a45acbf",
-"title": "Guerre en Ukraine : Marine Le Pen condamne «avec la plus grande fermeté» la frappe russe contre le siège du CICR",
-"link": "https://www.lefigaro.fr/politique/guerre-en-ukraine-marine-le-pen-condamne-avec-la-plus-grande-fermete-la-frappe-russe-contre-le-siege-du-cicr-20261224",
-"summary": "Pour sauvegarder un article vous devez être connecté, vous pourrez ainsi les consulter sur tous vos appareils.",
-"source": "Le Figaro",
-"date": "2026-12-24T11:38:24+00:00",
-"added": "2026-12-24T12:47:57+00:00",
-"official": false,
-"also": [
-"CNews",
-"Europe 1"
-],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [
-"Citation",
-"Réaction"
-],
-"speaker": "Marine Le Pen"
-},
-{
-"id": "3ce458e8cdcdbe94",
-"title": "ÉDITO. Dates de l'élection présidentielle : Emmanuel Macron avait-il vraiment le choix ?",
-"link": "https://www.franceinfo.fr/elections/edito-dates-de-l-election-presidentielle-emmanuel-macron-avait-il-vraiment-le-choix_8342813.html#xtor=RSS-3-%5Bpolitique%5D",
-"summary": "Devant l'échec d'un consensus des forces politiques, Emmanuel Macron a tranché l'impossible équation du calendrier électoral.",
-"source": "franceinfo",
-"date": "2026-12-24T11:23:29+00:00",
-"added": "2026-12-24T12:47:57+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "c6bee1e1e8ef1d49",
-"title": "\"Je pense que c’est plus sage\" : Jérôme Guedj, soutien de Raphaël Glucksmann, se réjouit sur LCI de la modification des dates de l’élection présidentielle",
-"link": "https://www.tf1info.fr/politique/elections/presidentielle/video-je-pense-que-c-est-plus-sage-jerome-guedj-soutien-de-raphael-glucksmann-se-rejouit-sur-lci-de-la-modification-des-dates-de-l-election-presidentielle-2484564.html",
-"summary": "Une modification du calendrier qui pose question. Les dates de l'élection présidentielle ont finalement été avancées.",
-"source": "TF1 Info",
-"date": "2026-12-24T11:06:33+00:00",
-"added": "2026-12-24T12:47:57+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "837b4cecf411b5a3",
-"title": "Sécurité sociale : « Les grands perdants de la tronçonneuse Lisnard seraient les assurés et les grands gagnants, les compagnies d’assurances »",
-"link": "https://www.lemonde.fr/idees/article/2026/12/24/securite-sociale-les-grands-perdants-de-la-tronconneuse-lisnard-seraient-les-assures-et-les-grands-gagnants-les-compagnies-d-assurances_6825074_3232.html",
-"summary": "Quatre médecins, dont André Grimaldi et Mady Denantes, expliquent, dans une tribune au « Monde », pourquoi la proposition de David Lisnard, candidat (Nouvelle Energie) à la présidentielle, de mettre la « Sécu » en concurrence avec les assurances privées conduirait à la fin de son principe fondateur.",
-"source": "Le Monde",
-"date": "2026-12-24T11:00:10+00:00",
-"added": "2026-12-24T12:47:57+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "9273ea65cecd87d9",
-"title": "Il n'y a plus aucun foyer de grippe aviaire en France, mais le risque reste \"élevé\", selon la ministre de l'Agriculture",
-"link": "https://www.franceinfo.fr/sante/maladie/grippe-aviaire/il-n-y-a-plus-aucun-foyer-de-grippe-aviaire-en-france-mais-le-risque-reste-eleve-selon-la-ministre-de-l-agriculture_8342711.html",
-"summary": "Activez les notifications franceinfo et ne manquez rien de l’actualité\nVous pouvez changer d’avis à tout moment dans les réglages de votre navigateur.",
-"source": "franceinfo",
-"date": "2026-12-24T10:40:49+00:00",
-"added": "2026-12-24T12:47:57+00:00",
-"official": false,
-"also": [],
-"base": [
-"matinales"
-],
-"filtered": true,
-"topics": [
-"matinales",
-"gouvernement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "9acb70282465bec1",
-"title": "– Présidentielle 2027 : Teddy Riner va tenir son premier meeting en Guadeloupe ce week-end",
-"link": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-le-gouvernement-pronostique-un-taux-record-de-participation-malgre-les-vacances-20261224_LMQC5HBRDVCI7JRH5PT7KEATPA/",
-"summary": "Le candidat, à la peine dans les intentions de vote, se rend sur son île natale après plusieurs semaines de campagne marquées par une apparente impréparation.",
-"source": "Libération",
-"date": "2026-12-24T10:40:23+00:00",
-"added": "2026-12-24T12:47:57+00:00",
-"official": false,
-"also": [
-"Nice-Matin",
-"Le Parisien",
-"Le Figaro",
-"Sud Ouest",
-"20 Minutes",
-"La Montagne",
-"BFMTV"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [
-"Discours"
-],
-"speaker": ""
-},
-{
-"id": "dc164acda5cbc67b",
-"title": "Le changement de dates de la présidentielle pourrait remettre en cause la tenue du Paris-Roubaix le 11 avril prochain",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-le-changement-de-dates-de-la-presidentielle-pourrait-remettre-en-cause-la-tenue-du-paris-roubaix-le-11-avril-prochain_VN-202612240279.html",
-"summary": "Alors que le changement de la date du premier tour de l'élection présidentielle 2027 pourrait remettre en cause la tenue du Paris-Roubaix le 11 avril prochain, Tom Dumoulin, directeur de course de l'Amstel Gold Race s'est montré assez réticent au sujet d'un échange entre les deux courses.",
-"source": "BFMTV",
-"date": "2026-12-24T10:39:18+00:00",
-"added": "2026-12-24T12:47:57+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "a0b6fc232f7223ac",
-"title": "«Emmanuel Macron veut rester jusqu'au 13 mai pour avoir ses dix ans pile à l'Élysée», selon Yoann Usaï",
-"link": "https://www.europe1.fr/politique/emmanuel-macron-veut-rester-jusquau-13-mai-pour-avoir-ses-dix-ans-pile-a-lelysee-selon-yoann-usai-1263425",
-"summary": "Après plusieurs jours de réflexions, le palais de l'Élysée a finalement annoncé un changement des dates de l'élection présidentielle de 2027.",
-"source": "Europe 1",
-"date": "2026-12-24T10:35:00+00:00",
-"added": "2026-12-24T12:47:57+00:00",
-"official": false,
-"also": [],
-"base": [
-"elysee"
-],
-"filtered": true,
-"topics": [
-"elysee",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Yoann Usaï"
-},
-{
-"id": "bfa8838901629aaf",
-"title": "\"Les enfants adorent cette chanson !\" : un refrain anti Jordan Bardella diffusé dans la cour de récréation en plein goûter de Noël",
-"link": "https://www.midilibre.fr/2026/12/24/les-enfants-adorent-cette-chanson-un-refrain-anti-jordan-bardella-diffuse-dans-la-cour-de-recreation-en-plein-gouter-de-noel-13718605.php",
-"summary": "Lors d'un goûter de Noël à l'école Charles-Pensée d'Orléans, le 17 décembre, une chanson controversée a été diffusée, provoquant l'indignation des parents et élus.",
-"source": "Midi Libre",
-"date": "2026-12-24T10:30:00+00:00",
-"added": "2026-12-24T12:47:57+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "8871e337c547e170",
-"title": "Présidentielle 2027 : ce que les candidats vont faire pendant la pause des fêtes de fin d’année",
-"link": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ce-que-les-candidats-vont-faire-pendant-la-pause-des-fetes-de-fin-dannee-24-12-2026-LN3B36YGE5HSTGLOZCCQW4GWTQ.php",
-"summary": "",
-"source": "Le Parisien",
-"date": "2026-12-24T10:30:00+00:00",
-"added": "2026-12-24T12:47:57+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "ec7d88a533490e99",
-"title": "Présidentielle 2027: la candidate Génération Écologie Delphine Batho assure que ses parrainages \"avancent pas mal\"",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-la-candidate-generation-ecologie-delphine-batho-assure-que-ses-parrainages-avancent-pas-mal_AD-202612240257.html",
-"summary": "Delphine Batho se considère \"la seule candidate\" écologiste en lice après le ralliement des Écologistes à la candidature de Jean-Luc Mélenchon.",
-"source": "BFMTV",
-"date": "2026-12-24T10:28:14+00:00",
-"added": "2026-12-24T12:47:57+00:00",
-"official": false,
-"also": [
-"Le Figaro",
-"La Nouvelle République"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Génération Écologie Delphine Batho"
-},
-{
-"id": "ee5326a89f233402",
-"title": "Avant la présidentielle 2027, les catholiques s’apprêtent à traverser un Noël tumultueux, entre frictions et désir de communion",
-"link": "https://www.lemonde.fr/societe/article/2026/12/24/avant-la-presidentielle-2027-les-catholiques-s-appretent-a-traverser-un-noel-tumultueux-entre-frictions-et-desir-de-communion_6825067_3224.html",
-"summary": "Le dernier Noël du double quinquennat d’Emmanuel Macron intervient dans un moment politique intense chez les catholiques.",
-"source": "Le Monde",
-"date": "2026-12-24T10:24:59+00:00",
-"added": "2026-12-24T12:47:57+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "916ea326f2fea803",
-"title": "Présidentielle 2027. Après le ralliement de Tondelier à Mélenchon, Delphine Batho veut porter seule l'écologie",
-"link": "https://www.ledauphine.com/elections/2026/12/24/apres-le-ralliement-de-tondelier-a-melenchon-delphine-batho-veut-porter-seule-l-ecologie",
-"summary": "La candidate de Génération Écologie estime que le ralliement de Marine Tondelier à Jean-Luc Mélenchon lui laisse le champ libre pour défendre l'écologie dans la course à l'Élysée.",
-"source": "Le Dauphiné Libéré",
-"date": "2026-12-24T10:01:14+00:00",
-"added": "2026-12-24T12:47:57+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"elysee",
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": "Delphine Batho"
-},
-{
-"id": "a14ca632e8c814ae",
-"title": "Présidentielle 2027 : Les nouvelles dates ont-elles une conséquence sur la décision de justice de Marine Le Pen ?",
-"link": "https://www.20minutes.fr/politique/4271960-20261224-presidentielle-2027-nouvelles-dates-elles-consequence-decision-justice-marine-pen?at_medium=display&at_campaign=149",
-"summary": "Vous devrez peut-être revoir vos plans pour les vacances de printemps : l’élection présidentielle 2027 aura finalement lieu les 11 et 25 avril prochains, une semaine avant les dates initialement prévues.",
-"source": "20 Minutes",
-"date": "2026-12-24T09:54:01+00:00",
-"added": "2026-12-24T12:47:57+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "706361565d1f6947",
-"title": "Quel impact ont les nouvelles dates de la présidentielle pour Le Pen ?",
-"link": "https://www.20minutes.fr/politique/4271960-20261224-presidentielle-2027-nouvelles-dates-elles-consequence-decision-justice-marine-pen",
-"summary": "Vous devrez peut-être revoir vos plans pour les vacances de printemps : l’élection présidentielle 2027 aura finalement lieu les 11 et 25 avril prochains, une semaine avant les dates initialement prévues.",
-"source": "20 Minutes",
-"date": "2026-12-24T09:54:00+00:00",
-"added": "2026-12-24T12:47:57+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "ded0d44d5e5e5fe3",
-"title": "En Suède, des centristes font de la résistance contre la décision de leur parti de collaborer avec l’extrême droite",
-"link": "https://www.lemonde.fr/international/article/2026/12/24/en-suede-des-centristes-font-de-la-resistance-contre-la-decision-de-leur-parti-de-collaborer-avec-l-extreme-droite_6825061_3210.html",
-"summary": "Dix des vingt-cinq députés du Parti du centre, dont l’ancien responsable des questions économique, Martin Adahl, continuent de s’opposer à la participation de leur formation à un gouvernement minoritaire, dépendant des Démocrates de Suède.",
-"source": "Le Monde",
-"date": "2026-12-24T09:30:01+00:00",
-"added": "2026-12-24T12:47:57+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"gouvernement",
-"parlement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "55367d7b8d1baea8",
-"title": "Malgré le changement des dates, l'élection présidentielle va \"pouvoir se dérouler dans de bonnes conditions\", estime le ministre délégué auprès du ministre de l'Intérieur",
-"link": "https://www.franceinfo.fr/elections/malgre-le-changement-des-dates-l-election-presidentielle-va-pouvoir-se-derouler-dans-de-bonnes-conditions-estime-le-ministre-delegue-aupres-du-ministre-de-l-interieur_8342624.html",
-"summary": "Activez les notifications franceinfo et ne manquez rien de l’actualité\nVous pouvez changer d’avis à tout moment dans les réglages de votre navigateur.",
-"source": "franceinfo",
-"date": "2026-12-24T09:23:51+00:00",
-"added": "2026-12-24T12:47:57+00:00",
-"official": false,
-"also": [],
-"base": [
-"matinales"
-],
-"filtered": true,
-"topics": [
-"matinales",
-"gouvernement",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": ""
-},
-{
-"id": "ecdf2dc7cc38ecfc",
-"title": "Le dernier Noël d'Emmanuel Macron au fort de Brégançon",
-"link": "https://www.franceinfo.fr/politique/emmanuel-macron/le-dernier-noel-d-emmanuel-macron-au-fort-de-bregancon_8342606.html#xtor=RSS-3-%5Bpolitique%5D",
-"summary": "Après dix ans à la tête de l'Etat, Emmanuel Macron passe son dernier réveillon dans la résidence des présidents, où il prépare aussi ses vœux.",
-"source": "franceinfo",
-"date": "2026-12-24T09:22:02+00:00",
-"added": "2026-12-24T12:47:57+00:00",
-"official": false,
-"also": [
-"Nice-Matin"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "b8d819be33c38338",
-"title": "« Opération dinde de Noël XXL » : comment les candidats à la présidentielle tentent de s'inviter à table",
-"link": "https://www.lesechos.fr/elections/presidentielle/operation-dinde-de-noel-xxl-comment-les-candidats-a-la-presidentielle-tentent-de-sinviter-a-table-2269401",
-"summary": "",
-"source": "Les Echos",
-"date": "2026-12-24T09:10:10+00:00",
-"added": "2026-12-24T12:47:57+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "5d4f3822cb7b1991",
-"title": "Menace terroriste, cyberattaque... Le \"8h30 franceinfo\" de Jean-Didier Berger",
-"link": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/menace-terroriste-cyberattaque-le-8h30-franceinfo-de-jean-didier-berger_8314632.html",
-"summary": "Activez les notifications franceinfo et ne manquez rien de l’actualité\nVous pouvez changer d’avis à tout moment dans les réglages de votre navigateur.",
-"source": "franceinfo",
-"date": "2026-12-24T08:47:13+00:00",
-"added": "2026-12-24T12:47:57+00:00",
-"official": false,
-"also": [],
-"base": [
-"matinales"
-],
-"filtered": true,
-"topics": [
-"matinales"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Jean-Didier Berger"
-},
-{
-"id": "4643b79d4229f031",
-"title": "\"C'est ridicule\": Guillaume Roubaud-Quashie, porte-parole du Parti communiste Français, réagit à la proposition de Bruno Retailleau d'inscrire dans la Constitution \"nos racines judéo-chrétiennes\"",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-c-est-ridicule-guillaume-roubaud-quashie-porte-parole-du-parti-communiste-francais-reagit-a-la-proposition-de-bruno-retailleau-d-inscrire-dans-la-constitution-nos-racines-judeo-chretiennes_VN-202612240214.html",
-"summary": "Le président des Républicains et candidat à l'élection présidentielle de 2027, Bruno Retailleau, propose d'inscrire dans la Constitution que la France est un pays de tradition judéo-chrétienne",
-"source": "BFMTV",
-"date": "2026-12-24T08:47:10+00:00",
-"added": "2026-12-24T12:47:57+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [
-"Citation",
-"Réaction"
-],
-"speaker": "Guillaume Roubaud-Quashie"
-},
-{
-"id": "b68cfd745a238859",
-"title": "Présidentielle 2027: Jean-Charles Orsucci, porte-parole de Gabriel Attal, espère que \"le changement de date ne provoquera pas un désintérêt\"",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-jean-charles-orsucci-porte-parole-de-gabriel-attal-espere-que-le-changement-de-date-ne-provoquera-pas-un-desinteret_VN-202612240211.html",
-"summary": "L'élection présidentielle 2027 aura finalement lieu les 11 et 25 avril prochains, une semaine avant les dates initialement prévues.",
-"source": "BFMTV",
-"date": "2026-12-24T08:43:44+00:00",
-"added": "2026-12-24T12:47:57+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "46e65dbb676286e9",
-"title": "Présidentielle 2027 : \"On a un dilemme qui est assez grave\", estime Andréa Kotarac, porte-parole de la campagne de Marine Le Pen",
-"link": "https://www.franceinfo.fr/politique/presidentielle-2027-on-a-un-dilemme-qui-est-assez-grave-estime-andrea-kotarac-porte-parole-de-la-campagne-de-marine-le-pen_8342552.html#xtor=RSS-3-%5Bpolitique%5D",
-"summary": "Invité des \"4 Vérités\" jeudi 24 décembre, Andréa Kotarac, porte-parole de la campagne de Marine Le Pen, est revenu sur la possibilité pour la candidate du RN de renoncer à son pourvoi en cassation à l'approche de l'élection présidentielle.",
-"source": "franceinfo",
-"date": "2026-12-24T08:41:40+00:00",
-"added": "2026-12-24T12:47:57+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"matinales",
-"partis",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Andréa Kotarac"
-},
-{
-"id": "cf8294e3967f567f",
-"title": "Sondage présidentielle 2027 : 70 % des Français ont une mauvaise opinion de Jean-Luc Mélenchon, selon cette nouvelle étude",
-"link": "https://www.leparisien.fr/elections/presidentielle/sondage-presidentielle-2027-70-des-francais-ont-une-mauvaise-opinion-de-jean-luc-melenchon-selon-cette-nouvelle-etude-24-12-2026-AUJCZCNL2BF67N7QYV44YJ2LYU.php",
-"summary": "",
-"source": "Le Parisien",
-"date": "2026-12-24T08:39:36+00:00",
-"added": "2026-12-24T12:47:57+00:00",
-"official": false,
-"also": [
-"Valeurs actuelles"
-],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "29e8707d8080aaa0",
-"title": "La protection des édifices religieux et des marchés de Noël \"renforcée\" jusqu'à début janvier, précise le ministre délégué auprès du ministre de l'Intérieur",
-"link": "https://www.franceinfo.fr/decouverte/noel/la-protection-des-edifices-religieux-et-des-marches-de-noel-renforcee-jusqu-a-debut-janvier-precise-le-ministre-delegue-aupres-du-ministre-de-l-interieur_8342558.html",
-"summary": "Activez les notifications franceinfo et ne manquez rien de l’actualité\nVous pouvez changer d’avis à tout moment dans les réglages de votre navigateur.",
-"source": "franceinfo",
-"date": "2026-12-24T08:24:48+00:00",
-"added": "2026-12-24T12:47:57+00:00",
-"official": false,
-"also": [],
-"base": [
-"matinales"
-],
-"filtered": true,
-"topics": [
-"matinales",
-"gouvernement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "b99e7c9e65fd7950",
-"title": "Présidentielle avancée : Mélenchon et ses alliés fulminent, le reste de la classe politique approuve",
-"link": "https://www.lopinion.fr/politique/presidentielle-avancee-melenchon-et-ses-allies-fulminent-le-reste-de-la-classe-politique-approuve",
-"summary": "Une nouvelle qui ne fait pas que des heureux. Alors que l’Élysée a annoncé le 23 décembre que les dates de l’élection présidentielle seraient décalées au 11 et au 25 avril, pour éviter un second tour au lendemain du 1er-Mai, la classe politique a réagi sur les réseaux sociaux.",
-"source": "L'Opinion",
-"date": "2026-12-24T08:24:10+00:00",
-"added": "2026-12-24T12:47:57+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"elysee",
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "01b448ec84e0189b",
-"title": "En liberté : Présidentielle, candidat ou pas candidat ?",
-"link": "https://www.tf1info.fr/politique/videos/video-en-liberte-presidentielle-candidat-ou-pas-candidat-2828-2484541.html",
-"summary": "Les déclarations de candidature se multiplient à l'approche de la présidentielle 2027. Mathilde Guénégan soumet les téléspectateurs à un quiz pour démêler les vrais prétendants des fausses pistes médiatiques.",
-"source": "TF1 Info",
-"date": "2026-12-24T08:10:16+00:00",
-"added": "2026-12-24T12:47:57+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "f5076548109fa407",
-"title": "Déclaration du Président de la République française, du Chancelier fédéral d'Allemagne, de la Présidente du Conseil des ministres de la République italienne, du Premier ministre de Pologne, du Premier ministre du Royaume-Uni, du Président du Conseil européen et de la Présidente de la Commission européenne.",
-"link": "https://www.elysee.fr/emmanuel-macron/2026/12/24/declaration-du-president-de-la-republique-francaise-du-chancelier-federal-dallemagne-de-la-presidente-du-conseil-des-ministres-de-la-republique-italienne-du-premier-ministre-de-pologne-du-premier-ministre-du-royaume-uni-du-president-du-conseil-europeen-et-de-la-presidente-de-la-commission-europeenne",
-"summary": "Nous saluons les cessez-le-feu en Ukraine pour les fêtes, annoncés par le Président Trump du 24 au 26 décembre, du 31 décembre au 2 janvier et du 6 au 8 janvier.",
-"source": "Élysée",
-"date": "2026-12-24T08:00:00+00:00",
-"added": "2026-12-24T16:00:18+00:00",
-"official": true,
-"also": [],
-"base": [
-"elysee"
-],
-"filtered": false,
-"topics": [
-"elysee",
-"gouvernement"
-],
-"natures": [],
-"speaker": "Emmanuel Macron"
-},
-{
-"id": "5c7c589fd49ea67b",
-"title": "Présidentielle 2027. Dates de l'élection avancées : tout ce qui change pour les candidats et les électeurs",
-"link": "https://www.ledauphine.com/elections/2026/12/24/dates-de-l-election-avancees-tout-ce-qui-change-pour-les-candidats-et-les-electeurs",
-"summary": "Les deux tours de l'élection présidentielle auront finalement lieu les 11 et 25 avril prochains. Convocation des électeurs, recueil des parrainages, inscription sur les listes électorales... voici tout ce que cela change pour la campagne électorale.",
-"source": "Le Dauphiné Libéré",
-"date": "2026-12-24T07:45:34+00:00",
-"added": "2026-12-24T12:47:57+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "2bf3e932ddfc8c76",
-"title": "«Ce n'était pas une bonne idée» : Karl Olive salue le changement de dates du scrutin de l'élection présidentielle",
-"link": "https://www.europe1.fr/politique/ce-netait-pas-une-bonne-idee-karl-olive-salue-le-changement-de-dates-du-scrutin-de-lelection-presidentielle-1263401",
-"summary": "Le député Ensemble pour la République des Yvelines Karl Olive était l'invité de «La Grande interview Europe 1-CNews» ce jeudi matin.",
-"source": "Europe 1",
-"date": "2026-12-24T07:45:00+00:00",
-"added": "2026-12-24T12:47:57+00:00",
-"official": false,
-"also": [],
-"base": [
-"matinales"
-],
-"filtered": true,
-"topics": [
-"matinales",
-"parlement",
-"presidentielle"
-],
-"natures": [
-"Citation",
-"Réaction"
-],
-"speaker": "Karl Olive"
-},
-{
-"id": "504e84a658f9955d",
-"title": "Les adhésions à la Ligue des droits de l'homme explosent depuis qu'elle a été critiquée par Marine Le Pen",
-"link": "https://www.franceinfo.fr/politique/marine-le-pen/les-adhesions-a-la-ligue-des-droits-de-l-homme-explosent-depuis-qu-elle-a-ete-critiquee-par-marine-le-pen_8342513.html#xtor=RSS-3-%5Bpolitique%5D",
-"summary": "Depuis l'annonce de Marine Le Pen de vouloir couper les subventions des \"associations politisées\", la Ligue des droits de l'homme a obtenu un peu plus de 1 500 nouvelles adhésions, apprend France Culture jeudi.",
-"source": "franceinfo",
-"date": "2026-12-24T07:31:57+00:00",
-"added": "2026-12-25T21:45:42+00:00",
-"official": false,
-"also": [
-"Le HuffPost",
-"Le Parisien"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "129b0546a35fc4ce",
-"title": "Devoir conjugal, présomption de légitime défense pour les policiers... Huit lois publiées au Journal officiel ce jeudi",
-"link": "https://www.bfmtv.com/politique/elysee/devoir-conjugal-presomption-de-legitime-defense-pour-les-policiers-huit-lois-publiees-au-journal-officiel-ce-jeudi_AN-202612240145.html",
-"summary": "Plusieurs lois importantes ont été promulguées par Emmanuel Macron et publiées au Journal officiel ce jeudi 24 décembre.",
-"source": "BFMTV",
-"date": "2026-12-24T07:31:40+00:00",
-"added": "2026-12-24T12:47:57+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "e1be9a21dc65be8e",
-"title": "Le duel Marine Le Pen - Jean-Luc Mélenchon et la solution David Lisnard : gare au malentendu démocratique",
-"link": "https://www.lexpress.fr/politique/elections/le-duel-marine-le-pen-jean-luc-melenchon-et-la-solution-david-lisnard-gare-au-malentendu-TTPUY5VKMZAZ5MN3UMKYANERVM/",
-"summary": "Personne n’a oublié le raté de 2022 : la campagne présidentielle fut kidnappée par l’invasion de l’Ukraine par la Russie .",
-"source": "L'Express",
-"date": "2026-12-24T07:30:00+00:00",
-"added": "2026-12-24T12:47:57+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "72467b0e7e13a546",
-"title": "Faut-il baisser d’urgence le déficit ? Ce qu'en pensent les candidats à la présidentielle",
-"link": "https://lcp.fr/actualites/faut-il-baisser-d-urgence-le-deficit-ce-qu-en-pensent-les-candidats-a-la-presidentielle",
-"summary": "LES DÉBATS DE FIN D'ANNÉE (5/5). Marine Le Pen promet de ramener le déficit public sous les 3 % dès 2030. Bruno Retailleau et Dominique de Villepin visent 2031.",
-"source": "LCP",
-"date": "2026-12-24T07:20:13+00:00",
-"added": "2026-12-24T12:47:57+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "3a89c45116ead116",
-"title": "Dates de la présidentielle avancées : \"Insupportable\", \"bonne décision\", \"incompétence\"... les réactions",
-"link": "https://www.laprovence.com/article/elections/7888922426687714/dates-de-la-presidentielle-avancees-insupportable-bonne-decision-incompetence-les-reactions",
-"summary": "Exit le second tour le 2 mai : l'élection présidentielle se déroulera les 11 et 25 avril 2027. \"Après nouvelle consultation des forces politiques, la date du dimanche 11 avril 2027 a été retenue pour l'organisation du premier tour de l'élection du président de la République et le 25 avril 2027 pour le second tour\".",
-"source": "La Provence",
-"date": "2026-12-24T07:11:42+00:00",
-"added": "2026-12-24T14:25:16+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "20de6bc31a2ae8d3",
-"title": "Budget 2027 : ce que le RN pourra vraiment défaire en cas d'élection",
-"link": "https://www.lexpress.fr/economie/politique-economique/budget-2027-ce-que-le-rn-pourra-vraiment-defaire-en-cas-delection-LBRPV3NVJBCNZB5NFV7K37UNSQ/",
-"summary": "Le qualificatif a fait une entrée remarquée dans le vocabulaire gouvernemental en septembre dernier. Sébastien Lecornu en a même fait l'un de ses principaux arguments, le répétant à l'envi, tout au long des débats budgétaires : le projet de loi de finances pour 2027 serait \"réversible\".",
-"source": "L'Express",
-"date": "2026-12-24T07:00:00+00:00",
-"added": "2026-12-24T12:47:57+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"gouvernement",
-"parlement",
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "0fea93de2e304f44",
-"title": "Marine Le Pen face à un choix cornélien : que changent les nouvelles dates de la présidentielle 2027 pour sa situation judiciaire ?",
-"link": "https://www.rtl.fr/actu/politique/marine-le-pen-face-a-un-choix-cornelien-que-changent-les-nouvelles-dates-de-la-presidentielle-2027-pour-sa-situation-judiciaire-7900710465",
-"summary": "La présidente du groupe parlementaire Rassemblement National, Marine Le Pen, à Nice le 14 juillet 2026.",
-"source": "RTL",
-"date": "2026-12-24T07:00:00+00:00",
-"added": "2026-12-24T12:47:57+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"parlement",
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "54b106aad834226c",
-"title": "\"Des gens qui pensaient pouvoir voter ne voteront pas\", déplore le député LFI Hadrien Clouet après le changement des dates de l'élection présidentielle",
-"link": "https://www.franceinfo.fr/elections/des-gens-qui-pensaient-pouvoir-voter-ne-voteront-pas-deplore-le-depute-lfi-hadrien-clouet-apres-le-changement-des-dates-de-l-election-presidentielle_8342489.html",
-"summary": "Activez les notifications franceinfo et ne manquez rien de l’actualité\nVous pouvez changer d’avis à tout moment dans les réglages de votre navigateur.",
-"source": "franceinfo",
-"date": "2026-12-24T06:56:50+00:00",
-"added": "2026-12-24T12:47:57+00:00",
-"official": false,
-"also": [],
-"base": [
-"matinales"
-],
-"filtered": true,
-"topics": [
-"matinales",
-"parlement",
-"partis",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Hadrien Clouet"
-},
-{
-"id": "0f21900cf1a98ba5",
-"title": "Présidentielle: Bruno Retailleau va-t-il se rallier à David Lisnard dès le début de l'année 2027?",
-"link": "https://rmc.bfmtv.com/actualites/politique/presidentielle-bruno-retailleau-va-t-il-se-rallier-a-david-lisnard-des-le-debut-de-l-annee-2027_AV-202612240102.html",
-"summary": "L'élection présidentielle est avancée d'une semaine, le 11 et 25 avril, mais avec quels candidats sur la ligne de départ au premier tour?",
-"source": "RMC",
-"date": "2026-12-24T06:45:55+00:00",
-"added": "2026-12-24T12:47:57+00:00",
-"official": false,
-"also": [
-"BFMTV"
-],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "14e61aa5153f762c",
-"title": "Un rapprochement Retailleau-Lisnard ?",
-"link": "https://rmc.bfmtv.com/actualites/societe/video-un-rapprochement-retailleau-lisnard_VN-202612240100.html",
-"summary": "VIDÉO - Un rapprochement Retailleau-Lisnard ? Dans une interview au Figaro hier, Bruno Retailleau affirme que ce début d'année 2027 va \"ouvrir une nouvelle séquence\", et qu'il veut faire \"son possible pour que le pire ne se produise pas : un second tour RN-LFI\"",
-"source": "RMC",
-"date": "2026-12-24T06:41:14+00:00",
-"added": "2026-12-24T12:47:57+00:00",
-"official": false,
-"also": [
-"BFMTV"
-],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "5fa9464d7f04b1fc",
-"title": "Modification des dates de l’élection présidentielle 2027 : procurations, parrainages, listes électorales… tous les changements qui en découlent",
-"link": "https://www.midilibre.fr/2026/12/24/presidentielle-2027-les-nouvelles-dates-de-lelection-changent-plusieurs-choses-pour-les-candidats-voici-lesquelles-13717982.php",
-"summary": "Les dates de l’élection présidentielle ont été modifiées et auront lieu les dimanches 11 et 25 avril, a annoncé l’Élysée ce mercredi 23 décembre.",
-"source": "Midi Libre",
-"date": "2026-12-24T06:31:00+00:00",
-"added": "2026-12-24T12:47:57+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"elysee",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "d693684222f2f8b4",
-"title": "Présidentielle 2027 : \"Sauf Mélenchon, tous les candidats ont intérêt à ce que la campagne soit courte\", pour ce politiste",
-"link": "https://www.laprovence.com/article/societe/7415176735920614/presidentielle-2027-sauf-melenchon-tous-les-candidats-ont-interet-a-ce-que-la-campagne-soit-courte-pour-ce-politiste",
-"summary": "Remi Lefebvre, politiste : \"Plus la campagne est longue, plus cela permet de mobiliser les abstentionnistes\"\nPlus c’est long, plus c’est bon ?",
-"source": "La Provence",
-"date": "2026-12-24T06:08:07+00:00",
-"added": "2026-12-24T12:47:57+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "8b5c98495a31fe26",
-"title": "Présidentielle 2017 : 10 candidats atypiques, du \"Christ cosmique\" à \"Super châtaigne\" en passant par Hugues Aufray",
-"link": "https://www.tf1info.fr/politique/elections/presidentielle/video-presidentielle-2017-10-candidats-atypiques-du-christ-cosmique-a-super-chataigne-en-passant-par-hugues-aufray-2024669.html",
-"summary": "Fin décembre, la rumeur enflait : l'interprète de \"Santiano\", candidat à la présidentielle ? Des militants avaient commencé à démarcher des élus locaux pour recueillir les parrainages nécessaires à sa candidature.",
-"source": "TF1 Info",
-"date": "2026-12-24T06:06:46+00:00",
-"added": "2026-12-25T14:19:36+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "a5fb00a1f08adccd",
-"title": "Pour passer à la VIᵉ République, Jean-Luc Mélenchon assume le recours contesté à l’article 11 de la Constitution",
-"link": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/24/pour-passer-a-la-vi-republique-jean-luc-melenchon-assume-de-passer-outre-l-avis-du-conseil-constitutionnel_6825048_6205049.html",
-"summary": "S’il est élu président, le candidat insoumis envisage de convoquer un référendum via cet article du texte fondamental.",
-"source": "Le Monde",
-"date": "2026-12-24T05:30:08+00:00",
-"added": "2026-12-24T12:47:57+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": "Jean-Luc Mélenchon"
-},
-{
-"id": "6b2ba89177dc6b89",
-"title": "SONDAGE EXCLUSIF - La chute de Philippe, la « remontada » Mélenchon, Le Pen insubmersible, la surprise Lisnard… une année de popularité des candidats passée au crible",
-"link": "https://www.lesechos.fr/elections/sondages/sondage-exclusif-la-chute-de-philippe-la-remontada-melenchon-le-pen-insubmersible-la-surprise-lisnard-une-annee-de-popularite-des-candidats-passee-au-crible-2269365",
-"summary": "",
-"source": "Les Echos",
-"date": "2026-12-24T05:30:08+00:00",
-"added": "2026-12-24T12:47:57+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "1d3990abe7b46352",
-"title": "Avant de quitter Matignon, Sébastien Lecornu espère faire adopter un maximum de textes",
-"link": "https://www.europe1.fr/politique/avant-de-quitter-matignon-sebastien-lecornu-espere-faire-adopter-un-maximum-de-textes-1263233",
-"summary": "À l'approche de la présidentielle, et avant la suspension des travaux parlementaires fin février, Sébastien Lecornu entend libérer les ministres tentés par une campagne aux côtés d'Édouard Philippe, tout en bouclant ses derniers dossiers.",
-"source": "Europe 1",
-"date": "2026-12-24T05:18:00+00:00",
-"added": "2026-12-24T12:47:57+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"gouvernement",
-"parlement",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "043b9a4f99f6cb33",
-"title": "40 adhérents du Parti communiste ardéchois sortent du bois pour soutenir publiquement Jean-Luc Mélenchon",
-"link": "https://www.ledauphine.com/elections/2026/12/24/40-adherents-du-parti-communiste-ardechois-sortent-du-bois-pour-soutenir-publiquement-jean-luc-melenchon",
-"summary": "Les communistes ardéchois se rallient au candidat de La France Insoumise (LFI) et demandent à celui du PCF, Fabien Roussel, de se retirer.",
-"source": "Le Dauphiné Libéré",
-"date": "2026-12-24T05:05:34+00:00",
-"added": "2026-12-24T12:47:57+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "91089ac23ebd7f0b",
-"title": "Présidentielle 2027 : quelles sont les 5 principales différences entre Edouard Philippe et Gabriel Attal ?",
-"link": "https://www.cnews.fr/france/2026-12-24/presidentielle-2027-quelles-sont-les-5-principales-differences-entre-edouard",
-"summary": "A moins de quatre mois du premier tour de l'élection présidentielle, le bloc central accuse le coup dans les sondages.",
-"source": "CNews",
-"date": "2026-12-24T05:03:00+00:00",
-"added": "2026-12-24T12:47:57+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "fd3a43ba5ea7a975",
-"title": "C’est quoi la « théorie de la dinde » sur le vote pour la présidentielle ?",
-"link": "https://www.20minutes.fr/politique/4271496-20261224-presidentielle-2027-quoi-theorie-dinde-annonce-periode-noel-comme-decisive-vote",
-"summary": "Les fêtes vont-elles bousculer la présidentielle ? À l’approche du réveillon, les candidats redoublent d’inventivité pour faire campagne au pied du sapin.",
-"source": "20 Minutes",
-"date": "2026-12-24T05:02:00+00:00",
-"added": "2026-12-24T14:25:16+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "64945a50406a7bb7",
-"title": "Pourquoi David Lisnard est déjà rattrapé par ses soutiens gênants",
-"link": "https://www.huffingtonpost.fr/politique/article/elections-presidentielles-david-lisnard-deja-rattrape-par-ses-soutiens-genants_377498.html",
-"summary": "La rançon de la gloire, premier (s) épisode (s). Alors qu’il est devenu l’homme fort des sondages au fil de l’automne, dépassant largement son principal concurrent Edouard Philippe dans la course aux intentions de vote, David Lisnard ne cesse d’engranger des soutiens politiques.",
-"source": "Le HuffPost",
-"date": "2026-12-24T05:01:05+00:00",
-"added": "2026-12-26T13:45:41+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "0f46d490c57837d6",
-"title": "Bulle, sondages, toboggan, projet… Les théorèmes de la présidentielle ont-ils un fond de vérité ?",
-"link": "https://www.liberation.fr/politique/elections/bulle-sondages-toboggan-projet-les-theoremes-de-la-presidentielle-ont-ils-un-fond-de-verite-20261224_IJODQZGFEJAWXLYG45OMMN7S6M/",
-"summary": "Chaque campagne foisonne de préceptes pour justifier les splendeurs et misères des candidats. Axiomes ou illusions ?",
-"source": "Libération",
-"date": "2026-12-24T05:00:00+00:00",
-"added": "2026-12-24T12:47:57+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "a891e4b4a53b4d18",
-"title": "Présidentielle 2027 : à quatre mois de l’élection, les « modérés » cherchent toujours leur candidat",
-"link": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/24/presidentielle-2027-a-quatre-mois-de-l-election-les-moderes-cherchent-toujours-leur-candidat_6825038_6205049.html",
-"summary": "Alors qu’Edouard Philippe et Gabriel Attal ont, jusqu’à présent, mené campagne à droite, le MoDem et de nombreux macronistes sont persuadés que la clé de l’élection à venir se trouve auprès des électeurs de droite et de gauche captés par Emmanuel Macron en 2017 et 2022.",
-"source": "Le Monde",
-"date": "2026-12-24T04:30:17+00:00",
-"added": "2026-12-24T12:47:57+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "e322a9977eaf9166",
-"title": "Jean-Luc Mélenchon est-il plus radical qu’auparavant ?",
-"link": "https://www.courrierinternational.com/article/vu-de-belgique-jean-luc-melenchon-est-il-plus-radical-qu-auparavant_295766",
-"summary": "",
-"source": "Courrier international",
-"date": "2026-12-24T04:27:14+00:00",
-"added": "2026-12-24T12:47:57+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "70e32db65c6d038a",
-"title": "« Je ne veux pas provoquer, mais parler concrètement de politique » : ce Breton va offrir dix livres du programme de la France Insoumise à sa famille pour Noël ﻿",
-"link": "https://www.letelegramme.fr/bretagne/toutes-les-infos/ce-breton-va-offrir-dix-livres-de-melenchon-a-sa-famille-pour-noel-il-ny-a-pas-de-provocation-de-ma-part-7185432.php",
-"summary": "",
-"source": "Le Télégramme",
-"date": "2026-12-24T04:00:02+00:00",
-"added": "2026-12-24T12:47:57+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "06b060b61a938e03",
-"title": "En images : Que proposent les candidats à l’élection présidentielle pour les Outre-mer ?",
-"link": "https://www.20minutes.fr/diaporama/diaporama-4271364-images-proposent-candidats-election-presidentielle-outre-mer",
-"summary": "Plusieurs candidats à la présidentielle 2027 ont dévoilé tout ou partie de leur programme pour les Outre-mer. Leurs propositions en images dans notre diaporama.",
-"source": "20 Minutes",
-"date": "2026-12-24T03:57:36+00:00",
-"added": "2026-12-24T12:47:57+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "fec98e30ae4ecec9",
-"title": "Le PS encaisse son pire score de l'histoire de la Ve République",
-"link": "https://www.tf1info.fr/politique/elections/legislatives/resultats-legislatives-2017-1er-tour-le-parti-socialiste-ps-n-echappe-pas-a-la-deroute-2055085.html",
-"summary": "La catastrophe était attendue, aucun miracle ne s'est produit. Au soir du premier tour des élections législatives, le Parti socialiste, qui avait obtenu la majorité absolue en 2012, enregistre son pire score sous la Ve République, avec 9,51% des voix, effaçant le souvenir déjà mauvais des élections de 1993.",
-"source": "TF1 Info",
-"date": "2026-12-24T03:25:17+00:00",
-"added": "2026-12-25T12:37:44+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
 ],
 "natures": [],
 "speaker": ""
