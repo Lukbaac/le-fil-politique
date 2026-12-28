@@ -1,5 +1,145 @@
 [
 {
+"id": "0d90af8836027191",
+"title": "« Je ne suis pas d’accord pour qualifier Cuba de dictature » : pourquoi Jean-Luc Mélenchon reste fidèle au régime castriste",
+"link": "https://www.lepoint.fr/politique/je-ne-suis-pas-daccord-pour-qualifier-cuba-de-dictature-pourquoi-jean-luc-melenchon-reste-fidele-au-Q533GZUFENBPPH4RLKOF6THMRU/",
+"summary": "",
+"source": "Le Point",
+"date": "2026-12-28T17:02:48+00:00",
+"added": "2026-12-28T17:17:21+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "4809aee77cedc200",
+"title": "Le comité de campagne du candidat à la présidentielle Raphaël Glucksmann lancé à l’échelle de la 5e circonscription du Finistère",
+"link": "https://www.ouest-france.fr/politique/raphael-glucksmann/le-comite-de-campagne-du-candidat-a-la-presidentielle-raphael-glucksmann-lance-a-lechelle-de-la-5e-circonscription-du-finistere-bea0228a-fd2b-11f1-ac39-07ca3283b1bc",
+"summary": "",
+"source": "Ouest-France",
+"date": "2026-12-28T17:02:03+00:00",
+"added": "2026-12-28T17:17:21+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "c376721d5d375068",
+"title": "Noël 2026 : Mélenchon au pied du sapin pour convertir les grands-parents à LFI",
+"link": "https://www.valeursactuelles.com/societe/noel-2026-melenchon-au-pied-du-sapin-pour-convertir-les-grands-parents-a-lfi",
+"summary": "La forme ne trompe pas, c’est un livre. Papi déballe son cadeau, sourire aux lèvres. Il déchire un coin du papier, puis un autre.",
+"source": "Valeurs actuelles",
+"date": "2026-12-28T16:59:00+00:00",
+"added": "2026-12-28T17:17:21+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "f0cfdff79fabb69d",
+"title": "Le groupe interparlementaire d'amitié France-Caraïbes du Sénat condamne sans réserve l'intervention militaire américaine à Cuba",
+"link": "https://www.senat.fr//salle-de-presse/communiques-de-presse/presse/28-12-2026/le-gia-france-caraibes-condamne-sans-reserve-lintervention-militaire-americaine-a-cuba.html",
+"summary": "À la suite de l’offensive militaire américaine lancée contre Cuba le 28 décembre 2026, Hélène Conway-Mouret (Socialiste, Écologiste et Républicain), présidente du groupe interparlementaire d’amitié France-Caraïbes condamne \"cette action unilatérale qui constitue une nouvelle violation du droit international par les…",
+"source": "Sénat – Communiqués",
+"date": "2026-12-28T16:51:04+00:00",
+"added": "2026-12-28T17:17:21+00:00",
+"official": true,
+"also": [],
+"base": [
+"parlement"
+],
+"filtered": false,
+"topics": [
+"parlement",
+"partis"
+],
+"natures": [
+"Réaction"
+],
+"speaker": "France-Caraïbes du Sénat"
+},
+{
+"id": "6bb3832b33fd7a14",
+"title": "La course à la présidentielle des petits candidats",
+"link": "https://www.franceinfo.fr/elections/la-course-a-la-presidentielle-des-petits-candidats_8347433.html#xtor=RSS-3-%5Bpolitique%5D",
+"summary": "L’élection présidentielle approche à grands pas, et avec elle la course aux parrainages des petits candidats. Teddy Riner, Bruno Retailleau, Natacha Polony…",
+"source": "franceinfo",
+"date": "2026-12-28T16:41:51+00:00",
+"added": "2026-12-28T17:17:21+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "7fead35a041ca94e",
+"title": "\"Moins de lois\", recours \"large\" aux ordonnances: David Lisnard précise sa vision de l'exercice du pouvoir",
+"link": "https://lcp.fr/actualites/moins-de-lois-recours-large-aux-ordonnances-david-lisnard-precise-sa-vision-de-l",
+"summary": "David Lisnard a présenté, dans un entretien publié ce lundi par le média Grand continent, la façon dont il entendait diriger la France s'il est élu président de la République en 2027.",
+"source": "LCP",
+"date": "2026-12-28T16:01:15+00:00",
+"added": "2026-12-28T17:17:21+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "beac86aa93bcbb72",
+"title": "«Je ne peux pas rester spectateur» : François Hollande entretient le suspense autour d’une possible candidature",
+"link": "https://www.liberation.fr/politique/je-ne-peux-pas-rester-spectateur-francois-hollande-entretient-le-suspense-autour-dune-possible-candidature-20261228_6EAHWKEVCRCORIB4BMXKEXKR5E/",
+"summary": "Dans une interview à «Paris Match», dimanche 27 décembre, l’ancien chef de l’Etat, qui tente d’occuper le terrain pendant les fêtes, assure qu’il entrera de plain-pied dans la campagne présidentielle en 2027.",
+"source": "Libération",
+"date": "2026-12-28T16:00:39+00:00",
+"added": "2026-12-28T17:17:21+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "e70cae6a2b3c4db6",
 "title": "Élection présidentielle 2027 : quel est le mode de scrutin en France ?",
 "link": "https://www.ouest-france.fr/elections/presidentielle/election-presidentielle-2027-quel-est-le-mode-de-scrutin-en-france-b1fd6fa0-ee3b-11f1-abac-4b71c6510ef6",
@@ -438,7 +578,8 @@
 "added": "2026-12-28T15:15:24+00:00",
 "official": false,
 "also": [
-"Europe 1"
+"Europe 1",
+"Le Figaro"
 ],
 "base": [],
 "filtered": true,
@@ -578,6 +719,25 @@
 "speaker": ""
 },
 {
+"id": "739750071e8d3ad7",
+"title": "Marine Le Pen",
+"link": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"summary": "Marine le Pen est la candidate du Rassemblement national pour l'élection présidentielle de 2027. Il s'agit de sa quatrième tentative depuis 2012, après avoir accédé par deux fois au second tour en 2017 et 2022.",
+"source": "BFMTV",
+"date": "2026-12-28T10:31:59+00:00",
+"added": "2026-12-28T17:17:21+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "9f93538e4936c341",
 "title": "Frappe \"unilatérale\", \"folie meurtrière\", \"crime\": la classe politique française condamne l'attaque américaine contre Cuba",
 "link": "https://lcp.fr/actualites/frappe-unilaterale-folie-meurtriere-crime-la-classe-politique-francaise-condamne-l",
@@ -665,6 +825,25 @@
 "speaker": "Richard Ramos"
 },
 {
+"id": "756bbc8d3358d77c",
+"title": "Edouard Philippe",
+"link": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
+"summary": "Édouard Philippe est le candidat d'Horizons pour la présidentielle de 2027. Plus d'une décennie plus tôt, il avait soutenu Alain Juppé pour la primaire chez Les Républicains en 2016.",
+"source": "BFMTV",
+"date": "2026-12-28T09:34:46+00:00",
+"added": "2026-12-28T17:17:21+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "573b0823d9a61684",
 "title": "Dire que \"la France pourrait continuer à maintenir ses aides financières à destination de l'Ukraine, c'est tout simplement mentir\" affirme Gaëtan Dussausaye, porte-parole de la campagne du RN",
 "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/dire-que-la-france-pourrait-continuer-a-maintenir-ses-aides-financieres-a-destination-de-l-ukraine-c-est-tout-simplement-mentir-affirme-gaetan-dussausaye-porte-parole-de-la-campagne-du-rn_8346875.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -745,6 +924,28 @@
 "speaker": ""
 },
 {
+"id": "74532fcb7a94ee46",
+"title": "Vœux d’Emmanuel Macron : les sujets que le Président devrait aborder lors de ses ultimes vœux à la Nation, ce 31 décembre",
+"link": "https://www.midilibre.fr/2026/12/28/voeux-demmanuel-macron-les-sujets-que-le-president-devrait-aborder-lors-de-ses-ultimes-voeux-a-la-nation-ce-31-decembre-13722375.php",
+"summary": "Emmanuel Macron adressera jeudi 31 décembre à 20 h ses derniers vœux aux Français, à moins de cinq mois de son départ de l’Elysée.",
+"source": "Midi Libre",
+"date": "2026-12-28T09:02:00+00:00",
+"added": "2026-12-28T17:17:21+00:00",
+"official": false,
+"also": [],
+"base": [
+"elysee"
+],
+"filtered": true,
+"topics": [
+"elysee"
+],
+"natures": [
+"Discours"
+],
+"speaker": ""
+},
+{
 "id": "a209d38d5b256a7b",
 "title": "Matthias Brunn, psychiatre : « Il faudrait pouvoir mesurer les effets d’une politique du logement sur la santé mentale »",
 "link": "https://www.lemonde.fr/idees/article/2026/12/28/matthias-brunn-psychiatre-il-faudrait-pouvoir-mesurer-les-effets-d-une-politique-du-logement-sur-la-sante-mentale_6826042_3232.html",
@@ -796,7 +997,8 @@
 "also": [
 "BFMTV",
 "Le Figaro",
-"Ouest-France"
+"Ouest-France",
+"Sud Ouest"
 ],
 "base": [],
 "filtered": true,
@@ -971,6 +1173,137 @@
 "filtered": true,
 "topics": [
 "presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "55d62f9e30dfd0a9",
+"title": "Le Grand Jury — Le grand jury RTL – Public Sénat",
+"link": "https://www.publicsenat.fr/emission/le-grand-jury-rtl-public-senat-ouest-france-m6/le-grand-jury-rtl-public-senat-e20",
+"summary": "\"Le Grand jury RTL - Public Sénat\" est une émission politique majeure proposée en direct sur Public Sénat, et en simultané sur RTL.",
+"source": "Public Sénat",
+"date": "2026-12-28T06:45:02+00:00",
+"added": "2026-12-28T17:17:21+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"matinales",
+"parlement"
+],
+"natures": [
+"Interview"
+],
+"speaker": ""
+},
+{
+"id": "506fde92774299a3",
+"title": "Questions au Gouvernement — Questions au Gouvernement",
+"link": "https://www.publicsenat.fr/emission/questions-au-gouvernement/questions-au-gouvernement-e12-1",
+"summary": "Tous les mercredis à 15 h, les sénateurs reçoivent dans l'Hémicycle les membres du gouvernement pour la séance des questions d'actualité, un moment important de la vie démocratique française.",
+"source": "Public Sénat",
+"date": "2026-12-28T06:42:29+00:00",
+"added": "2026-12-28T17:17:21+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"gouvernement",
+"parlement"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "db23111f8140a6f7",
+"title": "Parlement hebdo — Parlement hebdo",
+"link": "https://www.publicsenat.fr/emission/parlement-hebdo/parlement-hebdo-e15",
+"summary": "Discussions en commissions, examen en séance plénière, bataille autour des amendements, votes...",
+"source": "Public Sénat",
+"date": "2026-12-28T06:41:56+00:00",
+"added": "2026-12-28T17:17:21+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"parlement"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "fe8ca3657e188c83",
+"title": "Ici l'Europe — Ici l’Europe",
+"link": "https://www.publicsenat.fr/emission/ici-leurope/ici-leurope-e20",
+"summary": "Chaque semaine, Public Sénat, LCP-Assemblée nationale et France 24 vous plongent au coeur des questions qui secouent l'Europe : guerre en Ukraine, pacte migratoire, Green deal, ou encore souveraineté digitale.",
+"source": "Public Sénat",
+"date": "2026-12-28T06:41:51+00:00",
+"added": "2026-12-28T17:17:21+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"parlement"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "5981c28e5d513a50",
+"title": "En direct du Sénat — En direct du Sénat",
+"link": "https://www.publicsenat.fr/emission/en-direct-du-senat/en-direct-du-senat-e15-1",
+"summary": "L'émission qui donne les clés pour comprendre l'actualité du Sénat. Séances publiques, commissions d'enquête, auditions, rapports parlementaires...",
+"source": "Public Sénat",
+"date": "2026-12-28T06:41:28+00:00",
+"added": "2026-12-28T17:17:21+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"parlement"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "a5e9ff9f95459982",
+"title": "Bonjour chez vous ! — Bonjour chez vous !",
+"link": "https://www.publicsenat.fr/emission/bonjour-chez-vous/bonjour-chez-vous-e71",
+"summary": "Bonjour chez vous !, c'est votre rendez-vous quotidien avec l'actualité qui vous concerne. Des débats, des reportages en régions et bien sûr toute l'actualité politique et parlementaire.Nous serons au plus près de vous, avec nos partenaires de la presse quotidienne régionale, des télévisions locales et des Indés…",
+"source": "Public Sénat",
+"date": "2026-12-28T06:41:23+00:00",
+"added": "2026-12-28T17:17:21+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"matinales",
+"parlement"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "a61ffeb99088e172",
+"title": "100% Sénat — 100% Sénat",
+"link": "https://www.publicsenat.fr/emission/100-senat/100-senat-e105",
+"summary": "100% Sénat diffuse et décrypte les moments forts de l'examen des textes dans l'Hémicycle, ainsi que des auditions d'experts et de personnalités politiques entendues par les commissions du Sénat.",
+"source": "Public Sénat",
+"date": "2026-12-28T06:40:16+00:00",
+"added": "2026-12-28T17:17:21+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"parlement"
 ],
 "natures": [],
 "speaker": ""
@@ -1645,7 +1978,8 @@
 "BFMTV",
 "Le Figaro",
 "La Nouvelle République",
-"La Provence"
+"La Provence",
+"Midi Libre"
 ],
 "base": [
 "partis"
@@ -1789,7 +2123,10 @@
 "date": "2026-12-27T15:07:55+00:00",
 "added": "2026-12-28T15:15:24+00:00",
 "official": false,
-"also": [],
+"also": [
+"BFMTV",
+"RFI"
+],
 "base": [
 "presidentielle"
 ],
@@ -1989,6 +2326,25 @@
 "filtered": true,
 "topics": [
 "partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "1f714c02247be563",
+"title": "Sheikh Hasina, ex-Première ministre du Bangladesh, menacée d'arrestation à son retour",
+"link": "https://www.france24.com/fr/asie-pacifique/20261227-sheikh-hasina-ex-premi%C3%A8re-ministre-du-bangladesh-menac%C3%A9e-d-arrestation-%C3%A0-son-retour",
+"summary": "",
+"source": "France 24",
+"date": "2026-12-27T11:53:53+00:00",
+"added": "2026-12-28T17:17:21+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"gouvernement"
 ],
 "natures": [],
 "speaker": ""
@@ -2194,7 +2550,9 @@
 "date": "2026-12-27T09:40:00+00:00",
 "added": "2026-12-28T15:15:24+00:00",
 "official": false,
-"also": [],
+"also": [
+"BFMTV"
+],
 "base": [
 "presidentielle"
 ],
@@ -2252,7 +2610,9 @@
 "date": "2026-12-27T08:48:45+00:00",
 "added": "2026-12-28T15:15:24+00:00",
 "official": false,
-"also": [],
+"also": [
+"Le Parisien"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -2939,64 +3299,6 @@
 "filtered": true,
 "topics": [
 "elysee",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "3c574bc012b2de9d",
-"title": "Présidentielle 2027 : Teddy Riner est filmé en train de s’interposer dans une bagarre à Saint-Ouen et dément toute mise en scène",
-"link": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-teddy-riner-est-filme-en-train-de-sinterposer-dans-une-bagarre-a-saint-ouen-et-dement-toute-mise-en-scene-25-12-2026-FFWOLPFKEBHLDMFCQSPW2KJ5BI.php",
-"summary": "",
-"source": "Le Parisien",
-"date": "2026-12-25T16:25:56+00:00",
-"added": "2026-12-28T15:15:24+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "5ab579bffa7550e8",
-"title": "Un Français sur cinq est-il mal ou non inscrit sur les listes électorales, comme l'affirme la députée LFI Aurélie Trouvé ?",
-"link": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/un-francais-sur-cinq-est-il-mal-ou-non-inscrit-sur-les-listes-electorales-comme-l-affirme-la-deputee-lfi-aurelie-trouve_8314464.html#xtor=RSS-3-%5Bpolitique%5D",
-"summary": "Activez les notifications franceinfo et ne manquez rien de l’actualité\nVous pouvez changer d’avis à tout moment dans les réglages de votre navigateur.",
-"source": "franceinfo",
-"date": "2026-12-25T16:20:14+00:00",
-"added": "2026-12-28T15:15:24+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"parlement",
-"partis"
-],
-"natures": [],
-"speaker": "Aurélie Trouvé"
-},
-{
-"id": "ec595f538001cbb1",
-"title": "Présidentielle 2027 : ce que disaient les sondages à Noël il y a cinq ans",
-"link": "https://www.lexpress.fr/politique/presidentielle-2027-ce-que-disaient-les-sondages-a-noel-il-y-a-cinq-ans-6QEHILG5BZAX5NQFHPZN33K5KU/",
-"summary": "La vérité d'un jour n'est pas toujours celle du lendemain, et cet adage s'applique aussi aux sondages. Selon le dernier baromètre Toluna-Harris Interactive-RTL-L'Express , Marine Le Pen (RN) est donnée à 30 % d'intentions de vote au premier tour de la présidentielle 2027 dans toutes les configurations testées.",
-"source": "L'Express",
-"date": "2026-12-25T16:18:49+00:00",
-"added": "2026-12-28T15:15:24+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"partis",
 "presidentielle"
 ],
 "natures": [],
