@@ -18,12 +18,12 @@ PARIS = ZoneInfo("Europe/Paris")
 
 
 def send_time(now, last):
-    """Renvoie l'heure d'envoi, ou None s'il ne faut rien envoyer. Le workflow démarre vers 7 h 45 pour absorber les retards de GitHub."""
+    """Renvoie l'heure d'envoi, ou None s'il ne faut rien envoyer. Le workflow démarre la nuit et attend 7 h 45, pour absorber les retards de GitHub."""
     if last and last.date() == now.date():
         return None  # déjà envoyée aujourd'hui
     target = now.replace(hour=8, minute=0, second=0, microsecond=0)
     if now < target - dt.timedelta(minutes=30) or now.hour >= 13:
-        return None  # heure d'hiver ou d'été : l'autre exécution enverra la notification
+        return None  # trop tôt, ou trop tard pour une notification du matin
     return target
 
 
@@ -56,6 +56,7 @@ def main():
                 vapid_private_key=key,
                 vapid_claims={"sub": f"https://{owner.lower()}.github.io"},
                 ttl=6 * 3600,
+                headers={"Urgency": "high"},  # remise immédiate, même si l'iPhone est en veille
             )
             sent += 1
         except (WebPushException, ValueError) as exc:
