@@ -1,5 +1,70 @@
 [
 {
+"id": "045a01fe006cbd72",
+"title": "Frappes américaines à Cuba: \"Il faut refonder le système international\", estimé Olivier Becht, député apparenté \"Renaissance\" et candidat à l'élection présidentielle",
+"link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQZjNnUTUxSEZObHpiYmpFc0JUMllNeG5iVUQ0Uk1JSm1RRS1sZkpkY0JNYzFic3B6V1BTX1loNGQtSl80NUZaa0J2U3p2YUZRV09xcTIzZkkyazJzV1QzZENLXzF5UVN0SHF6U0VqZVdQU0NHQURXTV9rclBGbncycTVPTFd5LXRsMm9IZ1huWGt1bnhlM2JhcVpmR3JqODJxSTlSYW1lY21NV0o2VTk2MVZQSDdZcWRZQzZVVkZ1bjB5Sl9GMmxaaUNmUU5sZmFqOVl4b1BGRk1PVVBSb0ZxelktT05XM0hTTTNNcEFuZUc0cnNEblZyeVhVMG5PektfZmJpZEluRFNLYUpVbEQ1UXgyRV9YMVZJczRWM2ZobWdtN0RmMC1aTkM1ZVBLY1Y2WXNjWXJGNF9mOWNRVlNhd0VLSQ?oc=5",
+"summary": "",
+"source": "BFMTV",
+"date": "2026-12-28T22:41:55+00:00",
+"added": "2026-12-29T03:19:40+00:00",
+"official": false,
+"also": [],
+"base": [
+"matinales"
+],
+"filtered": true,
+"topics": [
+"matinales",
+"parlement",
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "5fd2c70451bbf360",
+"title": "Emmanuel Macron",
+"link": "https://www.bfmtv.com/politique/emmanuel-macron_DN-201609010121.html",
+"summary": "Emmanuel Macron a été élu président de la République en 2017 et 2022 après avoir participé au gouvernement sous François Hollande en tant que ministre de l'Économie.",
+"source": "BFMTV",
+"date": "2026-12-28T19:54:30+00:00",
+"added": "2026-12-29T03:19:40+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"gouvernement",
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "51c90b88d8cf3805",
+"title": "Violences sexistes et sexuelles : « On a su travailler ensemble » : le député de Loire-Atlantique raconte les coulisses d’un vote historique",
+"link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxOTEdLQXVCYUVUcHVOcFBrZDg2TUplU1g2V3R2TmFCQmxRTjA3RThxb1JQcGptbnZWbXJKSmZyNVROYWM4MWVuUzhDd1Nrb2Z5dlJvRUlxSzFSeXdoalNsZjQ2QjltU3ZOOVJuaGdqeHZpLWVCcGl3eEJiWjhoQzVUNVlsMGk3UEszMFFDUG9XR2hqSWxSVjlVSE5ncWtTU0l0QlRjbnEtSDJ6dGhkM3RBQU80aUNOZmc4LURmZHV5aXEzX21ONGRGSDNNakVwMFg3czJOZWxCUS1aVVZFWTNRdnkxR3dmVkV1RE9wNWFhTUhBb0FkcTV4X09wZVRlQnpvQUVYR3kxMkttb05hQnBWWDJkaXI5N0ZQUlBHRjhVazEyei1VQjJPNjlPaXh6aS1WVklxNXRsenptSl9uVjVWeHdiZnc0clozOGMzZ2FfTV9kT1ZzM202Vk1Ybw?oc=5",
+"summary": "",
+"source": "Ouest-France",
+"date": "2026-12-28T19:38:27+00:00",
+"added": "2026-12-29T03:19:40+00:00",
+"official": false,
+"also": [],
+"base": [
+"parlement"
+],
+"filtered": true,
+"topics": [
+"parlement"
+],
+"natures": [
+"Citation"
+],
+"speaker": ""
+},
+{
 "id": "eeb60e9d857f62af",
 "title": "Cuba, Finlande, Liban... Les Écologistes demande à Emmanuel Macron une \"réunion d'urgence de l’ensemble des forces politiques\"",
 "link": "https://www.bfmtv.com/politique/europe-ecologie-les-verts/cuba-finlande-liban-les-ecologistes-demande-a-emmanuel-macron-une-reunion-d-urgence-de-l-ensemble-des-forces-politiques_AN-202612280462.html",
@@ -52,7 +117,9 @@
 "date": "2026-12-28T18:35:54+00:00",
 "added": "2026-12-28T19:37:23+00:00",
 "official": false,
-"also": [],
+"also": [
+"TF1 Info"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -138,6 +205,27 @@
 ],
 "filtered": true,
 "topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "1b9cdce020e9588c",
+"title": "Pas de majorité, pas de président ! David Lisnard prêt à démissionner s’il perd les législatives",
+"link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQMm0zeUlwVEpBMlE1aVU5VHdLeEZnV2JOTHdSVWFnbTJqc2RvUGFWRDlDb1A3Ukdza2pnek9tTHZ5T1c3VkdveFYybmIzWjRwaXpZVzRpTnZDLS1DbDZkZGFsTUxlbU1pZ1VHcXNkVXlJVUh2cUE2SGp1WlJLUk1yRU41REJyRGFsTXJKUktMdnlBamR3TkJ3dW4wTGpmbnJtZk1ldkVoS0d2WlM2ay05RmRtMjRhUWJHMG1vZ1J2QlFncGJ2VjNEVlFmQVVSWE1Gd2pQMzhweXY4WGQ3b3RYVlNpSzBqdlA5?oc=5",
+"summary": "",
+"source": "Le Point",
+"date": "2026-12-28T17:50:58+00:00",
+"added": "2026-12-29T03:19:40+00:00",
+"official": false,
+"also": [],
+"base": [
+"elysee"
+],
+"filtered": true,
+"topics": [
+"elysee",
 "partis"
 ],
 "natures": [],
@@ -306,6 +394,28 @@
 "Réaction"
 ],
 "speaker": "France-Caraïbes du Sénat"
+},
+{
+"id": "05c4a5dc5760a8a8",
+"title": "Après l’attaque sur Cuba, les candidats à la présidentielle s’insurgent, y compris contre Macron",
+"link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNMkwtNHRyVW5rTnJPWnRUN0FJY3ZpaFNaZ0k1Z0x6djVNTVdVNGRDVUtnckVia09WWkQwYW0zbTlJajB1eVlOZzg1LS1kVkxhMVFZQ3VhUnlTcVRQZG9QYUxET1pORE1QckRTNk1XM0toQW9rWEQyYXMzRUZkcmFVZDhaRVlOMUYxSjl3WWRTYzNEcDNRcG1jWnpET3cyRVppWjNSZkwzVmpGcFFVWGNwWXNaWGRPd0g3OERvNy1iU1FkdzVOd0V2MVNGREpUeUtnNFJLQlNMYWVWWk9HSmJlbHdCLWVCR0xaVUE?oc=5",
+"summary": "",
+"source": "Le Nouvel Obs",
+"date": "2026-12-28T16:44:02+00:00",
+"added": "2026-12-29T03:19:40+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"elysee",
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
 },
 {
 "id": "6bb3832b33fd7a14",
@@ -839,6 +949,24 @@
 "speaker": ""
 },
 {
+"id": "a63d455608422e84",
+"title": "Budget 2027 : le projet de loi de finances et ses mesures",
+"link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5LdlE4Mkl0eUxzNHhsMkY4NlB6Y2lieVp3ZWNtcGVIRmdJNzhTUTJ1amRwYldDUVVBLUd5dXp4LXpabHZfNk13TWxsaFJNNEZIc1Nj?oc=5",
+"summary": "",
+"source": "L'Opinion",
+"date": "2026-12-28T11:51:49+00:00",
+"added": "2026-12-29T03:19:40+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"parlement"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "0ee2a726ee4188c7",
 "title": "Présidentielle 2027 : qui est Rodolphe Hirsch, ce prof de 48 ans qui booste la cote de David Lisnard avec ses vidéos IA",
 "link": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-qui-est-rodolphe-hirsch-lisnardmaniaque-et-autodidacte-de-lintelligence-artificielle-28-12-2026-RPFCN56ZCRFLDCY5MYYYPUKR3Y.php",
@@ -959,6 +1087,28 @@
 "presidentielle"
 ],
 "natures": [],
+"speaker": ""
+},
+{
+"id": "a60cda33b17cf1cc",
+"title": "Présidentielle 2027 : recours aux ordonnances, interdiction du voile, retour du septennat… David Lisnard dévoile son programme",
+"link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPUGgyUFEwcVVsekdRb0xnWkx5azJtUW9sQXNjUW1xb0NLY0hySy1pRGJCa1Y2anpkMkJZdmlSSWt6S1IxX3dPV0ttZHQ3OXNqdlJWNkdLZ1NnMjlGakhSWEJIaFdfcm1aay1sODZXZDJaRDlFRWI3Yk9td1E5bkRjNWtVOTk1WEdpSVk1N0ZrQWJVVkI5bUJjU1VwMzBkd1pIVjM3X1FuZEF2dGZaVTZpcjExNEVjWHpPa1VZU2RIX2l6dF9aRmEyTkwzNWZKTjNpUFYyRURkUW9iRndoWUZqTURfUHFNVFNwRU5ycWNDM1dvV05CNVpudU5RQjN4QUk?oc=5",
+"summary": "",
+"source": "Midi Libre",
+"date": "2026-12-28T10:19:00+00:00",
+"added": "2026-12-29T03:19:40+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [
+"Annonce"
+],
 "speaker": ""
 },
 {
@@ -1835,6 +1985,48 @@
 "speaker": ""
 },
 {
+"id": "a981a9771185918c",
+"title": "Budget 2027 : les textes définitivement adoptés, pari gagné pour Sébastien Lecornu",
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdXRhQTlkTHlDa3JLWXBBeEMxLTRpOU1rZV9ycUhfeEpfRWgtNHFIZ01DVU5FQl9DVzVtdVdTTnZfQ1hqSEVlekhleENKS0VCa2pscWxSbzBBOGptTExGREJqZWZCZ3NyYjR3NXRpN01PUGdieUdLUmk3Q0VqUFFBUENGU3AwdFhrSml6bEZOdm1DQ2R4ZjlrdTJRRUEzRGlqQk9YWHFEaw?oc=5",
+"summary": "",
+"source": "TF1 Info",
+"date": "2026-12-28T03:14:08+00:00",
+"added": "2026-12-29T03:19:40+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"elysee",
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "95ebb7a1b54417f3",
+"title": "Procès du RN : Marine Le Pen fixée juste avant la présidentielle",
+"link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMWY1ajRKTmFZV0p1OU9nWFJ2bUpQNGdmeGFzSTNVckw5UjdFanI3SXA2d3ZxR3pEb0NwRzVkcnJRQ28ya2VqNkVQQUZyR2o5ZFhqV25tSl9lN1dUaGh3ZHNhdDlOeG9VclZIOTdhUk1MMVFoeXg3aEhVRk51QzhSUDl0YWN4cW11eDlaZ0ZLcWpNX2x0WVQ1MjhUckZrUGlQcWVkZ29kVVJfcG12YU5IMGlxdTRPMXhRZEpTeGR6VU1WQS1BTURsaEhJTzJHUQ?oc=5",
+"summary": "",
+"source": "TF1 Info",
+"date": "2026-12-28T01:49:42+00:00",
+"added": "2026-12-29T03:19:40+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "01c48045d44c006c",
 "title": "« Devoir moral » pour Milei, « invasion violente et destructive » pour Mélenchon… La possible intervention américaine à Cuba fait réagir",
 "link": "https://www.ouest-france.fr/monde/cuba/devoir-moral-pour-milei-invasion-violente-et-destructive-pour-melenchon-la-possible-intervention-americaine-a-cuba-fait-reagir-55475f6e-0254-11f2-a58a-82dd8596aa49",
@@ -1853,6 +2045,51 @@
 ],
 "natures": [
 "Citation"
+],
+"speaker": ""
+},
+{
+"id": "b3f8d91bdd2cdc65",
+"title": "Plan A, plan B : que propose Jean-Luc Mélenchon pour l'Europe ?",
+"link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNUkpDMjlBQlIyVG43aktQcHRfcWhQOGRuQnRMbHhZVTVWWHlrQkJsM0w3VzFERXVkQTA3MHZfVlYxbkZHRnBOTDBDSHY1Z29LQl8xMUxCeEw3VUtENG9zWkg1ckFUdDdyNmd6NkhrSkVGMkdJSUxmWkk3RGRQcGlmaTItZXBuWTZ0Y0VkOFpWOHRlREJJR0RZQmVzY0diR3B5eTJhMnU5djNuWVA1cEtQVlVWQ0d0UWhQSTluTTdidHFCdW5LQ0JKNHpkSkUyTHR0WHZzalhkV2FvcHhWSnl1c1dqaE5Zakx6b2ZSWl9MekVTb3NsWGNHWQ?oc=5",
+"summary": "",
+"source": "TF1 Info",
+"date": "2026-12-28T00:56:21+00:00",
+"added": "2026-12-29T03:19:40+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [
+"Annonce"
+],
+"speaker": "Jean-Luc Mélenchon"
+},
+{
+"id": "2420e06363603d1a",
+"title": "Le Grand Entretien (LCI) : replays, extraits et vidéos",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5YdG14RjZ5VElTcWN2Mll4QlNSNEx2OEx2RDZVV1lhcmNnM1B0QmI4MmN2SmlDMlBaMFNOdjMwY0hvTmY0alV3LTQ1Rzhfa0lOQWstNGhtMjk3VjV5X3VWbFQ1ajFJTHVhaFJlQ1Jvaw?oc=5",
+"summary": "",
+"source": "TF1 Info",
+"date": "2026-12-28T00:19:17+00:00",
+"added": "2026-12-29T03:19:40+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"matinales",
+"partis"
+],
+"natures": [
+"Interview"
 ],
 "speaker": ""
 },
