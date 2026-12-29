@@ -1,5 +1,150 @@
 [
 {
+"id": "1fe5bdb7a8d486b2",
+"title": "Frappes à Cuba : des trotskistes à LFI, ces partis français qui ménagent le régime castriste",
+"link": "https://www.la-croix.com/politique/frappes-a-cuba-des-trotskistes-a-lfi-ces-partis-francais-qui-menagent-le-regime-castriste-20261229",
+"summary": "Les frappes américaines sur Cuba, lundi 28 décembre, ont été unanimement condamnées par les candidats à la présidentielle.",
+"source": "La Croix",
+"date": "2026-12-29T16:48:24+00:00",
+"added": "2026-12-29T16:53:21+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "529af8c90093ebb6",
+"title": "« Devine qui vient dîner » : depuis son repas avec Bruno Retailleau, une mère de famille musulmane vit un cauchemar",
+"link": "https://www.lavoixdunord.fr/1767561/article/2026-12-29/devine-qui-vient-diner-depuis-son-repas-avec-bruno-retailleau-une-mere-de",
+"summary": "",
+"source": "La Voix du Nord",
+"date": "2026-12-29T16:20:22+00:00",
+"added": "2026-12-29T16:53:21+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "6bc799e19fe481d4",
+"title": "SONDAGE Après une année 2026 jugée \"mauvaise\", l’an prochain abordé avec \"pessimisme\" : voici à quoi s’attendent les Français pour 2027",
+"link": "https://www.midilibre.fr/2026/12/29/sondage-apres-une-annee-2026-jugee-mauvaise-lan-prochain-aborde-avec-pessimisme-voici-a-quoi-sattendent-les-francais-pour-2027-13724024.php",
+"summary": "Les Français sont 95 % à juger 2026 mauvaise pour la France, le plus haut niveau des 30 pays interrogés, révèle une étude Ipsos bva – CESI École d’ingénieurs publié ce mardi 29 décembre.",
+"source": "Midi Libre",
+"date": "2026-12-29T16:01:00+00:00",
+"added": "2026-12-29T16:53:21+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "59bf963ffa755abc",
+"title": "En Israël, Benyamin Nétanyahou refuse de quitter la résidence officielle du Premier ministre, invoquant des travaux de sécurisation de sa maison privée",
+"link": "https://www.franceinfo.fr/monde/israel/en-israel-benyamin-netanyahou-refuse-de-quitter-la-residence-officielle-du-premier-ministre-invoquant-des-travaux-de-securisation-de-sa-maison-privee_8348333.html",
+"summary": "Activez les notifications franceinfo et ne manquez rien de l’actualité\nVous pouvez changer d’avis à tout moment dans les réglages de votre navigateur.",
+"source": "franceinfo",
+"date": "2026-12-29T15:55:18+00:00",
+"added": "2026-12-29T16:53:21+00:00",
+"official": false,
+"also": [],
+"base": [
+"matinales"
+],
+"filtered": true,
+"topics": [
+"matinales",
+"elysee",
+"gouvernement"
+],
+"natures": [],
+"speaker": "Benyamin Nétanyahou"
+},
+{
+"id": "d6f0e5463323310e",
+"title": "« Deux poids deux mesures » : les propos de Jean-Luc Mélenchon sur Cuba indignent à droite et au centre",
+"link": "https://www.lopinion.fr/politique/deux-poids-deux-mesures-les-propos-de-jean-luc-melenchon-sur-cuba-indignent-a-droite-et-au-centre",
+"summary": "Jean-Luc Mélenchon sort le grand jeu. Interview en espagnol, drapeaux de Cuba, députés massés en arrière-plan…",
+"source": "L'Opinion",
+"date": "2026-12-29T15:43:02+00:00",
+"added": "2026-12-29T16:53:21+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"parlement",
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "753ec5480dc14fea",
+"title": "Présidentielle 2027 : Dominique de Villepin accuse Washington de « déstabiliser l’ordre mondial » après les frappes à Cuba",
+"link": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-dominique-de-villepin-accuse-washington-de-destabiliser-lordre-mondial-apres-les-frappes-a-cuba-29-12-2026-UVXARBZBOJDXRDTQKS2R76WMLU.php",
+"summary": "",
+"source": "Le Parisien",
+"date": "2026-12-29T15:41:54+00:00",
+"added": "2026-12-29T16:53:21+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [
+"Citation",
+"Réaction"
+],
+"speaker": "Dominique de Villepin"
+},
+{
+"id": "fab40a8d9b209a9a",
+"title": "Présidentielle 2027 : un Nîmois imagine un test pour savoir de quel candidat vous êtes vraiment le plus proche",
+"link": "https://www.midilibre.fr/2026/12/29/presidentielle-2027-un-nimois-imagine-un-test-pour-savoir-de-quel-candidat-vous-etes-vraiment-le-plus-proche-13722911.php",
+"summary": "Et si vos convictions politiques ne correspondaient pas tout à fait au candidat pour lequel vous pensez voter ?",
+"source": "Midi Libre",
+"date": "2026-12-29T15:41:00+00:00",
+"added": "2026-12-29T16:53:21+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "5b00a62a1a094075",
 "title": "Vladimir Poutine et «le général Hiver», par Serge July",
 "link": "https://www.liberation.fr/idees-et-debats/opinions/vladimir-poutine-et-le-general-hiver-par-serge-july-20261229_4MQCGZWLRJCY3H3W7TQMJHGXN4/",
@@ -1468,7 +1613,9 @@
 "date": "2026-12-28T17:56:10+00:00",
 "added": "2026-12-28T19:37:23+00:00",
 "official": false,
-"also": [],
+"also": [
+"RFI"
+],
 "base": [
 "partis"
 ],
@@ -5075,27 +5222,6 @@
 "filtered": true,
 "topics": [
 "partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "e3fd0d3f8c232c6a",
-"title": "Elle appelle à voter LFI en recevant son prix littéraire : le maire de Pessac retire le soutien de la ville au concours",
-"link": "https://www.midilibre.fr/2026/12/26/elle-appelle-a-voter-lfi-en-recevant-son-prix-litteraire-le-maire-retire-le-soutien-de-la-ville-au-concours-13720741.php",
-"summary": "À Pessac, en Gironde, le maire Franck Raynal retire le soutien municipal au concours Premiers Feux après l’appel d’une lauréate à voter La France insoumise à la présidentielle de 2027.",
-"source": "Midi Libre",
-"date": "2026-12-26T15:36:00+00:00",
-"added": "2026-12-28T15:15:24+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
 ],
 "natures": [],
 "speaker": ""

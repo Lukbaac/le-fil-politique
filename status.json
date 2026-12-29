@@ -7,8 +7,9 @@
 },
 {
 "name": "Sénat – Communiqués",
-"ok": false,
-"error": "<urlopen error [Errno 101] Network is unreachable>"
+"ok": true,
+"items": 5,
+"new": 0
 },
 {
 "name": "LCP",
@@ -26,7 +27,7 @@
 "name": "Le Monde",
 "ok": true,
 "items": 20,
-"new": 1
+"new": 0
 },
 {
 "name": "franceinfo",
@@ -44,7 +45,7 @@
 "name": "Libération",
 "ok": true,
 "items": 50,
-"new": 3
+"new": 0
 },
 {
 "name": "La Croix",
@@ -68,18 +69,18 @@
 "name": "20 Minutes",
 "ok": true,
 "items": 20,
-"new": 1
+"new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 35,
-"new": 2
+"items": 36,
+"new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 12,
+"items": 13,
 "new": 0
 },
 {
@@ -91,26 +92,26 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 28,
+"items": 29,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
 "items": 55,
-"new": 1
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 25,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 93,
-"new": 1
+"items": 23,
+"new": 0
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 92,
+"new": 0
 },
 {
 "name": "Google Actualités",
@@ -121,38 +122,38 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 61,
-"new": 3
+"items": 60,
+"new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 54,
-"new": 0
+"items": 59,
+"new": 1
 },
 {
 "name": "Google Actualités",
 "ok": true,
 "items": 16,
-"new": 1
-},
-{
-"name": "Google Actualités",
-"ok": true,
-"items": 22,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 57,
+"items": 20,
+"new": 0
+},
+{
+"name": "Google Actualités",
+"ok": true,
+"items": 53,
 "new": 1
 },
 {
 "name": "Google Actualités",
 "ok": true,
 "items": 100,
-"new": 0
+"new": 2
 },
 {
 "name": "Google Actualités",
@@ -163,13 +164,13 @@
 {
 "name": "Google Actualités",
 "ok": true,
-"items": 47,
+"items": 42,
 "new": 0
 },
 {
 "name": "Google Actualités",
 "ok": true,
 "items": 68,
-"new": 0
+"new": 1
 }
 ]
