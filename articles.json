@@ -1,5 +1,472 @@
 [
 {
+"id": "d8551f9d4219a51f",
+"title": "2027 : qui pourra empêcher Marine Le Pen d'être élue ? - 29/12",
+"link": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-2027-qui-pourra-empecher-marine-le-pen-d-etre-elue-29-12_VN-202612290520.html",
+"summary": "VIDÉO - Chaque soir, Loïc Besson vous accompagne de 21h à 00h dans BFM Grand Soir.",
+"source": "BFMTV",
+"date": "2026-12-29T21:47:41+00:00",
+"added": "2026-12-29T22:32:10+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "6b6a5ab18caa2d29",
+"title": "LIGNE ROUGE - Ambition Élysée: Raphaël Glucksmann, la fabrique d’un candidat",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-ligne-rouge-ambition-elysee-raphael-glucksmann-la-fabrique-d-un-candidat_VN-202612290515.html",
+"summary": "C’est sa première campagne présidentielle : candidat désigné de la gauche sociale-démocrate après la primaire, Raphaël Gluksmann occupe aujourd’hui la 4ème place dans les intentions de vote du premier tour.",
+"source": "BFMTV",
+"date": "2026-12-29T21:27:28+00:00",
+"added": "2026-12-29T22:32:10+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "ab4b0ced11de2bfb",
+"title": "Sébastien Lecornu estime que la \"lutte contre la crise du logement\" doit être au cœur de la campagne présidentielle",
+"link": "https://www.bfmtv.com/politique/gouvernement/sebastien-lecornu-estime-que-la-lutte-contre-la-crise-du-logement-doit-etre-au-c-ur-de-la-campagne-presidentielle_AD-202612290514.html",
+"summary": "Dans une tribune publiée par Ouest-France ce mardi 29 décembre, le Premier ministre affirme sa volonté de voir le projet de loi sur le logement aboutir.",
+"source": "BFMTV",
+"date": "2026-12-29T21:25:31+00:00",
+"added": "2026-12-29T22:32:10+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"gouvernement",
+"parlement",
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Sébastien Lecornu"
+},
+{
+"id": "a9d04848a91a69a5",
+"title": "Sébastien Lecornu Premier ministre",
+"link": "https://www.bfmtv.com/politique/gouvernement/sebastien-lecornu-premier-ministre_DN-202509100375.html",
+"summary": "Sébastien Lecornu a été nommé Premier ministre le 9 septembre 2025, après la chute du gouvernement de François Bayrou, qui n'a pas obtenu la confiance de l'Assemblée nationale.",
+"source": "BFMTV",
+"date": "2026-12-29T21:25:31+00:00",
+"added": "2026-12-29T22:32:10+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"gouvernement",
+"parlement",
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "2b24ed7493b88116",
+"title": "LIGNE ROUGE - Ambition Élysée: Marine Le Pen, favorite envers et contre tout",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-ligne-rouge-ambition-elysee-marine-le-pen-favorite-envers-et-contre-tout_VN-202612290503.html",
+"summary": "Dans la conquête de l’Élysée elle fait la course en tête, seule, depuis le début. Après trois échecs à la Présidentielle, Marine Le Pen semble désormais intouchable, solidement ancrée en tête des sondages.",
+"source": "BFMTV",
+"date": "2026-12-29T20:39:51+00:00",
+"added": "2026-12-29T22:32:10+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "2f1d0935b7907b79",
+"title": "Pour Hubert Védrine, ancien ministre des Affaires étrangères, la communauté internationale \"n'a jamais existé\"",
+"link": "https://www.bfmtv.com/replay-emissions/100-mabrouk/video-pour-hubert-vedrine-ancien-ministre-des-affaires-etrangeres-la-communaute-internationale-n-a-jamais-existe_VN-202612290475.html",
+"summary": "VIDÉO - Hubert Védrine, ancien ministre des Affaires étrangères, était l'invité de BFMTV ce 29 décembre.",
+"source": "BFMTV",
+"date": "2026-12-29T19:29:48+00:00",
+"added": "2026-12-29T22:32:10+00:00",
+"official": false,
+"also": [],
+"base": [
+"matinales"
+],
+"filtered": true,
+"topics": [
+"matinales",
+"gouvernement"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Hubert Védrine"
+},
+{
+"id": "71a620510caa7098",
+"title": "« Nous avons déjà pris beaucoup de décisions » : la maire RN de Menton Alexandra Masson dresse un premier bilan de son mandat (et évoque son rôle dans la campagne de Marine Le Pen)",
+"link": "https://www.nicematin.com/societe/politique/nous-avons-deja-pris-beaucoup-de-decisions-la-maire-rn-de-menton-alexandra-masson-dresse-un-premier-bilan-de-son-mandat-et-evoque-son-role-dans-la-campagne-de-marine-le-pen-10783270",
+"summary": "À l’occasion d’un point presse organisé en marge du dernier conseil municipal de 2026, le 18 décembre, la maire de Menton, Alexandra Masson, s’est prêtée au jeu du bilan de l’année écoulée.",
+"source": "Nice-Matin",
+"date": "2026-12-29T19:00:05+00:00",
+"added": "2026-12-29T22:32:10+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [
+"Citation"
+],
+"speaker": ""
+},
+{
+"id": "53316a7fd02996e5",
+"title": "C'est Benjamin... au Royal Palace à Kirwiller",
+"link": "https://www.franceinfo.fr/elections/c-est-benjamin-au-royal-palace-a-kirwiller_8343272.html#xtor=RSS-3-%5Bpolitique%5D",
+"summary": "C'est Benjamin, de franceinfo ! Notre reporter Benjamin Illy part à la rencontre des Français jusqu'au deuxième tour de la présidentielle.",
+"source": "franceinfo",
+"date": "2026-12-29T19:00:02+00:00",
+"added": "2026-12-29T22:32:10+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "7ac12cb562b53a26",
+"title": "Ces millions d’électeurs volatils qui pourraient rebattre les cartes de la présidentielle",
+"link": "https://www.lefigaro.fr/elections/presidentielles/ces-millions-d-electeurs-volatils-qui-pourraient-rebattre-les-cartes-de-la-presidentielle-20261229",
+"summary": "Pour sauvegarder un article vous devez être connecté, vous pourrez ainsi les consulter sur tous vos appareils.",
+"source": "Le Figaro",
+"date": "2026-12-29T18:46:15+00:00",
+"added": "2026-12-29T22:32:10+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "30746e9795fe63aa",
+"title": "70 ans du Planning familial : un pilier nécessaire face à un climat délétère",
+"link": "https://www.liberation.fr/idees-et-debats/editorial/70-ans-du-planning-familial-un-pilier-necessaire-face-a-un-climat-deletere-20261229_IL4MB5EAVNC7ZI5CZP63BX2XHQ/",
+"summary": "Face aux coupes budgétaires et aux menaces du Rassemblement national, il faut défendre l’association, qui depuis sept décennies sauve les existences des femmes.",
+"source": "Libération",
+"date": "2026-12-29T18:38:28+00:00",
+"added": "2026-12-29T22:32:10+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "7dab58d0457a3fcc",
+"title": "Présidentielle 2027 : « Il faut arrêter de s’obstiner », l’idée d’un débat entre les candidats de la droite et du centre fait pschitt",
+"link": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-il-faut-arreter-de-sobstiner-lidee-dun-debat-entre-les-candidats-de-la-droite-et-du-centre-fait-pschitt-29-12-2026-RFPNZCPCNVB2VBGCG4XX3FXDNI.php",
+"summary": "",
+"source": "Le Parisien",
+"date": "2026-12-29T18:27:08+00:00",
+"added": "2026-12-29T22:32:10+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": ""
+},
+{
+"id": "bc87b18b827aba41",
+"title": "Présidentielle 2027: pour Marine Le Pen, une nouvelle année entre justice et campagne électorale",
+"link": "https://www.rfi.fr/fr/france/20261229-pr%C3%A9sidentielle-2027-pour-marine-le-pen-une-nouvelle-ann%C3%A9e-entre-justice-et-campagne-%C3%A9lectorale",
+"summary": "",
+"source": "RFI",
+"date": "2026-12-29T18:21:35+00:00",
+"added": "2026-12-29T22:32:10+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": "Marine Le Pen"
+},
+{
+"id": "0ce091230cd61ef6",
+"title": "Frappes américaines sur Cuba: \"Le régime cubain est un régime totalitaire\", estime Franck Allisio, député RN",
+"link": "https://www.bfmtv.com/politique/video-frappes-americaines-sur-cuba-le-regime-cubain-est-un-regime-totalitaire-estime-franck-allisio-depute-rn_VN-202612290448.html",
+"summary": "Après plusieurs jours de montée de tension entre les États-Unis et Cuba, Donald Trump s'est félicité lundi 28 décembre d'avoir mené \"des attaques de précision\" et atteint les objectifs américains.",
+"source": "BFMTV",
+"date": "2026-12-29T18:21:06+00:00",
+"added": "2026-12-29T22:32:10+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"parlement",
+"partis"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Franck Allisio"
+},
+{
+"id": "057d209f578458e3",
+"title": "Le retour éhonté de « Che » Mélenchon",
+"link": "https://www.lopinion.fr/politique/le-retour-ehonte-de-che-melenchon",
+"summary": "Mais qu’est venue faire l'île de Ré dans cette galère ? Lui président, Jean-Luc Mélenchon aurait dépêché la marine nationale dans les eaux des Antilles françaises après le bombardement américain à Cuba car « si c'était l'île de Ré, ce serait déjà fait ».",
+"source": "L'Opinion",
+"date": "2026-12-29T18:02:38+00:00",
+"added": "2026-12-29T22:32:10+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "d9b5169ce6e3c951",
+"title": "« Ça serait un choc de voir Marine Le Pen ou Jean-Luc Mélenchon ici » : au pied du fort de Brégançon, les regards déjà tournés vers la présidentielle",
+"link": "https://www.nicematin.com/societe/ca-serait-un-choc-de-voir-marine-le-pen-ou-jean-luc-melenchon-ici-au-pied-du-fort-de-bregancon-les-regards-deja-tournes-vers-la-presidentielle-10783570",
+"summary": "« 12 heures, entretien téléphonique avec Masoud Pezeshkian, président de la République islamique d’Iran. 19 heures, entretien téléphonique avec le Cardinal Pierbattista Pizzaballa, patriarche latin de Jérusalem. »",
+"source": "Nice-Matin",
+"date": "2026-12-29T17:50:02+00:00",
+"added": "2026-12-29T22:32:10+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"elysee",
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "aee37febc61ac282",
+"title": "Ça le met en première ligne » : Jean-Luc Mélenchon reprend sa campagne et se pose en principal défenseur de Cuba",
+"link": "https://www.leparisien.fr/elections/presidentielle/ca-le-met-en-premiere-ligne-jean-luc-melenchon-reprend-sa-campagne-et-se-pose-en-principal-defenseur-de-cuba-29-12-2026-2Y5FYLWSCBFW3FNFMTE2NUEVHM.php",
+"summary": "",
+"source": "Le Parisien",
+"date": "2026-12-29T17:49:00+00:00",
+"added": "2026-12-29T22:32:10+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "73fb7495ca4c7ff4",
+"title": "Budget 2027: environ 80.000 étudiants ne devraient plus toucher d'aides au logement",
+"link": "https://lcp.fr/actualites/budget-2027-environ-80000-etudiants-ne-devraient-plus-toucher-d-aides-au-logement-447433",
+"summary": "Selon une estimation du gouvernement, environ 80 000 étudiants pourraient perdre leur aide personnalisée au logement (APL) et les parents de 70 000 autres renoncer à l'avantage fiscal apporté par un étudiant à charge, le budget 2027 imposant aux familles les plus aisées de choisir entre les deux.",
+"source": "LCP",
+"date": "2026-12-29T17:41:33+00:00",
+"added": "2026-12-29T22:32:10+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"gouvernement"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "0f2c836cafb8a290",
+"title": "LIGNE ROUGE - \"Marine Le Pen: opération séducton auprès du monde rural\"",
+"link": "https://www.bfmtv.com/politique/video-ligne-rouge-marine-le-pen-operation-seducton-aupres-du-monde-rural_VN-202612290419.html",
+"summary": "En tête des sondages, Marine Le Pen refuse de considérer la victoire comme acquise. À la Foire des Hérolles, dans la Vienne, elle poursuit sa campagne auprès de la France rurale.",
+"source": "BFMTV",
+"date": "2026-12-29T17:35:58+00:00",
+"added": "2026-12-29T22:32:10+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "4924a834a6f3163c",
+"title": "« Ne pas gaspiller sa voix » : face à Marine Le Pen et Jean-Luc Mélenchon, comment le vote utile a remplacé le vote d’adhésion",
+"link": "https://www.lefigaro.fr/elections/presidentielles/ne-pas-gaspiller-sa-voix-face-a-marine-le-pen-et-jean-luc-melenchon-comment-le-vote-utile-a-remplace-le-vote-d-adhesion-20261229",
+"summary": "Pour sauvegarder un article vous devez être connecté, vous pourrez ainsi les consulter sur tous vos appareils.",
+"source": "Le Figaro",
+"date": "2026-12-29T17:23:13+00:00",
+"added": "2026-12-29T22:32:10+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "e2f3424fdc61d662",
+"title": "Alessandro Pignocchi : «En cas de victoire de la gauche, nous devons tout faire pour que 2027 ressemble plus à 1936 qu’à 1981»",
+"link": "https://www.liberation.fr/idees-et-debats/alessandro-pignocchi-en-cas-de-victoire-de-la-gauche-nous-devons-tout-faire-pour-que-2027-ressemble-plus-a-1936-qua-1981-20261230_LPAKASIZJ5AUTEGLFILKWHAWEQ/",
+"summary": "Pour l’ex-chercheur devenu auteur de BD, la gauche doit dès à présent penser au-delà de l’élection présidentielle.",
+"source": "Libération",
+"date": "2026-12-29T17:15:49+00:00",
+"added": "2026-12-29T22:32:10+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Alessandro Pignocchi"
+},
+{
+"id": "5fffd043cd8421f3",
+"title": "Présidentielle 2027 : ces anciens tweets qui embarrassent les candidats",
+"link": "https://www.la-croix.com/politique/presidentielle-2027-ces-anciens-tweets-qui-embarrassent-les-candidats-20261229",
+"summary": "À l’approche de l’élection présidentielle de 2027, les archives des candidats sont un nouveau terrain d’affrontement.",
+"source": "La Croix",
+"date": "2026-12-29T17:13:03+00:00",
+"added": "2026-12-29T22:32:10+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "4971e741208d84f4",
+"title": "L’axe latin de Marine Le Pen à l’épreuve du réel",
+"link": "https://www.valeursactuelles.com/politique/laxe-latin-de-marine-le-pen-a-lepreuve-du-reel",
+"summary": "Au-delà du « moment historique », la candidate a précisé ses intentions. Avec Rome et Madrid, elle entend faire de l’Union européenne, dès le printemps prochain si elle est élue, une Europe des nations, au prix d’une réforme qu’elle voudrait étendre jusqu’aux institutions.",
+"source": "Valeurs actuelles",
+"date": "2026-12-29T16:57:00+00:00",
+"added": "2026-12-29T22:32:10+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "4589890c460072d0",
+"title": "Présidentielle 2027 : « Une ligne rouge a été franchie », fustige Teddy Riner après les frappes américaines sur Cuba",
+"link": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-une-ligne-rouge-a-ete-franchie-fustige-teddy-riner-apres-les-frappes-americaines-sur-cuba-29-12-2026-AQRDROWGIFE4BDVGD76AXBX2MY.php",
+"summary": "",
+"source": "Le Parisien",
+"date": "2026-12-29T16:56:24+00:00",
+"added": "2026-12-29T22:32:10+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [
+"Citation",
+"Réaction"
+],
+"speaker": "Teddy Riner"
+},
+{
 "id": "1fe5bdb7a8d486b2",
 "title": "Frappes à Cuba : des trotskistes à LFI, ces partis français qui ménagent le régime castriste",
 "link": "https://www.la-croix.com/politique/frappes-a-cuba-des-trotskistes-a-lfi-ces-partis-francais-qui-menagent-le-regime-castriste-20261229",
@@ -1017,6 +1484,27 @@
 "speaker": ""
 },
 {
+"id": "fb0e5e1efd3f3aee",
+"title": "Présidentielle. « Il est trop tôt pour savoir » : Emmanuel Macron caresse l’espoir d’un retour à l’Élysée en 2032",
+"link": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-emmanuel-macron-cache-son-jeu-il-caresse-lespoir-dun-retour-a-lelysee-en-2032-1c3e662c-035d-11f2-9efb-48a3d252f214",
+"summary": "",
+"source": "Ouest-France",
+"date": "2026-12-29T08:22:00+00:00",
+"added": "2026-12-29T22:32:10+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"elysee",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "dbbb75f6642978b5",
 "title": "Frappes américaines à Cuba, présidentielle 2027... Le 8h30 franceinfo d'Aleksandar Nikolic",
 "link": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/frappes-americaines-a-cuba-presidentielle-2027-le-8h30-franceinfo-d-aleksandar-nikolic_8314809.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -1437,6 +1925,26 @@
 "speaker": ""
 },
 {
+"id": "36368bdad83434c3",
+"title": "Guerre à Gaza : le ministère de la Santé annonce un bilan de 75 000 morts depuis le 7 octobre 2023",
+"link": "https://www.leparisien.fr/international/israel/guerre-a-gaza-le-ministere-de-la-sante-annonce-un-bilan-de-75-000-morts-depuis-le-7-octobre-2023-28-12-2026-PABSP4HAXJDZVD7X63RHRV3A3Y.php",
+"summary": "",
+"source": "Le Parisien",
+"date": "2026-12-28T21:29:16+00:00",
+"added": "2026-12-29T22:32:10+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"gouvernement"
+],
+"natures": [
+"Annonce"
+],
+"speaker": ""
+},
+{
 "id": "5fd2c70451bbf360",
 "title": "Emmanuel Macron",
 "link": "https://www.bfmtv.com/politique/emmanuel-macron_DN-201609010121.html",
@@ -1738,7 +2246,9 @@
 "date": "2026-12-28T17:02:48+00:00",
 "added": "2026-12-28T17:17:21+00:00",
 "official": false,
-"also": [],
+"also": [
+"CNews"
+],
 "base": [
 "partis"
 ],
@@ -5144,86 +5654,6 @@
 "Citation",
 "Annonce"
 ],
-"speaker": ""
-},
-{
-"id": "709f07aee862d837",
-"title": "Raphaël Stainville : «Marine Le Pen résiste à tout, que ce soient les polémiques ou les condamnations»",
-"link": "https://www.cnews.fr/videos/france/2026-12-26/raphael-stainville-marine-le-pen-resiste-tout-que-ce-soient-les-polemiques",
-"summary": "D'après Raphaël Stainville, il faut tirer des enseignements du classement des personnalités préférées des Français, notamment en tenant compte de la forte présence de personnalités de droite, comme Marine Le Pen, cinquième, ou Jordan Bardella, dixième.",
-"source": "CNews",
-"date": "2026-12-26T20:55:29+00:00",
-"added": "2026-12-28T15:15:24+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Raphaël Stainville"
-},
-{
-"id": "e237dc65e11ff5f4",
-"title": "Selon un sondage Ifop pour Leboncoin, plus d'un français sur 10 a déjà revendu un cadeau de Noël",
-"link": "https://www.bfmtv.com/societe/video-selon-un-sondage-ifop-pour-leboncoin-plus-d-un-francais-sur-10-a-deja-revendu-un-cadeau-de-noel_VN-202612260215.html",
-"summary": "Un français sur trois chez les 25-34 ans.",
-"source": "BFMTV",
-"date": "2026-12-26T18:37:24+00:00",
-"added": "2026-12-28T15:15:24+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "d73de788933a76eb",
-"title": "Élection présidentielle: en baisse dans les sondages, Teddy Riner à la recherche d'un second souffle",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-election-presidentielle-en-baisse-dans-les-sondages-teddy-riner-a-la-recherche-d-un-second-souffle_VN-202612260205.html",
-"summary": "Le candidat à l'élection présidentielle Teddy Riner a annoncé qu'il tiendra ce samedi 26 décembre son premier meeting de campagne en Guadeloupe, son archipel d'origine.",
-"source": "BFMTV",
-"date": "2026-12-26T17:42:24+00:00",
-"added": "2026-12-28T15:15:24+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "5637f955aa5b9f65",
-"title": "Vidéo IA contre vidéo IA, les soutiens de Raphaël Glucksmann répondent à ceux de François Hollande",
-"link": "https://www.lefigaro.fr/flash-actu/video-ia-contre-video-ia-les-soutiens-de-raphael-glucksmann-repondent-a-ceux-de-francois-hollande-20261226",
-"summary": "Pour sauvegarder un article vous devez être connecté, vous pourrez ainsi les consulter sur tous vos appareils.",
-"source": "Le Figaro",
-"date": "2026-12-26T16:53:39+00:00",
-"added": "2026-12-28T15:15:24+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
 "speaker": ""
 }
 ]
