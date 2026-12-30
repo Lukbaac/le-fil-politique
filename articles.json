@@ -1,5 +1,263 @@
 [
 {
+"id": "b9977b32c33e389b",
+"title": "À quatre mois de son départ, que peut encore faire Emmanuel Macron ?",
+"link": "https://www.la-croix.com/politique/a-quatre-mois-de-son-depart-que-peut-encore-faire-emmanuel-macron-20261230",
+"summary": "Le président de la République doit prononcer jeudi 31 décembre sa dernière allocution de vœux aux Français. Europe, Ukraine, économie et démocratie : Emmanuel Macron a l’intention de continuer à s’exprimer sur des « enjeux existentiels pour le pays ».",
+"source": "La Croix",
+"date": "2026-12-30T18:19:52+00:00",
+"added": "2026-12-30T18:20:13+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "80633532279f385d",
+"title": "“Vive Cuba libre” versus “dictature détestable” : sur la nature du régime cubain, Mélenchon et Glucksmann aux antipodes",
+"link": "https://www.nouvelobs.com/monde/20261230.OBS339076/vive-cuba-libre-versus-dictature-detestable-sur-la-nature-du-regime-cubain-melenchon-et-glucksmann-aux-antipodes.html",
+"summary": "",
+"source": "Le Nouvel Obs",
+"date": "2026-12-30T18:00:14+00:00",
+"added": "2026-12-30T18:20:13+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "35eafe670d9b27f3",
+"title": "Emmanuel Macron, une décennie de vœux télévisés au rythme d’une présidence chaotique",
+"link": "https://www.lefigaro.fr/politique/emmanuel-macron-une-decennie-de-voeux-televises-au-rythme-d-une-presidence-chaotique-20261230",
+"summary": "RÉCIT - Le chef de l’État prononce ce jeudi la dixième et dernière allocution du Nouvel An de sa présidence. Un rituel dans lequel il s’est fondu sans chercher à le renouveler, et qui lui a servi à justifier d’année en année son action alors qu’elle était de moins en moins comprise.",
+"source": "Le Figaro",
+"date": "2026-12-30T18:00:00+00:00",
+"added": "2026-12-30T18:20:13+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee"
+],
+"natures": [
+"Discours"
+],
+"speaker": ""
+},
+{
+"id": "ca6be4f85ad78cb8",
+"title": "Gérald Darmanin",
+"link": "https://www.bfmtv.com/politique/gerald-darmanin_DN-202108310663.html",
+"summary": "Gérald Darmanin est un homme politique français. Il est né à Tourcoing et a étudié à l'Institut d'études politiques de Lille.",
+"source": "BFMTV",
+"date": "2026-12-30T17:10:47+00:00",
+"added": "2026-12-30T18:20:13+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"gouvernement",
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "86c1d9bc66c61faf",
+"title": "« Faire le lien entre les décisions et la réalité du terrain » : une journée dans le quotidien d’Élisabeth Doineau, sénatrice de la Mayenne",
+"link": "https://www.ouest-france.fr/politique/faire-le-lien-entre-les-decisions-et-la-realite-du-terrain-une-journee-dans-le-quotidien-delisabeth-doineau-senatrice-de-la-mayenne-2f8296f0-eda4-11f1-a537-0ce2713191ee",
+"summary": "",
+"source": "Ouest-France",
+"date": "2026-12-30T16:45:26+00:00",
+"added": "2026-12-30T18:20:13+00:00",
+"official": false,
+"also": [],
+"base": [
+"parlement"
+],
+"filtered": true,
+"topics": [
+"parlement"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "9cf945ebb16497ac",
+"title": "Condamnations de Marine Le Pen et Nicolas Sarkozy, mouvement des lycéens… Les dix événements qui ont marqué la France en 2026",
+"link": "https://www.ouest-france.fr/europe/france/condamnations-de-marine-le-pen-et-nicolas-sarkozy-mouvement-des-lyceens-les-dix-evenements-qui-ont-marque-la-france-en-2026-82c62578-02c8-11f2-8655-5e6c9321deed",
+"summary": "",
+"source": "Ouest-France",
+"date": "2026-12-30T16:45:20+00:00",
+"added": "2026-12-30T18:20:13+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "c0704726e3206253",
+"title": "Marine Le Pen présidente ? En cette fin 2026, la question taraude la presse étrangère",
+"link": "https://www.courrierinternational.com/article/politique-marine-le-pen-presidente-en-cette-fin-2026-la-question-taraude-la-presse-etrangere_298928",
+"summary": "",
+"source": "Courrier international",
+"date": "2026-12-30T16:13:38+00:00",
+"added": "2026-12-30T18:20:13+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "b552ca2a541db010",
+"title": "Le service de paiement en ligne des amendes Antai a rouvert après une cyberattaque",
+"link": "https://www.lemonde.fr/societe/article/2026/12/30/le-service-de-paiement-en-ligne-des-amendes-antai-a-rouvert-apres-une-cyberattaque_6826609_3224.html",
+"summary": "Le ministère de l’intérieur avait annoncé le 24 décembre, suspendre à titre conservatoire l’accès au site de l’Agence nationale de traitement automatisé des infractions (Antai).",
+"source": "Le Monde",
+"date": "2026-12-30T15:51:32+00:00",
+"added": "2026-12-30T18:20:13+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"gouvernement"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "c226f4ce95609fcb",
+"title": "Meuse. Raphaël Glucksmann en meeting à Bar-le-Duc le 6 janvier",
+"link": "https://www.estrepublicain.fr/elections/2026/12/30/raphael-glucksmann-en-meeting-a-bar-le-duc-le-6-janvier",
+"summary": "Il était déjà en Lorraine le 7 décembre dernier pour parler industrie à Florange.",
+"source": "L'Est Républicain",
+"date": "2026-12-30T15:48:13+00:00",
+"added": "2026-12-30T18:20:13+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [
+"Discours"
+],
+"speaker": ""
+},
+{
+"id": "53d686b5756e5b0f",
+"title": "Bardella, Le Pen, Knafo… L’extrême droite en évidence parmi les personnalités préférées des Français",
+"link": "https://www.lopinion.fr/politique/bardella-le-pen-knafo-lextreme-droite-en-evidence-parmi-les-personnalites-preferees-des-francais",
+"summary": "Est-ce le signe d’un (léger) regain d’intérêt des Français pour la politique à l’approche de l’élection présidentielle ?",
+"source": "L'Opinion",
+"date": "2026-12-30T15:37:28+00:00",
+"added": "2026-12-30T18:20:13+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "309ca27f10524a39",
+"title": "Présidentielle 2027 : comment David Lisnard est devenu le candidat des maires, les élus préférés des Français",
+"link": "https://www.lepoint.fr/histoire/david-lisnard-le-candidat-des-maires-7HPFRYHNZZBAJKQCDW2ENEDKKQ/",
+"summary": "Darnes de saumon parisiennes. Pains de caneton de Rouen. Poulardes de Bresse rôties. Filet de bœuf en Bellevue.",
+"source": "Le Point",
+"date": "2026-12-30T15:30:00+00:00",
+"added": "2026-12-30T18:20:13+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "3b26d41479515f6c",
+"title": "Grèce : Le gouvernement interdit à ses ministres de témoigner au procès des écoutes",
+"link": "https://www.20minutes.fr/monde/grece/4272774-20261230-grece-gouvernement-interdit-ministres-temoigner-proces-ecoutes?at_medium=display&at_campaign=149",
+"summary": "Le gouvernement de Kyriakos Mitsotakis est accusé d’avoir espionné en 2021 des dizaines de personnes, responsables gouvernementaux, haut gradés de l’armée ou chefs d’entreprise.",
+"source": "20 Minutes",
+"date": "2026-12-30T15:26:41+00:00",
+"added": "2026-12-30T18:20:13+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"gouvernement"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "dcc2f790f0017f4c",
+"title": "Piratage du site de l'Assemblée nationale: Yaël Braun-Pivet annonce qu'une plainte sera déposée \"à l'issue des investigations\"",
+"link": "https://www.bfmtv.com/politique/video-piratage-du-site-de-l-assemblee-nationale-yael-braun-pivet-annonce-qu-une-plainte-sera-deposee-a-l-issue-des-investigations_VN-202612300367.html",
+"summary": "Les sites web officiels de l'Assemblée nationale et des élections législatives ont tous deux été piratés dans la nuit du 29 au 30 décembre.",
+"source": "BFMTV",
+"date": "2026-12-30T15:07:33+00:00",
+"added": "2026-12-30T18:20:13+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"parlement"
+],
+"natures": [
+"Citation",
+"Annonce"
+],
+"speaker": "Yaël Braun-Pivet"
+},
+{
 "id": "e5163c5f43abb07e",
 "title": "Derniers vœux présidentiels : en 2011, Nicolas Sarkozy annonçait une année « de tous les risques »",
 "link": "https://www.la-croix.com/politique/derniers-voux-presidentiels-en-2011-nicolas-sarkozy-annoncait-une-annee-de-tous-les-risques-20261230",
@@ -109,7 +367,10 @@
 "added": "2026-12-30T14:43:35+00:00",
 "official": false,
 "also": [
-"Ouest-France"
+"Ouest-France",
+"20 Minutes",
+"La Nouvelle République",
+"Europe 1"
 ],
 "base": [],
 "filtered": true,
@@ -121,6 +382,30 @@
 "Citation"
 ],
 "speaker": ""
+},
+{
+"id": "f0e55387aa522ed9",
+"title": "Jean-Luc Mélenchon veut un congé parental unique obligatoire pour les parents: \"Les hommes sont visés\", tacle Joëlle Dago-Serry",
+"link": "https://rmc.bfmtv.com/actualites/societe/jean-luc-melenchon-veut-un-conge-parental-unique-obligatoire-pour-les-parents-les-hommes-sont-vises-tacle-joelle-dago-serry_AN-202612300330.html",
+"summary": "Jean-Luc Mélenchon, candidat La France insoumise à l'élection présidentielle française de 2027, lors d'une manifestation contre le racisme et l'extrême droite organisée à l'initiative du maire de Saint-Denis, à Paris, le 21 juin 2026. - Photo par BASTIEN OHIER / HANS LUCAS / HANS LUCAS VIA AFP\nLe rêve de tout parent…",
+"source": "RMC",
+"date": "2026-12-30T13:13:23+00:00",
+"added": "2026-12-30T18:20:13+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [
+"Citation",
+"Réaction"
+],
+"speaker": "Jean-Luc Mélenchon"
 },
 {
 "id": "0948e2b047d1aedd",
@@ -5696,361 +5981,6 @@
 "topics": [
 "partis",
 "presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "014a09d0a9cec8a1",
-"title": "Emmanuel Macron et la promesse perdue de lutter contre le déterminisme social",
-"link": "https://www.lemonde.fr/politique/article/2026/12/27/emmanuel-macron-et-la-promesse-perdue-de-lutter-contre-le-determinisme-social_6825900_823448.html",
-"summary": "« Macron, histoire d’une révolution manquée » (6/6). Parvenu au pouvoir en 2017 en promettant de mettre fin à « l’assignation à résidence », le chef de l’Etat, qui a souvent opposé la « réussite » et la « rente », s’est retrouvé à gérer les urgences sociales et n’a pas enrayé le creusement des inégalités.",
-"source": "Le Monde",
-"date": "2026-12-27T18:00:05+00:00",
-"added": "2026-12-28T15:15:24+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "0f34330e0cf3a300",
-"title": "Législatives : l’heure du doute pour les députés du « bloc central » et le risque de « la fin d’un cycle »",
-"link": "https://www.lefigaro.fr/elections/presidentielles/legislatives-l-heure-du-doute-pour-les-deputes-du-bloc-central-et-le-risque-de-la-fin-d-un-cycle-20261227",
-"summary": "Pour sauvegarder un article vous devez être connecté, vous pourrez ainsi les consulter sur tous vos appareils.",
-"source": "Le Figaro",
-"date": "2026-12-27T18:00:02+00:00",
-"added": "2026-12-28T15:15:24+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"parlement",
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "3286d94e4f3e0b72",
-"title": "« La menace qui pèse sur l’Europe »… Glucksmann et les Écologistes mettent en garde contre la Russie",
-"link": "https://www.20minutes.fr/politique/4272213-20261227-menace-pese-europe-glucksmann-ecologistes-mettent-garde-contre-russie?at_medium=display&at_campaign=149",
-"summary": "Raphaël Glucksmann a mis en garde contre les candidats qui souhaitent « soumettre » la France à Vladimir Poutine.",
-"source": "20 Minutes",
-"date": "2026-12-27T17:45:55+00:00",
-"added": "2026-12-28T15:15:24+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "739015aae2fb9dba",
-"title": "Bangladesh : un policier tué à la veille du retour annoncé de l'ex-Première ministre condamnée à mort",
-"link": "https://www.courrierinternational.com/depeche/bangladesh-un-policier-tue-a-la-veille-du-retour-annonce-de-l-ex-premiere-ministre-condamnee-a-mort.afp.com.20261227.doc.e3fr9zq.xml",
-"summary": "Un policier a été tué dans des violences dimanche au Bangladesh, à la veille du retour annoncé de l'ex-Première ministre en exil Sheikh Hasina, condamnée à mort pour crime contre l'humanité et qui sera \"immédiatement arrêtée\" à son arrivée, si elle se présente à la frontière, selon le procureur.",
-"source": "Courrier international",
-"date": "2026-12-27T17:22:00+00:00",
-"added": "2026-12-28T15:15:24+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"gouvernement"
-],
-"natures": [
-"Annonce"
-],
-"speaker": ""
-},
-{
-"id": "39f2cded84a5ba32",
-"title": "Présidentielle 2027. « Ils veulent tous être calife à la place du calife, c’est assez désespérant », soupire Régis, enseignant retraité",
-"link": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-ils-veulent-tous-etre-calife-a-la-place-du-calife-cest-assez-desesperant-soupire-regis-enseignant-retraite-082d669a-feb9-11f1-941a-fad2d65d6924",
-"summary": "",
-"source": "Ouest-France",
-"date": "2026-12-27T17:12:20+00:00",
-"added": "2026-12-28T15:15:24+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "1dc2ee9058b8748d",
-"title": "Raphaël Glucksmann met en garde contre les candidats qui veulent \"soumettre\" la France à Poutine après les violations de l'espace aérien finlandais",
-"link": "https://www.franceinfo.fr/elections/raphael-glucksmann-met-en-garde-contre-les-candidats-qui-veulent-soumettre-la-france-a-poutine-apres-les-violations-presumees-de-l-espace-aerien-finlandais_8346086.html#xtor=RSS-3-%5Bpolitique%5D",
-"summary": "\"Ceux qui font aujourd'hui mine de ne pas voir les attaques russes contre nos nations ne sont pas aptes à diriger un pays comme le nôtre\", ajoute le candidat de Place publique.",
-"source": "franceinfo",
-"date": "2026-12-27T16:59:02+00:00",
-"added": "2026-12-28T15:15:24+00:00",
-"official": false,
-"also": [
-"BFMTV",
-"Le Parisien"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "939facb4da3786b1",
-"title": "«Une opposition franche et idéologique» : comment l’Europe se prépare à l’éventuel «choc» de Marine Le Pen à l’Elysée",
-"link": "https://www.liberation.fr/politique/elections/une-opposition-franche-et-ideologique-comment-leurope-se-prepare-a-leventuel-choc-de-marine-le-pen-a-lelysee-20261227_M333EU5ST5DWZPYU372E4GL5DY/",
-"summary": "La candidate d’extrême droite a promis d’engager un «bras de fer» avec l’UE si elle était élue, notamment sur les questions budgétaires.",
-"source": "Libération",
-"date": "2026-12-27T16:16:45+00:00",
-"added": "2026-12-28T15:15:24+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"partis"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Marine Le Pen"
-},
-{
-"id": "b2477f59a44d0a0e",
-"title": "Jean-Luc Mélenchon dénonce la préparation d'une \"invasion violente et destructrice\" de Cuba par les Etats-Unis",
-"link": "https://www.franceinfo.fr/elections/jean-luc-melenchon-denonce-la-preparation-d-une-invasion-violente-et-destructrice-de-cuba-par-les-etats-unis_8346146.html",
-"summary": "Activez les notifications franceinfo et ne manquez rien de l’actualité\nVous pouvez changer d’avis à tout moment dans les réglages de votre navigateur.",
-"source": "Franceinfo",
-"date": "2026-12-27T16:12:18+00:00",
-"added": "2026-12-28T15:15:24+00:00",
-"official": false,
-"also": [
-"BFMTV",
-"Le Figaro",
-"La Nouvelle République",
-"La Provence",
-"Midi Libre"
-],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [
-"Citation",
-"Réaction"
-],
-"speaker": "Jean-Luc Mélenchon"
-},
-{
-"id": "8dbeb291b71ddaa0",
-"title": "La question du jour. Présidentielle 2027 : Teddy Riner aurait-il mieux fait de ne pas se présenter ?",
-"link": "https://www.ouest-france.fr/elections/presidentielle/la-question-du-jour-presidentielle-2027-teddy-riner-aurait-il-mieux-fait-de-ne-pas-se-presenter-2096203c-0201-11f2-8655-5e6c9321deed",
-"summary": "",
-"source": "Ouest-France",
-"date": "2026-12-27T16:04:34+00:00",
-"added": "2026-12-28T15:15:24+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "e67cd9ff7d26a4e6",
-"title": "« L’avenir en commun », le programme de Mélenchon a lancé des débats politiques en famille, et c’était le but",
-"link": "https://www.huffingtonpost.fr/politique/video/l-avenir-en-commun-le-programme-de-melenchon-a-lance-des-debats-politiques-en-famille-et-c-etait-le-but_379337.html",
-"summary": "La lecture de ce contenu est susceptible d’entraîner un dépôt de cookies de la part de l’opérateur tiers qui l’héberge.",
-"source": "Le HuffPost",
-"date": "2026-12-27T16:02:01+00:00",
-"added": "2026-12-28T15:15:24+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "a4c8278000bddb29",
-"title": "\"La reconnaissance de l'Etat palestinien, c’est une faute lourde\" : David Lisnard et Israël, un pari à rebours de l'opinion",
-"link": "https://www.lexpress.fr/monde/proche-moyen-orient/la-reconnaissance-de-letat-palestinien-cest-une-faute-lourde-david-lisnard-et-israel-un-pari-a-BPIN5ZRXCFCY5HCL75NXM3GWL4/",
-"summary": "C’est peu dire que, depuis le 7 octobre 2023 et les guerres sans fin de Benyamin Netanyahou au Moyen-Orient, les relations entre la France et Israël étaient exécrables.",
-"source": "L'Express",
-"date": "2026-12-27T16:00:00+00:00",
-"added": "2026-12-28T15:15:24+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "9adf41fac054fc61",
-"title": "Présidentielle 2027 : pourquoi les outre-mer attirent-ils autant les candidats ?",
-"link": "https://www.cnews.fr/videos/france/2026-12-27/presidentielle-2027-pourquoi-les-outre-mer-attirent-ils-autant-les",
-"summary": "A quelques mois de l'élection présidentielle, les départements d'outre-mer deviennent des destinations incontournables pour les candidats.",
-"source": "CNews",
-"date": "2026-12-27T15:48:02+00:00",
-"added": "2026-12-28T15:15:24+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "14a02aaed1de0310",
-"title": "L’ex-première ministre \"immédiatement arrêtée\" si elle revient lundi : que se passe-t-il au Bangladesh ?",
-"link": "https://www.lanouvellerepublique.fr/a-la-une/l-ex-premiere-ministre-immediatement-arretee-si-elle-revient-lundi-que-se-passe-t-il-au-bangladesh-1798386369",
-"summary": "Des manifestants défilent contre le retour de l’ex-première ministre bangladaise, Sheikh Hasina, lors d’une manifestation à Dacca le 27 décembre 2026. © (Photo AFP)\nLe procureur général du Bangladesh a averti dimanche 27 décembre 2026 que l’ex-première ministre en fuite Sheikh Hasina, condamnée à mort par contumace…",
-"source": "La Nouvelle République",
-"date": "2026-12-27T15:45:58+00:00",
-"added": "2026-12-28T15:15:24+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"gouvernement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "e2ee94c0bb83d4ac",
-"title": "Le père Noël était l’invité d’honneur du marché de Brandérion",
-"link": "https://www.letelegramme.fr/morbihan/branderion-56700/le-pere-noel-etait-linvite-dhonneur-du-marche-de-branderion-7186368.php",
-"summary": "",
-"source": "Le Télégramme",
-"date": "2026-12-27T15:37:02+00:00",
-"added": "2026-12-28T15:15:24+00:00",
-"official": false,
-"also": [],
-"base": [
-"matinales"
-],
-"filtered": true,
-"topics": [
-"matinales"
-],
-"natures": [
-"Interview"
-],
-"speaker": ""
-},
-{
-"id": "0179504e16b07410",
-"title": "Présidentielle 2027 : en Guadeloupe, Teddy Riner a tenu son premier meeting et défendu sa candidature malgré les critiques",
-"link": "https://www.ouest-france.fr/elections/presidentielle/leau-est-un-bien-public-letat-doit-prendre-ses-responsabilites-teddy-riner-a-tenu-son-premier-meeting-de-campagne-en-guadeloupe-81a1cc86-01df-11f2-a58a-82dd8596aa49",
-"summary": "",
-"source": "Ouest-France",
-"date": "2026-12-27T15:07:55+00:00",
-"added": "2026-12-28T15:15:24+00:00",
-"official": false,
-"also": [
-"BFMTV",
-"RFI"
-],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [
-"Discours"
-],
-"speaker": ""
-},
-{
-"id": "100710e0940a4241",
-"title": "Jean-Luc Mélenchon",
-"link": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"summary": "Jean-Luc Mélenchon est candidat à l'élection présidentielle pour La France insoumise en 2027. Il s'agira, comme Marine Le Pen, de sa quatrième tentative depuis 2012.",
-"source": "BFMTV",
-"date": "2026-12-27T14:59:14+00:00",
-"added": "2026-12-28T15:15:24+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "d47a2376327adbcb",
-"title": "Au Royaume-Uni, la dédiabolisation de Marine Le Pen peine à traverser la Manche",
-"link": "https://www.liberation.fr/international/europe/au-royaume-uni-la-dediabolisation-de-marine-le-pen-peine-a-traverser-la-manche-20261227_WCW5PZZBZZG6RN5NXRQANPFWXE/",
-"summary": "",
-"source": "Libération",
-"date": "2026-12-27T14:47:56+00:00",
-"added": "2026-12-28T15:15:24+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
 ],
 "natures": [],
 "speaker": ""
