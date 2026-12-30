@@ -1,5 +1,257 @@
 [
 {
+"id": "4f0b344a07509e8d",
+"title": "Sabrina Roubache, ministre déléguée chargée de l’apprentissage, a présenté sa démission",
+"link": "https://www.lemonde.fr/politique/article/2026/12/30/sabrina-roubache-ministre-deleguee-chargee-de-l-apprentissage-a-presente-sa-demission_6826644_823448.html",
+"summary": "Elle remercie, dans sa lettre de départ, le chef de l’Etat pour la « confiance » qu’il lui a accordée et annonce retourner « à la vie civile, à [son] métier de cheffe d’entreprise et à [sa] vie de maman ».",
+"source": "Le Monde",
+"date": "2026-12-30T22:15:19+00:00",
+"added": "2026-12-30T22:35:08+00:00",
+"official": false,
+"also": [
+"franceinfo",
+"BFMTV",
+"Europe 1",
+"Ouest-France"
+],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"gouvernement"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "b292d09e1c93f016",
+"title": "« Un être vivant sensible à la douleur » : La France insoumise va déposer une proposition de loi pour interdire l’ébouillantage des homards",
+"link": "https://www.leparisien.fr/politique/un-etre-vivant-sensible-a-la-douleur-la-france-insoumise-va-deposer-une-proposition-de-loi-pour-interdire-lebouillantage-des-homards-30-12-2026-GMJAUOH5SVHDTNZEADWTBX6MZA.php",
+"summary": "",
+"source": "Le Parisien",
+"date": "2026-12-30T21:07:56+00:00",
+"added": "2026-12-30T22:35:08+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"parlement",
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "aed58b8cb8c1eda6",
+"title": "Agriculture : La ministre Annie Genevard dénonce une « offensive » des Etats-Unis et veut protéger les appellations",
+"link": "https://www.20minutes.fr/politique/4272825-20261230-agriculture-ministre-annie-genevard-denonce-offensive-etats-unis-veut-proteger-appellations?at_medium=display&at_campaign=149",
+"summary": "La ministre française de l’Agriculture Annie Genevard veut faire de la protection des indications géographiques l’une des priorités du prochain Conseil Agri-Pêche, prévu en janvier à Bruxelles.",
+"source": "20 Minutes",
+"date": "2026-12-30T20:45:13+00:00",
+"added": "2026-12-30T22:35:08+00:00",
+"official": false,
+"also": [
+"BFMTV",
+"franceinfo"
+],
+"base": [],
+"filtered": true,
+"topics": [
+"gouvernement"
+],
+"natures": [
+"Citation",
+"Réaction"
+],
+"speaker": "Annie Genevard"
+},
+{
+"id": "dbaac64a0a1ed961",
+"title": "« Il me tardait de revenir à la vraie vie » : Sabrina Roubache claque la porte du gouvernement",
+"link": "https://www.leparisien.fr/politique/il-me-tardait-de-revenir-a-la-vraie-vie-sabrina-roubache-claque-la-porte-du-gouvernement-30-12-2026-P476SKYVYJHZTMJDAEKEGGTZEY.php",
+"summary": "",
+"source": "Le Parisien",
+"date": "2026-12-30T20:18:54+00:00",
+"added": "2026-12-30T22:35:08+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"gouvernement",
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "939b0fe03b2c22e6",
+"title": "Présidentielle, Cuba... L'interview en intégralité de Guillaume Kasbarian, soutien de David Lisnard",
+"link": "https://www.bfmtv.com/replay-emissions/100-mabrouk/video-presidentielle-cuba-l-interview-en-integralite-de-guillaume-kasbarian-soutien-de-david-lisnard_VN-202612300516.html",
+"summary": "VIDÉO - Guillaume Kasbarian, ancien ministre du Logement, député Ensemble pour la République et soutien de David Lisnard, était l'invité de 100% Mabrouk ce 30 décembre.",
+"source": "BFMTV",
+"date": "2026-12-30T20:13:37+00:00",
+"added": "2026-12-30T22:35:08+00:00",
+"official": false,
+"also": [],
+"base": [
+"matinales"
+],
+"filtered": true,
+"topics": [
+"matinales",
+"gouvernement",
+"parlement",
+"presidentielle"
+],
+"natures": [
+"Interview"
+],
+"speaker": ""
+},
+{
+"id": "261c339c885a9923",
+"title": "Essais nucléaires français : le Conseil constitutionnel valide l’essentiel de la loi élargissant l’indemnisation des victimes",
+"link": "https://www.lemonde.fr/sante/article/2026/12/30/le-conseil-constitutionnel-valide-l-essentiel-de-la-loi-elargissant-l-indemnisation-des-victimes-des-essais-nucleaires-francais_6826641_1651302.html",
+"summary": "Les membres du Conseil ont notamment validé la disposition la plus critiquée par le gouvernement, à savoir le principe d’une présomption incontestable d’exposition aux rayonnements issus des essais nucléaires pour les personnes ayant séjourné dans certaines zones et à certaines périodes.",
+"source": "Le Monde",
+"date": "2026-12-30T20:02:13+00:00",
+"added": "2026-12-30T22:35:08+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"gouvernement"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "f67ef153e2e3b108",
+"title": "Bruno Retailleau : candidat jusqu'à quand ? - 30/12",
+"link": "https://www.bfmtv.com/replay-emissions/100-mabrouk/video-bruno-retailleau-candidat-jusqu-a-quand-30-12_VN-202612300510.html",
+"summary": "VIDÉO - Retrouvez le replay de 100% Mabrouk sur BFMTV.",
+"source": "BFMTV",
+"date": "2026-12-30T19:57:11+00:00",
+"added": "2026-12-30T22:35:08+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "3b34360167855309",
+"title": "Budget 2027 : que contiennent les textes définitifs après leur passage par le Conseil constitutionnel ? Le détail mesure par mesure",
+"link": "https://www.lemonde.fr/les-decodeurs/article/2026/12/30/budget-2027-que-contiennent-les-textes-definitifs-apres-leur-passage-par-le-conseil-constitutionnel-le-detail-mesure-par-mesure_6822890_4355771.html",
+"summary": "Indemnités de licenciement, contrats solaires, arrêts de travail, donations, taxe lapins, prêt à taux zéro…",
+"source": "Le Monde",
+"date": "2026-12-30T19:55:56+00:00",
+"added": "2026-12-30T22:35:08+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"parlement"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "734d38649834ee85",
+"title": "Frappes américaines à Cuba : LFI, les Écologistes et le PCF appellent Macron à élever la voix et à se mettre « à la hauteur de la gravité des faits",
+"link": "https://www.leparisien.fr/politique/frappes-americaines-a-cuba-lfi-les-ecologistes-et-le-pcf-appellent-macron-a-elever-la-voix-et-a-se-mettre-a-la-hauteur-de-la-gravite-des-faits-30-12-2026-HG67NMVLCNCGPPG3A5OQ6OK76Q.php",
+"summary": "",
+"source": "Le Parisien",
+"date": "2026-12-30T19:48:05+00:00",
+"added": "2026-12-30T22:35:08+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"elysee",
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "d64c2fb706f0d95a",
+"title": "Budgets de l'Etat et de la Sécu: le Conseil constitutionnel valide l'essentiel des deux textes, la \"taxe lapin\" censurée",
+"link": "https://lcp.fr/actualites/budgets-de-l-etat-et-de-la-secu-le-conseil-constitutionnel-valide-l-essentiel-des-deux",
+"summary": "Le Conseil constitutionnel a validé ce mercredi l'essentiel des dispositions du projet de loi de finances (PLF) et du projet de loi de financement de la Sécurité sociale (PLFSS) pour 2027.",
+"source": "LCP",
+"date": "2026-12-30T19:01:12+00:00",
+"added": "2026-12-30T22:35:08+00:00",
+"official": false,
+"also": [
+"20 Minutes",
+"Europe 1",
+"BFMTV"
+],
+"base": [],
+"filtered": true,
+"topics": [
+"parlement"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "7b04ce879f41a4db",
+"title": "Emmanuel Macron publie une vidéo rétrospective de l'année 2026 sur ses réseaux sociaux",
+"link": "https://www.bfmtv.com/politique/video-emmanuel-macron-publie-une-video-retrospective-de-l-annee-2026-sur-ses-reseaux-sociaux_VN-202612300477.html",
+"summary": "VIDÉO - Aide à mourir, Iran, Ukraine, Notre-Dame...",
+"source": "BFMTV",
+"date": "2026-12-30T18:50:09+00:00",
+"added": "2026-12-30T22:35:08+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "a27f4b4d71f0c8d1",
+"title": "Budget 2027 : le Conseil constitutionnel valide l’essentiel du PLF et du PLFSS, en censurant onze mesures",
+"link": "https://www.lemonde.fr/politique/article/2026/12/30/le-conseil-constitutionnel-valide-l-essentiel-des-budgets-de-l-etat-et-de-la-securite-sociale-onze-mesures-censurees_6826634_823448.html",
+"summary": "L’institution de la rue de Montpensier, saisie par le premier ministre et plusieurs parlementaires après l’adoption de ces textes par 49.3, à la fin de décembre, a retoqué plusieurs mesures sans toucher au cœur des deux textes.",
+"source": "Le Monde",
+"date": "2026-12-30T18:20:48+00:00",
+"added": "2026-12-30T22:35:08+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"gouvernement",
+"parlement"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "b9977b32c33e389b",
 "title": "À quatre mois de son départ, que peut encore faire Emmanuel Macron ?",
 "link": "https://www.la-croix.com/politique/a-quatre-mois-de-son-depart-que-peut-encore-faire-emmanuel-macron-20261230",
@@ -51,6 +303,29 @@
 "filtered": true,
 "topics": [
 "elysee"
+],
+"natures": [
+"Discours"
+],
+"speaker": ""
+},
+{
+"id": "b9ee4ee2f72e52ec",
+"title": "« Ce ne seront pas des vœux d’adieu » : à l’aube de 2027, Emmanuel Macron et l’impossible au revoir",
+"link": "https://www.leparisien.fr/politique/ce-ne-seront-pas-des-voeux-dadieu-a-laube-de-2027-emmanuel-macron-et-limpossible-au-revoir-30-12-2026-UTH5BTVDKNANNCOVDRT4CNHMCE.php",
+"summary": "",
+"source": "Le Parisien",
+"date": "2026-12-30T17:52:32+00:00",
+"added": "2026-12-30T22:35:08+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"elysee",
+"presidentielle"
 ],
 "natures": [
 "Discours"
@@ -227,7 +502,9 @@
 "date": "2026-12-30T15:26:41+00:00",
 "added": "2026-12-30T18:20:13+00:00",
 "official": false,
-"also": [],
+"also": [
+"La Provence"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -256,6 +533,48 @@
 "Annonce"
 ],
 "speaker": "Yaël Braun-Pivet"
+},
+{
+"id": "677e231d65911939",
+"title": "Présidentielle 2027 : piscines gratuites, rentrée anticipée, examen en 6e… Ces propositions inattendues des prétendants à l’Élysée",
+"link": "https://www.lamontagne.fr/france-monde/actualites/presidentielle-2027-piscines-gratuites-rentree-anticipee-examen-en-6e-ces-propositions-inattendues-des-pretendants-a-lelysee_15120327/",
+"summary": "Un chantier titanesque, 170 millions d’euros et 10 ans de travaux : la plus grande base logistique militaire de l’Allier se réinvente\nIls s’appelaient père Yves et père André : qui étaient les deux prêtres décédés dans un accident près de Limoges ?",
+"source": "La Montagne",
+"date": "2026-12-30T15:06:00+00:00",
+"added": "2026-12-30T22:35:08+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"elysee",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "c59bb3c9c7b9f2b7",
+"title": "Fonctionnaires, aides sociales, retraites… Comment David Lisnard compte économiser 200 milliards d’euros par an",
+"link": "https://www.lepoint.fr/economie/comment-david-lisnard-compte-economiser-200-milliards-deuros-YPZ3ZEJEUVCZ3H6QW27JX245GM/",
+"summary": "",
+"source": "Le Point",
+"date": "2026-12-30T15:00:00+00:00",
+"added": "2026-12-30T22:35:08+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
 },
 {
 "id": "e5163c5f43abb07e",
@@ -296,6 +615,49 @@
 "presidentielle"
 ],
 "natures": [],
+"speaker": ""
+},
+{
+"id": "9660075ec8869370",
+"title": "Présidentielle 2027 : LFI souhaite remplacer les congés maternité et paternité par un congé d’accueil de l’enfant d’une durée de 20 semaines",
+"link": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-lfi-souhaite-remplacer-les-conges-maternite-et-paternite-par-un-conge-daccueil-de-lenfant-dune-duree-de-20-semaines-30-12-2026-P2EALXFBF5HNLNWUZFXCHT77JU.php",
+"summary": "",
+"source": "Le Parisien",
+"date": "2026-12-30T14:25:21+00:00",
+"added": "2026-12-30T22:35:08+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "f8790199c30609f1",
+"title": "Le hacker qui revendique les cyberattaques contre l'Assemblée nationale affirme avoir agi \"pour l'argent\" et \"pour le fun\"",
+"link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/document-franceinfo-le-hacker-qui-revendique-les-cyberattaques-contre-l-assemblee-nationale-et-le-cadastre-affirme-avoir-agi-pour-l-argent-et-pour-le-fun_8350052.html",
+"summary": "Activez les notifications franceinfo et ne manquez rien de l’actualité\nVous pouvez changer d’avis à tout moment dans les réglages de votre navigateur.",
+"source": "franceinfo",
+"date": "2026-12-30T14:17:45+00:00",
+"added": "2026-12-30T22:35:08+00:00",
+"official": false,
+"also": [],
+"base": [
+"parlement"
+],
+"filtered": true,
+"topics": [
+"parlement"
+],
+"natures": [
+"Citation"
+],
 "speaker": ""
 },
 {
@@ -1190,6 +1552,27 @@
 "base": [],
 "filtered": true,
 "topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "d56f2681e18aab2e",
+"title": "Entre David Lisnard et Sarah Knafo, une impossible idylle politique ?",
+"link": "https://www.lepoint.fr/politique/entre-david-lisnard-et-sarah-knafo-une-impossible-idylle-politique-QVLL2T6HOFEILMF47J7ZFE4MXI/",
+"summary": "",
+"source": "Le Point",
+"date": "2026-12-30T06:51:59+00:00",
+"added": "2026-12-30T22:35:08+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"partis",
 "presidentielle"
 ],
 "natures": [],
@@ -2157,6 +2540,28 @@
 "speaker": ""
 },
 {
+"id": "5746c306068ac9d9",
+"title": "« Le logement aurait dû être au cœur du compromis budgétaire et politique », regrette Sébastien Lecornu dans une tribune à Ouest-France",
+"link": "https://www.ouest-france.fr/politique/sebastien-lecornu/le-logement-aurait-du-etre-au-cur-du-compromis-budgetaire-et-politique-affirme-sebastien-lecornu-dans-une-tribune-a-ouest-france-0c2301a4-038e-11f2-a857-f1736a6d7287",
+"summary": "",
+"source": "Ouest-France",
+"date": "2026-12-29T15:00:20+00:00",
+"added": "2026-12-30T22:35:08+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee"
+],
+"natures": [
+"Citation",
+"Réaction",
+"Tribune"
+],
+"speaker": "Sébastien Lecornu"
+},
+{
 "id": "84bb2566fdf3cc9f",
 "title": "A Clermont-Ferrand, la politique socioculturelle menée par la droite inquiète l’opposition et le milieu associatif",
 "link": "https://www.lemonde.fr/politique/article/2026/12/29/a-clermont-ferrand-la-politique-socioculturelle-menee-par-la-droite-inquiete-l-opposition-et-le-milieu-associatif_6826269_823448.html",
@@ -2881,7 +3286,9 @@
 "date": "2026-12-29T09:15:51+00:00",
 "added": "2026-12-29T13:58:19+00:00",
 "official": false,
-"also": [],
+"also": [
+"BFMTV"
+],
 "base": [
 "matinales"
 ],
@@ -4481,6 +4888,28 @@
 "speaker": ""
 },
 {
+"id": "97841a27de69cb39",
+"title": "Présidentielle 2027 : « Un projet sérieux, ambitieux et réaliste », 120 personnalités appellent les maires à parrainer Dominique de Villepin dans une tribune",
+"link": "https://www.sudouest.fr/politique/dominique-de-villepin/presidentielle-2027-un-projet-serieux-ambitieux-et-realiste-120-personnalites-appellent-les-maires-a-parrainer-dominique-de-villepin-dans-une-tribune-32041171.php",
+"summary": "",
+"source": "Sud Ouest",
+"date": "2026-12-28T11:48:51+00:00",
+"added": "2026-12-30T22:35:08+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [
+"Tribune"
+],
+"speaker": ""
+},
+{
 "id": "0ee2a726ee4188c7",
 "title": "Présidentielle 2027 : qui est Rodolphe Hirsch, ce prof de 48 ans qui booste la cote de David Lisnard avec ses vidéos IA",
 "link": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-qui-est-rodolphe-hirsch-lisnardmaniaque-et-autodidacte-de-lintelligence-artificielle-28-12-2026-RPFCN56ZCRFLDCY5MYYYPUKR3Y.php",
@@ -5798,191 +6227,5 @@
 "Citation"
 ],
 "speaker": "Fabien Roussel"
-},
-{
-"id": "2429655e25ed8e4d",
-"title": "Teddy Riner: \"Tout le monde a le droit de se présenter, mais ce qui lui manque c'est le travail\", déclare Romain Eskenazi, député Socialistes et apparentés",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-teddy-riner-tout-le-monde-a-le-droit-de-se-presenter-mais-ce-qui-lui-manque-c-est-le-travail-declare-romain-eskenazi-depute-socialistes-et-apparentes_VN-202612270294.html",
-"summary": "Accueilli en enfant du pays samedi 26 décembre en Guadeloupe, pour son premier meeting de campagne, le candidat à l'élection présidentielle Teddy Riner a répliqué aux critiques sur ses débuts difficiles et plaidé pour \"une France qui n'oublie aucun de ses territoires\".",
-"source": "BFMTV",
-"date": "2026-12-27T22:27:37+00:00",
-"added": "2026-12-28T15:15:24+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"parlement",
-"partis",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Teddy Riner"
-},
-{
-"id": "61870546926c85c8",
-"title": "Teddy Riner: \"Il a le droit de se présenter, c'est la démocratie, sauf qu’il ne m'a jamais convaincu\", raconte Richard Ramos, député Modem",
-"link": "https://www.bfmtv.com/politique/elections/presidentielle/video-teddy-riner-il-a-le-droit-de-se-presenter-c-est-la-democratie-sauf-qu-il-ne-m-a-jamais-convaincu-raconte-richard-ramos-depute-modem_VN-202612270292.html",
-"summary": "Accueilli en enfant du pays samedi 26 décembre en Guadeloupe, pour son premier meeting de campagne, le candidat à l'élection présidentielle Teddy Riner a répliqué aux critiques sur ses débuts difficiles et plaidé pour \"une France qui n'oublie aucun de ses territoires\".",
-"source": "BFMTV",
-"date": "2026-12-27T22:26:04+00:00",
-"added": "2026-12-28T15:15:24+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"parlement",
-"partis",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Teddy Riner"
-},
-{
-"id": "499e31484f2d4a8b",
-"title": "Présidentielle en Serbie: le candidat de la Liste étudiante Radomir Saicic élu dès le premier tour",
-"link": "https://www.bfmtv.com/international/europe/presidentielle-en-serbie-le-candidat-de-la-liste-etudiante-radomir-saicic-elu-des-le-premier-tour_AD-202612270277.html",
-"summary": "Le nouveau président de la Serbie, Radomir Saicic, ce dimanche 27 novembre 2026. - Photo par ANDREJ ISAKOVIC / AFP\nLes Serbes ont élu, ce dimanche 27 décembre, sans surprise dès le premier tour le candidat de la Liste étudiante, majoritaire au Parlement depuis novembre, lors d'une élection présidentielle anticipée qui…",
-"source": "BFMTV",
-"date": "2026-12-27T21:33:20+00:00",
-"added": "2026-12-28T15:15:24+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"parlement",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "b0bdf9f8584523b6",
-"title": "Menace américaine contre Cuba : Jean-Luc Mélenchon, Fabien Roussel, les Écologistes et le PS exhortent la France à agir",
-"link": "https://www.leparisien.fr/politique/menace-americaine-contre-cuba-jean-luc-melenchon-fabien-roussel-les-ecologistes-et-le-ps-exhortent-la-france-agir-27-12-2026-V4QA2WILARG3DNXXFVWRCVPU6Q.php",
-"summary": "",
-"source": "Le Parisien",
-"date": "2026-12-27T21:15:52+00:00",
-"added": "2026-12-28T15:15:24+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "0988ea582e4ca3f7",
-"title": "Présidentielle 2027 : «Le Rassemblement national est un danger moindre, contrairement à La France insoumise», juge Éric Naulleau",
-"link": "https://www.cnews.fr/videos/france/2026-12-27/presidentielle-2027-le-rassemblement-national-est-un-danger-moindre",
-"summary": "Éric Naulleau a livré son analyse du paysage politique en vue de la présidentielle de 2027. L’essayiste estime que le Rassemblement national représente un danger moindre que La France insoumise, dont il critique la ligne politique.",
-"source": "CNews",
-"date": "2026-12-27T19:33:38+00:00",
-"added": "2026-12-28T15:15:24+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "Éric Naulleau"
-},
-{
-"id": "ff0ea487b09afa1f",
-"title": "Présidentielle 2027 : Mélenchon contre Trump, Riner tente de relancer sa campagne",
-"link": "https://www.20minutes.fr/politique/4272217-20261227-presidentielle-2027-melenchon-contre-trump-riner-tente-relancer-campagne?at_medium=display&at_campaign=149",
-"summary": "D’ici au premier tour de l’élection présidentielle, « 20 Minutes » vous livre le dimanche soir les dernières infos de la campagne.",
-"source": "20 Minutes",
-"date": "2026-12-27T19:18:54+00:00",
-"added": "2026-12-30T14:43:35+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "1b2bdc8383234968",
-"title": "Quoi qu’en disent le RN et Marine Le Pen, l’Europe reste un rêve pertinent",
-"link": "https://www.liberation.fr/idees-et-debats/editorial/quoi-quen-dise-le-rn-et-marine-le-pen-leurope-reste-un-reve-pertinent-20261227_CAPD25BYFRDMVPGBM4CESCRJ7E/",
-"summary": "Malgré les garde-fous et les discours rassuristes, la France enclencherait une dynamique catastrophique pour le projet et les idéaux européens en basculant à l’extrême droite.",
-"source": "Libération",
-"date": "2026-12-27T18:58:10+00:00",
-"added": "2026-12-28T15:15:24+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "94c8498398eeeaaf",
-"title": "Présidentielle : Ces sondages qui ont marqué 2026",
-"link": "https://www.lopinion.fr/elections/presidentielle/presidentielle-ces-sondages-qui-ont-marque-2026",
-"summary": "Emmanuel Macron est en vacances au fort de Brégançon. Le 31 décembre, il présentera ses vœux aux Français. Le 27 décembre, La Tribune dimanche a publié un texte de soutien à la candidature de Dominique de Villepin.",
-"source": "L'Opinion",
-"date": "2026-12-27T18:30:00+00:00",
-"added": "2026-12-28T15:15:24+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"elysee",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "76fe21396d4ea1eb",
-"title": "François Bayrou, Hervé Morin, Bruno Le Maire… David Lisnard provoque la zizanie au centre",
-"link": "https://www.lefigaro.fr/elections/presidentielles/francois-bayrou-herve-morin-bruno-le-maire-david-lisnard-provoque-la-zizanie-au-centre-20261227",
-"summary": "Pour sauvegarder un article vous devez être connecté, vous pourrez ainsi les consulter sur tous vos appareils.",
-"source": "Le Figaro",
-"date": "2026-12-27T18:28:49+00:00",
-"added": "2026-12-28T15:15:24+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
 }
 ]
