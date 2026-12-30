@@ -1,5 +1,128 @@
 [
 {
+"id": "e5163c5f43abb07e",
+"title": "Derniers vœux présidentiels : en 2011, Nicolas Sarkozy annonçait une année « de tous les risques »",
+"link": "https://www.la-croix.com/politique/derniers-voux-presidentiels-en-2011-nicolas-sarkozy-annoncait-une-annee-de-tous-les-risques-20261230",
+"summary": "Avant les derniers vœux présidentiels d’Emmanuel Macron, le 31 décembre, La Croix revient sur ceux de ses quatre prédécesseurs.",
+"source": "La Croix",
+"date": "2026-12-30T14:41:00+00:00",
+"added": "2026-12-30T14:43:35+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee"
+],
+"natures": [
+"Discours"
+],
+"speaker": ""
+},
+{
+"id": "f5a405ea57440b70",
+"title": "Entre Cuba et l’Ukraine, La France insoumise accusée d’un «deux poids, deux mesures»",
+"link": "https://www.liberation.fr/politique/entre-cuba-et-lukraine-la-france-insoumise-accusee-dun-deux-poids-deux-mesures-20261230_V7JO4ZGHWZHOPA5VL7JD4NLX6E/",
+"summary": "Le candidat insoumis à la présidentielle, Jean-Luc Mélenchon, très actif après les bombardements américains sur La Havane, lundi 28 décembre, s’expose aux critiques et aux comparaisons avec sa position sur l’invasion russe de l’Ukraine.",
+"source": "Libération",
+"date": "2026-12-30T14:39:04+00:00",
+"added": "2026-12-30T14:43:35+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "0b7ccf3e284c8633",
+"title": "Chantage à la sextape : l’ancien maire de Saint-Etienne Gaël Perdriau remis en liberté sous contrôle judiciaire",
+"link": "https://www.liberation.fr/societe/police-justice/chantage-a-la-sextape-lancien-maire-de-saint-etienne-gael-perdriau-remis-en-liberte-sous-controle-judiciaire-20261230_T7MWALFR6VAVLBFXBENKAZTW5Q/",
+"summary": "L’ex-élu LR a obtenu de sortir de prison en attendant la décision de la Cour de cassation, qu’il a saisie après sa condamnation en appel.",
+"source": "Libération",
+"date": "2026-12-30T14:10:44+00:00",
+"added": "2026-12-30T14:43:35+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "cbdb59b29b8dfb16",
+"title": "\"Ça nous préoccupe\", \"il ne faut pas relâcher l'effort\" sur la détection des cyberattaques, reconnaît la ministre déléguée aux Armées",
+"link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/ca-nous-preoccupe-il-ne-faut-pas-relacher-l-effort-sur-la-detection-des-cyberattaques-reconnait-la-ministre-deleguee-aux-armees_8350028.html#xtor=RSS-3-%5Bpolitique%5D",
+"summary": "449 cyberattaques ont été détectées depuis le mois de décembre. Alice Ruffo promet mercredi sur France Inter que l'État va améliorer sa capacité de défense \"face aux attaques\".",
+"source": "franceinfo",
+"date": "2026-12-30T13:53:14+00:00",
+"added": "2026-12-30T14:43:35+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"gouvernement"
+],
+"natures": [
+"Citation"
+],
+"speaker": ""
+},
+{
+"id": "027eb6d77f049f0e",
+"title": "Urgences saturées: \"Il y a un manque d'effectifs flagrant\", pointe François Braun, médecin urgentiste et ancien ministre de la Santé",
+"link": "https://www.bfmtv.com/sante/video-urgences-saturees-il-y-a-un-manque-d-effectifs-flagrant-pointe-francois-braun-medecin-urgentiste-et-ancien-ministre-de-la-sante_VN-202612300334.html",
+"summary": "VIDÉO - En raison du manque de médecins urgentistes, l'ARS a pris la décision mercredi de passer l'ensemble des services des urgences du Lot-et-Garonne en régulation 24 heures 24.",
+"source": "BFMTV",
+"date": "2026-12-30T13:19:59+00:00",
+"added": "2026-12-30T14:43:35+00:00",
+"official": false,
+"also": [],
+"base": [
+"matinales"
+],
+"filtered": true,
+"topics": [
+"matinales",
+"gouvernement"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "3afe2d5492ca6c66",
+"title": "Après « une vague de cyberattaques d’une intensité sans précédent », le gouvernement veut « accélérer » la sécurisation des systèmes informatiques",
+"link": "https://www.lemonde.fr/politique/article/2026/12/30/pour-lutter-contre-la-vague-de-cyberattaques-sans-precedent-et-les-menaces-de-l-ia-sebastien-lecornu-veut-accelerer-la-securisation-des-systemes-informatiques_6826594_823448.html",
+"summary": "Le premier ministre, Sébastien Lecornu, a demandé à l’Agence nationale de la sécurité des systèmes d’information de « renforcer ses capacités d’intervention auprès des ministères » et fixera, dès janvier, « à chaque ministre ses priorités en matière de cybersécurité ».",
+"source": "Le Monde",
+"date": "2026-12-30T13:18:13+00:00",
+"added": "2026-12-30T14:43:35+00:00",
+"official": false,
+"also": [
+"Ouest-France"
+],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"gouvernement"
+],
+"natures": [
+"Citation"
+],
+"speaker": ""
+},
+{
 "id": "0948e2b047d1aedd",
 "title": "Présidentielle à Saint-Sever-de-Saintonge (Charente-Maritime) : comment votre commune a-t-elle voté en 2022 ?",
 "link": "https://www.sudouest.fr/charente-maritime/saint-sever-de-saintonge/presidentielle-a-saint-sever-de-saintonge-charente-maritime-comment-votre-commune-a-t-elle-vote-en-2022-32061291.php",
@@ -134,7 +257,8 @@
 "added": "2026-12-30T13:10:23+00:00",
 "official": false,
 "also": [
-"Europe 1"
+"Europe 1",
+"La Nouvelle République"
 ],
 "base": [],
 "filtered": true,
@@ -2534,6 +2658,26 @@
 "Citation"
 ],
 "speaker": "Guillaume Kasbarian"
+},
+{
+"id": "e05531ee57d38228",
+"title": "« Une faute morale » : 140 militants socialistes désavouent Glucksmann sur le RN et LFI",
+"link": "https://www.valeursactuelles.com/politique/une-faute-morale-140-militants-socialistes-desavouent-glucksmann-sur-le-rn-et-lfi",
+"summary": "« C’est fureur contre fureur, meute contre meute, Poutine contre Poutine. » Lors de son meeting à La Villette, le 6 décembre dernier, Raphaël Glucksmann a renvoyé dos à dos Marine Le Pen et Jean-Luc Mélenchon.",
+"source": "Valeurs actuelles",
+"date": "2026-12-29T08:49:47+00:00",
+"added": "2026-12-30T14:43:35+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
 },
 {
 "id": "6c5e06692442af65",
@@ -5479,6 +5623,24 @@
 "speaker": "Éric Naulleau"
 },
 {
+"id": "ff0ea487b09afa1f",
+"title": "Présidentielle 2027 : Mélenchon contre Trump, Riner tente de relancer sa campagne",
+"link": "https://www.20minutes.fr/politique/4272217-20261227-presidentielle-2027-melenchon-contre-trump-riner-tente-relancer-campagne?at_medium=display&at_campaign=149",
+"summary": "D’ici au premier tour de l’élection présidentielle, « 20 Minutes » vous livre le dimanche soir les dernières infos de la campagne.",
+"source": "20 Minutes",
+"date": "2026-12-27T19:18:54+00:00",
+"added": "2026-12-30T14:43:35+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "1b2bdc8383234968",
 "title": "Quoi qu’en disent le RN et Marine Le Pen, l’Europe reste un rêve pertinent",
 "link": "https://www.liberation.fr/idees-et-debats/editorial/quoi-quen-dise-le-rn-et-marine-le-pen-leurope-reste-un-reve-pertinent-20261227_CAPD25BYFRDMVPGBM4CESCRJ7E/",
@@ -5889,70 +6051,6 @@
 "filtered": true,
 "topics": [
 "partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "d0c294d48fdea54d",
-"title": "Vœux présidentiels : duel RN-LFI, bilan de ses mandats, avenir politique… Que pourrait dire Emmanuel Macron pour sa dernière allocution de Nouvel An ?",
-"link": "https://www.cnews.fr/france/2026-12-27/voeux-presidentiels-duel-rn-lfi-bilan-de-ses-mandats-avenir-politique-que",
-"summary": "À quelques jours de la nouvelle année, Emmanuel Macron s'apprête à prononcer ses derniers vœux aux Français avant la fin de son second quinquennat.",
-"source": "CNews",
-"date": "2026-12-27T14:42:14+00:00",
-"added": "2026-12-28T15:15:24+00:00",
-"official": false,
-"also": [],
-"base": [
-"elysee"
-],
-"filtered": true,
-"topics": [
-"elysee",
-"partis"
-],
-"natures": [
-"Discours"
-],
-"speaker": ""
-},
-{
-"id": "08777d0584d7e54a",
-"title": "Menaces russes en Finlande : les Écologistes appellent l’UE à « renforcer » son « réarmement »",
-"link": "https://www.sudouest.fr/international/russie/menaces-russes-en-finlande-les-ecologistes-appellent-l-ue-a-renforcer-son-rearmement-32040808.php",
-"summary": "",
-"source": "Sud Ouest",
-"date": "2026-12-27T13:42:46+00:00",
-"added": "2026-12-28T15:15:24+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "12b00f1428ea7c1b",
-"title": "Retailleau et « nos racines judéo-chrétiennes » : et la Grèce, Rome, les Celtes et les influences arabes ?",
-"link": "https://www.humanite.fr/politique/bruno-retailleau/retailleau-et-nos-racines-judeo-chretiennes-et-la-grece-rome-les-celtes-et-les-influences-arabes",
-"summary": "C’est la période. Le candidat LR à la présidentielle, Bruno Retailleau, veut inscrire « nos » racines judéo-chrétiennes dans la Constitution.",
-"source": "L'Humanité",
-"date": "2026-12-27T13:21:29+00:00",
-"added": "2026-12-28T15:15:24+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
 ],
 "natures": [],
 "speaker": ""
