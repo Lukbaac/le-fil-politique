@@ -1,5 +1,251 @@
 [
 {
+"id": "4103cab25074253d",
+"title": "Guerre en Ukraine: \"Il y a une capacité de résilience de l'Ukraine qui est admirable\", affirme Catherine Vautrin, ministre des Armées",
+"link": "https://www.bfmtv.com/politique/video-guerre-en-ukraine-il-y-a-une-capacite-de-resilience-de-l-ukraine-qui-est-admirable-affirme-catherine-vautrin-ministre-des-armees_VN-202612310392.html",
+"summary": "Emmanuel Macron adresse, pour la dernière fois en tant que président de la République, ce jeudi 31 décembre, ses derniers vœux aux Français pour l'année 2027.",
+"source": "BFMTV",
+"date": "2026-12-31T16:42:35+00:00",
+"added": "2026-12-31T16:53:56+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"gouvernement"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Catherine Vautrin"
+},
+{
+"id": "38c88a1a96ad9373",
+"title": "Frappes sur Cuba: \"Le droit international doit être respecté\", affirme Catherine Vautrin, ministre des Armées",
+"link": "https://www.bfmtv.com/politique/video-frappes-sur-cuba-le-droit-international-doit-etre-respecte-affirme-catherine-vautrin-ministre-des-armees_VN-202612310390.html",
+"summary": "Emmanuel Macron adresse, pour la dernière fois en tant que président de la République, ce jeudi 31 décembre, ses derniers vœux aux Français pour l'année 2027.",
+"source": "BFMTV",
+"date": "2026-12-31T16:37:39+00:00",
+"added": "2026-12-31T16:53:56+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"gouvernement"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Catherine Vautrin"
+},
+{
+"id": "a4f779018bdecb93",
+"title": "Derniers vœux d'Emmanuel Macron: \"Son bilan intérieur est évidemment mauvais\", estime Philippe Brun, député non-inscrit de l'Eure",
+"link": "https://www.bfmtv.com/politique/video-derniers-v-ux-d-emmanuel-macron-son-bilan-interieur-est-evidemment-mauvais-estime-philippe-brun-depute-non-inscrit-de-l-eure_VN-202612310387.html",
+"summary": "Emmanuel Macron adresse, pour la dernière fois en tant que président de la République, ce jeudi 31 décembre, ses derniers vœux aux Français pour l'année 2027.",
+"source": "BFMTV",
+"date": "2026-12-31T16:29:00+00:00",
+"added": "2026-12-31T16:53:56+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee",
+"parlement"
+],
+"natures": [
+"Citation",
+"Discours"
+],
+"speaker": "Emmanuel Macron"
+},
+{
+"id": "3a826f4b7d801d52",
+"title": "Cyberattaque : le site qui gère les papiers d'identité suspendu après un vol de données, annonce le ministère de l'Intérieur",
+"link": "https://www.europe1.fr/societe/cyberattaque-le-site-qui-gere-les-papiers-didentite-suspendu-apres-un-vol-de-donnees-annonce-le-ministere-de-linterieur-1266781",
+"summary": "Le site France Titres (ANTS), qui gère notamment les cartes d'identité, les passeports et les permis de conduire, a été suspendu « temporairement » à la suite d'un vol de données, a annoncé ce jeudi le ministère de l'Intérieur dans un communiqué.",
+"source": "Europe 1",
+"date": "2026-12-31T16:22:00+00:00",
+"added": "2026-12-31T16:53:56+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"gouvernement"
+],
+"natures": [
+"Annonce"
+],
+"speaker": ""
+},
+{
+"id": "a0e30580f9a1c228",
+"title": "Vidéos. Présidentielle 2027 : « changement », « sursaut », « apaisement », ce que souhaitent les personnalités politiques pour la nouvelle année",
+"link": "https://www.sudouest.fr/elections/presidentielle/videos-presidentielle-2027-ce-que-souhaitent-les-personnalites-politiques-pour-la-nouvelle-annee-32073533.php",
+"summary": "",
+"source": "Sud Ouest",
+"date": "2026-12-31T16:21:18+00:00",
+"added": "2026-12-31T16:53:56+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "5d76b95487679e13",
+"title": "\"Il faut cesser avec cette pratique\" : le député LFI François Piquemal veut interdire l’ébouillantage des homards avec une proposition de loi",
+"link": "https://www.rtl.fr/actu/politique/il-faut-cesser-avec-cette-pratique-le-depute-lfi-francois-piquemal-veut-interdire-l-ebouillantage-des-homards-avec-une-proposition-de-loi-7900712133",
+"summary": "",
+"source": "RTL",
+"date": "2026-12-31T16:01:00+00:00",
+"added": "2026-12-31T16:53:56+00:00",
+"official": false,
+"also": [],
+"base": [
+"matinales"
+],
+"filtered": true,
+"topics": [
+"matinales",
+"parlement",
+"partis"
+],
+"natures": [
+"Citation"
+],
+"speaker": "François Piquemal"
+},
+{
+"id": "f356200bcf654ad0",
+"title": "Impôts. La surtaxation liée aux indemnités de rupture de contrat pourra être « étalée dans le temps », assure Matignon",
+"link": "https://www.ledauphine.com/economie/2026/12/31/la-surtaxation-liee-aux-indemnites-de-rupture-de-contrat-pourra-etre-etalee-dans-le-temps-assure-matignon",
+"summary": "Plusieurs milliers d’euros d’impôts supplémentaires pourraient être réclamés aux contribuables bénéficiaires d'indemnités de rupture conventionnelle de contrat en 2026.",
+"source": "Le Dauphiné Libéré",
+"date": "2026-12-31T15:56:16+00:00",
+"added": "2026-12-31T16:53:56+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee"
+],
+"natures": [
+"Citation"
+],
+"speaker": ""
+},
+{
+"id": "d7290c7ae9163be3",
+"title": "Piratage du site de l'Assemblée nationale: l'institution porte plainte, une enquête ouverte",
+"link": "https://lcp.fr/actualites/piratage-du-site-de-l-assemblee-nationale-l-institution-porte-plainte-une-enquete",
+"summary": "Victime d'une cyberattaque dans la nuit du 29 au 30 décembre, l'Assemblée nationale annonce avoir porté plainte et qu'une enquête est ouverte par le parquet de Paris.",
+"source": "LCP",
+"date": "2026-12-31T15:48:06+00:00",
+"added": "2026-12-31T16:53:56+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"parlement"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "e88ed9a7defea001",
+"title": "Matignon demande à l'administration fiscale de la \"bienveillance\", pour les contribuables concernés par la taxation rétroactive des indemnités de licenciement",
+"link": "https://www.franceinfo.fr/economie/budget/le-premier-ministre-demande-a-l-administration-fiscale-de-la-bienveillance-pour-les-contribuables-concernes-par-la-taxation-retroactive-des-indemnites-de-licenciement_8351564.html",
+"summary": "Activez les notifications franceinfo et ne manquez rien de l’actualité\nVous pouvez changer d’avis à tout moment dans les réglages de votre navigateur.",
+"source": "franceinfo",
+"date": "2026-12-31T15:42:00+00:00",
+"added": "2026-12-31T16:53:56+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "4736d567b852fd31",
+"title": "Les membres de la délégation parlementaire française auprès de l'OSCE appellent au respect absolu de la trêve en Ukraine et à sa prolongation, en condamnant les attaques russes d'hier",
+"link": "https://www.senat.fr//salle-de-presse/communiques-de-presse/presse/31-12-2026/la-delegation-parlementaire-francaise-aupres-de-losce-appellent-au-respect-absolu-de-la-treve-en-ukraine-et-a-sa-prolongation-en-condamnant-les-attaques-russes-dhier.html",
+"summary": "Les parlementaires français membres de la délégation française auprès de l’Assemblée parlementaire de l’OSCE (Organisation pour la Sécurité et la Coopération en Europe, qui compte 57 États participants) saluent la trêve du Nouvel An, entrée en vigueur depuis hier soir alors que l’Ukraine entre dans sa sixième année de…",
+"source": "Sénat – Communiqués",
+"date": "2026-12-31T15:29:30+00:00",
+"added": "2026-12-31T16:53:56+00:00",
+"official": true,
+"also": [],
+"base": [
+"parlement"
+],
+"filtered": false,
+"topics": [
+"parlement"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "2ef58f3e8ad44e68",
+"title": "Présidentielle 2027 : « Fraternité », « union », « tradition », « ambition », « ordre »… Les candidats expriment leurs vœux en vidéo",
+"link": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-fraternite-union-tradition-ambition-ordre-les-candidats-expriment-leurs-vux-en-video-df77d3ec-0508-11f2-9efb-48a3d252f214",
+"summary": "",
+"source": "Ouest-France",
+"date": "2026-12-31T15:16:00+00:00",
+"added": "2026-12-31T16:53:56+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [
+"Discours"
+],
+"speaker": ""
+},
+{
+"id": "59ad9789d604342b",
+"title": "Entre petites phrases et polémiques, retour sur les neuf derniers vœux aux Français d'Emmanuel Macron",
+"link": "https://www.franceinfo.fr/politique/emmanuel-macron/entre-petites-phrases-et-polemiques-retour-sur-les-neuf-derniers-v-ux-aux-francais-d-emmanuel-macron_8351069.html#xtor=RSS-3-%5Bpolitique%5D",
+"summary": "Le président de la République prononce, jeudi, ses ultimes vœux alors que son second quinquennat s'achève en 2027.",
+"source": "franceinfo",
+"date": "2026-12-31T14:53:32+00:00",
+"added": "2026-12-31T16:53:56+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"elysee"
+],
+"natures": [
+"Discours"
+],
+"speaker": ""
+},
+{
 "id": "95695b79ae94712e",
 "title": "Le ministre des Transports annonce le \"remorquage réussi\" du cargo Vega Philippa, qui était en dérive au large des côtes vendéennes",
 "link": "https://www.bfmtv.com/economie/entreprises/transports/le-ministre-des-transports-annonce-le-remorquage-reussi-du-cargo-vega-philippa-qui-etait-en-derive-au-large-des-cotes-vendeennes_AV-202612310359.html",
@@ -132,7 +378,8 @@
 "official": false,
 "also": [
 "20 Minutes",
-"TF1 Info"
+"TF1 Info",
+"Le Figaro"
 ],
 "base": [],
 "filtered": true,
@@ -194,7 +441,9 @@
 "date": "2026-12-31T13:00:02+00:00",
 "added": "2026-12-31T13:28:55+00:00",
 "official": false,
-"also": [],
+"also": [
+"20 Minutes"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -213,7 +462,9 @@
 "date": "2026-12-31T12:59:20+00:00",
 "added": "2026-12-31T13:28:55+00:00",
 "official": false,
-"also": [],
+"also": [
+"franceinfo"
+],
 "base": [
 "matinales"
 ],
@@ -923,7 +1174,9 @@
 "date": "2026-12-31T08:05:44+00:00",
 "added": "2026-12-31T13:28:55+00:00",
 "official": false,
-"also": [],
+"also": [
+"franceinfo"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -1642,6 +1895,26 @@
 "natures": [
 "Discours"
 ],
+"speaker": ""
+},
+{
+"id": "9cb20bec5ac608da",
+"title": "Disparition d'Alain Jérôme.",
+"link": "https://www.elysee.fr/emmanuel-macron/2026/12/30/disparition-dalain-jerome",
+"summary": "Grâce à lui, chaque mardi soir, la France avait rendez-vous avec elle-même. Pendant près d’un quart de siècle, Alain Jérôme accompagna les grandes conversations de notre pays, donnant à la télévision la noble ambition de réunir des millions de téléspectateurs français autour d’un film, d’une question, d’un débat.",
+"source": "Élysée",
+"date": "2026-12-30T22:50:00+00:00",
+"added": "2026-12-31T16:53:56+00:00",
+"official": true,
+"also": [],
+"base": [
+"elysee"
+],
+"filtered": false,
+"topics": [
+"elysee"
+],
+"natures": [],
 "speaker": ""
 },
 {
@@ -4827,6 +5100,28 @@
 "speaker": "Sébastien Lecornu"
 },
 {
+"id": "3c0df031c9bf7795",
+"title": "Présidentielle 2027 : « Je vais devoir prendre part à ce match », prévient François Hollande",
+"link": "https://www.lepoint.fr/politique/presidentielle-2027-je-vais-devoir-prendre-part-a-ce-match-previent-francois-hollande-V6GLMSPFQZEVZP2DARKMGMWQXI/",
+"summary": "",
+"source": "Le Point",
+"date": "2026-12-29T10:18:29+00:00",
+"added": "2026-12-31T16:53:56+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "François Hollande"
+},
+{
 "id": "946d3a8c64d21b76",
 "title": "Frappes américaines à Cuba: \"Nous attendons une condamnation claire et ferme\" d'Emmanuel Macron, explique Charlotte Balavoine (PCF)",
 "link": "https://www.bfmtv.com/politique/video-frappes-americaines-a-cuba-nous-attendons-une-condamnation-claire-et-ferme-d-emmanuel-macron-explique-charlotte-balavoine-pcf_VN-202612290219.html",
@@ -6023,147 +6318,6 @@
 "partis"
 ],
 "natures": [],
-"speaker": ""
-},
-{
-"id": "f0cfdff79fabb69d",
-"title": "Le groupe interparlementaire d'amitié France-Caraïbes du Sénat condamne sans réserve l'intervention militaire américaine à Cuba",
-"link": "https://www.senat.fr//salle-de-presse/communiques-de-presse/presse/28-12-2026/le-gia-france-caraibes-condamne-sans-reserve-lintervention-militaire-americaine-a-cuba.html",
-"summary": "À la suite de l’offensive militaire américaine lancée contre Cuba le 28 décembre 2026, Hélène Conway-Mouret (Socialiste, Écologiste et Républicain), présidente du groupe interparlementaire d’amitié France-Caraïbes condamne \"cette action unilatérale qui constitue une nouvelle violation du droit international par les…",
-"source": "Sénat – Communiqués",
-"date": "2026-12-28T16:51:04+00:00",
-"added": "2026-12-28T17:17:21+00:00",
-"official": true,
-"also": [],
-"base": [
-"parlement"
-],
-"filtered": false,
-"topics": [
-"parlement",
-"partis"
-],
-"natures": [
-"Réaction"
-],
-"speaker": "France-Caraïbes du Sénat"
-},
-{
-"id": "05c4a5dc5760a8a8",
-"title": "Après l’attaque sur Cuba, les candidats à la présidentielle s’insurgent, y compris contre Macron",
-"link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNMkwtNHRyVW5rTnJPWnRUN0FJY3ZpaFNaZ0k1Z0x6djVNTVdVNGRDVUtnckVia09WWkQwYW0zbTlJajB1eVlOZzg1LS1kVkxhMVFZQ3VhUnlTcVRQZG9QYUxET1pORE1QckRTNk1XM0toQW9rWEQyYXMzRUZkcmFVZDhaRVlOMUYxSjl3WWRTYzNEcDNRcG1jWnpET3cyRVppWjNSZkwzVmpGcFFVWGNwWXNaWGRPd0g3OERvNy1iU1FkdzVOd0V2MVNGREpUeUtnNFJLQlNMYWVWWk9HSmJlbHdCLWVCR0xaVUE?oc=5",
-"summary": "",
-"source": "Le Nouvel Obs",
-"date": "2026-12-28T16:44:02+00:00",
-"added": "2026-12-29T03:19:40+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"elysee",
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "6bb3832b33fd7a14",
-"title": "La course à la présidentielle des petits candidats",
-"link": "https://www.franceinfo.fr/elections/la-course-a-la-presidentielle-des-petits-candidats_8347433.html#xtor=RSS-3-%5Bpolitique%5D",
-"summary": "L’élection présidentielle approche à grands pas, et avec elle la course aux parrainages des petits candidats. Teddy Riner, Bruno Retailleau, Natacha Polony…",
-"source": "franceinfo",
-"date": "2026-12-28T16:41:51+00:00",
-"added": "2026-12-28T17:17:21+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "7fead35a041ca94e",
-"title": "\"Moins de lois\", recours \"large\" aux ordonnances: David Lisnard précise sa vision de l'exercice du pouvoir",
-"link": "https://lcp.fr/actualites/moins-de-lois-recours-large-aux-ordonnances-david-lisnard-precise-sa-vision-de-l",
-"summary": "David Lisnard a présenté, dans un entretien publié ce lundi par le média Grand continent, la façon dont il entendait diriger la France s'il est élu président de la République en 2027.",
-"source": "LCP",
-"date": "2026-12-28T16:01:15+00:00",
-"added": "2026-12-28T17:17:21+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "beac86aa93bcbb72",
-"title": "«Je ne peux pas rester spectateur» : François Hollande entretient le suspense autour d’une possible candidature",
-"link": "https://www.liberation.fr/politique/je-ne-peux-pas-rester-spectateur-francois-hollande-entretient-le-suspense-autour-dune-possible-candidature-20261228_6EAHWKEVCRCORIB4BMXKEXKR5E/",
-"summary": "Dans une interview à «Paris Match», dimanche 27 décembre, l’ancien chef de l’Etat, qui tente d’occuper le terrain pendant les fêtes, assure qu’il entrera de plain-pied dans la campagne présidentielle en 2027.",
-"source": "Libération",
-"date": "2026-12-28T16:00:39+00:00",
-"added": "2026-12-28T17:17:21+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "e70cae6a2b3c4db6",
-"title": "Élection présidentielle 2027 : quel est le mode de scrutin en France ?",
-"link": "https://www.ouest-france.fr/elections/presidentielle/election-presidentielle-2027-quel-est-le-mode-de-scrutin-en-france-b1fd6fa0-ee3b-11f1-abac-4b71c6510ef6",
-"summary": "",
-"source": "Ouest-France",
-"date": "2026-12-28T15:03:46+00:00",
-"added": "2026-12-28T15:15:24+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "ef775d3e3443cc1c",
-"title": "Enfin un paracétamol 100 % français : le ministre de l’Industrie annonce son arrivé pour juillet 2027",
-"link": "https://www.midilibre.fr/2026/12/28/enfin-un-paracetamol-100-francais-le-ministre-de-lindustrie-annonce-son-arrive-pour-juillet-2027-13722667.php",
-"summary": "Les premières boîtes de paracétamol 100 % français arriveront en pharmacie en juillet 2027, annonce le ministre délégué à l’Industrie.",
-"source": "Midi Libre",
-"date": "2026-12-28T15:03:00+00:00",
-"added": "2026-12-28T15:15:24+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"gouvernement"
-],
-"natures": [
-"Annonce"
-],
 "speaker": ""
 }
 ]
