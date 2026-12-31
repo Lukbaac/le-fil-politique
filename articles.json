@@ -1,5 +1,127 @@
 [
 {
+"id": "95695b79ae94712e",
+"title": "Le ministre des Transports annonce le \"remorquage réussi\" du cargo Vega Philippa, qui était en dérive au large des côtes vendéennes",
+"link": "https://www.bfmtv.com/economie/entreprises/transports/le-ministre-des-transports-annonce-le-remorquage-reussi-du-cargo-vega-philippa-qui-etait-en-derive-au-large-des-cotes-vendeennes_AV-202612310359.html",
+"summary": "Bonne nouvelle. Le cargo Vega Philippa, qui était en dérive au large du parc éolien en mer Yeu-Noirmoutier, a été remorqué, a annoncé ce jeudi 31 décembre le ministre des Transports Philippe Tabarot.",
+"source": "BFMTV",
+"date": "2026-12-31T14:38:03+00:00",
+"added": "2026-12-31T14:55:32+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"gouvernement"
+],
+"natures": [
+"Annonce"
+],
+"speaker": ""
+},
+{
+"id": "bc65f30ef2a860b4",
+"title": "Malgré la vague de cyberattaques, la ministre du Numérique assure que « l’État n’est pas dépassé »",
+"link": "https://www.huffingtonpost.fr/politique/article/malgre-la-vague-de-cyberattaques-la-ministre-du-numerique-assure-que-l-etat-n-est-pas-depasse_381317.html",
+"summary": "Alors que les cyberattaques se multiplient ces derniers mois, le gouvernement est « au rendez-vous », a assuré la ministre déléguée à l’Intelligence artificielle et au Numérique, Anne Le Hénanff, dans une interview au Parisien publiée mercredi 30 décembre.",
+"source": "Le HuffPost",
+"date": "2026-12-31T14:11:46+00:00",
+"added": "2026-12-31T14:55:32+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"gouvernement"
+],
+"natures": [
+"Citation"
+],
+"speaker": ""
+},
+{
+"id": "29f3f381cc863575",
+"title": "Vaulx-en-Velin. Panot, Bagayoko, Lahmar : la France Insoumise en réunion publique dans le Rhône le 20 janvier 2027",
+"link": "https://www.leprogres.fr/politique/2026/12/31/panot-bagayoko-lahmar-la-france-insoumise-en-reunion-publique-dans-le-rhone-le-20-janvier-2027",
+"summary": "La France Insoumise en visite dans le Rhône. Le mercredi 20 janvier 2027, le parti de Jean-Luc Mélenchon organise une réunion publique à Vaulx-en-Velin au centre culturel Charlie Chaplin annoncé LFI sur son site internet.",
+"source": "Le Progrès",
+"date": "2026-12-31T14:01:44+00:00",
+"added": "2026-12-31T14:55:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "3a39e1104a56db05",
+"title": "Sarah Knafo et Jean-Luc Mélenchon affolent les compteurs, Marc Levy dévisse… Les succès et les flops des ventes de livres en 2026",
+"link": "https://www.lepoint.fr/culture/sarah-knafo-et-jean-luc-melenchon-affolent-les-compteurs-marc-levy-devisse-les-succes-et-les-flops-R6BMMBXV3ZBY7GQ5VCFYYHB32I/",
+"summary": "",
+"source": "Le Point",
+"date": "2026-12-31T14:00:00+00:00",
+"added": "2026-12-31T14:55:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "25f8de07b541f857",
+"title": "Présidentielle 2027 : un tiers des Français pensent que Marine Le Pen pourrait « améliorer » la situation du pays, selon un sondage",
+"link": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-un-tiers-des-francais-pensent-que-marine-le-pen-pourrait-ameliorer-la-situation-du-pays-selon-un-sondage-31-12-2026-CDKYH3F4NJHULFCNVRB3BCFNDQ.php",
+"summary": "",
+"source": "Le Parisien",
+"date": "2026-12-31T13:51:36+00:00",
+"added": "2026-12-31T14:55:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "2a120d634102ebd2",
+"title": "Renoncement à la présidentielle, défections en série… Les Verts, une espèce en voie de disparition à l’aube de 2027",
+"link": "https://www.lefigaro.fr/elections/presidentielles/renoncement-a-la-presidentielle-defections-en-serie-les-verts-une-espece-en-voie-de-disparition-a-l-aube-de-2027-20261231",
+"summary": "Pour sauvegarder un article vous devez être connecté, vous pourrez ainsi les consulter sur tous vos appareils.",
+"source": "Le Figaro",
+"date": "2026-12-31T13:41:19+00:00",
+"added": "2026-12-31T14:55:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "a32801b8a1ab2937",
 "title": "La ministre Sabrina Roubache a démissionné du gouvernement",
 "link": "https://lcp.fr/actualites/la-ministre-sabrina-roubache-a-demissionne-du-gouvernement-447462",
@@ -9,7 +131,8 @@
 "added": "2026-12-31T13:28:55+00:00",
 "official": false,
 "also": [
-"20 Minutes"
+"20 Minutes",
+"TF1 Info"
 ],
 "base": [],
 "filtered": true,
@@ -479,7 +602,9 @@
 "date": "2026-12-31T09:51:43+00:00",
 "added": "2026-12-31T13:28:55+00:00",
 "official": false,
-"also": [],
+"also": [
+"RMC"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -721,6 +846,28 @@
 "Annonce"
 ],
 "speaker": "Laurent Nuñez"
+},
+{
+"id": "b3f8d91bdd2cdc65",
+"title": "Plan A, plan B : que propose Jean-Luc Mélenchon pour l'Europe ?",
+"link": "https://www.tf1info.fr/politique/elections/presidentielle/presidentielle-2017-1er-tour-plan-a-plan-b-que-propose-jean-luc-melenchon-a-rome-pour-l-europe-2028757.html",
+"summary": "Il y a 60 ans était signé le traité de la Communauté économique européenne (CEE). Pour célébrer cet anniversaire à leur manière, les représentants de la gauche radicale européenne se sont donné rendez-vous à Rome pour un \"Sommet du Plan B\".",
+"source": "TF1 Info",
+"date": "2026-12-31T08:15:42+00:00",
+"added": "2026-12-31T14:55:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [
+"Annonce"
+],
+"speaker": "Jean-Luc Mélenchon"
 },
 {
 "id": "773b43b307f46fd0",
@@ -1127,6 +1274,27 @@
 "speaker": ""
 },
 {
+"id": "dba351bcd6066dbb",
+"title": "« Il finira par nous manquer » : qui sont les derniers fans d’Emmanuel Macron ?",
+"link": "https://www.leparisien.fr/politique/il-finira-par-nous-manquer-qui-sont-les-derniers-fans-demmanuel-macron-31-12-2026-W5B7AMNNFRH5NFD72JXVP2JYJY.php",
+"summary": "",
+"source": "Le Parisien",
+"date": "2026-12-31T07:00:00+00:00",
+"added": "2026-12-31T14:55:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"elysee",
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "ccafda0ccd0ed0ed",
 "title": "Nouvel An: Sébastien Lecornu en Guyane pour le réveillon auprès des forces armées",
 "link": "https://www.bfmtv.com/politique/gouvernement/nouvel-an-sebastien-lecornu-en-guyane-pour-le-reveillon-aupres-des-forces-armees_AD-202612310109.html",
@@ -1356,7 +1524,10 @@
 "date": "2026-12-31T05:29:10+00:00",
 "added": "2026-12-31T13:28:55+00:00",
 "official": false,
-"also": [],
+"also": [
+"BFMTV",
+"Ouest-France"
+],
 "base": [
 "matinales"
 ],
@@ -1496,6 +1667,24 @@
 "topics": [
 "elysee",
 "gouvernement"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "5d8c7e9cda4c164d",
+"title": "David Lisnard",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
+"summary": "David Lisnard est un homme politique français, candidat à l'élection présidentielle de 2027. Il a été élu maire de Cannes une première fois en 2014, avant d'être réélu en 2020 et 2026.",
+"source": "BFMTV",
+"date": "2026-12-30T21:17:11+00:00",
+"added": "2026-12-31T14:55:32+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"presidentielle"
 ],
 "natures": [],
 "speaker": ""
@@ -3345,6 +3534,26 @@
 "speaker": ""
 },
 {
+"id": "61a71d16d0c120ae",
+"title": "Procès des perquisitions de la France insoumise",
+"link": "https://www.tf1info.fr/actualite/jean-luc-melenchon-denonce-les-perquisitions-a-la-france-insoumise-12240/",
+"summary": "Le verdict est tombé. Le leader insoumis a été condamné à trois mois de prison avec sursis dans l'affaire de la perquisition mouvementée au siège de son parti.",
+"source": "TF1 Info",
+"date": "2026-12-30T01:18:02+00:00",
+"added": "2026-12-31T14:55:32+00:00",
+"official": false,
+"also": [],
+"base": [
+"partis"
+],
+"filtered": true,
+"topics": [
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "2942c9d6d56890d3",
 "title": "Congo-Brazzaville : libération de Jean-Marie Michel Mokoko et André Okombi Salissa, figures de l’opposition, graciées par le président, Denis Sassou Nguesso",
 "link": "https://www.lemonde.fr/international/article/2026/12/30/congo-brazzaville-liberation-de-jean-marie-michel-mokoko-et-andre-okombi-salissa-figures-de-l-opposition-graciees-par-le-president-denis-sassou-nguesso_6826384_3211.html",
@@ -4475,7 +4684,9 @@
 "date": "2026-12-29T11:06:45+00:00",
 "added": "2026-12-29T15:28:41+00:00",
 "official": false,
-"also": [],
+"also": [
+"Midi Libre"
+],
 "base": [
 "matinales"
 ],
@@ -5952,257 +6163,6 @@
 ],
 "natures": [
 "Annonce"
-],
-"speaker": ""
-},
-{
-"id": "bd974ada58011851",
-"title": "Présidentielle en France: comment David Lisnard envisage son mandat s'il est élu",
-"link": "https://www.rfi.fr/fr/france/20261228-pr%C3%A9sidentielle-en-france-comment-david-lisnard-envisage-son-mandat-s-il-est-%C3%A9lu",
-"summary": "",
-"source": "RFI",
-"date": "2026-12-28T14:45:05+00:00",
-"added": "2026-12-29T13:58:19+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": "David Lisnard"
-},
-{
-"id": "0a33fadb0a5b7f23",
-"title": "Plan eau, vie chère, éducation: Teddy Riner dévoile de premières mesures lors d'un meeting en Guadeloupe",
-"link": "https://lcp.fr/actualites/plan-eau-vie-chere-education-teddy-riner-devoile-de-premieres-mesures-lors-d-un-meeting",
-"summary": "Teddy Riner a tenu ce 26 décembre son premier meeting de candidat à l'élection présidentielle, en Guadeloupe. Le judoka en a profité pour présenter quelques mesures de son programme, comme un grand plan pour l'eau dans les Outre-mer.",
-"source": "LCP",
-"date": "2026-12-28T14:42:39+00:00",
-"added": "2026-12-28T15:15:24+00:00",
-"official": false,
-"also": [
-"BFMTV",
-"Europe 1",
-"La Nouvelle République"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [
-"Discours",
-"Annonce"
-],
-"speaker": ""
-},
-{
-"id": "fbe61bd56c9e15d5",
-"title": "La lutte inégale de Bruno Retailleau face au RN dans le monde rural",
-"link": "https://www.mediapart.fr/journal/politique/281226/la-lutte-inegale-de-bruno-retailleau-face-au-rn-dans-le-monde-rural",
-"summary": "Le candidat Les Républicains arpente petites villes et villages en porte-parole d’une France rurale « mise au ban par les bobos » et poussée « dans les bras du Rassemblement national ».",
-"source": "Mediapart",
-"date": "2026-12-28T14:39:49+00:00",
-"added": "2026-12-28T15:15:24+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "0f2536034a6e283d",
-"title": "Présidentielle de 2002 : cinq jours avant le séisme électoral, ce conseiller de Lionel Jospin avait donné l’alerte",
-"link": "https://www.lamontagne.fr/france-monde/actualites/presidentielle-de-2002-cinq-jours-avant-le-seisme-electoral-ce-conseiller-de-lionel-jospin-avait-donne-lalerte_15119098/",
-"summary": "",
-"source": "La Montagne",
-"date": "2026-12-28T14:36:00+00:00",
-"added": "2026-12-28T15:15:24+00:00",
-"official": false,
-"also": [],
-"base": [
-"presidentielle"
-],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "c899911f5402ab47",
-"title": "Présidentielle 2027 : « Je vais devoir prendre part à ce match », affirme François Hollande sans pour autant annoncer sa candidature",
-"link": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/28/presidentielle-2027-je-vais-devoir-prendre-part-a-ce-match-affirme-francois-hollande-sans-pour-autant-annoncer-sa-candidature_6826061_6205049.html",
-"summary": "« Je suis, d’une certaine manière, en réserve de la République », a encore affirmé l’ancien chef de l’Etat dans un podcast de « Paris Match », disant toutefois qu’il ne savait pas « encore quelle forme prendra » son engagement dans la présidentielle.",
-"source": "Le Monde",
-"date": "2026-12-28T14:27:14+00:00",
-"added": "2026-12-28T15:15:24+00:00",
-"official": false,
-"also": [
-"Le Point"
-],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": "François Hollande"
-},
-{
-"id": "4a4311dcf1c561e5",
-"title": "Référendum, ordonnances dès l'été, principe de précaution, « spoil system » : comment David Lisnard se voit gouverner",
-"link": "https://www.lesechos.fr/elections/presidentielle/referendum-ordonnances-des-lete-principe-de-precaution-spoil-system-comment-david-lisnard-se-voit-gouverner-2269588",
-"summary": "",
-"source": "Les Echos",
-"date": "2026-12-28T14:09:07+00:00",
-"added": "2026-12-28T15:15:24+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "b0b5da0c75b067ce",
-"title": "Frappes américaines sur Cuba: \"Je déclare la rupture des relations diplomatiques avec les États-Unis\", annonce le ministre des Affaires étrangères de la République de Cuba",
-"link": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-frappes-americaines-sur-cuba-je-declare-la-rupture-des-relations-diplomatiques-avec-les-etats-unis-annonce-le-ministre-des-affaires-etrangeres-de-la-republique-de-cuba_VN-202612280326.html",
-"summary": "VIDÉO - Après plusieurs jours de montée de tension entre les États-Unis et Cuba, Donald Trump a annoncé ce lundi 28 décembre avoir ordonné \"une frappe de précision\" contre l'île.",
-"source": "BFMTV",
-"date": "2026-12-28T14:05:48+00:00",
-"added": "2026-12-28T15:15:24+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"gouvernement"
-],
-"natures": [
-"Citation",
-"Annonce"
-],
-"speaker": ""
-},
-{
-"id": "18e29bec53dc20a4",
-"title": "Frappes américaines sur Cuba: \"Nous mourrons pour défendre notre patrie si cela devait s'avérer nécessaire\", déclare le ministre des Affaires étrangères de Cuba",
-"link": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-frappes-americaines-sur-cuba-nous-mourrons-pour-defendre-notre-patrie-si-cela-devait-s-averer-necessaire-declare-le-ministre-des-affaires-etrangeres-de-cuba_VN-202612280325.html",
-"summary": "VIDÉO - Après plusieurs jours de montée de tension entre les États-Unis et Cuba, Donald Trump a annoncé ce lundi 28 décembre avoir ordonné \"une frappe de précision\" contre l'île.",
-"source": "BFMTV",
-"date": "2026-12-28T14:03:42+00:00",
-"added": "2026-12-28T15:15:24+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"gouvernement"
-],
-"natures": [
-"Citation"
-],
-"speaker": ""
-},
-{
-"id": "adf21e05d64e8f5e",
-"title": "Frappes américaines sur Cuba: le ministre des Affaires étrangères de la République de Cuba dénonce une attaque \"lâche\"",
-"link": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-frappes-americaines-sur-cuba-le-ministre-des-affaires-etrangeres-de-la-republique-de-cuba-denonce-une-attaque-lache_VN-202612280324.html",
-"summary": "VIDÉO - Après plusieurs jours de montée de tension entre les États-Unis et Cuba, Donald Trump a annoncé ce lundi 28 décembre avoir ordonné \"une frappe de précision\" contre l'île.",
-"source": "BFMTV",
-"date": "2026-12-28T14:01:55+00:00",
-"added": "2026-12-28T15:15:24+00:00",
-"official": false,
-"also": [],
-"base": [
-"matinales"
-],
-"filtered": true,
-"topics": [
-"matinales",
-"gouvernement"
-],
-"natures": [
-"Réaction"
-],
-"speaker": ""
-},
-{
-"id": "905d4204746babed",
-"title": "Cuba: \"Le gouvernement révolutionnaire répondra avec force à toute forme d'agression\", assure le ministre des Affaires étrangères de la République de Cuba",
-"link": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-cuba-le-gouvernement-revolutionnaire-repondra-avec-force-a-toute-forme-d-agression-assure-le-ministre-des-affaires-etrangeres-de-la-republique-de-cuba_VN-202612280322.html",
-"summary": "VIDÉO - Après plusieurs jours de montée de tension entre les États-Unis et Cuba, Donald Trump a annoncé ce lundi 28 décembre avoir ordonné \"une frappe de précision\" contre l'île.",
-"source": "BFMTV",
-"date": "2026-12-28T13:58:25+00:00",
-"added": "2026-12-28T15:15:24+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"gouvernement"
-],
-"natures": [
-"Citation"
-],
-"speaker": ""
-},
-{
-"id": "c9bed8aae1a4dc5a",
-"title": "Frank Tapiro, le «fou du roi» qui a dopé les campagnes de Mitterrand, Sarkozy, Macron… et aujourd’hui Lisnard",
-"link": "https://www.lefigaro.fr/politique/frank-tapiro-le-fou-du-roi-qui-a-dope-les-campagnes-de-mitterrand-sarkozy-macron-et-aujourd-hui-lisnard-20261228",
-"summary": "PORTRAIT - Ami de 15 ans du candidat Nouvelle Énergie, le truculent publicitaire se targue d’avoir levé une armée de 500 «créatifs» pour porter la «marque Lisnard».",
-"source": "Le Figaro",
-"date": "2026-12-28T13:53:24+00:00",
-"added": "2026-12-28T15:15:24+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee",
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "104dd82201a61b60",
-"title": "Derniers vœux présidentiels : quand François Mitterrand en appelait aux « forces de l’esprit »",
-"link": "https://www.la-croix.com/politique/derniers-voux-presidentiels-quand-francois-mitterrand-en-appelait-aux-forces-de-l-esprit-20261228",
-"summary": "Emmanuel Macron prononcera, jeudi 31 décembre 2026, ses derniers vœux aux Français en tant que président de la République.",
-"source": "La Croix",
-"date": "2026-12-28T13:50:16+00:00",
-"added": "2026-12-28T15:15:24+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee"
-],
-"natures": [
-"Discours"
 ],
 "speaker": ""
 }
