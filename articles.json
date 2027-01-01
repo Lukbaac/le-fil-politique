@@ -1,5 +1,68 @@
 [
 {
+"id": "541a423cb8d49607",
+"title": "La France à l’heure du déclassement : le procès en impuissance de l’Etat, un « Gulliver enchaîné » sommé d’agir toujours plus",
+"link": "https://www.lemonde.fr/politique/article/2027/01/01/la-france-a-l-heure-du-declassement-le-proces-en-impuissance-de-l-etat-un-gulliver-enchaine-somme-d-agir-toujours-plus_6827315_823448.html",
+"summary": "« La peur du déclassement français » (8/10). L’impuissance de l’action publique s’est imposée dans le débat public jusqu’à devenir l’un des thèmes centraux de la campagne présidentielle de 2027.",
+"source": "Le Monde",
+"date": "2027-01-01T15:00:08+00:00",
+"added": "2027-01-01T15:25:38+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
+"id": "ac8b7ea33308537e",
+"title": "«Hâte de 2027», «une année de renouveau», «une nouvelle page» : à quatre mois des présidentielles, les candidats se lancent dans la bataille des vœux",
+"link": "https://www.lefigaro.fr/elections/presidentielles/hate-de-2027-une-annee-de-renouveau-une-nouvelle-page-a-quatre-mois-des-presidentielles-les-candidats-se-lancent-dans-la-bataille-des-voeux-20270101",
+"summary": "Pour sauvegarder un article vous devez être connecté, vous pourrez ainsi les consulter sur tous vos appareils.",
+"source": "Le Figaro",
+"date": "2027-01-01T14:20:51+00:00",
+"added": "2027-01-01T15:25:38+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [
+"Discours"
+],
+"speaker": ""
+},
+{
+"id": "8c63b7b2bd588458",
+"title": "Entre critiques d'Emmanuel Macron, ambitions et promesses de renouveau, les candidats à l'élection présidentielle adressent leurs vœux pour 2027",
+"link": "https://www.franceinfo.fr/elections/entre-critiques-d-emmanuel-macron-ambitions-et-promesses-de-renouveau-les-candidats-a-l-election-presidentielle-adressent-leurs-v-ux-pour-2027_8352263.html",
+"summary": "Activez les notifications franceinfo et ne manquez rien de l’actualité\nVous pouvez changer d’avis à tout moment dans les réglages de votre navigateur.",
+"source": "franceinfo",
+"date": "2027-01-01T13:56:47+00:00",
+"added": "2027-01-01T15:25:38+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"elysee",
+"presidentielle"
+],
+"natures": [
+"Discours"
+],
+"speaker": ""
+},
+{
 "id": "4b1ed004aeeb5c92",
 "title": "Pour les derniers vœux de Macron, une audience moyenne et des héritiers mutiques",
 "link": "https://www.liberation.fr/politique/pour-les-derniers-voeux-de-macron-une-audience-moyenne-et-des-heritiers-mutiques-20270101_QJI5WM5SZBGHXKUPW64G57HCVQ/",
@@ -407,7 +470,9 @@
 "date": "2027-01-01T08:58:24+00:00",
 "added": "2027-01-01T13:57:25+00:00",
 "official": false,
-"also": [],
+"also": [
+"Le Figaro"
+],
 "base": [],
 "filtered": true,
 "topics": [
@@ -427,7 +492,9 @@
 "date": "2027-01-01T08:32:00+00:00",
 "added": "2027-01-01T13:57:25+00:00",
 "official": false,
-"also": [],
+"also": [
+"BFMTV"
+],
 "base": [
 "partis"
 ],
@@ -518,7 +585,8 @@
 "added": "2027-01-01T13:57:25+00:00",
 "official": false,
 "also": [
-"La Voix du Nord"
+"La Voix du Nord",
+"La Montagne"
 ],
 "base": [
 "elysee"
@@ -532,6 +600,26 @@
 "Discours"
 ],
 "speaker": "Emmanuel Macron"
+},
+{
+"id": "490b043e61cf6168",
+"title": "J-100 : le calendrier complet de la présidentielle, des meetings de janvier à de probables législatives",
+"link": "https://www.lepoint.fr/politique/j-100-le-calendrier-complet-de-la-presidentielle-de-janvier-aux-legislatives-IXG7E526YRFR7G3HWDD7F3TDD4/",
+"summary": "",
+"source": "Le Point",
+"date": "2027-01-01T08:00:00+00:00",
+"added": "2027-01-01T15:25:38+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
 },
 {
 "id": "e02f8f3c6c95bbf9",
@@ -1004,7 +1092,9 @@
 "date": "2026-12-31T20:48:55+00:00",
 "added": "2027-01-01T13:57:25+00:00",
 "official": false,
-"also": [],
+"also": [
+"Le Nouvel Obs"
+],
 "base": [
 "elysee"
 ],
@@ -1588,6 +1678,26 @@
 "speaker": ""
 },
 {
+"id": "8750721413cc5b2b",
+"title": "Lussault-sur-Loire (37400) - Résultats de l'élection présidentielle 2027",
+"link": "https://www.lefigaro.fr/elections/resultats/presidentielle/centre-val-de-loire-24/indre-et-loire-37/lussault-sur-loire-37138",
+"summary": "L'élection présidentielle 2027 se tiendra les 11 et 25 avril 2027. Retrouvez les résultats à Lussault-sur-Loire dès la fermeture des bureaux de vote : scores, participation et détail des résultats.",
+"source": "Le Figaro",
+"date": "2026-12-31T18:07:07+00:00",
+"added": "2027-01-01T15:25:38+00:00",
+"official": false,
+"also": [],
+"base": [
+"presidentielle"
+],
+"filtered": true,
+"topics": [
+"presidentielle"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "fe23b6799fd9fee3",
 "title": "« Pour que vive la France, vive 2027 » : pour ses vœux, Marine Le Pen convoque « l’espérance »",
 "link": "https://www.ledauphine.com/politique/2026/12/31/pour-que-vive-la-france-vive-2027-pour-ses-voeux-marine-le-pen-convoque-l-esperance",
@@ -1667,6 +1777,28 @@
 "partis"
 ],
 "natures": [],
+"speaker": ""
+},
+{
+"id": "74c61a6bcb41e8c1",
+"title": "Vœux aux Français pour 2027.",
+"link": "https://www.elysee.fr/emmanuel-macron/2026/12/31/voeux-aux-francais-pour-2027",
+"summary": "Le Président Emmanuel Macron a présenté ses vœux aux Français et aux Française pour l'année 2027.",
+"source": "Élysée",
+"date": "2026-12-31T17:30:00+00:00",
+"added": "2027-01-01T15:25:38+00:00",
+"official": true,
+"also": [],
+"base": [
+"elysee"
+],
+"filtered": false,
+"topics": [
+"elysee"
+],
+"natures": [
+"Discours"
+],
 "speaker": ""
 },
 {
@@ -3812,6 +3944,27 @@
 "speaker": ""
 },
 {
+"id": "d3777c670d0a63e5",
+"title": "\"Je ne fixe pas de frontière\": Guillaume Kasbarian, soutien de David Lisnard, précise sa position sur un rapprochement avec Sarah Knafo",
+"link": "https://www.bfmtv.com/politique/elections/presidentielle/je-ne-fixe-pas-de-frontiere-guillaume-kasbarian-soutien-de-david-lisnard-precise-sa-position-sur-un-rapprochement-avec-sarah-knafo_AV-202612300527.html",
+"summary": "Une alliance entre David Lisnard et Sarah Knafo est-elle réellement hors de question?",
+"source": "BFMTV",
+"date": "2026-12-30T21:17:10+00:00",
+"added": "2027-01-01T15:25:38+00:00",
+"official": false,
+"also": [],
+"base": [
+"matinales"
+],
+"filtered": true,
+"topics": [
+"matinales",
+"partis"
+],
+"natures": [],
+"speaker": ""
+},
+{
 "id": "b292d09e1c93f016",
 "title": "« Un être vivant sensible à la douleur » : La France insoumise va déposer une proposition de loi pour interdire l’ébouillantage des homards",
 "link": "https://www.leparisien.fr/politique/un-etre-vivant-sensible-a-la-douleur-la-france-insoumise-va-deposer-une-proposition-de-loi-pour-interdire-lebouillantage-des-homards-30-12-2026-GMJAUOH5SVHDTNZEADWTBX6MZA.php",
@@ -3980,6 +4133,29 @@
 ],
 "natures": [],
 "speaker": ""
+},
+{
+"id": "8732506f177d64dc",
+"title": "Présidentielle: \"David Lisnard est le candidat le plus clair sur la réforme des retraites\", affirme Guillaume Kasbarian, ancien ministre",
+"link": "https://www.bfmtv.com/replay-emissions/100-mabrouk/video-presidentielle-david-lisnard-est-le-candidat-le-plus-clair-sur-la-reforme-des-retraites-affirme-guillaume-kasbarian-ancien-ministre_VN-202612300503.html",
+"summary": "VIDÉO - Guillaume Kasbarian, ancien ministre du Logement, député Ensemble pour la République et soutien de David Lisnard, était l'invité de 100% Mabrouk ce 30 décembre.",
+"source": "BFMTV",
+"date": "2026-12-30T19:47:30+00:00",
+"added": "2027-01-01T15:25:38+00:00",
+"official": false,
+"also": [],
+"base": [],
+"filtered": true,
+"topics": [
+"matinales",
+"gouvernement",
+"parlement",
+"presidentielle"
+],
+"natures": [
+"Citation"
+],
+"speaker": "Guillaume Kasbarian"
 },
 {
 "id": "d64c2fb706f0d95a",
@@ -6392,223 +6568,6 @@
 "filtered": true,
 "topics": [
 "presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "5b00a62a1a094075",
-"title": "Vladimir Poutine et «le général Hiver», par Serge July",
-"link": "https://www.liberation.fr/idees-et-debats/opinions/vladimir-poutine-et-le-general-hiver-par-serge-july-20261229_4MQCGZWLRJCY3H3W7TQMJHGXN4/",
-"summary": "Au-delà de sa surenchère meurtrière, le chef de l’Etat russe a mis en place une nouvelle tactique : multiplier les provocations de manière à tester la réactivité de l’Otan.",
-"source": "Libération",
-"date": "2026-12-29T15:08:10+00:00",
-"added": "2026-12-29T15:28:41+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "12ebae1a2028c745",
-"title": "Présidentielle 2027 : « David Lisnard n’est pas la solution » à un duel entre Le Pen et Mélenchon, estime le Modem",
-"link": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-nest-pas-la-solution-a-un-duel-entre-le-pen-et-melenchon-estime-le-modem-29-12-2026-H37WOXYZ5FCDJLE3KPX5YSX4TI.php",
-"summary": "",
-"source": "Le Parisien",
-"date": "2026-12-29T15:02:50+00:00",
-"added": "2026-12-29T15:28:41+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis",
-"presidentielle"
-],
-"natures": [
-"Citation"
-],
-"speaker": ""
-},
-{
-"id": "5746c306068ac9d9",
-"title": "« Le logement aurait dû être au cœur du compromis budgétaire et politique », regrette Sébastien Lecornu dans une tribune à Ouest-France",
-"link": "https://www.ouest-france.fr/politique/sebastien-lecornu/le-logement-aurait-du-etre-au-cur-du-compromis-budgetaire-et-politique-affirme-sebastien-lecornu-dans-une-tribune-a-ouest-france-0c2301a4-038e-11f2-a857-f1736a6d7287",
-"summary": "",
-"source": "Ouest-France",
-"date": "2026-12-29T15:00:20+00:00",
-"added": "2026-12-30T22:35:08+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee"
-],
-"natures": [
-"Citation",
-"Réaction",
-"Tribune"
-],
-"speaker": "Sébastien Lecornu"
-},
-{
-"id": "84bb2566fdf3cc9f",
-"title": "A Clermont-Ferrand, la politique socioculturelle menée par la droite inquiète l’opposition et le milieu associatif",
-"link": "https://www.lemonde.fr/politique/article/2026/12/29/a-clermont-ferrand-la-politique-socioculturelle-menee-par-la-droite-inquiete-l-opposition-et-le-milieu-associatif_6826269_823448.html",
-"summary": "Alors que Le Lieu-Dit s’apprête à fermer ses portes le 31 décembre, de nombreuses structures associatives dénoncent des suppressions de subventions jugées arbitraires et des contrôles préalables opérés par le nouveau maire Les Républicains, Julien Bony.",
-"source": "Le Monde",
-"date": "2026-12-29T15:00:13+00:00",
-"added": "2026-12-29T15:28:41+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "94f9ba6054104ef5",
-"title": "Menaces racistes dans un courrier reçu par un habitant en Alsace : la justice saisie par Aurore Bergé",
-"link": "https://www.liberation.fr/politique/menaces-racistes-dans-un-courrier-recu-par-un-habitant-en-alsace-la-justice-saisie-par-aurore-berge-20261229_7K67OBJJOFBIDGLYTEVAMSQR64/",
-"summary": "Suite à des articles de Rue 89-Strasbourg et France 3 Alsace, la ministre chargée de la Lutte contre les discriminations a annoncé mardi 29 décembre saisir la justice au sujet d’un courrier raciste adressé à un père de famille habitant d’une commune alsacienne.",
-"source": "Libération",
-"date": "2026-12-29T14:37:23+00:00",
-"added": "2026-12-29T15:28:41+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"gouvernement"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "cadd8d5a17ae16e0",
-"title": "Pourquoi la crise à Cuba a tout pour devenir inflammable pour LFI",
-"link": "https://www.huffingtonpost.fr/politique/article/pourquoi-la-crise-a-cuba-a-tout-pour-devenir-inflammable-pour-jean-luc-melenchon-et-lfi_380201.html",
-"summary": "La France insoumise pour une fois alignée ? L’attaque américaine sur Cuba a réussi à mettre d’accord l’ONU, le président de la République Emmanuel Macron et les principaux candidats à l’Élysée, de Marine Le Pen à Jean-Luc Mélenchon.",
-"source": "Le HuffPost",
-"date": "2026-12-29T14:30:14+00:00",
-"added": "2026-12-29T15:28:41+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"elysee",
-"partis",
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "060f1c43569bcb68",
-"title": "Crise Bardella-Le Pen, disques antisémites et «brebis galeuses» : retour sur les révélations de Frontal qui ont marqué 2026",
-"link": "https://www.liberation.fr/politique/crise-bardella-le-pen-disques-antisemites-et-brebis-galeuses-retour-sur-les-revelations-de-frontal-qui-ont-marque-2026-20261229_4AGWWGZOVBAIRKDVUEBAOIQR6Q/",
-"summary": "Ces dernières années, «Libération» a fait du traitement de l’extrême droite une priorité éditoriale. En 2026, à nouveau, cet engagement a donné lieu à de nombreuses révélations exclusives.",
-"source": "Libération",
-"date": "2026-12-29T14:27:41+00:00",
-"added": "2026-12-29T15:28:41+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"partis"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "26a49acdfed8c8d4",
-"title": "Derniers vœux présidentiels : en 2006, Jacques Chirac alertait contre « les apprentis sorciers de l’extrémisme »",
-"link": "https://www.la-croix.com/politique/derniers-voux-presidentiels-en-2006-jacques-chirac-alertait-contre-les-apprentis-sorciers-de-l-extremisme-20261229",
-"summary": "Avant les derniers vœux présidentiels d’Emmanuel Macron, le 31 décembre, La Croix revient sur ceux de ses quatre prédécesseurs.",
-"source": "La Croix",
-"date": "2026-12-29T14:23:42+00:00",
-"added": "2026-12-29T15:28:41+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"elysee"
-],
-"natures": [
-"Discours"
-],
-"speaker": ""
-},
-{
-"id": "cd9ab3d60ea0d3a5",
-"title": "Présidentielle 2027 : David Lisnard, ses réseaux et ses soutiens",
-"link": "https://www.la-croix.com/politique/presidentielle-2027-david-lisnard-ses-reseaux-et-ses-soutiens-20261228",
-"summary": "En progression dans les sondages, le maire de Cannes, candidat à l’élection présidentielle, attire des soutiens de plus en plus nombreux, au-delà de son mouvement Nouvelle Énergie.",
-"source": "La Croix",
-"date": "2026-12-29T14:12:34+00:00",
-"added": "2027-01-01T13:57:25+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [],
-"speaker": ""
-},
-{
-"id": "dd0faa9b8927e686",
-"title": "Présidentielle 2027 : Face au « harcèlement » des candidats, ce maire de Dordogne annonce qu’il ne parrainera personne",
-"link": "https://www.20minutes.fr/politique/4272591-20261229-presidentielle-2027-face-harcelement-candidats-maire-dordogne-annonce-parrainera-personne?at_medium=display&at_campaign=149",
-"summary": "Il n’en peut plus.",
-"source": "20 Minutes",
-"date": "2026-12-29T14:11:20+00:00",
-"added": "2026-12-29T15:28:41+00:00",
-"official": false,
-"also": [],
-"base": [],
-"filtered": true,
-"topics": [
-"presidentielle"
-],
-"natures": [
-"Annonce"
-],
-"speaker": ""
-},
-{
-"id": "16a9545a1e8477cc",
-"title": "« Ce n’est pas un fait isolé » : à Douarnenez, le local de la section locale du Parti socialiste à nouveau dégradé, une plainte déposée",
-"link": "https://www.ouest-france.fr/societe/faits-divers/ce-nest-pas-un-fait-isole-a-douarnenez-le-local-de-la-section-locale-du-parti-socialiste-a-nouveau-degrade-une-plainte-deposee-a6b76302-0386-11f2-a857-f1736a6d7287",
-"summary": "",
-"source": "Ouest-France",
-"date": "2026-12-29T13:59:52+00:00",
-"added": "2026-12-29T15:28:41+00:00",
-"official": false,
-"also": [],
-"base": [
-"partis"
-],
-"filtered": true,
-"topics": [
-"partis"
 ],
 "natures": [],
 "speaker": ""
